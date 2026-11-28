@@ -645,7 +645,7 @@ h2, .big, .mid { line-height: 1.04; }
 <h2>Sharing with Anthropic (third-party AI)</h2>
 <p>The coach is powered by Claude, from Anthropic, PBC. Before the coach works, the app asks your explicit permission to send Anthropic the data it needs: your messages, workouts, meals and food photos, check-ins, health answers, connected wearable data, and frames from videos you film. Anthropic processes it only to produce the coach's replies, under terms that prohibit training its models on it. You can turn this off in Account at any time; the coach pauses until you turn it back on.</p>
 <h2>Other service providers</h2>
-<p>We use a small number of providers to run the app, under contracts that limit them to providing that service: cloud hosting and database (Supabase), subscription management (RevenueCat, which receives your purchase records from Apple), crash reporting (Sentry, which receives technical details about crashes but no account, workout, food, health or chat data), email for support (Brevo), and the USDA FoodData Central database for food lookups (we send only the barcode or food name). On our website, the waitlist form is handled by Formspree, and Brevo stores your email address to send your confirmation and launch emails; we use it only to tell you about Kedge's launch and your waitlist offer, and you can unsubscribe from any email or ask us to delete it. Umami (a cookie-free analytics service) counts visits and which page version you saw; it doesn't identify you or follow you to other sites. If you apply to our beta or ambassador program, Formspree passes us what you enter (such as your name, email, social media links and answers), and we use it only to review your application and run that program. Ambassadors' payout and tax details are handled directly with us and are never stored on our website or in the app.</p>
+<p>We use a small number of providers to run the app, under contracts that limit them to providing that service: cloud hosting and database (Supabase), subscription management (RevenueCat, which receives your purchase records from Apple), crash reporting (Sentry, which receives technical details about crashes but no account, workout, food, health or chat data), email for support (Brevo), and the USDA FoodData Central database for food lookups (we send only the barcode or food name). On our website, Brevo stores the email address you give the waitlist form, along with which version of the page you saw and any invite code, to send your confirmation and launch emails (our own server keeps only a scrambled fingerprint of the address, so nobody can join twice); we use it only to tell you about Kedge's launch and your waitlist offer, and you can unsubscribe from any email or ask us to delete it. Umami (a cookie-free analytics service) counts visits and which page version you saw; it doesn't identify you or follow you to other sites. If you apply to our beta or ambassador program, Formspree passes us what you enter (such as your name, email, social media links and answers), and we use it only to review your application and run that program. Ambassadors' payout and tax details are handled directly with us and are never stored on our website or in the app.</p>
 <p>We may also disclose data if required by law, to protect someone's safety, or as part of a sale or merger of our business, in which case this policy will continue to apply.</p>
 <h2>Apple Health (HealthKit) data</h2>
 <p>Data we read from Apple Health is used only to coach you. We never use it for advertising or marketing, never sell it, never share it with data brokers, and never store it in iCloud. It's shared with Anthropic only as described above and only with your permission.</p>
@@ -798,6 +798,7 @@ h2, .big, .mid { line-height: 1.04; }
 <h1>Support</h1>
 <p><strong>Contact us:</strong> <a href="mailto:info@kedge.fit">info@kedge.fit</a>. We answer within 1–2 business days.</p>
 <p><strong>Mail:</strong> Kedge Fit LLC, 2728 Geneva St, Dearborn, MI 48124</p>
+<p><strong>Phone:</strong> (313) 546-0718</p>
 <p><strong>Medical emergency?</strong> Stop exercising and call 911 or your local emergency number. The app can't help in an emergency.</p>
 <h2>Subscriptions and billing</h2>
 <p><strong>How much does it cost?</strong> $29.99 a month or $199.99 a year (US prices), after a 7-day free trial. One plan, everything included.</p>
@@ -835,8 +836,8 @@ h2, .big, .mid { line-height: 1.04; }
 </footer>
 
 <script>
-// Signup service (Formspree). The Brevo form adds the address to the "Kedge waitlist" list and sends the confirmation email.
-var WAITLIST_ENDPOINT = "https://formspree.io/f/mzergwlr";
+// Signups: our server keeps one signup per email, saves the headline on the Brevo contact and emails Hunter a note;
+// the Brevo form adds the address to the "Kedge waitlist" list and sends the confirmation email.
 // One signup per email: the server remembers a hash of each address that has joined.
 var ONCE_ENDPOINT = "https://jkaszobhblvpupaayyoy.supabase.co/functions/v1/waitlist";
 var CONFIRM_ENDPOINT = "https://48b38bc2.sibforms.com/serve/MUIFAEtvbe2baBI70JU-SbP471J9niIaaEMWNz7MsgoPi-wZw1QSai1xpr97WIeTk7BIpFlwbA6fWW1PftnUBf3umRalk1nkQFkMl5MFC25FKp7t4bQvzerPG3w2FqW2DnSJdXNvo-7h8zkJxH9oQUeeNodJX-nywvjyohVr0mXzX7EBTEz2q8UoCSKJn7y6Y46KhXNOrmunzrbcEA==";
@@ -885,13 +886,13 @@ Array.prototype.forEach.call(document.querySelectorAll("form.signup"), function 
     try { mine = JSON.parse(localStorage.getItem("kedge_joined") || "[]"); } catch (e) {}
     if (mine.indexOf(key) !== -1) { already(); return; }
     var remember = function () { try { mine.push(key); localStorage.setItem("kedge_joined", JSON.stringify(mine.slice(-20))); } catch (e) {} };
-    var once = function (extra) { var b = { email: v }; if (extra) b.undo = true; return fetch(ONCE_ENDPOINT, { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(b) }).then(function (r) { return r.ok ? r.json() : {}; }).catch(function () { return {}; }); };
-    // If the check itself is unreachable, the signup still goes through.
+    var once = function () { var b = { email: v, headline: HEADLINE.toUpperCase() + ": " + HEADLINES[HEADLINE] }; if (typeof INVITE !== "undefined" && INVITE) b.ref = INVITE; return fetch(ONCE_ENDPOINT, { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(b) }).then(function (r) { return r.ok ? r.json() : {}; }).catch(function () { return {}; }); };
+    // If our server is unreachable, the signup still goes through: Brevo gets the address and sends the confirmation.
     once().then(function (c) {
-    if (c.status === "exists") { remember(); already(); return; }
-    return fetch(WAITLIST_ENDPOINT, { method: "POST", headers: { "Content-Type": "application/json", "Accept": "application/json" }, body: JSON.stringify({ email: v, headline: HEADLINE.toUpperCase() + ": " + HEADLINES[HEADLINE], _gotcha: trap }) })
-      .then(function (r) { if (!r.ok) throw new Error(); remember(); sendConfirmation(v); track("waitlist-signup", { headline: HEADLINE.toUpperCase() }); note.textContent = "You're in. Check your inbox for your confirmation; your free-month code comes at launch."; note.classList.add("ok"); input.value = ""; })
-      .catch(function () { if (c.status === "new") once(true); note.textContent = "That didn't go through. Please try again in a minute."; note.classList.add("err"); });
+      remember();
+      if (c.status === "exists") { already(); return; }
+      sendConfirmation(v); track("waitlist-signup", { headline: HEADLINE.toUpperCase() });
+      note.textContent = "You're in. Check your inbox for your confirmation; your free-month code comes at launch."; note.classList.add("ok"); input.value = "";
     });
   });
 });
