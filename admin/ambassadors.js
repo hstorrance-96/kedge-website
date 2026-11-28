@@ -9,7 +9,7 @@
     return n;
   };
   const day = (iso) => (iso ? new Date(iso).toLocaleDateString("en-US", { month: "short", day: "numeric" }) : "");
-  let list = [], flash = "", minPayout = 25;
+  let list = [], flash = "", minPayout = 25, w9Service = null;
   const money = (n) => "$" + Number(n || 0).toFixed(2);
   // A starting suggestion for the custom code: KEDGE + their first name, letters only, at most 12 characters.
   const suggest = (name) => ("KEDGE" + (name.split(/\s+/)[0] || "").toUpperCase().replace(/[^A-Z0-9]/g, "")).slice(0, 12);
@@ -19,6 +19,14 @@
     const p = E("p", { class: "small" });
     p.append(E("span", { class: "muted" }, label + ": "), document.createTextNode(value));
     return p;
+  }
+  // The W-9 column in plain words. The form itself lives in TaxBandits; this only says where things stand.
+  function w9Line(a) {
+    const how = a.w9_source === "taxbandits" ? "through TaxBandits" : "ticked by you";
+    if (a.w9 === "on_file") return ["okline", `W-9 on file since ${day(a.w9_received_at)} (${how}).`];
+    if (a.w9 === "requested") return ["warnline", `W-9 requested ${day(a.w9_requested_at)}` + (a.w9_reminded_at ? `, reminded ${day(a.w9_reminded_at)}` : "") + ". Checked every night; this turns to \"on file\" by itself."];
+    if (a.w9 === "due") return ["warnline", w9Service ? "They've earned money and need a W-9. The request goes out tonight, or send it now." : "They've earned money and need a W-9. TaxBandits isn't connected, so send them your W-9 link yourself and tick the box when it's in."];
+    return ["small muted", "W-9 not needed yet. It's requested automatically when their first earnings come in."];
   }
   function act(a, action, label, cls, confirmText) {
     const b = E("button", { type: "button", class: cls || "" }, label);
@@ -73,10 +81,13 @@
       sel.addEventListener("change", () => save({ payoutMethod: sel.value }));
       deti.addEventListener("change", () => save({ payoutDetails: deti.checked }));
       pay.append(w9, sel, det);
+      const [w9cls, w9text] = w9Line(a);
+      box.append(E("p", { class: w9cls }, w9text + (w9Service === "sandbox" ? " (TaxBandits is in practice mode.)" : "")));
       box.append(pay);
       box.append(E("p", { class: a.payoutBlockers.length ? "warnline" : "okline" },
         a.payoutBlockers.length ? "Can't pay yet: " + a.payoutBlockers.join(", ") + "." : "Ready to be paid."));
       c.append(box);
+      if (w9Service && !a.w9_received_at) btns.append(act(a, "ambW9Request", a.w9_requested_at ? "Email a new W-9 link" : "Email the W-9 request now", "ghost", `Email ${a.name} a secure link to fill in their W-9?`));
       btns.append(act(a, "ambNewLink", "Email a new page link", "ghost"), act(a, "ambEnd", "End", "ghost", `End ${a.name}'s ambassador agreement? Their code stops working for new sign-ups.`));
     }
     c.append(btns, E("p", { class: "ambmsg small muted" }));
@@ -91,7 +102,7 @@
       ["applied", "New applications", "Approve to email them the agreement."],
       ["approved", "Agreement sent", "They accept it online at kedge.fit."],
       ["accepted", "Ready to activate", "They accepted the agreement. Activate to make their code, link and page."],
-      ["active", "Active ambassadors", "Get the W-9 and payout details before their first payout. Never keep a Social Security number in email or here."],
+      ["active", "Active ambassadors", "The W-9 is requested by email when their first earnings come in, and marks itself on file. Get payout details before their first payout. Never keep a Social Security number in email or here."],
     ];
     for (const [status, title, hint] of groups) {
       const rows = list.filter((a) => a.status === status);
@@ -139,7 +150,7 @@
     if (count) count.textContent = n ? String(n) : "";
   }
   async function load() {
-    try { const r = await window.kedgeCall({ action: "ambassadors" }); list = r.ambassadors || []; minPayout = r.minPayout || 25; }
+    try { const r = await window.kedgeCall({ action: "ambassadors" }); list = r.ambassadors || []; minPayout = r.minPayout || 25; w9Service = r.w9Service || null; }
     catch (e) { const host = document.getElementById("amb"); if (host) host.replaceChildren(E("p", { class: "empty" }, "Couldn't load ambassadors: " + e.message)); return; }
     render();
   }
