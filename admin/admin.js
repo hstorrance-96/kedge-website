@@ -243,6 +243,7 @@ function render() {
   const pool = data.offerCodesLeft || {};
   conn.append(el("li", (pool.friend > 0 && pool.referrer > 0) ? { class: "on" } : {},
     `Referral free-month codes left: ${pool.friend ?? 0} for friends, ${pool.referrer ?? 0} for referrers`));
+  conn.append(el("li", pool.ambassador > 0 ? { class: "on" } : {}, `Ambassador Coach Pro codes left: ${pool.ambassador ?? 0}`));
 
   // Reported coach replies
   const reports = data.reports || [];
