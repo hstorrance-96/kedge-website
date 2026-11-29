@@ -39,6 +39,8 @@ Effective date: [DATE]
 
 We don't collect your precise location, contacts or advertising identifiers, and we don't track you across other apps or websites.
 
+One exception stays on your phone: if you turn on the Road warrior badge in Settings, the app checks your approximate location once when you finish a workout, keeps only a rough area (about 35 miles across) on your iPhone to count places you train while traveling, and never sends it to us or anyone. Turning it off deletes those areas.
+
 ## How we use it
 
 - To build and adjust your training and nutrition plan, answer your questions and review your form.
