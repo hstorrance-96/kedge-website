@@ -22,6 +22,10 @@
     return b;
   }
 
+  function face(url, name) {
+    return E("img", { src: url, alt: `${name}'s profile photo`, style: "width:56px;height:56px;border-radius:50%;object-fit:cover;display:block;margin:6px 0" });
+  }
+
   function item(kind, x) {
     const c = E("div", { class: "item amb" });
     c.append(E("p", {}, `${x.name} · ${when(x.at)}`));
@@ -57,7 +61,9 @@
       c.append(E("p", {}, `${p.name} · ${p.strikes} ${p.strikes === 1 ? "strike" : "strikes"}`));
       c.append(E("p", { class: p.canPost ? "small muted" : "warnline" }, p.canPost ? "Warned. Can still comment and post." : "Commenting and posting are off."));
       const btns = E("div", { class: "row" });
+      if (p.photoUrl) c.append(face(p.photoUrl, p.name));
       btns.append(act(p.canPost ? "Clear the strike" : "Give commenting and posting back", { action: "modRestorePerson", id: p.id }, "", `Clear ${p.name}'s strikes?`));
+      if (p.photoUrl) btns.append(act("Remove profile photo", { action: "modRemovePhoto", id: p.id }, "", `Take down ${p.name}'s profile photo?`));
       c.append(btns);
       host.append(c);
     }
@@ -74,6 +80,13 @@
     if (!data.reports.length) host.append(E("p", { class: "empty" }, "No reports."));
     for (const r of data.reports) {
       host.append(E("p", { class: "small" }, `${when(r.at)} · ${r.by} reported ${r.what === "person" ? "" : "a " + r.what + " by "}${r.about || "someone"}` + (r.reason ? ` · "${r.reason}"` : "")));
+      // The reported member's profile photo, when they have one, with a way to take it down.
+      if (r.aboutPhotoUrl && r.aboutId) {
+        const row = E("div", { class: "row" });
+        row.append(face(r.aboutPhotoUrl, r.about || "this member"));
+        row.append(act("Remove profile photo", { action: "modRemovePhoto", id: r.aboutId }, "", `Take down ${r.about || "this member"}'s profile photo?`));
+        host.append(row);
+      }
     }
 
     const count = document.getElementById("modcount");
