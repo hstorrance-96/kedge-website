@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
 <meta name="referrer" content="no-referrer">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: https:; connect-src https://jkaszobhblvpupaayyoy.supabase.co; frame-src 'self'; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: https:; media-src https://jkaszobhblvpupaayyoy.supabase.co; connect-src https://jkaszobhblvpupaayyoy.supabase.co; frame-src 'self'; base-uri 'none'; form-action 'none'">
 <title>Kedge admin</title>
 <link rel="icon" href="/favicon.svg">
 <link rel="stylesheet" href="admin.css">
@@ -36,10 +36,15 @@
     <button role="tab" data-page="deadlines" aria-selected="false">Deadlines <span id="deadlinecount" class="count"></span></button>
     <button role="tab" data-page="school" aria-selected="false">Coach school <span id="schoolcount" class="count"></span></button>
     <button role="tab" data-page="amb" aria-selected="false">Ambassadors <span id="ambcount" class="count"></span></button>
+    <button role="tab" data-page="mod" aria-selected="false">Moderation <span id="modcount" class="count"></span></button>
   </nav>
 
   <div id="page-amb" hidden>
   <div id="amb"></div>
+  </div>
+
+  <div id="page-mod" hidden>
+  <div id="mod"></div>
   </div>
 
   <div id="page-school" hidden>
@@ -168,6 +173,7 @@
 
 <script src="school.js"></script>
 <script src="ambassadors.js"></script>
+<script src="moderation.js"></script>
 <script src="admin.js"></script>
 </body>
 </html>
