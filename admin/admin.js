@@ -479,3 +479,15 @@ window.kedgeCall = call;
 window.kedgeReload = load;
 token = storedToken();
 if (token) load(); else showLocked();
+
+// Review emails: the server sends each one to Hunter's inbox, numbered, about a second apart.
+$("preview-emails")?.addEventListener("click", async () => {
+  const b = $("preview-emails"), msg = $("preview-msg");
+  b.disabled = true; msg.textContent = "Sending… this takes about 20 seconds.";
+  try {
+    const out = await call({ action: "previewEmails" });
+    msg.textContent = out.sent === out.total ? `Sent all ${out.total}. Check info@kedge.fit.` : `Sent ${out.sent} of ${out.total}. Some didn't go out; try again later.`;
+  } catch (e) {
+    msg.textContent = e.locked ? "Unlock the dashboard first." : e.message;
+  } finally { b.disabled = false; }
+});
