@@ -1,0 +1,297 @@
+{
+ "beta-tester": {
+  "name": "Beta tester",
+  "how": "Helped test Kedge before it launched.",
+  "symbol": "testtube.2"
+ },
+ "breakfast-30": {
+  "name": "Breakfast of champions",
+  "how": "Logged breakfast on 30 days.",
+  "symbol": "sunrise.fill"
+ },
+ "brick": {
+  "name": "Brick by brick",
+  "how": "Finished 3 training blocks.",
+  "symbol": "square.stack.3d.up.fill"
+ },
+ "camera-ready": {
+  "name": "Camera ready",
+  "how": "Filmed 10 sets for a form review.",
+  "symbol": "video.fill"
+ },
+ "century": {
+  "name": "Century club",
+  "how": "Finished 100 workouts.",
+  "symbol": "rosette"
+ },
+ "century-gold": {
+  "name": "Century club, gold",
+  "how": "Finished 500 workouts.",
+  "symbol": "medal.fill"
+ },
+ "cheerleader": {
+  "name": "Cheerleader",
+  "how": "Sent 25 cheers.",
+  "symbol": "hands.clap.fill"
+ },
+ "comeback": {
+  "name": "Comeback",
+  "how": "Came back from a break and trained two full weeks.",
+  "symbol": "arrow.uturn.up"
+ },
+ "directors-cut": {
+  "name": "Director's cut",
+  "how": "Filmed from the coach's suggested angle 5 times.",
+  "symbol": "camera.aperture"
+ },
+ "double-duty": {
+  "name": "Double duty",
+  "how": "Lifted and ran in the same week, 8 weeks running.",
+  "symbol": "figure.run"
+ },
+ "event-finisher": {
+  "name": "Event finisher",
+  "how": "Finished an event you trained for.",
+  "symbol": "flag.2.crossed.fill"
+ },
+ "fiber-fan": {
+  "name": "Fiber fan",
+  "how": "Hit your fiber goal 7 days in a row.",
+  "symbol": "leaf.circle.fill"
+ },
+ "first-workout": {
+  "name": "First workout",
+  "how": "Finished your first workout.",
+  "symbol": "flag.checkered"
+ },
+ "form-over-ego": {
+  "name": "Form over ego",
+  "how": "Lowered the weight, then fixed your form.",
+  "symbol": "checkmark.shield.fill"
+ },
+ "founding": {
+  "name": "Founding member",
+  "how": "One of Kedge's first members.",
+  "symbol": "seal.fill"
+ },
+ "friday-night": {
+  "name": "Friday night lights",
+  "how": "Worked out on a Friday after 6 PM.",
+  "symbol": "sparkles"
+ },
+ "garage": {
+  "name": "Garage gym hero",
+  "how": "25 workouts at home.",
+  "symbol": "house.fill"
+ },
+ "goal-reached": {
+  "name": "Goal reached",
+  "how": "Reached a goal by its date.",
+  "symbol": "target"
+ },
+ "goat": {
+  "name": "The GOAT",
+  "how": "Earned 50 badges.",
+  "symbol": "crown.fill"
+ },
+ "gym-buddies": {
+  "name": "Gym buddies",
+  "how": "Trained on the same day as a friend 5 times.",
+  "symbol": "person.2.fill"
+ },
+ "hands-free": {
+  "name": "Hands-free hero",
+  "how": "Logged a whole workout by voice.",
+  "symbol": "waveform"
+ },
+ "hey-coach": {
+  "name": "Hey Coach",
+  "how": "Used a hands-free voice command.",
+  "symbol": "mic.fill"
+ },
+ "honest-logger": {
+  "name": "Honest logger",
+  "how": "Logged pizza, dessert or a night out.",
+  "symbol": "checkmark.seal.fill"
+ },
+ "leap-day": {
+  "name": "Leap day",
+  "how": "Trained on February 29.",
+  "symbol": "calendar.badge.plus"
+ },
+ "leg-day": {
+  "name": "Leg day loyalist",
+  "how": "A leg day every week for 8 weeks.",
+  "symbol": "figure.strengthtraining.functional"
+ },
+ "lighter-week": {
+  "name": "Lighter week done",
+  "how": "Finished a planned lighter week.",
+  "symbol": "wind"
+ },
+ "logging-30": {
+  "name": "30-day logging streak",
+  "how": "Logged food 30 days in a row.",
+  "symbol": "calendar"
+ },
+ "meals-100": {
+  "name": "100 meals",
+  "how": "Logged 100 meals.",
+  "symbol": "fork.knife"
+ },
+ "mobility": {
+  "name": "Mobility monk",
+  "how": "Finished 20 prehab or recovery routines.",
+  "symbol": "figure.cooldown"
+ },
+ "monday": {
+  "name": "Monday regular",
+  "how": "Trained every Monday for 8 weeks.",
+  "symbol": "m.square.fill"
+ },
+ "negotiator": {
+  "name": "The negotiator",
+  "how": "Swapped an exercise 10 times.",
+  "symbol": "arrow.triangle.2.circlepath"
+ },
+ "new-year": {
+  "name": "New year, same me",
+  "how": "Joined in January and still training in February.",
+  "symbol": "party.popper.fill"
+ },
+ "night-owl": {
+  "name": "Night owl",
+  "how": "5 workouts after 9 PM.",
+  "symbol": "moon.stars.fill"
+ },
+ "one-year": {
+  "name": "One year with Kedge",
+  "how": "A year since your first workout.",
+  "symbol": "birthday.cake.fill"
+ },
+ "plate-1": {
+  "name": "1 plate club",
+  "how": "Lifted 135 lb on squat, bench or deadlift.",
+  "symbol": "scalemass.fill"
+ },
+ "plate-2": {
+  "name": "2 plate club",
+  "how": "Lifted 225 lb on squat, bench or deadlift.",
+  "symbol": "scalemass.fill"
+ },
+ "plate-3": {
+  "name": "3 plate club",
+  "how": "Lifted 315 lb on squat, bench or deadlift.",
+  "symbol": "scalemass.fill"
+ },
+ "plate-4": {
+  "name": "4 plate club",
+  "how": "Lifted 405 lb on squat, bench or deadlift.",
+  "symbol": "scalemass.fill"
+ },
+ "plate-math": {
+  "name": "Plate math pro",
+  "how": "Let Kedge do the plate math in 50 workouts.",
+  "symbol": "plusminus.circle.fill"
+ },
+ "plot-twist": {
+  "name": "Plot twist",
+  "how": "Set a record on a so-so day.",
+  "symbol": "arrow.triangle.turn.up.right.diamond.fill"
+ },
+ "protein-7": {
+  "name": "Protein streak",
+  "how": "Hit your protein goal 7 days in a row.",
+  "symbol": "bolt.fill"
+ },
+ "record-breaker": {
+  "name": "Record breaker",
+  "how": "Set 5 records in one month.",
+  "symbol": "trophy.fill"
+ },
+ "recruiter": {
+  "name": "Recruiter",
+  "how": "A friend joined with your link.",
+  "symbol": "person.badge.plus"
+ },
+ "rest-day": {
+  "name": "Rest day respecter",
+  "how": "Took every planned rest day for a month.",
+  "symbol": "bed.double.fill"
+ },
+ "road-warrior": {
+  "name": "Road warrior",
+  "how": "Trained in 3 places while traveling.",
+  "symbol": "car.fill"
+ },
+ "rookie": {
+  "name": "Rookie no more",
+  "how": "Finished your first training block.",
+  "symbol": "graduationcap.fill"
+ },
+ "same-time": {
+  "name": "Same time next week",
+  "how": "Trained at the same hour 4 weeks running.",
+  "symbol": "clock.fill"
+ },
+ "shake": {
+  "name": "Shake it off",
+  "how": "Logged 50 protein shakes.",
+  "symbol": "cup.and.saucer.fill"
+ },
+ "sleep": {
+  "name": "Sleep champion",
+  "how": "7+ hours of sleep 14 nights in a row.",
+  "symbol": "moon.zzz.fill"
+ },
+ "slow-steady": {
+  "name": "Slow and steady",
+  "how": "12 straight weeks of gains on one lift.",
+  "symbol": "tortoise.fill"
+ },
+ "spotter": {
+  "name": "Spotter",
+  "how": "Cheered a record within an hour of the post.",
+  "symbol": "eye.fill"
+ },
+ "streak-12": {
+  "name": "12-week streak",
+  "how": "Hit your planned workouts 12 weeks in a row.",
+  "symbol": "flame.fill"
+ },
+ "streak-4": {
+  "name": "4-week streak",
+  "how": "Hit your planned workouts 4 weeks in a row.",
+  "symbol": "flame.fill"
+ },
+ "streak-52": {
+  "name": "52-week streak",
+  "how": "Hit your planned workouts 52 weeks in a row.",
+  "symbol": "flame.fill"
+ },
+ "sunrise": {
+  "name": "Sunrise club",
+  "how": "10 workouts before 6 AM.",
+  "symbol": "sun.horizon.fill"
+ },
+ "taco-tuesday": {
+  "name": "Taco Tuesday",
+  "how": "Logged tacos on a Tuesday.",
+  "symbol": "takeoutbag.and.cup.and.straw.fill"
+ },
+ "thousand": {
+  "name": "1,000 lb club",
+  "how": "Your best squat, bench and deadlift add up to 1,000 lb.",
+  "symbol": "dumbbell.fill"
+ },
+ "turkey": {
+  "name": "Turkey burner",
+  "how": "Worked out on Thanksgiving.",
+  "symbol": "leaf.fill"
+ },
+ "winter": {
+  "name": "Winter warrior",
+  "how": "Did every planned workout in January.",
+  "symbol": "snowflake"
+ }
+}
