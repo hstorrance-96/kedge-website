@@ -84,10 +84,13 @@
       const [w9cls, w9text] = w9Line(a);
       box.append(E("p", { class: w9cls }, w9text + (w9Service === "sandbox" ? " (TaxBandits is in practice mode.)" : "")));
       box.append(pay);
+      // Free Coach Pro: whether they've linked a Kedge account with the one-time code from their page.
+      box.append(E("p", { class: a.user_id ? "okline" : "small muted" }, a.user_id ? `Coach Pro: linked ${day(a.pro_linked_at)}.` : "Coach Pro: not linked yet. They get a code on their ambassador page."));
       box.append(E("p", { class: a.payoutBlockers.length ? "warnline" : "okline" },
         a.payoutBlockers.length ? "Can't pay yet: " + a.payoutBlockers.join(", ") + "." : "Ready to be paid."));
       c.append(box);
       if (w9Service && !a.w9_received_at) btns.append(act(a, "ambW9Request", a.w9_requested_at ? "Email a new W-9 link" : "Email the W-9 request now", "ghost", `Email ${a.name} a secure link to fill in their W-9?`));
+      if (a.user_id) btns.append(act(a, "ambProReset", "Unlink Coach Pro", "ghost", `Unlink ${a.name}'s free Coach Pro from their Kedge account? They can link another from their page.`));
       btns.append(act(a, "ambNewLink", "Email a new page link", "ghost"), act(a, "ambEnd", "End", "ghost", `End ${a.name}'s ambassador agreement? Their code stops working for new sign-ups.`));
     }
     c.append(btns, E("p", { class: "ambmsg small muted" }));

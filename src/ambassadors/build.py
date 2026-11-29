@@ -78,6 +78,7 @@ me = page("Your Kedge ambassador page", f"""<main class="wrap">
     </div>
     <p class="fine" id="earnnote" style="margin-top:10px"></p>
     <div class="panel" id="hist" hidden><div><b>Recent earnings</b></div><ul class="todo plain" id="recent"></ul><div id="paidwrap" hidden><div style="margin-top:14px"><b>Payouts</b></div><ul class="todo plain" id="paid"></ul></div></div>
+    <div class="panel" id="pro"><div><b>Your free Coach Pro</b></div><p class="fine" id="pronote" style="margin-top:8px"></p><div class="copyrow" id="prorow" hidden><code id="procode"></code></div><button type="button" class="copy" id="proget" hidden>Get my code</button></div>
     <div class="panel"><div><b>Before your first payout</b></div><ul class="todo" id="todo"></ul><p class="fine" style="margin-top:10px">Hunter will reach out about these. Never send your Social Security number by email.</p></div>
     <details><summary>Your agreement</summary><div class="doc">{agreement}</div></details>
     <p class="fine" style="margin-top:28px">This page is private to you. Don't share its link. When you post, always say you earn from your code ("#ad" works).</p>
@@ -108,6 +109,25 @@ else fetch(API, { method: "POST", headers: { "Content-Type": "application/json" 
     }
     var items = [["W-9 tax form", d.missing.indexOf("W-9 not received") < 0], ["How you'd like to be paid (direct deposit or PayPal)", !d.missing.some(function (m) { return /Payout method|details/.test(m); })]];
     document.getElementById("todo").innerHTML = items.map(function (i) { return '<li class="' + (i[1] ? "done" : "") + '">' + i[0] + (i[1] ? ": received" : ": needed") + "</li>"; }).join("");
+    // Free Coach Pro: a one-time code to type into the app. Once an account is linked there is nothing more to do.
+    var pronote = document.getElementById("pronote"), proget = document.getElementById("proget");
+    if (d.proLinked) {
+      pronote.textContent = "Linked to your Kedge account. Coach Pro stays on while you're an active ambassador.";
+    } else {
+      pronote.textContent = "While you're an active ambassador, Coach Pro is free. Get a one-time code here, then in the Kedge app tap \"Ambassador code\" on the subscription screen and type it in. Sign in with Apple in the app first.";
+      proget.hidden = false;
+      proget.addEventListener("click", function () {
+        proget.disabled = true; proget.textContent = "Working…";
+        fetch(API, { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ action: "proCode", t: T }) })
+          .then(function (r) { return r.json().then(function (j) { if (!r.ok) throw new Error(j.error || "Something went wrong."); return j; }); })
+          .then(function (j) {
+            document.getElementById("procode").textContent = j.code;
+            document.getElementById("prorow").hidden = false;
+            proget.textContent = "Get a new code"; proget.disabled = false;
+            pronote.textContent = "Type this into the Kedge app: tap \"Ambassador code\" on the subscription screen. It works once, on one account. Getting a new code cancels this one.";
+          }).catch(function (e) { pronote.textContent = e.message; proget.textContent = "Get my code"; proget.disabled = false; });
+      });
+    }
     document.getElementById("body").hidden = false;
   }).catch(function (e) { lede.textContent = e.message; });
 document.getElementById("copy").addEventListener("click", function () {
