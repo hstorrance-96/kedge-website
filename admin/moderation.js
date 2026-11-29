@@ -23,7 +23,7 @@
   }
 
   function item(kind, x) {
-    const c = E("div", { class: "card amb" });
+    const c = E("div", { class: "item amb" });
     c.append(E("p", {}, `${x.name} · ${when(x.at)}`));
     if (kind === "post") {
       c.append(E("p", { class: "small muted" }, `Post (${x.kind}): ${x.summary}`));
@@ -53,7 +53,7 @@
     host.append(E("h2", {}, `Members with strikes (${data.people.length})`));
     if (!data.people.length) host.append(E("p", { class: "empty" }, "Nobody has a strike."));
     for (const p of data.people) {
-      const c = E("div", { class: "card amb" });
+      const c = E("div", { class: "item amb" });
       c.append(E("p", {}, `${p.name} · ${p.strikes} ${p.strikes === 1 ? "strike" : "strikes"}`));
       c.append(E("p", { class: p.canPost ? "small muted" : "warnline" }, p.canPost ? "Warned. Can still comment and post." : "Commenting and posting are off."));
       const btns = E("div", { class: "row" });
