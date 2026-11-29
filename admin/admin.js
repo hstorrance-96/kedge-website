@@ -56,6 +56,7 @@ async function load() {
   $("locked").hidden = true; $("app").hidden = false; $("refresh").hidden = false; $("signout").hidden = false;
   render();
   window.loadAmbassadors?.();
+  window.loadModeration?.();
 }
 
 // ── Rendering ─────────────────────────────────────────────────────
@@ -452,7 +453,9 @@ for (const b of document.querySelectorAll(".pages button")) {
     $("page-dash").hidden = b.dataset.page !== "dash";
     $("page-school").hidden = b.dataset.page !== "school";
     $("page-amb").hidden = b.dataset.page !== "amb";
+    $("page-mod").hidden = b.dataset.page !== "mod";
     if (b.dataset.page === "amb") window.loadAmbassadors?.();
+    if (b.dataset.page === "mod") window.loadModeration?.();
   });
 }
 
