@@ -1,0 +1,60 @@
+<!doctype html>
+<!-- The launch email to the waitlist. Sent by hand from Brevo as a campaign, not by the server.
+     Before sending: (1) import the waitlist's free-month codes into Brevo as a contact attribute named FREEMONTHCODE,
+     one App Store offer code per contact; (2) replace APP_STORE_ID below with the app's numeric App Store id;
+     (3) send yourself a test and tap the button. -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kedge is live. Here's your free month.</title>
+</head>
+<body style="margin:0;padding:0;background:#F2F4F8;">
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="background:#F2F4F8;">
+  <tr>
+    <td align="center" style="padding:32px 16px;">
+      <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="max-width:520px;background:#FFFFFF;border-radius:16px;">
+        <tr>
+          <td style="padding:32px 32px 8px;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;">
+            <img src="https://kedge.fit/brand/kedge-wordmark-on-light.png" width="146" height="28" alt="kedge" style="display:block;border:0;width:146px;height:auto;">
+          </td>
+        </tr>
+        <tr>
+          <td style="padding:16px 32px 0;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;color:#1A1F2B;">
+            <h1 style="margin:0 0 16px;font-size:28px;line-height:1.2;font-weight:800;color:#0B0D12;">Kedge is live.</h1>
+            <p style="margin:0 0 16px;font-size:16px;line-height:1.55;">You joined the waitlist, so your first month is on us. Kedge is on the App Store today: your training plan, nutrition and form coaching in one iPhone app.</p>
+          </td>
+        </tr>
+        <tr>
+          <td style="padding:8px 32px 8px;">
+            <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="background:#EEF2FF;border-radius:12px;">
+              <tr>
+                <td style="padding:18px 20px;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif; color:#1A1F2B;">
+                  <div style="font-size:18px;font-weight:700;color:#3D6BF5;margin-bottom:6px;">Your free month code</div>
+                  <div style="font-size:22px;font-weight:800;letter-spacing:1px;font-family:Menlo,Consolas,monospace;color:#0B0D12;margin-bottom:12px;">{{ contact.FREEMONTHCODE }}</div>
+                  <a href="https://apps.apple.com/redeem?ctx=offercodes&id=APP_STORE_ID&code={{ contact.FREEMONTHCODE }}" style="display:inline-block;background:#3D6BF5;color:#FFFFFF;text-decoration:none;font-weight:700;font-size:16px;padding:12px 20px;border-radius:10px;">Redeem and get Kedge</a>
+                </td>
+              </tr>
+            </table>
+          </td>
+        </tr>
+        <tr>
+          <td style="padding:16px 32px 8px;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif; color:#1A1F2B;">
+            <p style="margin:0 0 16px;font-size:15px;line-height:1.55;">The button opens the App Store with your code filled in. You can also download Kedge first and tap "Have a code?" on the subscription screen. The code works once.</p>
+            <p style="margin:0 0 24px;font-size:15px;line-height:1.55;">Questions? Just reply to this email.</p>
+            <p style="margin:0 0 28px;font-size:15px;line-height:1.55;">Hunter<br><span style="color:#5B6475;">Founder, Kedge</span></p>
+          </td>
+        </tr>
+        <tr>
+          <td style="padding:20px 32px 28px;border-top:1px solid #E6E9F0;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;font-size:12px;line-height:1.5;color:#6F7789;">
+            The free month needs a payment method on file in the App Store, and the plan renews when the month ends. After it, Kedge Coach Pro renews at $29.99 a month or $199.99 a year unless you cancel at least 24 hours before renewal.<br><br>
+            You're getting this because you joined the waitlist at <a href="https://kedge.fit" style="color:#6F7789;">kedge.fit</a>. <a href="{{ unsubscribe }}" style="color:#6F7789;">Unsubscribe</a> · <a href="https://kedge.fit/#privacy" style="color:#6F7789;">Privacy Policy</a><br>
+            Kedge Fit LLC · 2728 Geneva St, Dearborn, MI 48124
+          </td>
+        </tr>
+      </table>
+    </td>
+  </tr>
+</table>
+</body>
+</html>
