@@ -120,6 +120,13 @@ button:focus-visible,textarea:focus-visible,input:focus-visible,summary:focus-vi
 {
 const R=document.documentElement.dataset.reviewer||'A';
 const ENDPOINT='https://formspree.io/f/mzergwlr';
+// Since Dec 1, 2026 answers are saved in Kedge too; Formspree keeps a copy by email until Dec 8. Sent if either works.
+const KEDGE_API='https://jkaszobhblvpupaayyoy.supabase.co/functions/v1/review-answers';
+function post(body){
+  const k=fetch(KEDGE_API,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(Object.assign({key:PWH},body))}).then(r=>r.ok).catch(()=>false);
+  const f=fetch(ENDPOINT,{method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},body:JSON.stringify(body)}).then(r=>r.ok).catch(()=>false);
+  return Promise.all([k,f]).then(([a,b])=>({ok:a||b}));
+}
 let S=[],W={},ST={},DATE='',KEY='kedgeReview';
 const esc=v=>String(v).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 let ans={};
@@ -157,7 +164,7 @@ function sendOwn(btn){
   if(!document.getElementById('ok').checked){msg.textContent='Tick the box to confirm nothing identifies your client.';return}
   const today=ymd(new Date()),counts=!creditDay();btn.disabled=true;msg.textContent='Sending…';
   const text='Age range: '+(r.oa||'-')+'\nExperience: '+(r.oe||'-')+'\nGoal: '+(r.og||'-')+'\nWhat happened: '+r.ow+'\nTheir call: '+r.oc+'\nWhy: '+(r.oy||'-')+'\nWhat Kedge should learn: '+(r.ol||'-');
-  fetch(ENDPOINT,{method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},body:JSON.stringify({_subject:'Kedge coach review '+R+' own case '+today,reviewer:R,type:'own-case',date:today,counts_for_week:counts?'yes, covers one case today':'no, extra',case:text})})
+  post({_subject:'Kedge coach review '+R+' own case '+today,reviewer:R,type:'own-case',date:today,counts_for_week:counts?'yes, covers one case today':'no, extra',case:text})
   .then(x=>{if(!x.ok)throw 0;const d=ownDays();d.push(today);try{localStorage.setItem('kedgeOwn-'+R,JSON.stringify(d.slice(-200)))}catch(e){}delete ans.own;save();render();document.getElementById('ownmsg').textContent='Sent. Thanks. '+(counts?'It counts as one of your 10 cases today.':'Add another any time.');window.scrollTo({top:0})})
   .catch(()=>{msg.textContent='That didn’t send. Check your connection and try again. Your case is saved on this phone.';btn.disabled=false});
 }
@@ -273,7 +280,7 @@ function summary(){
 }
 function send(btn){
   const msg=document.getElementById('sent');btn.disabled=true;msg.textContent='Sending…';
-  fetch(ENDPOINT,{method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},body:JSON.stringify({_subject:'Kedge coach review '+R+' '+DATE,reviewer:R,date:DATE,summary:summary(),answers:JSON.stringify(ans,(k,v)=>k==='own'?undefined:v)})})
+  post({_subject:'Kedge coach review '+R+' '+DATE,reviewer:R,date:DATE,summary:summary(),answers:JSON.stringify(ans,(k,v)=>k==='own'?undefined:v)})
   .then(r=>{if(!r.ok)throw 0;const n=answered(),full=n===S.length||(n===S.length-1&&creditDay()===ymd(new Date()));const d=sentDays();if(full&&!d.includes(ymd(new Date()))){d.push(ymd(new Date()));try{localStorage.setItem('kedgeDays-'+R,JSON.stringify(d.slice(-60)))}catch(e){}}week();msg.textContent=full?'Sent. Thanks. Today counts toward your week. You can change answers and send again today.':'Sent. Thanks. Answer all '+S.length+' for today to count toward your week (your own case can stand in for one).';btn.disabled=false;btn.textContent='Send again'})
   .catch(()=>{msg.textContent='That didn’t send. Check your connection and try again. Your answers are saved on this phone.';btn.disabled=false});
 }

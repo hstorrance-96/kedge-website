@@ -56,6 +56,7 @@ async function load() {
   $("locked").hidden = true; $("app").hidden = false; $("refresh").hidden = false; $("signout").hidden = false;
   render();
   window.loadAmbassadors?.();
+  loadComp();
   window.loadModeration?.();
 }
 
@@ -490,4 +491,48 @@ $("preview-emails")?.addEventListener("click", async () => {
   } catch (e) {
     msg.textContent = e.locked ? "Unlock the dashboard first." : e.message;
   } finally { b.disabled = false; }
+});
+
+// Free Coach Pro for reviewers: search accounts, switch on with a note, switch off.
+async function loadComp() {
+  const list = $("comp-on"); if (!list) return;
+  try {
+    const out = await call({ action: "compList" });
+    list.replaceChildren();
+    if (!out.on.length) list.append(el("li", { class: "muted" }, "Nobody yet."));
+    for (const p of out.on) {
+      const li = el("li");
+      li.append(el("span", {}, `${p.name || "No name"} — ${p.note || "no note"} (since ${when(p.since)}) `));
+      const off = el("button", { type: "button", class: "ghost" }, "Turn off");
+      off.addEventListener("click", () => setComp(p.id, false, ""));
+      li.append(off); list.append(li);
+    }
+  } catch (e) { $("comp-msg").textContent = e.message; }
+}
+async function setComp(id, on, note) {
+  try {
+    const out = await call({ action: "compSet", id, on, note });
+    $("comp-msg").textContent = out.error || (on ? "Switched on." : "Switched off.");
+    loadComp(); if (on) $("comp-results").replaceChildren();
+  } catch (e) { $("comp-msg").textContent = e.message; }
+}
+$("comp-find")?.addEventListener("submit", async (ev) => {
+  ev.preventDefault();
+  const box = $("comp-results"); box.replaceChildren();
+  try {
+    const out = await call({ action: "findAccount", q: $("comp-q").value });
+    if (!out.people.length) box.append(el("li", { class: "muted" }, "No accounts match."));
+    for (const p of out.people) {
+      const li = el("li");
+      li.append(el("span", {}, `${p.name || "No name"}${p.email ? " · " + p.email : ""}${p.subscription ? " · pays (" + p.subscription + ")" : ""} `));
+      if (p.freeCoachPro) { li.append(el("span", { class: "muted" }, "On")); }
+      else {
+        const note = el("input", { type: "text", placeholder: "Who and why" });
+        const on = el("button", { type: "button" }, "Turn on");
+        on.addEventListener("click", () => setComp(p.id, true, note.value));
+        li.append(note, on);
+      }
+      box.append(li);
+    }
+  } catch (e) { $("comp-msg").textContent = e.message; }
 });
