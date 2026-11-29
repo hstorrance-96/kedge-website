@@ -532,6 +532,16 @@ $("comp-find")?.addEventListener("submit", async (ev) => {
         on.addEventListener("click", () => setComp(p.id, true, note.value));
         li.append(note, on);
       }
+      // The Beta tester badge: the member's phone picks it up the next time it checks its badges.
+      const beta = el("button", { type: "button", class: "ghost" }, p.betaTester ? "Take back Beta tester badge" : "Give Beta tester badge");
+      beta.addEventListener("click", async () => {
+        try {
+          const r = await call({ action: "betaSet", id: p.id, on: !p.betaTester });
+          p.betaTester = r.on; beta.textContent = r.on ? "Take back Beta tester badge" : "Give Beta tester badge";
+          $("comp-msg").textContent = r.on ? "Beta tester badge given." : "Beta tester badge taken back.";
+        } catch (e) { $("comp-msg").textContent = e.message; }
+      });
+      li.append(beta);
       box.append(li);
     }
   } catch (e) { $("comp-msg").textContent = e.message; }
