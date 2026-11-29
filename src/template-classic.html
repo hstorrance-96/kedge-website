@@ -477,6 +477,7 @@ section#pricing { border-top: 0; padding-top: 16px; }
     <nav aria-label="Legal">
       <a href="#privacy">Privacy Policy</a>
       <a href="#health-data">Consumer Health Data</a>
+      <a href="#community-rules">Community Rules</a>
       <a href="#terms">Terms of Service</a>
       <a href="#support">Support</a>
     </nav>
@@ -506,7 +507,7 @@ if (UMAMI_ID && !/\/classic\//.test(location.pathname)) {
 }
 var PAGE_LOADED = Date.now();
 
-var views = ["privacy", "terms", "health-data", "support"];
+var views = ["privacy", "terms", "health-data", "community-rules", "support"];
 function route() {
   var h = (location.hash || "").replace("#", "");
   var isDoc = views.indexOf(h) !== -1;

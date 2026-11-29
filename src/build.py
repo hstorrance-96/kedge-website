@@ -26,7 +26,8 @@ REPL = [
 
 SUPPORT_BTN = '\n\n**Mail:** Kedge Fit LLC, 2728 Geneva St, Dearborn, MI 48124\n\n**Phone:** (313) 546-0718\n'
 
-DOCS = [("privacy", "privacy.md"), ("terms", "terms.md"), ("health-data", "health-data.md"), ("support", "support.md")]
+DOCS = [("privacy", "privacy.md"), ("terms", "terms.md"), ("health-data", "health-data.md"),
+        ("community-rules", "community-rules.md"), ("support", "support.md")]
 
 
 def fill(text):
@@ -37,7 +38,10 @@ def fill(text):
 
 parts = []
 for slug, fn in DOCS:
-    md = fill((ROOT / "legal" / fn).read_text())
+    md = (ROOT / "legal" / fn).read_text()
+    if slug == "community-rules":
+        md = md.replace("Effective date: [DATE]", "Effective date: November 29, 2026")
+    md = fill(md)
     if slug == "support":
         md = md.replace("We answer within 1–2 business days.",
                         "We answer within 1–2 business days." + SUPPORT_BTN, 1)
