@@ -57,6 +57,10 @@ We use a small number of providers to run the app, under contracts that limit th
 
 We may also disclose data if required by law, to protect someone's safety, or as part of a sale or merger of our business, in which case this policy will continue to apply.
 
+## Refund requests to Apple
+
+Refunds for purchases made in the app are decided by Apple. If you turn on "Help Apple with refund requests" in the app's Settings, and you then ask Apple for a refund on a chat boost or a form-review top-up, we tell Apple how much of it you had used, that it worked, and the outcome that follows from that (a full refund if unused, part of it if partly used). Nothing else is shared: never your chats, workouts, food or health. It's off unless you turn it on, and you can turn it off at any time. Apple handles that information under its own privacy policy; to see or delete it, visit privacy.apple.com.
+
 ## Apple Health (HealthKit) data
 
 Data we read from Apple Health is used only to coach you. We never use it for advertising or marketing, never sell it, never share it with data brokers, and never store it in iCloud. It's shared with Anthropic only as described above and only with your permission.
