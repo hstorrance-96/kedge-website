@@ -1,6 +1,7 @@
 ---
 title: Missed a workout? What to do next
 description: Missed a lifting session? Don't double up. Here's how to decide whether to train today, shift your week or skip it, and how to protect your progress.
+card: "Don't double up. How to pick up the week without losing progress."
 date: 2026-11-30
 ---
 Missing a workout feels like falling behind. It isn't. One missed session costs you almost nothing in strength or muscle. What costs you is what people do next: cramming two workouts into one, or deciding the week is ruined and skipping the rest.
