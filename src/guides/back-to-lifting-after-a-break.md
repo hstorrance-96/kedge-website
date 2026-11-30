@@ -1,47 +1,45 @@
 ---
 title: How to get back into lifting after a break
-description: Coming back to the gym after weeks off? How much strength you've actually lost, how much weight to take off, and how to rebuild without getting hurt or wrecked by soreness.
+description: Back in the gym after weeks off? How much strength you've actually lost, how much weight to take off, and how to rebuild without being wrecked by soreness.
 card: "How much strength you've really lost, and how much weight to take off."
 date: 2026-11-30
 sources:
   - McMaster et al. (2013), strength and power retention in trained athletes, Sports Medicine | https://pubmed.ncbi.nlm.nih.gov/23529287/
   - Bosquet et al. (2013), effect of training cessation on muscular performance, a meta-analysis of 103 studies | https://onlinelibrary.wiley.com/doi/10.1111/sms.12047
 ---
-Time off happens: illness, travel, a new baby, a busy season at work. The good news is you lose strength much more slowly than it feels like you do.
+You were benching 205 for 5 before the flu, the trip, the new baby, whatever it was. Three weeks later you walk back in and wonder if you're starting over. You're not. You've lost a lot less than it feels like.
 
-## How much have you actually lost?
+## What you've actually lost
 
-Less than you think, especially early. A review of strength and power in trained athletes found strength can be maintained for up to about three weeks without training, with losses speeding up after that. A large meta-analysis of 103 studies reached a similar conclusion: short breaks cost little, longer ones cost more.
+A review of trained athletes found strength holds up for about three weeks without training, then starts dropping faster after that. A much bigger analysis, pooling 103 studies, landed in the same place: short breaks barely dent you, long ones cost more.
 
-And what you lose comes back faster than it took to build the first time. Your nervous system remembers the movements, and muscle you've built before regrows more readily.
+And it comes back quicker than it took to build. Your body remembers the movement, and muscle you've built before regrows faster the second time.
 
-## How much weight to take off
+## How much to take off
 
-A simple rule of thumb, based on how long you were away:
+Rough numbers, based on how long you were out:
 
-- **Under a week:** carry on as normal.
-- **One to two weeks:** start around 90% of your previous working weights.
-- **Two to four weeks:** start around 80%.
-- **A month or more:** start around 60–70%, and rebuild over two to four weeks.
+- **Under a week:** nothing. Pick up where you left off.
+- **One to two weeks:** about 90%. That 205 bench becomes 185.
+- **Two to four weeks:** about 80%. Call it 165.
+- **A month or more:** 60 to 70%, so 125 to 145, and build back over two to four weeks.
 
-These are starting points, not rules. If the first set moves fast and clean, add weight next set. If it feels heavy, stay there.
+Treat these as a starting point. If 165 flies up on the first set, go to 175 on the next one. If it feels like 205 used to, stay put.
 
-## Keep the first week short
+## Go easy the first week
 
-The biggest risk coming back isn't injury, it's soreness so bad you skip the next two sessions. For the first week:
+Getting hurt isn't the usual problem coming back. Getting so sore you can't sit down on Wednesday and skip the next two sessions is.
 
-- Do fewer sets than before, about two thirds of your usual volume.
-- Leave two or three reps in the tank on every set. No grinding.
-- Keep your normal exercises. New movements add soreness.
+So for week one, do about two thirds of your normal sets. If you usually do 4 sets, do 3. Stop every set with two or three good reps left. And stick with the lifts you already know. New exercises are what make you walk funny for days.
 
-By the second or third week you can usually return to full volume.
+By week two or three you can usually go back to full sets.
 
-## Rebuild with small jumps
+## Build back with small jumps
 
-Once you're back to your usual sessions, add weight in small steps each week. Because you're regaining strength rather than building it from scratch, you'll often climb faster than normal. Let that happen, but stop adding weight the moment your form slips.
+Once you're doing full sessions again, add weight every week in small steps, 5 pounds on presses and 5 to 10 on squats and deadlifts. You'll often move faster than normal because you're regaining, not building from scratch. Let it happen, but the second your form gets ugly, stop adding.
 
-## When to get checked first
+## When to check with a doctor first
 
-If your break was because of an injury, surgery or illness, talk to your doctor or physical therapist before loading the injured area again. Pain that's sharp, or that gets worse as you train, is a reason to stop and get it looked at.
+If the break was for an injury, surgery or an illness that kept you in bed, talk to your doctor or physical therapist before you load that area again. Sharp pain, or pain that gets worse as you train, means stop and get it looked at.
 
-Kedge does the first part automatically: after a week or more off, your first workout back starts with lighter weights and builds up from there.
+After a week or more off, Kedge starts your first workout back with lighter weights and builds up from there, so you don't have to do this math yourself.

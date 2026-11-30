@@ -1,35 +1,37 @@
 ---
 title: Missed a workout? What to do next
-description: Missed a lifting session? Don't double up. Here's how to decide whether to train today, shift your week or skip it, and how to protect your progress.
+description: Missed a lifting session? Don't double up. How to decide between training today, sliding your week or skipping it, without losing progress.
 card: "Don't double up. How to pick up the week without losing progress."
 date: 2026-11-30
 ---
-Missing a workout feels like falling behind. It isn't. One missed session costs you almost nothing in strength or muscle. What costs you is what people do next: cramming two workouts into one, or deciding the week is ruined and skipping the rest.
+Say you lift Monday, Wednesday and Friday. Wednesday you got stuck at work until eight, and the gym didn't happen. It's Thursday morning and you're doing the math on how to fit two workouts into one.
 
-Here's how to handle it.
+Don't. One missed session costs you basically nothing. What actually costs you is the fix people reach for next.
 
-## Don't double up
+## Don't stack two workouts
 
-Stacking Tuesday's workout on top of Wednesday's gives you a session twice as long, done tired, with worse form on the second half. You don't make up the missed work; you just make today's work worse. Do one workout today.
+Doubling up sounds responsible. In practice you get a two-hour session where the second half is done tired and sloppy. Your squats on Wednesday's plan were 185 for 3 sets of 5. Try doing those after Thursday's deadlifts and you'll either grind ugly reps or bail early. You don't get Wednesday back. You just make Thursday worse.
 
-## Pick one of three options
+Do one workout today. That's the rule.
 
-**1. Do the missed workout today.** Best when you missed it for a reason that's passed (a late meeting, a sick kid) and you feel recovered. Your week shifts by one day, and that's fine.
+## Pick one of three moves
 
-**2. Move the rest of the week.** If you train three days a week with rest days between, slide the remaining sessions so you still get every workout in, keeping at least one rest day before your heaviest lower-body day.
+**Train the missed one today.** If the reason you missed is gone and you feel fine, just do Wednesday's session on Thursday and push the rest of the week back a day. Friday becomes Saturday. Nobody's checking.
 
-**3. Skip it and fold in the main lifts.** If the week is too packed to fit everything, drop the missed session's accessory work (curls, raises, extra sets) and add its one or two main lifts to your next two workouts. One or two extra sets of a squat or press keeps the pattern going without blowing up the session.
+**Slide the week.** If you train three days with a rest day between, shift what's left so you still get every session in. The one thing to protect: a rest day before your heaviest leg day. Squatting heavy the morning after deadlifts is how a missed workout turns into a tweaked back.
 
-## What matters most to keep
+**Skip it and borrow the big lifts.** Week's too packed to fit it? Drop Wednesday's extras, the curls and lateral raises, and tack its main lift onto your next two sessions. One or two sets of 185 for 5 on Friday keeps the squat moving without turning Friday into a marathon.
 
-If you can only keep some of the work, keep the heavy compound lifts: squats, deadlifts or hinges, presses and rows. They drive most of your strength progress. Accessory work is the first thing to cut.
+## Keep the heavy stuff, cut the rest
 
-## When you've missed more than one
+If you can only keep part of a session, keep the squat, hinge, press or row. That's where most of your strength comes from. Accessories are the first thing I'd cut, every time.
 
-Missing a single workout, just carry on. Missing a week or more is different: come back lighter rather than picking up where you left off. Our guide on [getting back into lifting after a break](/guides/back-to-lifting-after-a-break/) covers how much to take off.
+## Missed more than one?
 
-## Make the plan bend, not break
+One session, carry on like nothing happened. A full week or more is different. Come back a little lighter instead of jumping straight back to last week's numbers. The [guide on getting back after a break](/guides/back-to-lifting-after-a-break/) has the numbers.
 
-The real fix is a plan that expects real life. If your program only works when every week goes perfectly, it won't survive a normal month. Train three days well rather than planning five and hitting two.
+## The real fix
 
-Kedge handles this for you: when you miss a workout, it asks whether to do it today, move it, or skip it and fit the main lifts into your next two workouts, then rebuilds the week.
+If your plan only works when every week goes perfectly, it doesn't work. Three sessions you actually do beat five you plan and hit two of.
+
+When you miss a workout, Kedge asks whether to do it today, move it, or skip it and fit the main lifts into your next two sessions, then rebuilds the week around your answer.
