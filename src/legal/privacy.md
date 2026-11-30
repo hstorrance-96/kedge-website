@@ -46,6 +46,7 @@ One exception stays on your phone: if you turn on the Road warrior badge in Sett
 - To build and adjust your training and nutrition plan, answer your questions and review your form.
 - To keep you safe, for example by avoiding exercises that conflict with an injury or condition you've told us about.
 - To run the app: accounts, subscriptions, reminders you've allowed, support and security.
+- To email you, if Sign in with Apple shared an email address with us: account emails (such as a welcome note or a free month you've earned), and a few reminders, such as when you haven't trained in two weeks or after your plan ends. We use only the date of your last workout and your plan status for these. Every reminder has an unsubscribe link; account emails don't stop while you have an account.
 - To improve the coaching: we look at group statistics, such as how often people finish planned workouts or how hard sets feel, only for groups of 20 or more people and with no names, contact details, messages or individual records. Coach replies you report to us are reviewed to fix mistakes.
 
 We don't use your data for advertising, and we don't sell or rent it.
@@ -84,7 +85,7 @@ We keep your data while your account is active. If you delete your account, we d
 
 ## Your choices and rights
 
-- **In the app:** edit your profile, disconnect any service, turn off AI sharing, turn off notifications, export your data (paid subscribers; it comes as a .zip with spreadsheets and a complete JSON copy), and delete your account (everyone, free). Anyone, subscribed or not, can email us for a free copy of their data, including anything we keep only on our servers.
+- **In the app:** edit your profile, disconnect any service, turn off AI sharing, turn off notifications, unsubscribe from reminder emails (the link in any of them), export your data (paid subscribers; it comes as a .zip with spreadsheets and a complete JSON copy), and delete your account (everyone, free). Anyone, subscribed or not, can email us for a free copy of their data, including anything we keep only on our servers.
 - **By request:** depending on where you live (for example California, Colorado, Virginia, Washington, the EU or UK), you may have rights to access, correct, delete or port your data, and to opt out of certain processing. Email [PRIVACY EMAIL] and we'll respond within the time the law requires (usually 30–45 days). We won't treat you differently for using these rights.
 
 ## Security

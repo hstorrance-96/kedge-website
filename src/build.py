@@ -1,5 +1,5 @@
 """Build index.html from template.html + legal/*.md."""
-import os, pathlib, re, markdown
+import html as html_mod, json, os, pathlib, re, markdown
 
 ROOT = pathlib.Path(__file__).parent  # src/; writes ../index.html
 EMAIL = "info@kedge.fit"
@@ -52,6 +52,14 @@ for slug, fn in DOCS:
 TEMPLATE = os.environ.get("KEDGE_TEMPLATE", "template.html")
 OUT = os.environ.get("KEDGE_OUT", "index.html")
 out = fill((ROOT / TEMPLATE).read_text()).replace("<!--LEGAL-->", "\n".join(parts))
+# The FAQ's structured data, made from the FAQ itself so the two never disagree.
+def _text(h):
+    return re.sub(r"\s+", " ", html_mod.unescape(re.sub(r"<[^>]+>", "", h))).strip()
+qas = re.findall(r'<details class="qa"><summary>(.*?)</summary><div class="a">(.*?)</div></details>', out, re.S)
+if qas:
+    ld = {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [
+        {"@type": "Question", "name": _text(q), "acceptedAnswer": {"@type": "Answer", "text": _text(a)}} for q, a in qas]}
+    out = out.replace("<!--FAQLD-->", '<script type="application/ld+json">' + json.dumps(ld, ensure_ascii=False, separators=(",", ":")) + "</script>", 1)
 left = sorted(set(re.findall(r"\[(?:[A-Z][A-Z ,]*|\d\d)\]|\{\{\w+\}\}|\(\[PROVIDER\]\)", out)) - {"[HEADLINE]"})
 (ROOT.parent / OUT).parent.mkdir(parents=True, exist_ok=True)
 (ROOT.parent / OUT).write_text(out)
