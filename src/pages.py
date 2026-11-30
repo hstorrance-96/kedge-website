@@ -18,7 +18,8 @@ SITE = "https://kedge.fit"
 ORG = {"@type": "Organization", "@id": f"{SITE}/#org", "name": "Kedge Fit LLC", "url": f"{SITE}/",
        "logo": f"{SITE}/apple-touch-icon.png"}
 LEGAL = [("privacy", "privacy.md", "Privacy Policy"), ("terms", "terms.md", "Terms of Service"),
-         ("health-data", "health-data.md", "Consumer Health Data Privacy Policy"), ("support", "support.md", "Support")]
+         ("health-data", "health-data.md", "Consumer Health Data Privacy Policy"),
+         ("community-rules", "community-rules.md", "Community Rules"), ("support", "support.md", "Support")]
 GUIDE_CSS = """<style>
 .doc .meta { color: var(--graphite); font-size: 15px; margin: 0 0 32px; }
 .doc .lede { font-size: 21px; }
@@ -91,6 +92,8 @@ def build(shell, root, fill, support_extra):
     urls = [(f"{SITE}/", None)]
 
     for slug, fn, title in LEGAL:
+        if not (root / "legal" / fn).exists():  # Community Rules exist only where the follow feed does
+            continue
         md = fill((root / "legal" / fn).read_text())
         if slug == "support":
             md = md.replace("We answer within 1–2 business days.", "We answer within 1–2 business days." + support_extra, 1)
@@ -98,6 +101,7 @@ def build(shell, root, fill, support_extra):
         desc = {"privacy": "How Kedge collects, uses and protects your data. Your data is never sold.",
                 "terms": "The terms for using Kedge, the strength training coach for iPhone and Apple Watch.",
                 "health-data": "How Kedge handles consumer health data under Washington's My Health My Data Act and similar laws.",
+                "community-rules": "The rules for posting and commenting on Kedge's follow feed.",
                 "support": "Get help with Kedge: email, phone and mail. We answer within 1–2 business days."}[slug]
         _write(root, f"/{slug}/", page(shell, f"{title} | Kedge", desc, f"/{slug}/", body))
         urls.append((f"{SITE}/{slug}/", None))
@@ -152,4 +156,5 @@ def build(shell, root, fill, support_extra):
         sm.append(f"  <url><loc>{u}</loc><lastmod>{mod or today}</lastmod></url>")
     sm.append("</urlset>")
     (root.parent / "sitemap.xml").write_text("\n".join(sm) + "\n")
-    print(f"built {len(LEGAL)} legal pages, {len(guides)} guides, the guides list and sitemap.xml ({len(urls)} links)")
+    n_legal = sum((root / "legal" / f).exists() for _, f, _ in LEGAL)
+    print(f"built {n_legal} legal pages, {len(guides)} guides, the guides list and sitemap.xml ({len(urls)} links)")
