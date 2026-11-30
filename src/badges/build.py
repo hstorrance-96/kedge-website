@@ -1,7 +1,7 @@
 """Build one page per badge at kedge.fit/b/<badge>/ from src/badges/catalog.json (exported from the app's
 Badges.swift). Shared links look like kedge.fit/b/<badge>/?from=CODE; the button carries the code to the home page,
 where the normal referral rules give a free month. Run: python3 src/badges/build.py"""
-import html, json, pathlib
+import html, json, pathlib, re
 ROOT = pathlib.Path(__file__).resolve().parents[2]
 base = (ROOT / "ambassadors" / "index.html").read_text()
 head = base[:base.index("</style>")]
@@ -36,9 +36,13 @@ def page(bid, b):
     name, how = html.escape(b["name"]), html.escape(b["how"])
     title = f"{b['name']}: a Kedge badge"
     h = head.replace("<title>Kedge ambassadors: earn for every member you bring</title>", f"<title>{html.escape(title)}</title>")
-    h = h.replace('<meta name="viewport"', f'<meta property="og:title" content="{html.escape(title)}">\n'
-                  f'<meta property="og:description" content="{how} Earned on Kedge, the strength coach for iPhone and Apple Watch.">\n'
-                  '<meta name="viewport"', 1)
+    desc = html.escape(f"{b['how']} Earned on Kedge, the strength coach for iPhone and Apple Watch.")
+    url = f"https://kedge.fit/b/{bid}/"
+    h = re.sub(r'<meta (name="description"|property="og:(url|title|description)"|name="twitter:(title|description)")[^>]*>\n', "", h)
+    h = re.sub(r'<link rel="canonical"[^>]*>\n', "", h)
+    h = h.replace('<meta property="og:type"', f'<meta name="description" content="{desc}">\n<link rel="canonical" href="{url}">\n'
+                  f'<meta property="og:url" content="{url}">\n<meta property="og:title" content="{html.escape(title)}">\n'
+                  f'<meta property="og:description" content="{desc}">\n<meta property="og:type"', 1)
     body = f"""<main class="wrap">
   <div class="badge" aria-hidden="true">{EMOJI.get(b["symbol"], "★")}</div>
   <h1>{name}</h1>
