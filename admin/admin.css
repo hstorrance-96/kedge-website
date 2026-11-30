@@ -216,3 +216,4 @@ details.earlier { margin-top: 12px; }
 details.earlier > summary { cursor: pointer; color: var(--muted); padding: 8px 0; font-weight: 600; }
 details.earlier .item { opacity: .8; }
 .markall { justify-self: start; margin-bottom: 2px; }
+#founder-link, #founder-until { display: block; width: 100%; margin: 4px 0 10px; }
