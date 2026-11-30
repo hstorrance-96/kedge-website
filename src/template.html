@@ -305,13 +305,13 @@ footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; g
 footer nav { display: flex; flex-wrap: wrap; gap: 20px; }
 footer a { color: var(--graphite); }
 footer .social { gap: 6px; width: 100%; }
-footer .fine-foot { flex: 0 0 100%; }
+footer .fine-foot { flex: 0 0 100%; max-width: none; box-sizing: border-box; padding-right: max(0px, calc(100% - 70ch)); }
 footer .address { margin-top: -6px; }
 footer .social a { display: inline-flex; align-items: center; justify-content: center; width: 44px; height: 44px; border-radius: 999px; border: 1px solid var(--rule); color: var(--ink); transition: background .15s, color .15s; }
 footer .social a:hover, footer .social a:focus-visible { background: var(--ink); color: var(--paper); }
 footer .social svg { width: 20px; height: 20px; }
 @media (prefers-reduced-motion: reduce) { footer .social a { transition: none; } }
-.fine-foot { flex-basis: 100%; margin: 0; font-size: 13px; max-width: 70ch; }
+.fine-foot { flex-basis: 100%; margin: 0; font-size: 13px; }
 .doc { padding: 40px 0 96px; }
 .doc .wrap { max-width: 760px; }
 .doc .back { display: inline-block; margin-bottom: 28px; font-size: 16px; font-weight: 600; }
