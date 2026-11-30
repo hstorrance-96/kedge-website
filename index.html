@@ -304,6 +304,11 @@ footer { padding: 40px 0 56px; font-size: 14px; color: var(--graphite); }
 footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 18px; }
 footer nav { display: flex; flex-wrap: wrap; gap: 20px; }
 footer a { color: var(--graphite); }
+footer .social { gap: 6px; width: 100%; }
+footer .social a { display: inline-flex; align-items: center; justify-content: center; width: 44px; height: 44px; border-radius: 999px; border: 1px solid var(--rule); color: var(--ink); transition: background .15s, color .15s; }
+footer .social a:hover, footer .social a:focus-visible { background: var(--ink); color: var(--paper); }
+footer .social svg { width: 20px; height: 20px; }
+@media (prefers-reduced-motion: reduce) { footer .social a { transition: none; } }
 .fine-foot { flex-basis: 100%; margin: 0; font-size: 13px; max-width: 70ch; }
 .doc { padding: 40px 0 96px; }
 .doc .wrap { max-width: 760px; }
@@ -729,6 +734,12 @@ section { padding: 128px 0; }
       <a href="/guides/">Guides</a>
       <a href="/#faq">FAQ</a>
       <a href="/ambassadors/">Ambassadors</a>
+    </nav>
+    <nav class="social" aria-label="Kedge on social media">
+      <a href="https://www.instagram.com/kedgefit/" rel="me noopener" target="_blank" aria-label="Kedge on Instagram" title="Instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17.3" cy="6.7" r="1.3" fill="currentColor"/></svg></a>
+      <a href="https://www.tiktok.com/@kedgefit" rel="me noopener" target="_blank" aria-label="Kedge on TikTok" title="TikTok"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 3v11.5a3.5 3.5 0 1 1-3.5-3.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><path d="M14 3c.4 2.6 2.2 4.4 5 4.6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></a>
+      <a href="https://x.com/kedgefitness" rel="me noopener" target="_blank" aria-label="Kedge on X" title="X"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4l14 16M19 4L5 20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg></a>
+      <a href="https://www.linkedin.com/company/147049135/" rel="me noopener" target="_blank" aria-label="Kedge on LinkedIn" title="LinkedIn"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3" fill="none" stroke="currentColor" stroke-width="2"/><path d="M8 10.5V17M8 7.3v.2M11.5 17v-6.5M11.5 13.2c0-1.6 1-2.7 2.5-2.7s2.5 1 2.5 2.7V17" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></a>
     </nav>
     <p class="fine-foot">Coaching rules are reviewed by personal trainers certified by the National Academy of Sports Medicine (NASM-CPT), an NCCA-accredited certification. Kedge is not medical advice.</p>
   </div>
