@@ -249,22 +249,23 @@ section { padding: 120px 0; }
 .deck-head { display: flex; justify-content: space-between; align-items: baseline; gap: 16px; }
 .deck-head h3 { font-size: 34px; line-height: 1.1; }
 .deck-head a { font-weight: 700; color: var(--blue); white-space: nowrap; }
-.stack { position: relative; width: min(100%, 330px); height: 300px; margin: 36px 0 28px 6px; touch-action: pan-y; }
+.stack { position: relative; width: min(calc(100% - 44px), 320px); height: 290px; margin: 56px 0 30px 4px; touch-action: pan-y; }
 .gcard { position: absolute; inset: 0; display: flex; flex-direction: column; gap: 14px; padding: 34px 24px 24px;
   background: var(--app); color: var(--app-text); border-radius: 22px; text-decoration: none; overflow: hidden;
   box-shadow: 0 10px 24px rgba(21,23,26,.22); user-select: none; -webkit-user-drag: none;
   --pos: 0; z-index: calc(20 - var(--pos));
-  transform: translate(calc(var(--pos) * 12px), calc(var(--pos) * -10px)) rotate(calc(var(--pos) * var(--fan, 2.5deg))) scale(calc(1 - var(--pos) * .035));
+  transform: translate(calc(var(--pos) * 15px), calc(var(--pos) * -15px)) rotate(calc(var(--pos) * var(--fan, 3.5deg))) scale(calc(1 - var(--pos) * .03));
   transition: transform .35s cubic-bezier(.2,.8,.2,1), opacity .35s; }
 .gcard[data-pos="3"], .gcard[data-pos="4"] { opacity: 0; pointer-events: none; }
 .gcard:not([data-pos="0"]) { pointer-events: none; }
-.gcard:not([data-pos="0"]) > * { opacity: .25; }
+.gcard:not([data-pos="0"]) > * { opacity: 0; }
+.gcard[data-pos="1"] { background: #1C2130; } .gcard[data-pos="2"] { background: #2A3042; }
 .gcard.dragging { transition: none; }
 .gcard.fly { transform: translate(var(--fly-x, -130%), 20px) rotate(var(--fly-r, -14deg)); opacity: 0; }
 .gcard:nth-child(4n+1) { --plate: var(--red); }
-.gcard:nth-child(4n+2) { --plate: var(--app-blue); --fan: -2.5deg; }
+.gcard:nth-child(4n+2) { --plate: var(--app-blue); --fan: 2deg; }
 .gcard:nth-child(4n+3) { --plate: var(--yellow); }
-.gcard:nth-child(4n+4) { --plate: var(--green); --fan: -2.5deg; }
+.gcard:nth-child(4n+4) { --plate: var(--green); --fan: 2.5deg; }
 .gcard::before { content: ""; position: absolute; inset: 0 0 auto 0; height: 8px; background: var(--plate); }
 .gcard:focus-visible { outline: 3px solid var(--blue); outline-offset: 4px; }
 .gcard h4 { font: 800 30px/1.08 var(--display); margin: 0; text-wrap: balance; }
