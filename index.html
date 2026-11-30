@@ -275,8 +275,10 @@ footer a { color: var(--graphite); }
 .doc { padding: 40px 0 96px; }
 .doc .wrap { max-width: 760px; }
 .doc .back { display: inline-block; margin-bottom: 28px; font-size: 16px; font-weight: 600; }
-.doc h1 { font-size: clamp(48px, 7vw, 76px); margin-bottom: 12px; }
-.doc h2 { font-size: 34px; margin: 44px 0 12px; }
+/* Reading pages (guides, legal): headings that wrap need room between lines (Hunter, Nov 30). */
+.doc h1 { font-size: clamp(44px, 6.5vw, 72px); line-height: 1.08; margin-bottom: 16px; }
+.doc h2 { font-size: 34px; line-height: 1.15; margin: 48px 0 14px; }
+.doc h3 { line-height: 1.2; }
 .doc p, .doc li { color: #2C2F34; }
 .doc p { margin: 0 0 14px; }
 .doc ul { padding-left: 22px; margin: 0 0 16px; display: flex; flex-direction: column; gap: 6px; }
