@@ -243,27 +243,38 @@ section { padding: 120px 0; }
 .faq summary:focus-visible { outline: 3px solid var(--blue); outline-offset: 4px; }
 .faq .a { padding: 0 0 24px; color: var(--graphite); max-width: 70ch; }
 .faq h2 { margin-bottom: 40px; }
-/* Guide deck: cards you swipe through, fanned like a shuffled deck; each straightens when you touch it. */
+/* Guide deck: a real stack of cards. Swipe (or tap Next) and the top card flies off and goes to the back;
+   the ones underneath peek out, offset and tilted, like a deck being shuffled. */
 .deck { margin-top: 56px; }
 .deck-head { display: flex; justify-content: space-between; align-items: baseline; gap: 16px; }
 .deck-head h3 { font-size: 34px; line-height: 1.1; }
 .deck-head a { font-weight: 700; color: var(--blue); white-space: nowrap; }
-.deck-row { display: flex; gap: 18px; overflow-x: auto; scroll-snap-type: x mandatory; padding: 28px 28px 36px; margin: 0 -28px; scrollbar-width: none; overscroll-behavior-x: contain; }
-.deck-row::-webkit-scrollbar { display: none; }
-.gcard { flex: 0 0 min(78vw, 300px); min-height: 270px; scroll-snap-align: center; display: flex; flex-direction: column; gap: 14px; padding: 34px 24px 24px;
-  background: var(--app); color: var(--app-text); border-radius: 22px; text-decoration: none; position: relative; overflow: hidden;
-  box-shadow: 0 14px 30px rgba(21,23,26,.18); transform: rotate(var(--tilt, 0deg)); transition: transform .25s ease, box-shadow .25s ease; }
-.gcard:nth-child(4n+1) { --tilt: -2deg; --plate: var(--red); }
-.gcard:nth-child(4n+2) { --tilt: 1.5deg; --plate: var(--app-blue); }
-.gcard:nth-child(4n+3) { --tilt: -1deg; --plate: var(--yellow); }
-.gcard:nth-child(4n+4) { --tilt: 2deg; --plate: var(--green); }
+.stack { position: relative; width: min(100%, 330px); height: 300px; margin: 36px 0 28px 6px; touch-action: pan-y; }
+.gcard { position: absolute; inset: 0; display: flex; flex-direction: column; gap: 14px; padding: 34px 24px 24px;
+  background: var(--app); color: var(--app-text); border-radius: 22px; text-decoration: none; overflow: hidden;
+  box-shadow: 0 10px 24px rgba(21,23,26,.22); user-select: none; -webkit-user-drag: none;
+  --pos: 0; z-index: calc(20 - var(--pos));
+  transform: translate(calc(var(--pos) * 12px), calc(var(--pos) * -10px)) rotate(calc(var(--pos) * var(--fan, 2.5deg))) scale(calc(1 - var(--pos) * .035));
+  transition: transform .35s cubic-bezier(.2,.8,.2,1), opacity .35s; }
+.gcard[data-pos="3"], .gcard[data-pos="4"] { opacity: 0; pointer-events: none; }
+.gcard:not([data-pos="0"]) { pointer-events: none; }
+.gcard:not([data-pos="0"]) > * { opacity: .25; }
+.gcard.dragging { transition: none; }
+.gcard.fly { transform: translate(var(--fly-x, -130%), 20px) rotate(var(--fly-r, -14deg)); opacity: 0; }
+.gcard:nth-child(4n+1) { --plate: var(--red); }
+.gcard:nth-child(4n+2) { --plate: var(--app-blue); --fan: -2.5deg; }
+.gcard:nth-child(4n+3) { --plate: var(--yellow); }
+.gcard:nth-child(4n+4) { --plate: var(--green); --fan: -2.5deg; }
 .gcard::before { content: ""; position: absolute; inset: 0 0 auto 0; height: 8px; background: var(--plate); }
-.gcard:hover, .gcard:focus-visible { transform: rotate(0deg) translateY(-6px); box-shadow: 0 22px 40px rgba(21,23,26,.26); }
 .gcard:focus-visible { outline: 3px solid var(--blue); outline-offset: 4px; }
 .gcard h4 { font: 800 30px/1.08 var(--display); margin: 0; text-wrap: balance; }
 .gcard p { margin: 0; color: var(--app-muted); font-size: 16px; line-height: 1.45; }
 .gcard .go { margin-top: auto; font-weight: 700; color: var(--app-text); }
-.deck-hint { font-size: 14px; color: var(--graphite); margin: 0; }
+.deck-nav { display: flex; align-items: center; gap: 14px; }
+.deck-nav button { height: 44px; padding: 0 18px; border: 2px solid var(--ink); border-radius: 999px; background: none; color: var(--ink); font: 700 15px var(--body); cursor: pointer; }
+.deck-nav button:hover { background: var(--ink); color: var(--paper); }
+.deck-nav button:focus-visible { outline: 3px solid var(--blue); outline-offset: 3px; }
+.deck-nav .count { font-size: 14px; color: var(--graphite); font-variant-numeric: tabular-nums; }
 @media (prefers-reduced-motion: reduce) { .gcard { transition: none; } }
 @media (prefers-reduced-motion: reduce) { .faq summary::after { transition: none; } }
 @media (max-width: 820px) { .steps { grid-template-columns: 1fr; gap: 40px; } }

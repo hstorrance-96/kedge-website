@@ -245,27 +245,38 @@ section { padding: 120px 0; }
 .faq summary:focus-visible { outline: 3px solid var(--blue); outline-offset: 4px; }
 .faq .a { padding: 0 0 24px; color: var(--graphite); max-width: 70ch; }
 .faq h2 { margin-bottom: 40px; }
-/* Guide deck: cards you swipe through, fanned like a shuffled deck; each straightens when you touch it. */
+/* Guide deck: a real stack of cards. Swipe (or tap Next) and the top card flies off and goes to the back;
+   the ones underneath peek out, offset and tilted, like a deck being shuffled. */
 .deck { margin-top: 56px; }
 .deck-head { display: flex; justify-content: space-between; align-items: baseline; gap: 16px; }
 .deck-head h3 { font-size: 34px; line-height: 1.1; }
 .deck-head a { font-weight: 700; color: var(--blue); white-space: nowrap; }
-.deck-row { display: flex; gap: 18px; overflow-x: auto; scroll-snap-type: x mandatory; padding: 28px 28px 36px; margin: 0 -28px; scrollbar-width: none; overscroll-behavior-x: contain; }
-.deck-row::-webkit-scrollbar { display: none; }
-.gcard { flex: 0 0 min(78vw, 300px); min-height: 270px; scroll-snap-align: center; display: flex; flex-direction: column; gap: 14px; padding: 34px 24px 24px;
-  background: var(--app); color: var(--app-text); border-radius: 22px; text-decoration: none; position: relative; overflow: hidden;
-  box-shadow: 0 14px 30px rgba(21,23,26,.18); transform: rotate(var(--tilt, 0deg)); transition: transform .25s ease, box-shadow .25s ease; }
-.gcard:nth-child(4n+1) { --tilt: -2deg; --plate: var(--red); }
-.gcard:nth-child(4n+2) { --tilt: 1.5deg; --plate: var(--app-blue); }
-.gcard:nth-child(4n+3) { --tilt: -1deg; --plate: var(--yellow); }
-.gcard:nth-child(4n+4) { --tilt: 2deg; --plate: var(--green); }
+.stack { position: relative; width: min(100%, 330px); height: 300px; margin: 36px 0 28px 6px; touch-action: pan-y; }
+.gcard { position: absolute; inset: 0; display: flex; flex-direction: column; gap: 14px; padding: 34px 24px 24px;
+  background: var(--app); color: var(--app-text); border-radius: 22px; text-decoration: none; overflow: hidden;
+  box-shadow: 0 10px 24px rgba(21,23,26,.22); user-select: none; -webkit-user-drag: none;
+  --pos: 0; z-index: calc(20 - var(--pos));
+  transform: translate(calc(var(--pos) * 12px), calc(var(--pos) * -10px)) rotate(calc(var(--pos) * var(--fan, 2.5deg))) scale(calc(1 - var(--pos) * .035));
+  transition: transform .35s cubic-bezier(.2,.8,.2,1), opacity .35s; }
+.gcard[data-pos="3"], .gcard[data-pos="4"] { opacity: 0; pointer-events: none; }
+.gcard:not([data-pos="0"]) { pointer-events: none; }
+.gcard:not([data-pos="0"]) > * { opacity: .25; }
+.gcard.dragging { transition: none; }
+.gcard.fly { transform: translate(var(--fly-x, -130%), 20px) rotate(var(--fly-r, -14deg)); opacity: 0; }
+.gcard:nth-child(4n+1) { --plate: var(--red); }
+.gcard:nth-child(4n+2) { --plate: var(--app-blue); --fan: -2.5deg; }
+.gcard:nth-child(4n+3) { --plate: var(--yellow); }
+.gcard:nth-child(4n+4) { --plate: var(--green); --fan: -2.5deg; }
 .gcard::before { content: ""; position: absolute; inset: 0 0 auto 0; height: 8px; background: var(--plate); }
-.gcard:hover, .gcard:focus-visible { transform: rotate(0deg) translateY(-6px); box-shadow: 0 22px 40px rgba(21,23,26,.26); }
 .gcard:focus-visible { outline: 3px solid var(--blue); outline-offset: 4px; }
 .gcard h4 { font: 800 30px/1.08 var(--display); margin: 0; text-wrap: balance; }
 .gcard p { margin: 0; color: var(--app-muted); font-size: 16px; line-height: 1.45; }
 .gcard .go { margin-top: auto; font-weight: 700; color: var(--app-text); }
-.deck-hint { font-size: 14px; color: var(--graphite); margin: 0; }
+.deck-nav { display: flex; align-items: center; gap: 14px; }
+.deck-nav button { height: 44px; padding: 0 18px; border: 2px solid var(--ink); border-radius: 999px; background: none; color: var(--ink); font: 700 15px var(--body); cursor: pointer; }
+.deck-nav button:hover { background: var(--ink); color: var(--paper); }
+.deck-nav button:focus-visible { outline: 3px solid var(--blue); outline-offset: 3px; }
+.deck-nav .count { font-size: 14px; color: var(--graphite); font-variant-numeric: tabular-nums; }
 @media (prefers-reduced-motion: reduce) { .gcard { transition: none; } }
 @media (prefers-reduced-motion: reduce) { .faq summary::after { transition: none; } }
 @media (max-width: 820px) { .steps { grid-template-columns: 1fr; gap: 40px; } }
@@ -670,14 +681,14 @@ section { padding: 128px 0; }
         <details class="qa"><summary>What happens to my data?</summary><div class="a"><p>Your data is never sold. Health data is used only to coach you. You can delete your account from the app at any time, and subscribers can export everything. The <a href="/privacy/">Privacy Policy</a> has the details.</p></div></details>
         <div class="deck">
           <div class="deck-head"><h3>Guides for real weeks</h3><a href="/guides/">See all</a></div>
-          <div class="deck-row" aria-label="Strength training guides">
+          <div class="stack" aria-label="Strength training guides, one at a time">
           <a class="gcard" href="/guides/lifting-after-bad-sleep/"><h4>Should you lift after a bad night&#x27;s sleep?</h4><p>What the research says, and how to adjust today&#x27;s session.</p><span class="go">Read the guide</span></a>
           <a class="gcard" href="/guides/progressive-overload/"><h4>Progressive overload: how to keep getting stronger</h4><p>Five ways to make training harder over time, and what to do when you stall.</p><span class="go">Read the guide</span></a>
           <a class="gcard" href="/guides/missed-workout/"><h4>Missed a workout? What to do next</h4><p>Don&#x27;t double up. How to pick up the week without losing progress.</p><span class="go">Read the guide</span></a>
           <a class="gcard" href="/guides/back-to-lifting-after-a-break/"><h4>How to get back into lifting after a break</h4><p>How much strength you&#x27;ve really lost, and how much weight to take off.</p><span class="go">Read the guide</span></a>
           <a class="gcard" href="/guides/home-gym-strength-training/"><h4>Home gym strength training: what you actually need</h4><p>The equipment that matters, and how to progress with limited weights.</p><span class="go">Read the guide</span></a>
           </div>
-          <p class="deck-hint">Swipe for more.</p>
+          <div class="deck-nav"><button type="button" class="prev">Previous</button><button type="button" class="next">Next guide</button><span class="count" aria-live="polite"></span></div>
         </div>
     </div>
   </section>
@@ -882,6 +893,63 @@ Array.prototype.forEach.call(document.querySelectorAll("form.signup"), function 
     var io = new IntersectionObserver(function (es) { es.forEach(function (e) { if (e.isIntersecting) { el.classList.add("in"); io.disconnect(); } }); }, { threshold: 0.45 });
     io.observe(el);
   });
+})();
+
+// Guide deck: swipe or tap Next to send the top card to the back; Previous brings the last one back on top.
+(function () {
+  var stack = document.querySelector(".stack");
+  if (!stack) return;
+  var cards = Array.prototype.slice.call(stack.querySelectorAll(".gcard"));
+  var order = cards.map(function (_, i) { return i; });
+  var count = document.querySelector(".deck-nav .count");
+  var still = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  function lay() {
+    order.forEach(function (ci, pos) {
+      var c = cards[ci];
+      c.style.setProperty("--pos", Math.min(pos, 4));
+      c.setAttribute("data-pos", Math.min(pos, 4));
+      c.tabIndex = pos === 0 ? 0 : -1;
+      c.setAttribute("aria-hidden", pos === 0 ? "false" : "true");
+    });
+    if (count) count.textContent = (order[0] + 1) + " of " + cards.length;
+  }
+  function next(dir) {
+    var top = cards[order[0]];
+    var done = function () { top.classList.remove("fly"); top.style.removeProperty("--fly-x"); top.style.removeProperty("--fly-r"); order.push(order.shift()); lay(); };
+    if (still) return done();
+    top.style.setProperty("--fly-x", dir > 0 ? "130%" : "-130%");
+    top.style.setProperty("--fly-r", dir > 0 ? "14deg" : "-14deg");
+    top.classList.add("fly");
+    setTimeout(done, 260);
+  }
+  function prev() { order.unshift(order.pop()); lay(); }
+  document.querySelector(".deck-nav .next").addEventListener("click", function () { next(-1); });
+  document.querySelector(".deck-nav .prev").addEventListener("click", prev);
+  var x0 = null, dx = 0, moved = false;
+  stack.addEventListener("pointerdown", function (e) {
+    var top = cards[order[0]];
+    if (!top.contains(e.target)) return;
+    x0 = e.clientX; dx = 0; moved = false; top.classList.add("dragging");
+  });
+  window.addEventListener("pointermove", function (e) {
+    if (x0 === null) return;
+    dx = e.clientX - x0;
+    if (Math.abs(dx) > 6) moved = true;
+    cards[order[0]].style.transform = "translateX(" + dx + "px) rotate(" + dx / 18 + "deg)";
+  });
+  window.addEventListener("pointerup", function () {
+    if (x0 === null) return;
+    var top = cards[order[0]];
+    top.classList.remove("dragging"); top.style.transform = "";
+    if (Math.abs(dx) > 70) next(dx > 0 ? 1 : -1);
+    x0 = null;
+  });
+  stack.addEventListener("click", function (e) { if (moved) { e.preventDefault(); moved = false; } }, true);
+  stack.addEventListener("keydown", function (e) {
+    if (e.key === "ArrowRight") { e.preventDefault(); next(-1); cards[order[0]].focus(); }
+    if (e.key === "ArrowLeft") { e.preventDefault(); prev(); cards[order[0]].focus(); }
+  });
+  lay();
 })();
 </script>
 </body>
