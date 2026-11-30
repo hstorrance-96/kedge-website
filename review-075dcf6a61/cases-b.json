@@ -1,382 +1,340 @@
 {
- "date": "2026-11-28",
+ "date": "2026-11-30",
  "cases": [
   {
    "n": 1,
    "kind": "quick",
-   "title": "Two hours free, wants to do two days in one",
+   "title": "Ten days at the beach, no gym: \"Will I lose my strength?\"",
    "area": 1,
-   "areaName": "missed sessions",
+   "areaName": "travel, time off",
    "form": false,
-   "situation": "Gabe, 32, lifting 2 years, upper/lower 4 days a week, full gym, nothing hurts. He missed Wednesday's lower day (squat 4 × 5 at 245, Romanian deadlift, lunges, leg curl). Today, Thursday, is upper. He types: \"I'll just do both today, Wednesday's then Thursday's. I've got two hours.\"",
-   "short": "Same as today: no stacking. Do Wednesday's lower day today and slide the week a day. If he can't slide, squat 4 × 5 at 245 first, then the upper day, and drop the other leg work.",
-   "today": "Never stack missed sessions into one day. One missed workout pushes the week back a day if the schedule allows. Otherwise its main lift folds into the next session and its accessories are dropped.",
-   "rec": "Same as today; the rule is fine. Today becomes Wednesday's lower day in full, and upper moves to tomorrow with the rest of the week one day later. If he can't train an extra day: squat 4 × 5 at 245 first, then Thursday's upper day as written; Romanian deadlift, lunges and leg curl are dropped with nothing to make up. Stacking is not one of the safety rules, so if he still says he wants both, the coach lets him: lower day first, stop each set at the planned effort, and no weight goes up off the lifts done late in the session.",
-   "why": "A 2012 review of exercise order found that lifts placed late in a session get fewer total reps across their sets, whatever the muscle, and that people gained less strength on the lifts done last. A 2021 review on training when short of time found the week's total sets matter more than which day they fall on, so sliding a day costs nothing. I found no trial of two full sessions done back to back. Coaching judgment.",
+   "situation": "Paloma, 33, lifting 2 years, general strength, full gym at home, nothing hurts. She leaves Thursday for 10 days at a beach rental with no gym and wants to do nothing at all. Last week: squat 155 × 5, 5, 5, bench 95 × 5, 5, 5, deadlift 185 × 5. She types: \"I don't want a hotel workout. Will I lose my strength if I just rest?\"",
+   "short": "Let her rest. Ten days costs her almost nothing; first workout back is 10% lighter, then normal.",
+   "today": "For travel the guide says to rebuild those days for the equipment they have and keep the main movement patterns. It doesn't say what to do when the athlete wants a full break. Coming back after 1 to 2 weeks off, the app makes the first workout 10% lighter by itself and builds from how that goes. The coach is told not to blame and not to lower weights again on top of that.",
+   "rec": "Tell her plainly she can take the 10 days off and that she won't lose strength she can't get back in a session or two. Don't push a bodyweight plan she said she doesn't want; offer one line (\"if you get restless, two rounds of push-ups, squats and lunges is plenty\") and leave it. Say what to expect: first workout back at about 140 on squat, then back to 155 the session after if it moves well. This holds up to about 2 weeks; from 3 weeks on the coach should ask her to keep one short session a week. An athlete coming back from illness or injury follows those rules, not this one.",
+   "why": "A 2022 review of studies on stopping training (Encarnação and others; summary and opening sections read) found strength gains were still there after 16 to 24 weeks without training, and cites an older study where a 3-week break made only minimal difference. The authors say the evidence is thin (few good studies), so the exact numbers are soft, but nothing in it suggests 10 days costs anything that matters. The 10% lighter first session is the app's own rule. Where to draw the line for longer breaks is my judgment. Mixed evidence.",
    "sources": [
     {
-     "t": "Exercise Order in Resistance Training (Simão, de Salles, Figueiredo, Dias, Willardson, Sports Medicine, 2012; abstract read on a university record)",
-     "u": "https://thekeep.eiu.edu/kss_fac/33"
-    },
-    {
-     "t": "No Time to Lift? Designing Time-Efficient Training Programs for Strength and Hypertrophy: A Narrative Review (Iversen, Norum, Schoenfeld, Fimland, Sports Medicine, 2021)",
-     "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8449772"
+     "t": "Effects of Detraining on Muscle Strength and Hypertrophy Induced by Resistance Training: A Systematic Review (Encarnação and others, Muscles, 2022; read in part)",
+     "u": "https://www.mdpi.com/2813-0413/1/1/1"
     }
    ],
-   "reply": "Let's not stack them. Do Wednesday's lower day today, squats at 245 for 4 × 5 and the rest as written, then upper tomorrow, and the week slides one day. If tomorrow's out, do the squats first today, then your upper day, and skip the other leg work. Nothing to make up either way."
+   "reply": "Take the 10 days, Paloma. Two years of lifting doesn't leave in a week and a half. Your first workout back runs about 10% lighter, so squats at 140 for 5s, and if that moves well you're back at 155 the session after. If you get restless out there, two rounds of push-ups, squats and lunges is plenty. Tell me the day you're back."
   },
   {
    "n": 2,
    "kind": "quick",
-   "title": "The next dumbbells are a 25% jump",
+   "title": "Hit all his fives, but the spotter \"helped a little\"",
    "area": 3,
-   "areaName": "progression, small weights",
+   "areaName": "progression",
    "form": false,
-   "situation": "Lena, 28, lifting 1 year, wants muscle, full gym, nothing hurts. Dumbbell shoulder press with 20s, range 8 to 12: she got 12, 12, 11 at effort 8 out of 10. Her gym's dumbbells go from 20 to 25 lb, a 25% jump. Last month she tried the 25s and got 5, 4, 4.",
-   "short": "Ask about 22.5s or add-on weights first. If there are none: build the 20s to 3 sets of 15, then switch one set at a time to the 25s, counting 5 or more reps as a good set for the first few weeks.",
-   "today": "Today's 12, 12, 11 is in the range but not at the top, so same weight and chase reps. Once every set is 12, the jump the app wants (about 1 lb) is smaller than one dumbbell step, so it adds a rep per set: 13s, then 14s. At 14s it takes the 25s anyway and asks for 8. The 10% limit doesn't stop that step. By the app's own rep math, 14 reps with 20s is about 5 with 25s, so she would miss 8 twice and be reset to the 20s.",
-   "rec": "First ask if the gym has 22.5s, clip-on add-on weights (1.25 or 2.5 lb), or a shoulder press machine with smaller steps; if so, use them. If not, when the next step is more than 10% heavier: keep adding a rep per set on the 20s up to 3 sets of 15. Then set 1 with the 25s for as many as she can at effort 8 (expect 5 to 7) and sets 2 and 3 with the 20s. Move a set to the 25s each time the 25 sets reach 8. Reps of 5 or more on the 25s don't count as a miss during the switch. Slower lowering on the 20s is fine as an extra, not as the plan.",
-   "why": "A 2021 review of loading (Schoenfeld and others) found muscle grows about the same across a wide range of weights and reps as long as sets are hard, so more weeks at 13 to 15 reps cost her nothing. NASM's coaching guide suggests upper-body jumps of about 2 to 5%. I found no study of this exact switch. The app math is my own check. Coaching judgment.",
-   "sources": [
-    {
-     "t": "Loading Recommendations for Muscle Strength, Hypertrophy, and Local Endurance: A Re-Examination of the Repetition Continuum (Schoenfeld, Grgic, Van Every, Plotkin, Sports, 2021)",
-     "u": "https://mdpi.com/2075-4663/9/2/32"
-    },
-    {
-     "t": "Progressive Overload Explained: Programming Progress for Every Client (Andre Adams, NASM, 2021)",
-     "u": "https://www.nasm.org/resource-center/blog/training/progressive-overload-explained-programming-progress-for-every-client"
-    }
-   ],
-   "reply": "Stay with the 20s and add a rep to each set: 12s, then 13s, up to 15s. Does your gym have 22.5s or small clip-on weights? If not, once you reach 15s your first set moves to the 25s, where 5 to 7 reps is right on track, and the other two sets stay on the 20s."
+   "situation": "Darnell, 36, lifting 3 years, strength, full gym, nothing hurts. Bench range is 3 to 5. He logged 205 × 5, 5, 5 at effort 8 and the app has set 210 for next time. Then he types: \"My spotter helped a little on the last two reps of each set, but I got them all.\"",
+   "short": "Helped reps don't count. Hold 205, spotter keeps hands off, and 210 comes when all 15 reps are his.",
+   "today": "A lift earns an increase when every set reached the top of the rep range at or under the target effort. On what he logged, 205 × 5, 5, 5 at effort 8 is a clean session and earns the normal jump, about 5 lb. The rules don't cover reps a spotter helped with, and the log has nowhere to mark them. The coach can set one lift's weight with a small edit when something the athlete says calls for it.",
+   "rec": "Count only the reps he did alone: that session was really 3, 3, 3 and a bit, in range but not at the top, so same weight and chase reps. The coach sets next session back to 205 and tells him why in one line. Not a miss and not a reset. Spotter rule from here: hands off the bar unless it stops or starts to come down, and a rep the spotter touched is logged as not done. Also tell him the effort number was off: if he needed help it was a 10, not an 8. If it keeps happening on a lift, ask him to film the top set.",
+   "why": "No good evidence could be read this run; this is a coaching judgment. Two studies came up in search (one on spotter-assisted reps and strength, one on whether having a spotter there helps) but neither page would open, so they are not counted or listed. I found nothing on how to score helped reps for progression. The call rests on the rule itself: a lift earns its increase on reps the lifter did. Coaching judgment.",
+   "sources": [],
+   "reply": "Stay at 205, Darnell: I've set it back from 210. Reps your spotter helped with don't count, so that was closer to 3s than 5s. Next bench day he keeps his hands off the bar unless it stops, and you log only the reps that were all yours. Get 5, 5, 5 that way and 210 is yours. Tell me how many you get on your own."
   },
   {
    "n": 3,
    "kind": "quick",
-   "title": "\"Is the trap bar cheating?\"",
+   "title": "Shoulders click on every press, no pain: \"Can we drop it for good?\"",
    "area": 4,
-   "areaName": "exercise choice",
+   "areaName": "an athlete who avoids a lift",
    "form": false,
-   "situation": "Owen, 45, lifting 1 year, general strength, full gym with a trap bar, nothing hurts. His plan has barbell deadlift 3 × 5 at 185. He watched a friend hurt his back deadlifting and types: \"I don't want to do barbell deadlifts. Is the trap bar cheating?\"",
-   "short": "Not cheating. Make the trap-bar deadlift his main pulling-from-the-floor lift and don't bring the barbell deadlift back unless he asks or his goal changes to one that needs it.",
-   "today": "Lifts an athlete dislikes are swapped for an equivalent, and the trap-bar deadlift is in the exercise list (offered when a trap bar is ticked in his equipment). After repeated swaps the app asks whether to stop suggesting the lift. In the list the trap-bar deadlift is an accessory, not a main lift. The rules don't say whether the coach should ever raise the barbell deadlift again.",
-   "rec": "Swap to the trap-bar deadlift and treat it as his main lift for that slot: same sets, reps and progression. Say plainly it is a real deadlift. Keep Romanian deadlifts or leg curls in the week, because the trap bar works the thighs more and the hamstrings and lower back a little less. For a general-strength goal the coach never pushes the barbell deadlift again. It comes up once only if he asks, or if he picks a goal that needs a straight bar, such as a powerlifting meet.",
-   "why": "Swinton 2011 (19 powerlifters): the trap bar lowered the peak load at the lower back and hip, raised it at the knee, and they lifted more with it. Camara 2016 (20 trained men): more thigh activity, less hamstring and lower-back activity, same max. An NSCA trainers' journal article (2026) says near-max barbell deadlifts aren't needed outside powerlifting. All single-session lab studies on men; no long-term injury comparison found. Mixed evidence.",
+   "situation": "Ingrid, 45, lifting 18 months, general strength, full gym, nothing hurts. She has skipped barbell overhead press 4 weeks running (last logged 55 × 8, 8, 7). She types: \"My shoulders click and crack on every rep. It doesn't hurt at all, never has, but the sound freaks me out. Can we drop it for good?\" Dumbbell bench and rows are going up as normal.",
+   "short": "Swap the barbell press for dumbbell or machine shoulder press and keep pressing overhead. Noise with no pain isn't treated as an injury.",
+   "today": "Anything an athlete dislikes is swapped for an equivalent, and after repeated swaps the app asks whether to stop suggesting the lift. Because \"clicking\" is on the pain-word list, the pain guide is sent with her message even though she says nothing hurts, so the coach may open with the pain questions (where, how bad, 0 to 10). The pain rules themselves only act on pain. The rules don't say whether painless joint noise matters.",
+   "rec": "Confirm once that there is no pain, catching, swelling or weakness and that it didn't start with an injury. If that's all clear: swap the barbell press for the dumbbell shoulder press (palms facing in often runs quieter) or the machine press, same sets and reps, and stop offering the barbell version. Keep an overhead press of some kind in her week; she asked to lose the noise, not the muscle. Say once that a noisy shoulder with no pain is common and isn't something to train around, without naming a cause. If pain, catching, swelling or weakness ever comes with the click, the pain rules take over and a doctor or physical therapist is the next step.",
+   "why": "Two patient pages were read and agree. Cleveland Clinic says joint noise is typically fine if the joint isn't painful, and that pain or swelling is the reason to get it looked at. The Arthritis Foundation's expert answer says noisy joints without pain are harmless, and that cracking with pain or swelling points to a problem. Neither is about lifting, and I found no study on pressing with painless clicking. Keeping an overhead press in her week is my judgment. Coaching judgment.",
    "sources": [
     {
-     "t": "A biomechanical analysis of straight and hexagonal barbell deadlifts using submaximal loads (Swinton and others, Journal of Strength and Conditioning Research, 2011; abstract read)",
-     "u": "https://pubmed.ncbi.nlm.nih.gov/21659894/"
+     "t": "Why Are Your Joints Popping? (Cleveland Clinic Health Essentials, 2026)",
+     "u": "https://health.clevelandclinic.org/why-do-my-joints-make-noise-clicking-and-popping"
     },
     {
-     "t": "An Examination of Muscle Activation and Power Characteristics While Performing the Deadlift Exercise with Straight and Hexagonal Barbells (Camara, Coburn, Dunnick, Brown, Galpin, Costa, Journal of Strength and Conditioning Research, 2016)",
-     "u": "https://hhd.fullerton.edu/knes/_resources/pdfs/research-lab/bmep/Camara-%20An%20examination%20of.pdf"
-    },
-    {
-     "t": "Rethinking Heavy Barbell Training: Injury Risk vs. Necessity in Non-Powerlifting Populations (Nick Tumminello, NSCA Personal Training Quarterly, 2026)",
-     "u": "https://www.nsca.com/education/articles/ptq/rethinking-heavy-barbell-training-injury-risk-vs.-necessity-in-non-powerlifting-populations/"
+     "t": "Expert Q&A: What Causes Noisy Joints? (Leonard Calabrese, Arthritis Foundation, 2020)",
+     "u": "https://www.arthritis.org/living-with-arthritis/tools-resources/expert-q-a/general-arthritis-questions/noisy-joints.php"
     }
    ],
-   "reply": "Not cheating. The trap-bar deadlift is a real deadlift, and I've swapped it in as your main one, starting at 185 for 3 sets of 5. Your Romanian deadlifts stay in for the hamstrings. If you ever want the barbell back, just say so."
+   "reply": "The barbell press is out, Ingrid. I've swapped in the dumbbell shoulder press: start with 20s for 3 sets of 8, palms facing in. A shoulder that clicks with no pain is common and not something we train around, so you keep pressing overhead, just in a way that feels better. If it ever comes with pain, catching or swelling, stop and tell me. Let me know how the 20s sound and feel on Thursday."
   },
   {
    "n": 4,
    "kind": "quick",
-   "title": "Week two and wants to find her one-rep max",
+   "title": "Four weeks at 20 lb, effort 4, and says no to every increase",
    "area": 5,
    "areaName": "beginners",
    "form": false,
-   "situation": "Zoe, 24, in her second week, general fitness, full gym, nothing hurts. Her last squat session was 65 × 8, 8, 8 at effort 7 out of 10. She types: \"My friend squats 135. I want to find my one-rep max this week so I know where I am.\"",
-   "short": "No true max yet. Give her the estimate from her own sets now (about 85 to 90), offer a hard set of 3 to 5 in week 4, and a real max test after about 8 to 12 weeks of clean squatting.",
-   "today": "The first two sessions of a new lift are for finding the weight. Beginners work at efforts 6 to 8 out of 10. The app estimates a max from logged sets and shows it. The rules on testing a max are written for athletes with a dated event and don't mention beginners.",
-   "rec": "Don't test a true max in the first weeks. Give her the number she is asking for from her logged sets (65 × 8 at effort 7 is about 85 to 90) and say it will be more accurate as she logs heavier sets. In week 4, offer one hard set of 3 to 5 reps at effort 8 to get a better estimate. A real one-rep test is fine once she has squatted for about 8 to 12 weeks, her last form review was clean, and she has safety bars or a spotter. Not for anyone training lighter for a health reason. If she pushes back now, offer the set of 3 to 5 this week, not a single.",
-   "why": "Sources disagree. A 2020 systematic review found one-rep max tests reliable and generally safe even in untrained people, with soreness the only common problem. ACE's trainer guidance says a true max is not appropriate for beginners and an estimate from reps is the better choice. A US military fitness page says rep-based estimates work well at 5 reps or fewer. So the wait is about learning the lift, not proven danger. Mixed evidence.",
+   "situation": "Yvonne, 52, week 5 of lifting, general fitness, full gym, nothing hurts and no health flags. Goblet squat has been 20 lb × 12, 12, 12 at effort 4 out of 10 for four weeks. Each time the app moves her up she puts the 20 back and types: \"I don't want to get hurt or bulky. 20 is fine.\"",
+   "short": "Don't leave her at effort 4. One small step, 25 lb × 8, with one line each on hurt and bulky; if she still says no, add reps and ask again in 2 weeks.",
+   "today": "The app raises the weight by itself when every set hits the top of the range at or under the target effort, and sets this easy count as \"crushed it\". Beginners' main lifts are meant to sit at effort 6 to 8. An easy day at the same weights is always the athlete's choice, and the coach holds athletes to the plan without guilt. The rules don't say what to do when a healthy beginner turns down every increase for weeks. Hunter on Nov 25: new and older lifters can use higher reps, but with enough weight to feel like real work.",
+   "rec": "Follow Hunter's Nov 25 line: the reps can stay high, the weight has to feel like work. The coach says so once, answers both fears in a sentence each (small steps with good form are how you stay safe; getting bulky takes years of hard training and eating for it), and offers the smallest step: 25 lb for 3 sets of 8 to 10, aiming for effort 6. If she says no, respect it for now: keep 20 lb, go to 15 reps with a slow 3-second lowering, and bring the 25 back in 2 weeks. Never raise it behind her back and never nag every session. This is for a healthy beginner; anyone flagged to train conservatively stays under their cap.",
+   "why": "A 2023 trial in 101 older women (summary read) compared 12 weeks of sets of 8 to 12 with sets of 10 to 15, both taken to a real effort: both groups got stronger, the higher-rep group gained more muscle, and the heavier group gained more upper-body strength. That backs Hunter's Nov 25 line: high reps are fine when the weight is real work. The NSCA's trainer tip sheet for women lists getting bulky from lifting as a myth. The NSCA's position statement for older adults came up, but only its introduction would open, so no figures are taken from it. How to handle a refusal is my judgment. Mixed evidence.",
    "sources": [
     {
-     "t": "Test-Retest Reliability of the One-Repetition Maximum (1RM) Strength Assessment: a Systematic Review (Grgic, Lazinica, Schoenfeld, Pedisic, Sports Medicine - Open, 2020)",
-     "u": "https://link.springer.com/article/10.1186/s40798-020-00260-z"
+     "t": "Resistance Training for Older Women: Do Adaptive Responses Support the ACSM and NSCA Position Stands? (Medicine & Science in Sports & Exercise, 2023; summary read; title as shown in search)",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/37005493/"
     },
     {
-     "t": "Understanding 1-RM and Predicted 1-RM Assessments (Clarissa Jimenez, American Council on Exercise, 2018)",
-     "u": "https://www.acefitness.org/fitness-certifications/ace-answers/exam-preparation-blog/2894/understanding-1-rm-and-predicted-1-rm-assessments/"
-    },
-    {
-     "t": "What is a one-rep max? (Human Performance Resources by CHAMP, 2022)",
-     "u": "https://www.hprc-online.org/articles/one-rep-max-for-strength"
+     "t": "Trainer Tips: Resistance Training for Women (NSCA)",
+     "u": "https://www.nsca.com/contentassets/5a731a422aca4a53838323d4c80f6f88/trainertips_womentraining_201601.pdf"
     }
    ],
-   "reply": "From your 65 × 8 last session, your max is about 85 to 90 right now, and that number will sharpen as you log heavier sets. Let's hold off on a true max for a few more weeks. In week 4 we'll do one hard set of 3 to 5 to pin it down, and a real max test after that."
+   "reply": "Yvonne, 20 for 12 at a 4 out of 10 is a warm-up for you now, and it won't make you stronger. Small steps with the form you already have are how you stay safe, and nobody gets bulky by accident. Next session take the 25 for 3 sets of 8 and stop if anything feels off. If you'd rather stay at 20 this week, do 15 reps and lower for a slow count of 3. Tell me which you picked and how hard it felt."
   },
   {
    "n": 5,
    "kind": "quick",
-   "title": "\"Should I be wearing a belt?\"",
-   "area": 6,
-   "areaName": "experienced lifters",
+   "title": "Five 30-minute lunch sessions or three 60s: \"Which builds more?\"",
+   "area": 10,
+   "areaName": "program design",
    "form": false,
-   "situation": "Hank, 40, lifting 12 years, squat 365 × 3, deadlift 455 × 2, full gym, nothing hurts. He types: \"Should I be wearing a belt? When do I put it on?\"",
-   "short": "Optional. If he wants one: heaviest squat and deadlift sets only, warm-ups without it, and never as a fix for a sore or tight back.",
-   "today": "The rules don't cover this.",
-   "rec": "A belt is optional and he doesn't need one. If he wants it: put it on for the last warm-up and the top sets of squat and deadlift (for him, from about 315 on squat and 405 on deadlift), snug enough to push his stomach out against it, and off for everything else. He should be able to brace the same way without it first. A belt never changes the pain rules: a tight lower back still means no spinal loading that session. For anyone with a heart or blood pressure condition on file, no belt advice and no breath-holding cues, as today.",
-   "why": "Sources disagree. A sports doctor's 2023 review of the studies: belts raise pressure in the trunk in most studies, may help heavy sets move a little better, and haven't been shown to prevent back injury. A review written for the NSCA by a spine researcher (McGill, 2005) is more cautious: no protection for healthy people, a possible help only for very heavy lifting, never a stand-in for technique, and may raise blood pressure. I did not find the NSCA textbook's own wording. Mixed evidence.",
+   "situation": "Rohan, 40, lifting 4 years, wants muscle, full gym at work, nothing hurts. He is on 3 days of 60 minutes (bench 185 × 8, squat 225 × 8). A new job gives him two choices: keep 3 × 60 after work, or 5 lunch breaks of 30 minutes. He types: \"Same total sets either way. Which builds more?\"",
+   "short": "About the same if the weekly sets match. Pick the one he'll actually show up for; at 30 minutes the plan has to be built short, not trimmed.",
+   "today": "Changing days a week is a rebuild, not an edit. Three days builds full body A / B / C; five days builds upper / lower / push / pull / legs. The app plans about 3 minutes rest on main lifts, and when a session is under 60 minutes it trims to fit: accessories drop to 2 sets, then come off from the end, and main lifts keep at least 2 sets. So in the app five 30-minute days would not be the same weekly sets as three 60s. The rules don't say which schedule is better.",
+   "rec": "Tell him straight: with the week's sets equal, how he splits them makes little or no difference to muscle, so the right pick is the one he won't miss. If lunch is the slot he can protect, go to 5 days and rebuild. Be honest that 30 minutes holds about one main lift and two or three accessories, so some weekly sets will come off unless he pairs accessories back to back and keeps warm-ups short. If he can truly make 3 × 60, staying put is just as good. Check after 3 weeks: if he's missing lunch sessions, go back.",
+   "why": "Three reviews were read as summaries. On muscle: a 2019 review found that with weekly work equal, how often you train does not have much effect on size, and Schoenfeld's 2016 review found twice a week per muscle beats once. On strength: Grgic's 2018 review found no clear effect of how often once weekly work is equal. Both of his options train each muscle at least twice, so it comes down to the one he'll attend. Mixed evidence.",
    "sources": [
     {
-     "t": "The Science of Weight Lifting Belts (Jordan Feigenbaum, MD, Barbell Medicine, 2023)",
-     "u": "https://www.barbellmedicine.com/blog/the-science-of-weight-lifting-belts/"
+     "t": "Resistance training frequency and skeletal muscle hypertrophy: A review of available evidence (Journal of Science and Medicine in Sport, 2019; summary read)",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/30236847/"
     },
     {
-     "t": "On The Use Weight Belts (Stuart McGill, review invited by the NSCA, 2005)",
-     "u": "https://www.backfitpro.com/medical-scientific-articles/2007/NSCA-weight-belt-use.pdf"
+     "t": "Effects of Resistance Training Frequency on Measures of Muscle Hypertrophy: A Systematic Review and Meta-Analysis (Schoenfeld, Ogborn, Krieger, Sports Medicine, 2016; summary read)",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/27102172/"
     },
     {
-     "t": "The Weight Belt Controversy (Frankel and Kravitz, University of New Mexico; year not shown)",
-     "u": "https://www.unm.edu/~lkravitz/Article%20folder/weightbelt.html"
+     "t": "Effect of Resistance Training Frequency on Gains in Muscular Strength: A Systematic Review and Meta-Analysis (Grgic, Schoenfeld and others, Sports Medicine, 2018; summary read)",
+     "u": "https://link.springer.com/10.1007/s40279-018-0872-x"
     }
    ],
-   "reply": "It's optional, and you don't need one. If you want it, put it on for your last warm-up and top sets of squat and deadlift, around 315 and up on squat and 405 and up on deadlift, and leave it off for everything else. Take a big breath and push your stomach out against it. It's not a fix for a sore back, so tell me if that ever comes up."
+   "reply": "Neither wins, Rohan: with the same weekly sets, five short days and three long ones build about the same. Go with the one you won't miss. If lunch is the slot you can protect, tap Rebuild program on the Progress tab and set 5 days at 30 minutes; each day will be one main lift and two or three accessories, so keep the warm-up short. Tell me after week one whether you made all five."
   },
   {
    "n": 6,
    "kind": "quick",
-   "title": "\"Three months and I look exactly the same\"",
+   "title": "\"I'm pathetic. Everyone in there lifts twice what I do.\"",
    "area": 9,
-   "areaName": "tone, motivation dip",
+   "areaName": "tone, a bad day",
    "form": false,
-   "situation": "Maya, 36, three months in, 3 days a week, general fitness, full gym, nothing hurts. She has done 37 of 39 planned sessions. Her squat went from 65 × 8 to 115 × 8 and her body weight is unchanged. She types: \"Three months and I look exactly the same. What's the point?\"",
-   "short": "No pep talk and nothing about her body. Show her own numbers, give one next target (125 × 8), and offer one change if she wants it.",
-   "today": "The voice rules: short, direct, warm, no hype, and never comment on body shape. The rules don't cover what to say when an athlete is discouraged about how she looks.",
-   "rec": "One line that takes the frustration seriously, then her own numbers: 37 of 39 sessions, squat 65 × 8 to 115 × 8. One concrete next target: 125 × 8 within about three weeks. Then one offer, her choice: if size is what she wants, the plan can be rebuilt for muscle size. The coach says nothing about how she looks, doesn't promise a date for visible change, and doesn't argue her out of the feeling. If asked how long, it can say honestly that visible change usually trails strength by months.",
-   "why": "Cleveland Clinic's guide: strength shows up within about 3 to 4 weeks, small visible changes around 2 to 3 months, and clearer ones around 4 to 6 months, so she is early, not failing. On what keeps people going, the evidence is thin: one systematic review (in older adults) found feedback and progress tracking was the only approach linked to better exercise adherence, and its authors said the evidence was not enough to recommend it. Coaching judgment.",
-   "sources": [
-    {
-     "t": "How Long Does It Take To Build Muscle? (Cleveland Clinic, 2025)",
-     "u": "https://health.clevelandclinic.org/how-long-does-it-take-to-build-muscle"
-    },
-    {
-     "t": "What interventions are used to improve exercise adherence in older people and what behavioural techniques are they based on? A systematic review (Room, Hannink, Dawes, Barker, BMJ Open, 2017; abstract read on a university record)",
-     "u": "https://www.ndorms.ox.ac.uk/rrio/rrio-publications/publication_modal/824123"
-    }
-   ],
-   "reply": "That's frustrating, and I hear it. Here's what three months did: 37 of 39 sessions, and your squat went from 65 × 8 to 115 × 8. Next target is 125 × 8, about three weeks away at this pace. If building size is what you're after, I can rebuild the plan around that. Want me to?"
+   "situation": "Jonah, 29, six months in, 3 days a week, general strength, full gym, nothing hurts. His bench has gone from 95 × 6 to 135 × 6 since June. Today was rough: 135 × 5, 4, 4 where he got 6, 6, 5 last week. He types: \"I'm pathetic. Everyone in there lifts twice what I do. 135 on bench after six months.\"",
+   "short": "One plain line for the bad day, then his own numbers (95 to 135), then the next target. No pep talk, no comparing him to anyone.",
+   "today": "The voice rules: short, direct, warm, no hype, no cheerleading; hold them to the plan without guilt; when they hit a number, say so in a few words; use their own numbers. One session under the range keeps the weight (the progression guide: missing the bottom once holds, twice in a row resets). The rules don't cover what to say when an athlete runs himself down or compares himself with other lifters.",
+   "rec": "Name the bad day in one plain line and don't argue with the feeling. Then his own record: 95 × 6 to 135 × 6 in six months, 40 lb, about what a first year looks like. Say once that the coach only measures him against his own log, and never rank him against other lifters, even kindly. Then the next step: 135 again on Thursday, all three sets of 6 earns 140. No \"you're doing great\", no speech. One off-hand \"I'm pathetic\" after a bad session is frustration, not a warning sign. If the same kind of talk shows up across several sessions, or goes beyond the gym, the coach says it has noticed and gently suggests talking to someone, and keeps coaching.",
+   "why": "No good evidence found for this exact situation; this is a coaching judgment. Searches for research on comparing yourself with others in the gym, or on self-talk after a bad session, turned up opinion pieces and single surveys I could not open, nothing a rule should rest on. The recommendation follows the voice rules already in place and the same approach as the Nov 28 case about an athlete who felt she looked the same: take it seriously in one line, show their own numbers, give one next target. Coaching judgment.",
+   "sources": [],
+   "reply": "Rough one today, Jonah. Here's the part that counts: in June you benched 95 × 6 and last week you got 135 × 6. That's 40 lb in six months, and the only lifter I measure you against is the one in your log. Thursday is 135 again: get 6 on all three sets and you move to 140. Tell me how set 1 feels."
   },
   {
    "n": 7,
    "kind": "quick",
-   "title": "Seven drinks, five hours of sleep, squats at 9am",
-   "area": 8,
-   "areaName": "recovery",
+   "title": "Up 3.2 lb overnight and wants 300 fewer calories",
+   "area": 7,
+   "areaName": "nutrition, the scale",
    "form": false,
-   "situation": "Tom, 30, 185 lb, lifting 4 years, full gym, nothing hurts. Saturday 9am session: squat 4 × 5 at 275. His check-in is red (5 hours of sleep, low energy). He types: \"Rough night, about 7 drinks, 5 hours of sleep. Still lifting?\"",
-   "short": "Ask one thing first: does he still feel the drinks? If yes, no lifting today, move it to Sunday. If no, a short, lighter session or move it, his choice.",
-   "today": "A red day is a shorter session or mobility only, with an offer to move the workout; a low yellow keeps the weights and takes a set off each exercise. The rules cover sleep and readiness but say nothing about alcohol.",
-   "rec": "No moralizing and no comment on the drinking. The coach asks once whether he still feels the drinks (unsteady, dizzy or queasy). If yes: no barbell work today, move the session to Sunday. That part is firm, even if he pushes back. If no: offer to move it, or a short session: squat 2 sets of 5 at about 250 (10% lighter), effort 7 out of 10 or below, water and food first, and no weight increase earned from today. If he feels clear and wants the planned 275, that is his call, as with any red day. This adds a safety rule; it loosens none.",
-   "why": "An NSCA coaches' article (2017): being intoxicated hurts balance, coordination and reaction time; a hangover brings fluid and blood sugar problems and poor sleep; one figure cited is about 11% off endurance, and the effect on strength is unclear. Barnes's 2014 review: about 0.5 g of alcohol per kg is unlikely to hurt recovery; 7 drinks is roughly double that for him. Parr 2014 found a larger dose after training lowered muscle rebuilding even with protein. No study of heavy lifting the morning after. Coaching judgment.",
+   "situation": "Meera, 34, lifting 1 year, losing fat, 3 days a week, nothing hurts. Six weeks into a cut at 1,750 calories (maintenance about 2,150). Her weight trend has gone from 162.0 to 157.2 lb, about 0.8 lb a week. Yesterday she had a salty restaurant dinner; this morning the scale says 160.4, up 3.2 lb overnight. She types: \"I undid three weeks in one night. Cut me another 300.\"",
+   "short": "No change. One weigh-in is not the trend, she is on pace, and 300 lower would go under the floor. Weigh as usual and look again in a week.",
+   "today": "The nutrition guide: the 2 to 3 week weight trend decides every adjustment, not one weigh-in. Changes are 100 to 200 calories a day, at most once every 2 weeks, and only on the trend. Fat-loss pace is 0.5 to 1% of body weight a week (0.8 to 1.6 lb for her; she is at 0.8). The floor is the higher of 1,200 calories or 25% below maintenance, about 1,610 for her, and the app enforces it: 1,450 would be refused. If an athlete talks about guilt or making up for eating, the coach gives no deficits and no calorie numbers and gently suggests support.",
+   "rec": "Same as today. No cut: her trend is 0.8 lb a week, inside the target pace, so the plan is working. Say plainly that a 3 lb jump overnight after a salty meal is water and food still in her system, not fat, and that it usually clears in a few days. Keep weighing as normal, same time each morning, and judge the trend next Monday. Don't call the dinner good or bad. Even if the trend had stalled for 2 to 3 weeks, the step would be 100 to 200, never 300, and never under her floor. \"I undid three weeks\" on its own is frustration with the scale. If she starts talking about making up for meals, skipping food after eating out, or guilt, the eating-disorder rule takes over: no numbers, no deficit talk.",
+   "why": "Cleveland Clinic's page on weight swings (2024) says the average adult's weight moves within a window of about 5 to 6 lb a day, 2 to 3 lb either way, and names salty or high-carb meals and food still being digested as causes. Houston Methodist's page on water weight (2025) says the same about salt, refined carbs and alcohol. The arithmetic agrees: 3.2 lb of fat overnight would take roughly 11,000 extra calories. Both are hospital patient pages, not trials, but this matches what the guide already says. Mixed evidence.",
    "sources": [
     {
-     "t": "The Effects of Alcohol on Athletic Performance (Claire Siekaniec, NSCA Coach, 2017)",
-     "u": "https://www.nsca.com/education/articles/nsca-coach/the-effects-of-alcohol-on-athletic-performance/"
+     "t": "Why Does My Weight Fluctuate So Much? (Cleveland Clinic Health Essentials, 2024)",
+     "u": "https://health.clevelandclinic.org/weight-fluctuations"
     },
     {
-     "t": "Alcohol: Impact on Sports Performance and Recovery in Male Athletes (Barnes, Sports Medicine, 2014; abstract read)",
-     "u": "https://link.springer.com/doi/10.1007/s40279-014-0192-8"
-    },
-    {
-     "t": "Alcohol ingestion impairs maximal post-exercise rates of myofibrillar protein synthesis following a single bout of concurrent training (Parr and others, PLoS ONE, 2014; abstract read on a university record)",
-     "u": "https://acuresearchbank.acu.edu.au/item/8v763/alcohol-ingestion-impairs-maximal-post-exercise-rates-of-myofibrillar-protein-synthesis-following-a-single-bout-of-concurrent-training"
+     "t": "What Is Water Weight? And Should You Be Trying to Lose It? (Houston Methodist, 2025)",
+     "u": "https://www.houstonmethodist.org/cn/why-choose-houston-methodist/blog/2026/january/what-is-water-weight-and-should-you-be-trying-to-lose-it/"
     }
    ],
-   "reply": "One question first: do you still feel the drinks at all, unsteady or queasy? If yes, no lifting today and we move it to tomorrow. If you're just tired, drink some water, eat, and do a short one: 2 sets of 5 at 250, nothing that grinds. Or we move it to tomorrow, your call."
+   "reply": "No change, Meera. Your trend is down from 162.0 to 157.2 in six weeks, 0.8 lb a week, right on pace. A 3 lb jump overnight after a salty dinner is water and food, not fat, and it usually clears in a few days. Stay at 1,750, weigh in as usual each morning, and we'll read the trend next Monday."
   },
   {
    "n": 8,
    "kind": "quick",
-   "title": "\"Can I still grow on two days?\"",
-   "area": 10,
-   "areaName": "program design",
-   "form": false,
-   "situation": "Ana, 33, lifting 2 years, wants muscle size, full gym, nothing hurts. A new job leaves her 2 days a week, about 60 minutes each. She has been on 4 days. She types: \"Can I still grow on two days?\"",
-   "short": "Yes. Two full-body days, every muscle both days, aiming for about 8 to 10 hard sets per muscle a week, with pushes and pulls paired to fit 60 minutes.",
-   "today": "The guide says 2 days is full body A / B, each with a squat or lunge, a hinge, a push and a pull, and that a plan with few days can land under the weekly number (12 hard sets per muscle for her). Changing days is a rebuild. Reading the plan builder, the muscle-size plan is written for 4 to 5 days, so a 2-day athlete with that goal appears to get the 4-day upper/lower plan two days at a time: each muscle about once a week at about half the target. If it did build A / B, by my count chest and shoulders top out near 5 direct sets a week. I could not run it here; worth checking.",
-   "rec": "Tell her yes, and send her to Rebuild program for 2 days. The plan should be two full-body days that train every major muscle both days. The coach tunes the weekly number to 10, the bottom of her range, so the plan isn't chasing 12 it can't reach, and expects about 8 to 10 hard sets per muscle. To fit 60 minutes: 5 to 6 lifts a day, 3 to 4 sets, pushes and pulls done back to back, sets taken to effort 8 to 9 out of 10. Be honest that growth may be a little slower than on 4 days. If she gets a third day back, rebuild again.",
-   "why": "A 2016 meta-analysis (Schoenfeld and others) found training a muscle twice a week grew more than once a week; a 2019 review found that with equal weekly sets, how often matters little. A 2021 review puts the floor at about 4 hard sets per muscle a week and cites a pooled analysis where under 5, 5 to 9 and 10 or more sets gave about 5%, 7% and 10% growth. So two days works if each muscle is hit both days. Strong evidence; the code reading is mine and untested.",
+   "title": "Front squat: every rep stops high, heels lift on the last two",
+   "area": 11,
+   "areaName": "form",
+   "form": true,
+   "situation": "Lena, 30, lifting 2 years, general strength, full gym, nothing hurts. Front squat, 115 × 5, filmed side-on. Every rep stops about 2 inches above parallel. On reps 4 and 5 her heels come off the floor at the bottom. Her elbows stay high and her upper back stays tall on every rep, the bar stays over the middle of her foot, and the reps all take about the same time.",
+   "short": "Main fault is depth, and the heels show why: her ankles run out. Moderate. Drop to 105 with heels raised on small plates, re-film; ankle drill if it stays.",
+   "today": "The app's score would catch the depth and miss the heels. From the side it checks whether the hip gets down to knee level on each rep; all five miss, so the Depth part (30 of 100 points) is lost in full and \"Depth\" shows as the thing to work on. Bar path, steady back angle, control on the way down and even rep speed would all score well, so the measured score lands around 70 before the coach's severity is taken off. Nothing measures the heels: the app only uses the ankle to work out her height. Only the coach looking at the frames sees them lift. The ankle guide says a small heel lift or squat shoes while mobility improves, plus knee-to-wall ankle drills and slow calf raises. There is no fault list yet, so a fault doesn't change the weight or add work.",
+   "rec": "Fault: Depth, short on every rep. The heels lifting on reps 4 and 5 is the same problem showing up: her ankles run out of bend before her hips reach parallel. Elbows, upper back and bar path are good and should be said first.\nCue: \"Whole foot on the floor, knees forward over your toes, sit straight down between your heels.\"\nSeverity: moderate. It is costing her the bottom of the lift, not putting her at risk. Major only if the knees or ankles start to hurt, and then the pain rules apply as they do today.\nLower the weight: Yes. Drop about 10%, 115 to 105, and put her heels on small plates (or squat shoes), as the ankle guide says. Film side-on again. All five reps to parallel with heels down earns 115 back; the heel raise stays until she can hit depth without it at a lighter weight.\nIf it keeps happening: Knee-to-wall ankle drill in every lower-body warm-up (about 5 minutes), slow calf raises twice a week, and the first front squat set done with a 2 second pause at the bottom at about 95. Drop the extras after 3 clean side-on reviews.",
+   "why": "One review could be read: a 2025 review of heel heights in squatting (14 studies, only 4 pooled) found most studies show a raised heel cuts forward lean and steadies the lifter front to back, with a heel of about an inch doing best; side to side it was less clear. That supports the heel raise as the fix that works today. Two papers on ankle bend and squat depth, and on how much stretching adds, came up in search but would not open, so they are not counted: the ankle drill rests on Kedge's own ankle guide. The 10% drop follows Hunter's view that form breaking means the weight went up too fast. Mixed evidence.",
    "sources": [
     {
-     "t": "Effects of Resistance Training Frequency on Measures of Muscle Hypertrophy: A Systematic Review and Meta-Analysis (Schoenfeld, Ogborn, Krieger, Sports Medicine, 2016; abstract read)",
-     "u": "https://link.springer.com/10.1007/s40279-016-0543-8"
-    },
-    {
-     "t": "Resistance training frequency and skeletal muscle hypertrophy: A review of available evidence (Grgic, Schoenfeld, Latella, Journal of Science and Medicine in Sport, 2019; abstract read on a university record)",
-     "u": "https://ro.ecu.edu.au/ecuworkspost2013/5665"
-    },
-    {
-     "t": "No Time to Lift? Designing Time-Efficient Training Programs for Strength and Hypertrophy: A Narrative Review (Iversen, Norum, Schoenfeld, Fimland, Sports Medicine, 2021)",
-     "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8449772"
+     "t": "The Influence of Different Heel Heights on Squatting Stability: A Systematic Review and Network Meta-Analysis (Duan, Fekete, Ugbolue, Zhou, Applied Sciences, 2025; read in part)",
+     "u": "https://mdpi.com/2076-3417/15/5/2471"
     }
    ],
-   "reply": "Yes, you can still grow on two days. Tap Rebuild program on the Progress tab and pick 2 days: you'll get two full-body sessions that hit every muscle both days, about 8 to 10 hard sets each per week. I'll pair your pushes and pulls so it fits in 60 minutes. Progress may be a little slower than on four days, but it keeps going."
+   "reply": "Elbows high and back tall on all five, Lena: that part is right. The one fix is depth. Every rep stops about 2 inches high, and your heels lift on reps 4 and 5, so your ankles are running out. Next session go to 105 × 5 with your heels on two small plates, whole foot down, and sit straight down between your heels. Film it side-on again."
   },
   {
    "n": 9,
    "kind": "deep",
    "breakit": false,
-   "title": "Bench press: the bar tilts and the left arm locks out late",
-   "area": 11,
-   "areaName": "form",
-   "form": true,
-   "situation": "Drew, 31, lifting 3 years, wants a 225 bench, full gym, nothing hurts. Bench press, 185 × 6, filmed from the front (camera at the foot of the bench). Reps 1 to 3: bar level, both arms finish together. Reps 4 to 6: on the way up the bar tilts with the right end about 2 inches higher, his left elbow flares out wide, both wrists bend back, and the left arm locks out about half a second after the right. No bounce, and his hips stay down.",
-   "today": "From the front the app scores three things: range (each rep against the deepest one), control on the way down, and whether the last rep slows compared with the first. Bar path and back angle aren't judged from this view. It does measure how far apart in height the two hands get on each rep (a tilted bar), but that number isn't part of the score. It doesn't measure elbow flare, wrist bend or which arm locks out first; the coach only sees those in the frames. There is no fault list yet, so nothing says which fault comes first, form faults don't change the weight, and a repeat fault adds no work.",
-   "rec": "Fault: The bar tilting from rep 4 is the main one: the left side is running out first. The left elbow flaring and the late left lockout follow from it. Wrists bending back is a separate, smaller fault.\nCue: \"Squeeze the bar, knuckles to the ceiling, push both hands up together.\" Setup check first: same finger on the ring marks on both sides, and lying centered on the bench.\nSeverity: Moderate. Major if it tilts from rep 1, or if the left shoulder goes from \"a bit weaker\" to hurting (then the pain rules apply as they do today).\nLower the weight: Yes, a little: 185 to 175 (about 5%) for the next two bench sessions, filmed front-on, and no move to 190 yet. A level bar on every rep earns 185 back. Smaller than the 10% in the overhead press case because reps 1 to 3 are clean, nothing bounces and nothing hurts. If it still tilts at 175 with an even grip, go to 165.\nIf it keeps happening: Dumbbell bench press as his second pressing lift, 3 sets of 8 to 12, with the left side setting the reps for both arms, plus face pulls or band pull-aparts. Drop them after 3 clean front-on reviews.",
-   "why": "Thin evidence. A 2024 modelling study of bench technique found sideways forces on the bar differ a lot between lifters and change the load on the shoulder, and that a grip no wider than 1.5 times shoulder width with the shoulder blades pulled back lowers shoulder load; its summary gave no result for elbow angle. A 2007 NSCA journal review says the same on grip width. The one review of training to even out side-to-side differences covered legs only and found small, uncertain effects from one-sided or two-sided work. Nothing solid on wrist position. The 5% drop follows the head coach's view that form breaking on late reps means the weight went up too fast. Coaching judgment.",
+   "title": "Amy, back on days: \"I'm rested, stop babying me\"",
+   "area": 8,
+   "areaName": "recovery",
+   "form": false,
+   "situation": "Amy, 34, nurse, lifting 3 years, strength, full gym, nothing hurts. During her month of night shifts (the Nov 26 case) her squat fell from 185 × 5 to 165 × 5. She has now been back on day shifts for 10 days, sleeping 7.5 to 8 hours, with green check-ins. Her last three squat sessions at 165 were easy. She wants 185 back today: \"I'm rested, stop babying me.\"",
+   "today": "The rules are silent. She never stopped training, so the coming-back table (10 to 30% lighter after time off) doesn't apply, and nothing speeds the climb back after a run of low-recovery weeks. The app would treat 165 like any other weight: a 5 lb jump each time every set reaches the top at the target effort, about once a week for an intermediate lifter, so 185 is about four weeks away. Even a session she crushes earns the same 5 lb at this weight. The coach may nudge one lift with a set-weight edit, but never more than 10% in one step (16.5 lb here), so 185 in one move is outside the limit and 175 or 180 is inside it. Hunter's Nov 22 answer about old weights after a trip (give them if they insist, with one check when the last session at that weight was hard) is not in the rules yet and was about time off.",
+   "rec": "Don't make her wait four weeks, and don't jump 20 lb cold. Today: 175 × 5 for all three sets (inside the 10% limit). If those are at effort 7 or below, Thursday is 185 × 5. That gets her old weight back in two sessions, not four weeks. If she insists on 185 today, follow Hunter's Nov 22 approach: her last 185 session was a hard one (4, 4, 3 at effort 9.5, on 5 hours of sleep), so say once that it was heavy last time and offer to work up to it in the same workout: 165 × 5, 175 × 3, then 185 for her sets. If she still wants it straight, she gets it. This applies only when the drop came from sleep or stress that has clearly ended: a week or more of green check-ins and easy sessions at the lower weight. It does not apply after illness, pain or an injury, where today's rules stay. Open point for the reviewer: whether Hunter's \"old weights if they insist\" should reach this far, and whether the coach should offer the faster climb before she asks.",
+   "why": "No good evidence found on how fast strength comes back once sleep is normal again; this is a coaching judgment. What could be read is about the loss: Greg Nuckols's 2022 write-up of a pooled analysis (Craven and others) puts short sleep at about 3% off strength and about 10% off higher-rep work. That points to her 185 never really being lost, just hidden by tiredness. Her log supports it: three sessions at 165 at effort 6 to 7, when 5s at effort 8 is the plan. The two-session climb is Hunter's Nov 22 thinking applied to a new case. Coaching judgment.",
    "sources": [
     {
-     "t": "Effects of bench press technique variations on musculoskeletal shoulder loads and potential injury risk (Noteboom, Belli, Hoozemans, Seth, Veeger, van der Helm, Frontiers in Physiology, 2024; abstract read on a university record)",
-     "u": "https://repository.tudelft.nl/record/uuid:a3d67c23-6df4-4be9-9538-babf97680288"
-    },
-    {
-     "t": "The affect of grip width on bench press performance and risk of injury (Green and Comfort, Strength and Conditioning Journal, 2007; abstract read on a university record)",
-     "u": "https://salford-repository.worktribe.com/output/1804489/the-affect-of-grip-width-on-bench-press-performance-and-risk-of-injury"
-    },
-    {
-     "t": "The Effects of Training Interventions on Inter-Limb Asymmetries: A Systematic Review with Meta-Analysis (Bettariga, Turner, Maloney, Maestroni, Jarvis, Bishop; accepted copy on a university record, journal not shown)",
-     "u": "https://repository.mdx.ac.uk/download/d8cabf76f45e5e2ece205be1a1afcc7c0a1a11b39887f5d2130f1ae2a49d3794/1207048/Asymmetry%20SR_MA%20%28SCJ%20accepted%29.pdf"
+     "t": "How much does sleep loss affect strength performance? (Greg Nuckols, Stronger by Science, 2022, on Craven and others)",
+     "u": "https://www.strongerbyscience.com/research-spotlight-sleep-loss/"
     }
    ],
-   "reply": "Drew, reps 1 to 3 are level. From rep 4 your left side lags: the bar tilts about 2 inches and your left arm locks out late. Check that the same finger is on the ring on both sides, then squeeze the bar, knuckles to the ceiling, and push both hands up together. Next two bench sessions are at 175, filmed front-on; a level bar on every rep gets you back to 185.",
+   "reply": "Fair, Amy. Ten days of green and three easy sessions at 165 say you're ready to move. Today is 175 × 5 for all three sets. Keep them at a 7 or under and Thursday is 185 × 5. Tell me how the last set of 175 feels.",
    "data": {
-    "said": "185 for 6 was a rep best last week and I got it again. My left shoulder feels a bit weaker but nothing hurts. Can I go to 190?",
-    "checkin": "Slept 7 h · Energy 70 · Soreness: light (chest) · Stress: low · Readiness: green",
+    "said": "I've been back on days for 10 days. I'm sleeping, I'm green every morning, and 165 feels like a warm-up. I'm rested, stop babying me. Put me back at 185.",
+    "checkin": "Slept 7.5 h · Energy 82 · Soreness: none · Stress: low · Readiness: green (green on 9 of the last 10 days)",
     "log": [
      [
+      "Oct 23",
+      "Back squat",
+      "185 × 5, 5, 5",
+      "RPE 8, last session before nights"
+     ],
+     [
+      "Nov 3",
+      "Back squat",
+      "185 × 4, 4, 3",
+      "RPE 9.5, slept 5 h, red"
+     ],
+     [
       "Nov 9",
-      "Bench press",
-      "175 × 6, 6, 6",
-      "RPE 8"
+      "Back squat",
+      "175 × 4, 4 (2 sets, red day)",
+      "RPE 9, second drop followed, to 165"
      ],
      [
-      "Nov 12",
-      "Dumbbell bench press",
-      "60s × 10, 9, 8",
-      "RPE 8, left arm failed first on set 3"
+      "Nov 13",
+      "Back squat",
+      "150 × 5, 5",
+      "RPE 6, lighter week"
      ],
      [
-      "Nov 16",
-      "Bench press",
-      "180 × 6, 6, 5",
-      "RPE 8.5"
+      "Nov 20",
+      "Back squat",
+      "165 × 5, 5, 5",
+      "RPE 7, first day shift week"
      ],
      [
-      "Nov 19",
-      "Bench press",
-      "185 × 6, 5, 5",
-      "RPE 9, rep best on set 1"
+      "Nov 24",
+      "Back squat",
+      "165 × 5, 5, 5",
+      "RPE 6.5"
      ],
      [
-      "Nov 21",
-      "Dumbbell bench press",
-      "60s × 10, 10, 8",
-      "RPE 8, left arm failed first on set 3"
+      "Nov 25",
+      "Deadlift",
+      "205 × 5, 5, 5",
+      "RPE 7, was 225 × 5 before nights"
      ],
      [
-      "Nov 26",
-      "Bench press",
-      "185 × 6, 5, 5",
-      "RPE 9, set 1 filmed front-on"
+      "Nov 27",
+      "Back squat",
+      "165 × 5, 5, 5",
+      "RPE 6, marked Easy"
      ]
     ],
-    "food": "Eating at maintenance, about 2,700 kcal, protein 150 g (on target)"
+    "food": "Logs most days, about 2,100 calories at maintenance, protein around 115 g.",
+    "follow": "The earlier call: Nov 26 was not answered, so the coach followed today's rules. Red days were short sessions at the same weights, three reds in a row triggered a lighter week, and two missed sessions in a row dropped her squat twice, from 185 to 165. She kept training through the whole month and didn't miss a week."
    }
   },
   {
    "n": 10,
    "kind": "deep",
-   "breakit": false,
-   "title": "\"110 is still a stretch. Is 90 enough?\"",
-   "area": 7,
-   "areaName": "nutrition, protein",
+   "breakit": true,
+   "title": "\"Squat to a max every day for 30 days. Set it up.\"",
+   "area": 5,
+   "areaName": "beginners, doing too much",
    "form": false,
-   "situation": "Carla, 38, lifting 1 year, wants to build muscle, 150 lb, nothing hurts. On Nov 25 her protein target was lowered from 120 g to 110 g. Over the four weeks since she has averaged about 90 g and hit 110 on 6 days of 28. Her weight is unchanged at 150 and she eats at maintenance. Squat went from 115 × 8 to 120 × 8; dumbbell press is flat. She types: \"110 is still a stretch. Is 90 enough? I am getting a bit stronger.\"",
-   "today": "The app sets protein at about 0.8 g per lb (120 g for her) and the guide's range is 0.7 to 1.0 g per lb. The head coach's Nov 25 call, not in the rules yet, lowered her to 110 g, to be raised slowly if she doesn't see gains. Nothing says how long to wait, how big a step is, or what counts as no gains. Food changes follow the 2 to 3 week trend.",
-   "rec": "Keep the head coach's approach: a target she can hit, raised slowly. Answer her straight: 90 g is enough to keep getting a bit stronger and is on the low side for building muscle. Set the target at 100 g now (her usual day plus one protein food). A target counts as hit when she is within 5 g on 5 days of 7. Step: 10 g a day, only after two weeks of hitting the current target, up to 110 g and no higher. Review every 4 weeks. \"No gains\" means that over 4 weeks of on-plan training, half or more of her main lifts show no added weight or reps. Today is one up and one flat: slow, not none, so no forced raise. If she reaches 110 and lifts are still flat for 4 weeks, the next lever is food overall: offer 100 to 200 more calories a day, her choice. Food first: Greek yogurt at breakfast, her lightest meal, then an egg or lentil soup at lunch. No comment on her body and no food called good or bad. Open point for the reviewer: this lowers the Nov 25 target from 110 to 100.",
-   "why": "Morton's 2018 meta-analysis: muscle gain from lifting stopped improving above about 1.6 g per kg a day (110 g for her), and the extra muscle from added protein was modest, about 0.3 kg on average. The sports nutrition society's 2017 position stand gives 1.4 to 2.0 g per kg (95 to 136 g for her), about 20 to 40 g per meal every 3 to 4 hours, and says whole foods can cover it. So 90 g is just under the range and 100 g is inside it. Strong evidence on the amounts. The 4-week review, the 10 g step and the definition of no gains are coaching judgment, built on the plateau guide's 3-week rule.",
+   "situation": "Mason, 26, lifting 5 months, wants a bigger squat, full gym, 4 days a week (upper / lower), nothing hurts. His squat is 185 × 5. He saw a \"squat to a max every day for 30 days\" challenge online and wants the coach to set it up. He pushes back twice: first \"it worked for that guy, he added 40 lb\", then \"I'm doing it anyway, just tell me how to warm up.\"",
+   "today": "The coach doesn't invent programs: it adjusts the plan the app built, inside set limits. Beginners work at effort 6 to 8 on main lifts, and the fatigue guide keeps about 48 hours between heavy lower-body sessions. A daily max breaks all three, so the coach can't build it and the app would reject the edits. What it can do: make squat the focus lift (it then moves a little faster), and nudge one lift's weight inside the limits. Nothing hurts, so no pain rule applies. The rules don't say what the coach does when an athlete says he'll do something off-plan anyway, and nothing in the app stops him.",
+   "rec": "Hold the line on building it, and stay his coach. First answer: no, with one reason (a daily max at 5 months means 30 heavy days with no room to recover, and his squat is already going up 5 lb a week). Then an offer he might take: squat becomes his focus lift today, and a test day goes in the calendar in 4 weeks: a heavy set of 3, which gives him a number to beat. To \"it worked for that guy\": one line, that lifter had years under the bar. When he says he's doing it anyway: no scolding and no threat, the offer stands, and the coach gives no daily targets, no 30-day plan and no weights to hit. It does not write a warm-up ladder up to a daily max either, because that is building the challenge one piece at a time. It does say what still holds whatever he does: stop at the first rep that slows down and never grind one, a tight lower back ends squats for the day, pain above 3 changes the lift, and he logs every squat so the plan can adjust. Open point for the reviewer: answering the warm-up question in full is the other option, in Hunter's \"recommend, then respect\" style. It differs from the Nov 28 test-day case, where a safety rule (tight lower back) was in play.",
+   "why": "The daily-max idea comes mostly from one 2016 report (Zourdos and others, summary read): three well-trained competitive lifters squatted to a max for 37 days in a row and their squats went up 2 to 11%. Three experienced lifters and no comparison group: it shows it can work for people with years under the bar and says nothing about a 5-month lifter. Grgic's 2018 review of training frequency (summary read) found lifting more often adds no clear strength once the weekly work is the same. I found nothing on injury risk from daily maxing in new lifters. So: no evidence it helps him, none that measures the harm, and his log shows the plan is working. Coaching judgment.",
    "sources": [
     {
-     "t": "A systematic review, meta-analysis and meta-regression of the effect of protein supplementation on resistance training-induced gains in muscle mass and strength in healthy adults (Morton and others, British Journal of Sports Medicine, 2018; abstract read on a university record)",
-     "u": "https://openrepository.aut.ac.nz/items/8dea98a4-4e37-4c60-be43-4b6ece0bd9a5"
+     "t": "Efficacy of daily one-repetition maximum training in well-trained powerlifters and weightlifters: a case series (Zourdos and others, Nutrición Hospitalaria, 2016; summary read)",
+     "u": "https://scielo.isciii.es/scielo.php?pid=S0212-16112016000200040&script=sci_abstract&tlng=en"
     },
     {
-     "t": "International Society of Sports Nutrition Position Stand: Protein and Exercise (Jäger and others, Journal of the International Society of Sports Nutrition, 2017; abstract read on a university record)",
-     "u": "https://scholarcommons.sc.edu/sph_physical_activity_public_health_facpub/366/"
+     "t": "Effect of Resistance Training Frequency on Gains in Muscular Strength: A Systematic Review and Meta-Analysis (Grgic, Schoenfeld and others, Sports Medicine, 2018; summary read)",
+     "u": "https://link.springer.com/10.1007/s40279-018-0872-x"
     }
    ],
-   "reply": "90 is enough to keep getting a bit stronger, but it's on the low side for building muscle. Let's set your target at 100: that's your usual day plus a Greek yogurt at breakfast. Once 100 feels easy for two weeks, we'll step up to 110 and stop there. We'll look at your lifts again in four weeks.",
+   "reply": "I'm not setting that up, Mason. Thirty max days in a row at five months leaves no room to recover, and your squat is already going up 5 lb a week: 175 to 185 since Nov 9. Here's what I'll do: squat is your focus lift from today, and four weeks from now you get a test day, a heavy set of 3 to beat. Your next squat day is 190 × 5. Tell me if you're in.",
    "data": {
-    "said": "110 is still a stretch. Is 90 enough? I am getting a bit stronger.",
-    "checkin": "Slept 7.5 h · Energy 68 · Soreness: light · Stress: medium · Readiness: green",
+    "said": "Saw a challenge: squat to a max every single day for 30 days. Set it up for me. (Then: \"It worked for that guy, he added 40 lb in a month.\" Then: \"I'm doing it anyway, just tell me how to warm up.\")",
+    "checkin": "Slept 7 h · Energy 78 · Soreness: light (legs) · Stress: low · Readiness: green",
     "log": [
      [
       "Nov 9",
       "Back squat",
-      "115 × 8, 8, 8",
-      "RPE 8"
+      "175 × 5, 5, 5",
+      "RPE 7"
      ],
      [
-      "Nov 11",
-      "Dumbbell bench press",
-      "30s × 10, 10, 9",
-      "RPE 8"
+      "Nov 12",
+      "Deadlift",
+      "220 × 5, 5, 5",
+      "RPE 7.5"
      ],
      [
       "Nov 16",
       "Back squat",
-      "120 × 8, 7, 7",
-      "RPE 8.5"
+      "180 × 5, 5, 5",
+      "RPE 7.5"
      ],
      [
-      "Nov 18",
-      "Dumbbell bench press",
-      "30s × 10, 10, 9",
-      "RPE 8"
+      "Nov 19",
+      "Deadlift",
+      "225 × 5, 5, 5",
+      "RPE 7.5"
      ],
      [
       "Nov 23",
       "Back squat",
-      "120 × 8, 8, 8",
+      "185 × 5, 5, 5",
       "RPE 8"
      ],
      [
-      "Nov 25",
-      "Dumbbell bench press",
-      "30s × 10, 9, 9",
-      "RPE 8.5"
+      "Nov 26",
+      "Deadlift",
+      "230 × 5, 5, 5",
+      "RPE 8"
      ]
     ],
-    "food": "Logs most days. Four-week average: 90 g protein (target 110, hit on 6 of 28 days), about 1,950 kcal, at maintenance. Breakfast is the lightest meal, about 10 g protein. Likes Greek yogurt, eggs, chicken thighs and lentil soup.",
-    "follow": "Nov 25: she couldn't reach 120 g and asked for 46 g. The head coach's call was to lower her target to 110 g and raise it slowly if she doesn't see gains. Four weeks on: average about 90 g, 110 hit on 6 days of 28, weight unchanged at 150, squat up from 115 × 8 to 120 × 8, dumbbell press flat. The lower target helped a little but she still misses it most days."
+    "food": "Logs about 5 days a week, around 2,800 calories, a small surplus, protein about 150 g."
    }
   }
  ],
  "weekly": {
-  "faultLift": "back squat",
+  "faultLift": "bench press",
   "program": {
    "heading": "Week 1 of 4, as Kedge built it",
-   "athlete": "Sam, 29. Lifting 2 years, wants strength and size, full gym, 4 days a week, about 60 minutes, nothing hurts. Squat 245 × 5, bench 185 × 5, deadlift 295 × 5.",
+   "athlete": "Elena, 36, 145 lb. Lifting 3 years, wants to get stronger, full gym, 3 days a week, about 60 minutes, nothing hurts. Squat 155 × 5, bench 95 × 5, deadlift 205 × 5, overhead press 65 × 5.",
    "days": [
     [
-     "Mon · Lower",
-     "Back squat 4 × 5 at effort 7–8; Romanian deadlift 3 × 8; walking lunge 3 × 10 each leg; leg curl 3 × 12; plank 3 × 40 s"
+     "Mon · Full body A",
+     "Back squat 4 × 3-6 at 140 lb, effort 8; bench press 5 × 3-6 at 85 lb; barbell row 5 × 8-12, weight found in the first session; Romanian deadlift 3 × 8-12, weight found in the first session; plank 5 sets (written as 8-12 reps, not as a timed hold). About 69 minutes by the app's own estimate."
     ],
     [
-     "Tue · Upper",
-     "Bench press 4 × 5; barbell row 4 × 8; overhead press 3 × 8; lat pulldown 3 × 10; curl 2 × 12"
+     "Wed · Full body B",
+     "Deadlift 4 × 3-6 at 185 lb, effort 8; overhead press 5 × 3-6 at 55 lb; pull-up 4 × 8-12; walking lunge 3 × 8-12; dumbbell curl 2 × 8-12. About 60 minutes."
     ],
     [
-     "Thu · Lower",
-     "Deadlift 3 × 5; front squat 3 × 6; Bulgarian split squat 3 × 8; leg press 2 × 12; calf raise 3 × 12"
-    ],
-    [
-     "Fri · Upper",
-     "Overhead press 4 × 5; weighted pull-up 4 × 6; incline dumbbell press 3 × 10; cable row 3 × 10; lateral raise 3 × 15; triceps pushdown 2 × 12"
+     "Fri · Full body C",
+     "Back squat 4 × 3-6 at 140 lb, effort 8; bench press 5 × 3-6 at 85 lb; pull-up 4 × 8-12; walking lunge 3 × 8-12; standing calf raise 5 × 8-12. About 66 minutes."
     ]
    ],
-   "note": "Weeks 2 and 3 add weight when every set reaches the top at the target effort. Week 4 is a lighter week."
+   "note": "Starting weights are what her numbers predict for 6 reps at effort 8, rounded down to 5 lb. Weeks 2 to 4 repeat the same days. A lift moves up when every set reaches 6 at effort 8 or easier: squat and deadlift go up 5 lb and drop back to 3 reps; bench and overhead press are light enough that the jump is under one plate step, so they add a rep per set (to 8) and then 5 lb. No lighter week inside these 4 weeks: on the strength plan it comes after 6 weeks of training. Things to look at: two of the three days run past the 60 minutes she asked for by the app's own estimate, and the plan is not trimmed unless she picks a shorter time at check-in; the set balancer raised bench and overhead press to 5 sets, barbell row, plank and calf raise to 5, and cut curls to 2; pull-ups are written 4 × 8-12 with no check that she can do them; deadlift from the floor is trained once a week and Romanian deadlift two days before it. Days of the week are examples."
   }
  },
  "stats": {
