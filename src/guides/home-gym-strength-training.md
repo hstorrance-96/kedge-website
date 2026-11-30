@@ -1,6 +1,7 @@
 ---
 title: "Home gym strength training: what you actually need"
 description: Building a home or garage gym for strength training? The equipment that matters, what you can skip, and how to keep progressing when your weights are limited.
+card: "The equipment that matters, and how to progress with limited weights."
 date: 2026-11-30
 ---
 You can get genuinely strong in a garage. You need less equipment than gym marketing suggests, but the few pieces you need matter.

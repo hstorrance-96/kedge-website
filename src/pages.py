@@ -82,6 +82,29 @@ def _front(text):
     return meta, text[m.end():]
 
 
+def _guides(root):
+    out = []
+    for f in sorted((root / "guides").glob("*.md")):
+        meta, _ = _front(f.read_text())
+        out.append((meta, f"/guides/{f.stem}/", datetime.date.fromisoformat(meta["date"])))
+    out.sort(key=lambda g: (g[2], g[0]["title"]), reverse=True)
+    return out
+
+
+def guide_deck(root):
+    """The swipeable guide cards under the home page's FAQ."""
+    cards = []
+    for i, (m, p, _) in enumerate(_guides(root), 1):
+        blurb = m.get("card") or m["description"].split(". ")[0].rstrip(".") + "."
+        cards.append(f'          <a class="gcard" href="{p}">'
+                     f'<h4>{html.escape(m["title"])}</h4><p>{html.escape(blurb)}</p><span class="go">Read the guide</span></a>')
+    if not cards:
+        return ""
+    return ('        <div class="deck">\n          <div class="deck-head"><h3>Guides for real weeks</h3><a href="/guides/">See all</a></div>\n'
+            '          <div class="deck-row" aria-label="Strength training guides">\n' + "\n".join(cards) +
+            '\n          </div>\n          <p class="deck-hint">Swipe for more.</p>\n        </div>')
+
+
 def _write(root, path, text):
     out = root.parent / path.strip("/") / "index.html"
     out.parent.mkdir(parents=True, exist_ok=True)

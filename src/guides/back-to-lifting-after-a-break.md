@@ -1,6 +1,7 @@
 ---
 title: How to get back into lifting after a break
 description: Coming back to the gym after weeks off? How much strength you've actually lost, how much weight to take off, and how to rebuild without getting hurt or wrecked by soreness.
+card: "How much strength you've really lost, and how much weight to take off."
 date: 2026-11-30
 sources:
   - McMaster et al. (2013), strength and power retention in trained athletes, Sports Medicine | https://pubmed.ncbi.nlm.nih.gov/23529287/
