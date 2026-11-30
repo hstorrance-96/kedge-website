@@ -1,42 +1,44 @@
 ---
 title: Should you lift after a bad night's sleep?
-description: Slept badly and wondering whether to train? What research says about sleep and strength, and how to adjust your workout so you still make progress safely.
+description: Slept badly and wondering whether to train? What the research says about sleep and strength, and how to adjust today's workout so you still make progress.
 card: "What the research says, and how to adjust today's session."
 date: 2026-11-30
 sources:
   - Knowles et al. (2018), inadequate sleep and muscle strength, J Sci Med Sport | https://pubmed.ncbi.nlm.nih.gov/29422383/
   - Craven et al. (2022), effects of acute sleep loss on physical performance, a meta-analysis, Sports Medicine | https://pmc.ncbi.nlm.nih.gov/articles/PMC9584849/
 ---
-Usually, yes: train, but adjust. One bad night costs you less than you'd think. Several in a row cost more.
+Usually yes. Go, but don't try to be a hero. One bad night costs you less than you think. Four bad nights in a row is a different story.
 
 ## What the research says
 
-A systematic review of sleep and resistance training found that a single night without sleep had little effect on muscle strength, while several nights of short sleep in a row reduced strength in multi-joint lifts like squats and presses more than in single-joint ones.
+A review of sleep and lifting found that one night of no sleep barely moved people's strength. Several nights of short sleep in a row did, and it hit the big lifts like squats and presses harder than smaller ones like curls.
 
-A larger meta-analysis of acute sleep loss found performance dropped by around 7–8% on average across many kinds of exercise, with bigger effects when the exercise was later in the day and when people woke up much earlier than usual.
+A larger analysis of sleep loss and exercise found performance dropped about 7 to 8% on average. The hit was bigger when people trained later in the day, and when they'd been woken up much earlier than usual.
 
-So the short version: one rough night is a minor hit. A rough week is a real one, and it shows up first in your heaviest compound lifts.
+So: one rough night with the baby up at 3am, minor. A rough week, real, and you'll feel it first under a heavy bar.
 
-## How to adjust today's workout
+## How I'd change today's workout
 
-- **Keep the session, lower the ceiling.** Take 5–10% off your planned top sets, or stop each set with two or three reps left instead of one.
-- **Skip max attempts.** Today isn't the day to test a one-rep max or chase a record.
-- **Keep the technique work.** Lighter sets with crisp form still count.
-- **Cut volume if needed.** Dropping your last set or two of accessory work is fine.
-- **Warm up longer.** You'll often feel better after ten minutes than in the first two.
+Say today's plan is squats, 3 sets of 5 at 225.
 
-## When to skip it or go easy instead
+- **Keep the session, lower the ceiling.** Do 205 or 215 instead, or stay at 225 but stop each set with two or three reps left instead of one.
+- **No max attempts.** Today isn't the day to test anything.
+- **Keep the practice.** Lighter sets with clean form still count as training.
+- **Cut extras if you need to.** Dropping the last set of curls costs you nothing.
+- **Warm up longer than usual.** Ten minutes in, most people feel better than they did walking in.
 
-Swap the workout for an easy session (a walk, mobility or light core) or rest if:
+## When to skip it or go easy
 
-- you got very little sleep, or you're dizzy, foggy or unsteady;
-- you've had several short nights in a row and your lifts are already dropping;
-- you're sick.
+Swap it for a walk, some mobility work or light core, or just rest, if:
 
-Heavy squats, deadlifts and overhead work need focus. If you couldn't safely drive, don't put a heavy bar on your back.
+- you got almost no sleep, or you're dizzy, foggy or unsteady on your feet;
+- it's the third or fourth short night and your lifts are already sliding;
+- you're getting sick.
 
-## Fix the pattern, not just the day
+Heavy squats and deadlifts need you paying attention. If you wouldn't feel safe driving, don't put a heavy bar on your back.
 
-If bad nights are the norm rather than the exception, that's the thing to work on: a steady wake-up time, less caffeine after midday, a cool dark room. If poor sleep goes on for weeks, talk to a doctor.
+## If it's every night
 
-Kedge builds this into each day: your morning check-in, and your sleep from Apple Health if you share it, set how hard today's workout should be, and you can swap in an easy session instead.
+Then sleep is the thing to work on, not your program. Same wake-up time every day, no coffee after lunch, a cool dark room. And if it goes on for weeks, see a doctor.
+
+Kedge builds this in: your morning check-in, and your sleep from Apple Health if you share it, set how hard today's workout should be, and you can swap in an easy session instead.
