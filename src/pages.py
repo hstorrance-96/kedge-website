@@ -101,8 +101,9 @@ def guide_deck(root):
     if not cards:
         return ""
     return ('        <div class="deck">\n          <div class="deck-head"><h3>Guides for real weeks</h3><a href="/guides/">See all</a></div>\n'
-            '          <div class="deck-row" aria-label="Strength training guides">\n' + "\n".join(cards) +
-            '\n          </div>\n          <p class="deck-hint">Swipe for more.</p>\n        </div>')
+            '          <div class="stack" aria-label="Strength training guides, one at a time">\n' + "\n".join(cards) +
+            '\n          </div>\n          <div class="deck-nav"><button type="button" class="prev">Previous</button>'
+            '<button type="button" class="next">Next guide</button><span class="count" aria-live="polite"></span></div>\n        </div>')
 
 
 def _write(root, path, text):
