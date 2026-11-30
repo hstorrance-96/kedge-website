@@ -46,7 +46,7 @@ One exception stays on your phone: if you turn on the Road warrior badge in Sett
 - To build and adjust your training and nutrition plan, answer your questions and review your form.
 - To keep you safe, for example by avoiding exercises that conflict with an injury or condition you've told us about.
 - To run the app: accounts, subscriptions, reminders you've allowed, support and security.
-- To email you, if Sign in with Apple shared an email address with us: account emails (such as a welcome note or a free month you've earned), and a few reminders, such as when you haven't trained in two weeks or after your plan ends. We use only the date of your last workout and your plan status for these. Every reminder has an unsubscribe link; account emails don't stop while you have an account.
+- To email you, if Sign in with Apple shared an email address with us: account emails (such as a welcome note, a heads-up before a free trial ends, or a payment Apple couldn't take), and a few reminders and updates, such as when you haven't trained in two weeks, after your plan ends, or a monthly recap of your workouts and badges. For these we use only your plan status, the dates and number of your workouts, and badges you've earned; never your weight, food or health data. Every reminder has an unsubscribe link; account emails don't stop while you have an account.
 - To improve the coaching: we look at group statistics, such as how often people finish planned workouts or how hard sets feel, only for groups of 20 or more people and with no names, contact details, messages or individual records. Coach replies you report to us are reviewed to fix mistakes.
 
 We don't use your data for advertising, and we don't sell or rent it.
