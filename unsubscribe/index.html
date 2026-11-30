@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<meta name="referrer" content="no-referrer">
+<title>Unsubscribe from Kedge emails</title>
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<style>
+body { margin: 0; padding: 56px 24px; background: #F4F4F0; color: #15171A; font: 18px/1.55 "Helvetica Neue", Arial, sans-serif; }
+main { max-width: 520px; margin: 0 auto; }
+.mark { font: 900 28px Arial, sans-serif; letter-spacing: 3px; color: #2450E0; margin: 0 0 28px; }
+h1 { font-size: 30px; line-height: 1.15; margin: 0 0 12px; }
+button { height: 52px; padding: 0 24px; margin-top: 14px; border: 0; border-radius: 10px; background: #2450E0; color: #fff; font: 700 17px Arial, sans-serif; cursor: pointer; }
+button:hover { background: #1A3DB3; } button:focus-visible { outline: 3px solid #15171A; outline-offset: 3px; }
+button[disabled] { opacity: .6; cursor: default; }
+.note { color: #4A4E55; font-size: 15px; }
+a { color: #2450E0; }
+</style>
+</head>
+<body>
+<main>
+  <p class="mark">KEDGE</p>
+  <h1 id="title">Unsubscribe from Kedge emails?</h1>
+  <p id="text">You'll stop getting reminder and news emails, like the one when you haven't trained in a while. You'll still get emails about your account.</p>
+  <button id="go" type="button">Unsubscribe</button>
+  <p class="note" id="status" role="status" aria-live="polite"></p>
+  <p class="note"><a href="/">kedge.fit</a></p>
+</main>
+<script>
+var q = new URLSearchParams(location.search), u = q.get("u") || "", t = q.get("t") || "";
+var go = document.getElementById("go"), status = document.getElementById("status");
+if (!u || !t) { go.hidden = true; status.textContent = "This link is missing a part. Reply to any Kedge email and I'll turn these emails off for you."; }
+go.addEventListener("click", function () {
+  go.disabled = true; status.textContent = "One moment…";
+  fetch("https://jkaszobhblvpupaayyoy.supabase.co/functions/v1/unsubscribe", {
+    method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ u: u, t: t })
+  }).then(function (r) {
+    if (!r.ok) throw new Error(r.status);
+    document.getElementById("title").textContent = "You're unsubscribed.";
+    document.getElementById("text").textContent = "You won't get Kedge's reminder or news emails any more. You'll still get emails about your account.";
+    go.hidden = true; status.textContent = "";
+  }).catch(function () {
+    go.disabled = false;
+    status.textContent = "That didn't work. Try again, or reply to any Kedge email and I'll do it for you.";
+  });
+});
+</script>
+</body>
+</html>
