@@ -322,6 +322,11 @@ function itemCard(it) {
     const copy = el("button", { class: "ghost" }, "Copy text");
     copy.addEventListener("click", async () => { await navigator.clipboard.writeText(it.action.text); copy.textContent = "Copied"; });
     act.append(copy);
+  } else if (it.action?.type === "guide") {
+    act.append(el("div", { class: "muted small" }, `Guide for kedge.fit/guides/${it.action.slug}/ · what Google shows: ${it.action.description || ""}`));
+    const frame = el("iframe", { sandbox: "", title: "Guide preview", referrerpolicy: "no-referrer" });
+    frame.srcdoc = it.action.html;
+    act.append(frame);
   } else if (it.action?.type === "email") {
     act.append(el("div", { class: "muted small" }, `Email to the waitlist · subject: ${it.action.subject}`));
     const frame = el("iframe", { sandbox: "", title: "Email preview", referrerpolicy: "no-referrer" });
@@ -342,7 +347,8 @@ function itemCard(it) {
   else {
     const approve = node.querySelector(".approve"), reject = node.querySelector(".reject"), note = node.querySelector("textarea");
     approve.textContent = it.kind === "report" ? "Mark read"
-      : it.pr_number ? "Approve and merge" : it.action?.type === "email" ? "Approve and send to waitlist" : "Approve";
+      : it.pr_number ? "Approve and merge" : it.action?.type === "email" ? "Approve and send to waitlist"
+      : it.action?.type === "guide" ? "Approve and publish" : "Approve";
     if (it.kind === "report") {
       reject.remove();
       note.addEventListener("input", () => { approve.textContent = note.value.trim() ? "Send feedback and mark read" : "Mark read"; });
