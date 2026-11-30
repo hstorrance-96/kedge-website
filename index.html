@@ -249,10 +249,10 @@ section { padding: 120px 0; }
 .deck { margin-top: 56px; }
 .deck-head { display: flex; justify-content: space-between; align-items: baseline; gap: 16px; }
 .deck-head h3 { font-size: 34px; line-height: 1.1; }
-.deck-head a { font-weight: 700; color: var(--blue); }
+.deck-head a { font-weight: 700; color: var(--blue); white-space: nowrap; }
 .deck-row { display: flex; gap: 18px; overflow-x: auto; scroll-snap-type: x mandatory; padding: 28px 28px 36px; margin: 0 -28px; scrollbar-width: none; overscroll-behavior-x: contain; }
 .deck-row::-webkit-scrollbar { display: none; }
-.gcard { flex: 0 0 min(78vw, 300px); min-height: 300px; scroll-snap-align: center; display: flex; flex-direction: column; gap: 14px; padding: 34px 24px 24px;
+.gcard { flex: 0 0 min(78vw, 300px); min-height: 270px; scroll-snap-align: center; display: flex; flex-direction: column; gap: 14px; padding: 34px 24px 24px;
   background: var(--app); color: var(--app-text); border-radius: 22px; text-decoration: none; position: relative; overflow: hidden;
   box-shadow: 0 14px 30px rgba(21,23,26,.18); transform: rotate(var(--tilt, 0deg)); transition: transform .25s ease, box-shadow .25s ease; }
 .gcard:nth-child(4n+1) { --tilt: -2deg; --plate: var(--red); }
