@@ -245,6 +245,7 @@ section { padding: 120px 0; }
 .faq summary:focus-visible { outline: 3px solid var(--blue); outline-offset: 4px; }
 .faq .a { padding: 0 0 24px; color: var(--graphite); max-width: 70ch; }
 .faq h2 { margin-bottom: 40px; }
+.faq .more { margin-top: 28px; color: var(--graphite); }
 @media (prefers-reduced-motion: reduce) { .faq summary::after { transition: none; } }
 @media (max-width: 820px) { .steps { grid-template-columns: 1fr; gap: 40px; } }
 
@@ -643,7 +644,8 @@ section { padding: 128px 0; }
         <details class="qa"><summary>Is Kedge an AI personal trainer?</summary><div class="a"><p>Kedge uses AI for the coach chat, meal photo estimates and form reviews. It coaches under rules reviewed by certified personal trainers, and your plan's weights and progressions follow those rules, not guesswork.</p></div></details>
         <details class="qa"><summary>How much does Kedge cost?</summary><div class="a"><p>Coach Pro is $29.99 a month or $199.99 a year (about $16.67 a month), and both start with a 7-day free trial. Join the waitlist and your first month is free when Kedge launches.</p></div></details>
         <details class="qa"><summary>When does Kedge launch, and is it on Android?</summary><div class="a"><p>Kedge launches on the App Store in January 2027. It needs an iPhone; there's no Android version yet.</p></div></details>
-        <details class="qa"><summary>What happens to my data?</summary><div class="a"><p>Your data is never sold. Health data is used only to coach you. You can delete your account from the app at any time, and subscribers can export everything. The <a href="#privacy">Privacy Policy</a> has the details.</p></div></details>
+        <details class="qa"><summary>What happens to my data?</summary><div class="a"><p>Your data is never sold. Health data is used only to coach you. You can delete your account from the app at any time, and subscribers can export everything. The <a href="/privacy/">Privacy Policy</a> has the details.</p></div></details>
+        <p class="more">More answers in our <a href="/guides/">strength training guides</a>: <a href="/guides/missed-workout/">missed workouts</a>, <a href="/guides/back-to-lifting-after-a-break/">coming back after a break</a>, <a href="/guides/progressive-overload/">progressive overload</a> and <a href="/guides/lifting-after-bad-sleep/">training on bad sleep</a>.</p>
     </div>
   </section>
 
@@ -674,12 +676,22 @@ section { padding: 128px 0; }
 <footer>
   <div class="wrap">
     <span>© 2026 [COMPANY NAME, LLC] · 2728 Geneva St, Dearborn, MI 48124 · <a href="tel:+13135460718">(313) 546-0718</a> · <a href="mailto:info@kedge.fit">info@kedge.fit</a></span>
+<<<<<<< HEAD
     <nav aria-label="Legal">
       <a href="#privacy">Privacy Policy</a>
       <a href="#health-data">Consumer Health Data</a>
       <a href="#community-rules">Community Rules</a>
       <a href="#terms">Terms of Service</a>
       <a href="#support">Support</a>
+=======
+    <nav aria-label="More from Kedge">
+      <a href="/privacy/">Privacy Policy</a>
+      <a href="/health-data/">Consumer Health Data</a>
+      <a href="/terms/">Terms of Service</a>
+      <a href="/support/">Support</a>
+      <a href="/guides/">Guides</a>
+      <a href="/#faq">FAQ</a>
+>>>>>>> main
       <a href="/ambassadors/">Ambassadors</a>
     </nav>
     <p class="fine-foot">Coaching rules are reviewed by personal trainers certified by the National Academy of Sports Medicine (NASM-CPT), an NCCA-accredited certification. Kedge is not medical advice.</p>
@@ -727,13 +739,15 @@ if (UMAMI_ID && !/\/(preview|new)\//.test(location.pathname)) {
 }
 var PAGE_LOADED = Date.now();
 
+<<<<<<< HEAD
 var views = ["privacy", "terms", "health-data", "community-rules", "support"];
+=======
+// The legal pages used to live at kedge.fit/#privacy and so on. Old links (the app, emails) still work.
+var views = ["privacy", "terms", "health-data", "support"];
+>>>>>>> main
 function route() {
   var h = (location.hash || "").replace("#", "");
-  var isDoc = views.indexOf(h) !== -1;
-  document.getElementById("home").hidden = isDoc;
-  views.forEach(function (v) { var el = document.getElementById("doc-" + v); if (el) el.hidden = v !== h; });
-  if (isDoc) window.scrollTo(0, 0);
+  if (views.indexOf(h) !== -1) location.replace("/" + h + "/");
 }
 window.addEventListener("hashchange", route);
 route();

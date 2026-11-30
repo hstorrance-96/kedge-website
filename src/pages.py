@@ -1,0 +1,155 @@
+"""Pages made from the built home page's shell (header, styles, footer): the legal pages at /privacy/, /terms/,
+/health-data/ and /support/, the guides at /guides/<slug>/, the guides list, and sitemap.xml.
+Called by build.py after it writes index.html. Guides are markdown in src/guides/ with a small header:
+
+    ---
+    title: ...
+    description: ...      (what Google shows under the title; about 150 characters)
+    date: 2026-11-30
+    sources:              (optional; "label | url" per line)
+      - Name (year), what it found | https://...
+    ---
+"""
+import datetime, html, json, pathlib, re
+
+import markdown
+
+SITE = "https://kedge.fit"
+ORG = {"@type": "Organization", "@id": f"{SITE}/#org", "name": "Kedge Fit LLC", "url": f"{SITE}/",
+       "logo": f"{SITE}/apple-touch-icon.png"}
+LEGAL = [("privacy", "privacy.md", "Privacy Policy"), ("terms", "terms.md", "Terms of Service"),
+         ("health-data", "health-data.md", "Consumer Health Data Privacy Policy"), ("support", "support.md", "Support")]
+GUIDE_CSS = """<style>
+.doc .meta { color: var(--graphite); font-size: 15px; margin: 0 0 32px; }
+.doc .lede { font-size: 21px; }
+.doc .try { margin-top: 48px; padding: 28px; background: var(--paper); border: 1px solid var(--rule); border-radius: 14px; }
+.doc .try p { margin: 0 0 16px; }
+.doc .try a.btn { display: inline-flex; align-items: center; height: 48px; padding: 0 20px; border-radius: 10px; background: var(--blue); color: #fff; font-weight: 700; text-decoration: none; }
+.doc .sources { margin-top: 40px; font-size: 15px; color: var(--graphite); }
+.doc .sources li { color: var(--graphite); }
+.guide-list { list-style: none; padding: 0; margin: 32px 0 0; }
+.guide-list li { padding: 22px 0; border-top: 1px solid var(--rule); }
+.guide-list li:last-child { border-bottom: 1px solid var(--rule); }
+.guide-list a { font: 800 26px/1.2 var(--body); color: var(--ink); text-decoration: none; }
+.guide-list a:hover, .guide-list a:focus-visible { color: var(--blue); }
+.guide-list p { margin: 6px 0 0; color: var(--graphite); }
+</style>"""
+
+
+def _meta(head, title, desc, url, kind="website"):
+    t, d, u = html.escape(title), html.escape(desc, quote=True), html.escape(url, quote=True)
+    head = re.sub(r"<title>.*?</title>", f"<title>{t}</title>", head, count=1, flags=re.S)
+    head = re.sub(r'<meta name="description" content="[^"]*">', f'<meta name="description" content="{d}">', head, count=1)
+    head = re.sub(r'<link rel="canonical" href="[^"]*">', f'<link rel="canonical" href="{u}">', head, count=1)
+    head = re.sub(r'<meta property="og:type" content="[^"]*">', f'<meta property="og:type" content="{kind}">', head, count=1)
+    head = re.sub(r'<meta property="og:url" content="[^"]*">', f'<meta property="og:url" content="{u}">', head, count=1)
+    for k in ("og:title", "twitter:title"):
+        head = re.sub(rf'<meta (property|name)="{k}" content="[^"]*">', rf'<meta \1="{k}" content="{t}">', head, count=1)
+    for k in ("og:description", "twitter:description"):
+        head = re.sub(rf'<meta (property|name)="{k}" content="[^"]*">', rf'<meta \1="{k}" content="{d}">', head, count=1)
+    return re.sub(r'<script type="application/ld\+json">.*?</script>\n?', "", head, flags=re.S)
+
+
+def page(shell, title, desc, path, body, ld=None, kind="website", css=""):
+    """The home page with its <main> swapped for `body`, its own title, description and link, and no scripts."""
+    url = SITE + path
+    head, rest = shell.split("</head>", 1)
+    head = _meta(head, title, desc, url, kind)
+    if ld:
+        head += '<script type="application/ld+json">' + json.dumps(ld, ensure_ascii=False, separators=(",", ":")) + "</script>\n"
+    head += css
+    rest = re.sub(r'<main id="home">.*?</main>', f'<main class="doc">\n  <div class="wrap">\n{body}\n  </div>\n</main>', rest, count=1, flags=re.S)
+    rest = re.sub(r"<script>.*?</script>\n?", "", rest, flags=re.S)          # home-page behaviour only
+    rest = rest.replace('<a class="mark" href="#">', '<a class="mark" href="/">').replace('href="#join"', 'href="/#join"')
+    return head + "</head>" + rest
+
+
+def _front(text):
+    m = re.match(r"---\n(.*?)\n---\n", text, re.S)
+    meta, sources, cur = {}, [], None
+    for line in m.group(1).splitlines():
+        if line.startswith("  - ") and cur == "sources":
+            label, _, link = line[4:].partition(" | ")
+            sources.append((label.strip(), link.strip()))
+        elif ":" in line:
+            k, _, v = line.partition(":")
+            cur = k.strip()
+            v = v.strip().strip('"')
+            if v:
+                meta[cur] = v
+    meta["sources"] = sources
+    return meta, text[m.end():]
+
+
+def _write(root, path, text):
+    out = root.parent / path.strip("/") / "index.html"
+    out.parent.mkdir(parents=True, exist_ok=True)
+    out.write_text(text)
+
+
+def build(shell, root, fill, support_extra):
+    urls = [(f"{SITE}/", None)]
+
+    for slug, fn, title in LEGAL:
+        md = fill((root / "legal" / fn).read_text())
+        if slug == "support":
+            md = md.replace("We answer within 1–2 business days.", "We answer within 1–2 business days." + support_extra, 1)
+        body = '    <a class="back" href="/">← Back to Kedge</a>\n' + markdown.markdown(md)
+        desc = {"privacy": "How Kedge collects, uses and protects your data. Your data is never sold.",
+                "terms": "The terms for using Kedge, the strength training coach for iPhone and Apple Watch.",
+                "health-data": "How Kedge handles consumer health data under Washington's My Health My Data Act and similar laws.",
+                "support": "Get help with Kedge: email, phone and mail. We answer within 1–2 business days."}[slug]
+        _write(root, f"/{slug}/", page(shell, f"{title} | Kedge", desc, f"/{slug}/", body))
+        urls.append((f"{SITE}/{slug}/", None))
+
+    guides = []
+    for f in sorted((root / "guides").glob("*.md")):
+        meta, md = _front(f.read_text())
+        slug, path = f.stem, f"/guides/{f.stem}/"
+        when = datetime.date.fromisoformat(meta["date"])
+        paras = md.strip().split("\n\n")
+        # The last paragraph is the Kedge line; it gets its own box with a link to try it.
+        main_md, kedge = "\n\n".join(paras[:-1]), paras[-1]
+        body_html = markdown.markdown(main_md)
+        body_html = body_html.replace("<p>", '<p class="lede">', 1)
+        src = ""
+        if meta["sources"]:
+            src = '<div class="sources"><h2>Sources</h2><ul>' + "".join(
+                f'<li><a href="{html.escape(u, quote=True)}" rel="nofollow noopener">{html.escape(l)}</a></li>'
+                for l, u in meta["sources"]) + "</ul></div>"
+        body = (f'    <a class="back" href="/guides/">← All guides</a>\n<h1>{html.escape(meta["title"])}</h1>\n'
+                f'<p class="meta">By Kedge · {when.strftime("%B %-d, %Y")}</p>\n{body_html}\n'
+                f'<div class="try">{markdown.markdown(kedge)}<a class="btn" href="/#join">Get my free month</a></div>\n'
+                f'{src}\n<p class="meta" style="margin-top:32px">General information, not medical advice.</p>')
+        ld = {"@context": "https://schema.org", "@graph": [
+            {"@type": "Article", "headline": meta["title"], "description": meta["description"],
+             "datePublished": meta["date"], "dateModified": meta.get("updated", meta["date"]),
+             "author": {"@id": f"{SITE}/#org"}, "publisher": {"@id": f"{SITE}/#org"},
+             "mainEntityOfPage": SITE + path, "image": f"{SITE}/og.png"}, ORG,
+            {"@type": "BreadcrumbList", "itemListElement": [
+                {"@type": "ListItem", "position": 1, "name": "Kedge", "item": f"{SITE}/"},
+                {"@type": "ListItem", "position": 2, "name": "Guides", "item": f"{SITE}/guides/"},
+                {"@type": "ListItem", "position": 3, "name": meta["title"], "item": SITE + path}]}]}
+        _write(root, path, page(shell, f'{meta["title"]} | Kedge', meta["description"], path, body, ld, "article", GUIDE_CSS))
+        guides.append((meta, path, when))
+        urls.append((SITE + path, meta.get("updated", meta["date"])))
+
+    guides.sort(key=lambda g: (g[2], g[0]["title"]), reverse=True)
+    items = "\n".join(f'<li><a href="{p}">{html.escape(m["title"])}</a><p>{html.escape(m["description"])}</p></li>'
+                      for m, p, _ in guides)
+    body = ('    <a class="back" href="/">← Back to Kedge</a>\n<h1>Guides</h1>\n'
+            '<p class="lede">Plain answers to the questions that come up when you lift around real life.</p>\n'
+            f'<ul class="guide-list">\n{items}\n</ul>')
+    _write(root, "/guides/", page(shell, "Strength training guides | Kedge",
+                                  "Practical strength training guides: missed workouts, coming back after a break, "
+                                  "progressive overload, training on bad sleep and home gyms.", "/guides/", body, css=GUIDE_CSS))
+    urls.insert(1, (f"{SITE}/guides/", None))
+    urls.append((f"{SITE}/ambassadors/", None))
+
+    today = datetime.date.today().isoformat()
+    sm = ['<?xml version="1.0" encoding="UTF-8"?>', '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
+    for u, mod in urls:
+        sm.append(f"  <url><loc>{u}</loc><lastmod>{mod or today}</lastmod></url>")
+    sm.append("</urlset>")
+    (root.parent / "sitemap.xml").write_text("\n".join(sm) + "\n")
+    print(f"built {len(LEGAL)} legal pages, {len(guides)} guides, the guides list and sitemap.xml ({len(urls)} links)")

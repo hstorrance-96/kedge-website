@@ -51,7 +51,8 @@ for slug, fn in DOCS:
 
 TEMPLATE = os.environ.get("KEDGE_TEMPLATE", "template.html")
 OUT = os.environ.get("KEDGE_OUT", "index.html")
-out = fill((ROOT / TEMPLATE).read_text()).replace("<!--LEGAL-->", "\n".join(parts))
+MAIN = OUT == "index.html"
+out = fill((ROOT / TEMPLATE).read_text()).replace("<!--LEGAL-->", "" if MAIN else "\n".join(parts))
 # The FAQ's structured data, made from the FAQ itself so the two never disagree.
 def _text(h):
     return re.sub(r"\s+", " ", html_mod.unescape(re.sub(r"<[^>]+>", "", h))).strip()
@@ -64,3 +65,7 @@ left = sorted(set(re.findall(r"\[(?:[A-Z][A-Z ,]*|\d\d)\]|\{\{\w+\}\}|\(\[PROVID
 (ROOT.parent / OUT).parent.mkdir(parents=True, exist_ok=True)
 (ROOT.parent / OUT).write_text(out)
 print(f"built {OUT}; leftover placeholders:", left)
+
+if MAIN:
+    import pages
+    pages.build(out, ROOT, fill, SUPPORT_BTN)
