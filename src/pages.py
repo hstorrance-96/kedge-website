@@ -120,6 +120,26 @@ def _guides(root):
     return out
 
 
+def _live_compares(root):
+    """Approved comparison pages, as (short name, path, description), alphabetical."""
+    out = []
+    for f in sorted((root / "compare").glob("*.md")) if (root / "compare").exists() else []:
+        meta, _ = _front(f.read_text())
+        if meta.get("status") == "live":
+            out.append((meta.get("competitor") or f.stem.split("-vs-")[-1].replace("-", " ").title(), f"/compare/{f.stem}/", meta["description"]))
+    return out
+
+
+def compare_links(root):
+    """The "How Kedge compares" line on the home page (empty until a comparison page is live)."""
+    items = _live_compares(root)
+    if not items:
+        return ""
+    links = "".join(f'<li><a href="{p}">Kedge vs {html.escape(n)}</a></li>' for n, p, _ in items)
+    return (f'<nav class="compare-links" aria-label="How Kedge compares"><h3>Weighing other apps?</h3>'
+            f'<ul>{links}</ul><a class="all" href="/compare/">All comparisons</a></nav>')
+
+
 def guide_deck(root):
     """The swipeable guide cards under the home page's FAQ."""
     cards = []
@@ -246,6 +266,18 @@ def build(shell, root, fill, support_extra):
         _write(root, path, out)
         if live:
             urls.append((SITE + path, meta.get("updated", meta["checked"])))
+
+    live = _live_compares(root)
+    if live:
+        items = "\n".join(f'<li><a href="{p}">Kedge vs {html.escape(n)}</a><p>{html.escape(d)}</p></li>' for n, p, d in live)
+        body = ('    <a class="back" href="/">← Back to Kedge</a>\n<h1>How Kedge compares</h1>\n'
+                '<p class="lede">Side by side with the apps people ask us about, with every claim sourced and dated.</p>\n'
+                f'<ul class="guide-list">\n{items}\n</ul>')
+        _write(root, "/compare/", page(shell, "Kedge vs other workout apps | Kedge",
+                                        "How Kedge compares with " + ", ".join(n for n, _, _ in live) +
+                                        ": programming, adapting to your week, food logging, form checks and coach chat.",
+                                        "/compare/", body, css=GUIDE_CSS))
+        urls.append((f"{SITE}/compare/", None))
 
     guides.sort(key=lambda g: (g[2], g[0]["title"]), reverse=True)
     items = "\n".join(f'<li><a href="{p}">{html.escape(m["title"])}</a><p>{html.escape(m["description"])}</p></li>'

@@ -51,6 +51,7 @@ MAIN = OUT == "index.html"
 import pages
 out = fill((ROOT / TEMPLATE).read_text()).replace("<!--LEGAL-->", "" if MAIN else "\n".join(parts))
 out = out.replace("<!--GUIDE_DECK-->", pages.guide_deck(ROOT))
+out = out.replace("<!--COMPARE_LINKS-->", pages.compare_links(ROOT))
 # The FAQ's structured data, made from the FAQ itself so the two never disagree.
 def _text(h):
     return re.sub(r"\s+", " ", html_mod.unescape(re.sub(r"<[^>]+>", "", h))).strip()
