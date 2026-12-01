@@ -1,0 +1,44 @@
+---
+title: "Kedge vs Caliber: coaching without the $200 tier"
+description: Kedge vs Caliber compared on price, adapting to your week, food logging, form checks, coach chat and community, and where Kedge includes what Caliber charges $200 a month for.
+date: 2026-12-01
+checked: 2026-12-01
+status: draft
+cta_title: Coaching-level features at app price. Your first month is on us.
+sources:
+  - Caliber on the US App Store (prices, features), checked Dec 1, 2026 | https://apps.apple.com/us/app/caliber/id1482405410
+  - Caliber Premium coaching page | https://pages.caliberstrong.com/caliber-premium
+  - Caliber plans and pricing (help center) | https://caliberstrong.freshdesk.com/support/solutions/articles/48001257778-account-management-user-guide
+  - Kedge pricing and features | https://kedge.fit/
+---
+Caliber has a solid free app and some of the best human coaches online. The catch is where the good stuff lives: chatting with a coach and getting your own form reviewed are part of Premium coaching, which starts at $200 a month. Kedge includes coach chat, form checks, food logging and a plan that adapts to your week in one membership.
+
+## Side by side
+
+| | Kedge | Caliber |
+|---|---|---|
+| Price | $29.99/mo or $199.99/yr | Free; Plus $12/mo; 1-on-1 coaching from $200/mo |
+| Builds your program | <span class="y" role="img" aria-label="Yes">✓</span> | <span class="y" role="img" aria-label="Yes">✓</span> |
+| Adjusts for workouts outside the program | <span class="y" role="img" aria-label="Yes">✓</span> | <span class="n" role="img" aria-label="No">✗</span><small>A Premium coach can</small> |
+| Adjusts for bad sleep | <span class="y" role="img" aria-label="Yes">✓</span> | <span class="n" role="img" aria-label="No">✗</span><small>A Premium coach can</small> |
+| Food logging | <span class="y" role="img" aria-label="Yes">✓</span> | <span class="n" role="img" aria-label="No">✗</span><small>Syncs from other apps</small> |
+| Form check on your video | <span class="y" role="img" aria-label="Yes">✓</span> | <span class="y" role="img" aria-label="Yes">✓</span><small>Premium only, $200+/mo</small> |
+| In-app coach chat | <span class="y" role="img" aria-label="Yes">✓</span> | <span class="y" role="img" aria-label="Yes">✓</span><small>Premium only, $200+/mo</small> |
+| Community of lifters and trainers | <span class="y" role="img" aria-label="Yes">✓</span> | <span class="y" role="img" aria-label="Yes">✓</span><small>Private circles with friends</small> |
+| Android | Coming 2027 | <span class="y" role="img" aria-label="Yes">✓</span> |
+
+## What you get without the Premium price
+
+**A plan that reacts on its own.** Slept five hours? Kedge keeps the squats, drops the top sets and tells you why. Hard Peloton ride last night? Leg day moves back. Miss reps and the next set comes down. No waiting for a coach to see it.
+
+**Form feedback on your own lifts.** Film a set and get a form score, the one thing to fix first, and a cue for the next set, included in your membership.
+
+**Food logged where you train.** Snap a photo or type what you ate. No second app to keep in sync.
+
+**People who keep you going.** Follow friends, lifters and the trainers who coach on Kedge, share your PRs and wins straight from the end of a workout, and cheer each other on.
+
+## Is Caliber ever the better pick?
+
+If you want a real person who knows you, and $200 or more a month is comfortable, Caliber's Premium coaches are excellent. If you want that level of feedback and a plan that keeps up with your week at an app price, that's Kedge.
+
+Kedge launches on the App Store in January 2027. Join the waitlist today and your first month of Coach Pro is free when it does.
