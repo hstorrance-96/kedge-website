@@ -51,7 +51,17 @@ COMPARE_CSS = """<style>
 .doc table { width: 100%; border-collapse: collapse; margin: 24px 0 8px; font-size: 16px; }
 .doc th, .doc td { text-align: left; vertical-align: top; padding: 12px 10px; border-bottom: 1px solid var(--rule); }
 .doc thead th { font-weight: 800; border-bottom: 2px solid var(--ink); }
-.doc tbody td:first-child { font-weight: 700; width: 26%; }
+.doc tbody td:first-child { font-weight: 700; width: 34%; }
+.doc td .y, .doc td .n { font-size: 22px; font-weight: 800; line-height: 1; }
+.doc td .y { color: var(--blue); }
+.doc td .n { color: var(--rule); }
+.doc td small { display: block; color: var(--graphite); font-size: 13px; margin-top: 4px; }
+.doc .cta-big { margin: 56px 0 24px; background: var(--ink); color: #fff; border-radius: 20px; padding: 36px 28px; }
+.doc .cta-big h2 { color: #fff; font-size: clamp(30px, 6vw, 44px); line-height: 1.15; margin: 0 0 16px; }
+.doc .cta-big p { color: #D9DBD5; font-size: 18px; margin: 0 0 24px; }
+.doc .cta-big .btn { display: inline-block; background: var(--blue); color: #fff; font-size: 18px; padding: 16px 28px; border-radius: 999px; text-decoration: none; font-weight: 800; }
+.doc .cta-big .btn:hover, .doc .cta-big .btn:focus-visible { background: var(--blue-dark); }
+.doc .cta-big .small { font-size: 14px; color: #A9ACA4; margin: 14px 0 0; }
 @media (max-width: 560px) { .doc table { font-size: 14px; } .doc th, .doc td { padding: 10px 6px; } }
 </style>"""
 
@@ -225,7 +235,9 @@ def build(shell, root, fill, support_extra):
         checked = datetime.date.fromisoformat(meta["checked"]).strftime("%B %-d, %Y")
         body = (f'    <a class="back" href="/">← Back to Kedge</a>\n<h1>{html.escape(meta["title"])}</h1>\n'
                 f'<p class="meta">By Kedge · Prices and features checked {checked}</p>\n{body_html}\n'
-                f'<div class="try">{markdown.markdown(paras[-1])}<a class="btn" href="/#join">Get my free month</a></div>\n'
+                f'<section class="cta-big"><h2>{html.escape(meta.get("cta_title", "Your first month is free."))}</h2>'
+                f'{markdown.markdown(paras[-1])}<a class="btn" href="/#join">Get my free month</a>'
+                f'<p class="small">Join the waitlist now. No card needed.</p></section>\n'
                 f'{src}\n<p class="meta" style="margin-top:32px">Other apps\' names belong to their owners. Kedge isn\'t '
                 f'affiliated with them. Prices change, so check each app\'s own page before you buy.</p>')
         out = page(shell, f'{meta["title"]} | Kedge', meta["description"], path, body, None, "article", GUIDE_CSS + COMPARE_CSS)
