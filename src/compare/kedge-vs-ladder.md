@@ -25,6 +25,7 @@ On Ladder you join a coach's team and everyone on it follows the same program th
 | Private coach chat | <span class="y" role="img" aria-label="Yes">✓</span> | <span class="n" role="img" aria-label="No">✗</span><small>Team group chat</small> |
 | Community of lifters and trainers | <span class="y" role="img" aria-label="Yes">✓</span><small>Follow anyone</small> | <span class="y" role="img" aria-label="Yes">✓</span><small>Your team</small> |
 | Apple Watch | <span class="y" role="img" aria-label="Yes">✓</span> | <span class="y" role="img" aria-label="Yes">✓</span> |
+| Android | Coming 2027 | <span class="n" role="img" aria-label="No">✗</span> |
 
 ## Why a plan built for you wins on a messy week
 
