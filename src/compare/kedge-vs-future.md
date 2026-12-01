@@ -22,7 +22,7 @@ Future pairs you with a human coach, and its Core plan is $179 a month on its ow
 | Adjusts for bad sleep on its own | <span class="y" role="img" aria-label="Yes">✓</span> | <span class="n" role="img" aria-label="No">✗</span><small>When your coach updates it</small> |
 | Adjusts when you miss reps | <span class="y" role="img" aria-label="Yes">✓</span> | <span class="n" role="img" aria-label="No">✗</span> |
 | Food logging | <span class="y" role="img" aria-label="Yes">✓</span> | <span class="y" role="img" aria-label="Yes">✓</span> |
-| Form check on your video | <span class="y" role="img" aria-label="Yes">✓</span><small>30 a month included</small> | <span class="n" role="img" aria-label="No">✗</span> |
+| Form check on your video | <span class="y" role="img" aria-label="Yes">✓</span> | <span class="n" role="img" aria-label="No">✗</span> |
 | In-app coach chat | <span class="y" role="img" aria-label="Yes">✓</span> | <span class="y" role="img" aria-label="Yes">✓</span> |
 | Apple Watch | <span class="y" role="img" aria-label="Yes">✓</span> | <span class="y" role="img" aria-label="Yes">✓</span> |
 

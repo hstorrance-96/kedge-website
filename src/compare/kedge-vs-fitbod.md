@@ -20,7 +20,7 @@ Fitbod is a good workout generator. Kedge is a whole coach: it writes your progr
 | Adjusts for workouts outside the program | <span class="y" role="img" aria-label="Yes">✓</span> | <span class="y" role="img" aria-label="Yes">✓</span> |
 | Adjusts for bad sleep | <span class="y" role="img" aria-label="Yes">✓</span> | <span class="n" role="img" aria-label="No">✗</span> |
 | Food logging | <span class="y" role="img" aria-label="Yes">✓</span> | <span class="n" role="img" aria-label="No">✗</span> |
-| Form check on your video | <span class="y" role="img" aria-label="Yes">✓</span><small>30 a month included</small> | <span class="n" role="img" aria-label="No">✗</span> |
+| Form check on your video | <span class="y" role="img" aria-label="Yes">✓</span> | <span class="n" role="img" aria-label="No">✗</span> |
 | In-app coach chat | <span class="y" role="img" aria-label="Yes">✓</span> | <span class="n" role="img" aria-label="No">✗</span> |
 | Apple Watch | <span class="y" role="img" aria-label="Yes">✓</span> | <span class="y" role="img" aria-label="Yes">✓</span> |
 | Android | Coming 2027 | <span class="y" role="img" aria-label="Yes">✓</span> |
