@@ -40,7 +40,7 @@ def page(bid, b):
     url = f"https://kedge.fit/b/{bid}/"
     h = re.sub(r'<meta (name="description"|property="og:(url|title|description)"|name="twitter:(title|description)")[^>]*>\n', "", h)
     h = re.sub(r'<link rel="canonical"[^>]*>\n', "", h)
-    h = h.replace('<meta property="og:type"', f'<meta name="description" content="{desc}">\n<link rel="canonical" href="{url}">\n'
+    h = h.replace('<meta property="og:type"', f'<meta name="description" content="{desc}">\n<link rel="canonical" href="{url}">\n<meta name="robots" content="noindex, follow">\n'
                   f'<meta property="og:url" content="{url}">\n<meta property="og:title" content="{html.escape(title)}">\n'
                   f'<meta property="og:description" content="{desc}">\n<meta property="og:type"', 1)
     body = f"""<main class="wrap">

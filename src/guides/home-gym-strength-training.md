@@ -3,6 +3,7 @@ title: "Home gym strength training: what you actually need"
 description: Building a home or garage gym for strength? The equipment that matters, what to skip, and how to keep progressing when you run out of weight.
 card: "The equipment that matters, and how to progress with limited weights."
 date: 2026-11-30
+related: progressive-overload, back-to-lifting-after-a-break, missed-workout
 ---
 You can get properly strong in a one-car garage. You need way less gear than the gym-equipment ads say, but the few pieces you do need, don't cheap out on.
 

@@ -6,6 +6,10 @@ Called by build.py after it writes index.html. Guides are markdown in src/guides
     title: ...
     description: ...      (what Google shows under the title; about 150 characters)
     date: 2026-11-30
+    updated: 2026-12-15   (optional; shows "Updated" and goes in the sitemap)
+    related: slug, slug   (optional; up to three guides for "Keep reading", newest fill the rest)
+    reviewed_by: John     (optional; only once that trainer has actually read and signed off on the guide)
+    reviewer_title: ...   (optional; default "certified personal trainer")
     sources:              (optional; "label | url" per line)
       - Name (year), what it found | https://...
     ---
@@ -28,6 +32,13 @@ GUIDE_CSS = """<style>
 .doc .try a.btn { display: inline-flex; align-items: center; height: 48px; padding: 0 20px; border-radius: 10px; background: var(--blue); color: #fff; font-weight: 700; text-decoration: none; }
 .doc .sources { margin-top: 40px; font-size: 15px; color: var(--graphite); }
 .doc .sources li { color: var(--graphite); }
+.doc .try .more { margin: 16px 0 0; font-size: 15px; }
+.doc .related { margin-top: 48px; }
+.doc .related ul { list-style: none; padding: 0; margin: 12px 0; }
+.doc .related li { padding: 12px 0; border-top: 1px solid var(--rule); }
+.doc .related li:last-child { border-bottom: 1px solid var(--rule); }
+.doc .related li a { font-weight: 700; color: var(--ink); text-decoration: none; }
+.doc .related li a:hover, .doc .related li a:focus-visible { color: var(--blue); }
 .guide-list { list-style: none; padding: 0; margin: 32px 0 0; }
 .guide-list li { padding: 22px 0; border-top: 1px solid var(--rule); }
 .guide-list li:last-child { border-bottom: 1px solid var(--rule); }
@@ -106,6 +117,28 @@ def guide_deck(root):
             '<button type="button" class="next">Next guide</button><span class="count" aria-live="polite"></span></div>\n        </div>')
 
 
+def _byline(meta, when):
+    """By Kedge · date, plus "Updated" and "Reviewed by" when the guide's header has them."""
+    parts = [f"By Kedge · {when.strftime('%B %-d, %Y')}"]
+    if meta.get("updated") and meta["updated"] != meta["date"]:
+        parts.append("Updated " + datetime.date.fromisoformat(meta["updated"]).strftime("%B %-d, %Y"))
+    if meta.get("reviewed_by"):
+        parts.append(f'Reviewed by {html.escape(meta["reviewed_by"])}, '
+                     f'{html.escape(meta.get("reviewer_title", "certified personal trainer"))}')
+    return " · ".join(parts)
+
+
+def _related(slug, meta, all_guides, n=3):
+    """Up to three other guides: the ones named in the header's `related:` line first, then the newest."""
+    others = [(m, p) for m, p, _ in all_guides if p != f"/guides/{slug}/"]
+    want = [w.strip() for w in meta.get("related", "").split(",") if w.strip()]
+    picked = [g for w in want for g in others if g[1] == f"/guides/{w}/"]
+    picked += [g for g in others if g not in picked]
+    items = "".join(f'<li><a href="{p}">{html.escape(m["title"])}</a></li>' for m, p in picked[:n])
+    return (f'<nav class="related" aria-label="More guides"><h2>Keep reading</h2><ul>{items}</ul>'
+            f'<p><a href="/guides/">All guides</a></p></nav>') if items else ""
+
+
 def _write(root, path, text):
     out = root.parent / path.strip("/") / "index.html"
     out.parent.mkdir(parents=True, exist_ok=True)
@@ -130,6 +163,7 @@ def build(shell, root, fill, support_extra):
         _write(root, f"/{slug}/", page(shell, f"{title} | Kedge", desc, f"/{slug}/", body))
         urls.append((f"{SITE}/{slug}/", None))
 
+    all_guides = _guides(root)
     guides = []
     for f in sorted((root / "guides").glob("*.md")):
         meta, md = _front(f.read_text())
@@ -146,14 +180,19 @@ def build(shell, root, fill, support_extra):
                 f'<li><a href="{html.escape(u, quote=True)}" rel="nofollow noopener">{html.escape(l)}</a></li>'
                 for l, u in meta["sources"]) + "</ul></div>"
         body = (f'    <a class="back" href="/guides/">← All guides</a>\n<h1>{html.escape(meta["title"])}</h1>\n'
-                f'<p class="meta">By Kedge · {when.strftime("%B %-d, %Y")}</p>\n{body_html}\n'
-                f'<div class="try">{markdown.markdown(kedge)}<a class="btn" href="/#join">Get my free month</a></div>\n'
+                f'<p class="meta">{_byline(meta, when)}</p>\n{body_html}\n'
+                f'<div class="try">{markdown.markdown(kedge)}<a class="btn" href="/#join">Get my free month</a>'
+                f'<p class="more">New here? <a href="/">See how Kedge plans around your week</a>.</p></div>\n'
+                f'{_related(slug, meta, all_guides)}\n'
                 f'{src}\n<p class="meta" style="margin-top:32px">General information, not medical advice.</p>')
         ld = {"@context": "https://schema.org", "@graph": [
             {"@type": "Article", "headline": meta["title"], "description": meta["description"],
              "datePublished": meta["date"], "dateModified": meta.get("updated", meta["date"]),
              "author": {"@id": f"{SITE}/#org"}, "publisher": {"@id": f"{SITE}/#org"},
-             "mainEntityOfPage": SITE + path, "image": f"{SITE}/og.png"}, ORG,
+             "mainEntityOfPage": SITE + path, "image": f"{SITE}/og.png",
+             **({"reviewedBy": {"@type": "Person", "name": meta["reviewed_by"],
+                                "jobTitle": meta.get("reviewer_title", "Certified personal trainer")}}
+                if meta.get("reviewed_by") else {})}, ORG,
             {"@type": "BreadcrumbList", "itemListElement": [
                 {"@type": "ListItem", "position": 1, "name": "Kedge", "item": f"{SITE}/"},
                 {"@type": "ListItem", "position": 2, "name": "Guides", "item": f"{SITE}/guides/"},
