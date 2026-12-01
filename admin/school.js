@@ -233,8 +233,18 @@
     const thisWk = last(p.answered), days = last(p.days), agree = last(p.agree);
     cards.append(
       tile(sum(p.answered), "Answered, all time"),
-      tile(thisWk, "Answered this week", "of " + goal),
-      tile(days + " of 5", "Days done this week"),
+      tile(thisWk, "Answered this week", "of " + goal));
+    // Trainers work through one set a week (since Nov 30, 2026): show each part of it. Hunter still has daily cases.
+    if (p.quick) {
+      const need = p.need || { quick: 25, deep: 4, program: 1, fault: 1 };
+      for (const [k, label] of [["deep", "Deep dives"], ["quick", "Quick calls"], ["program", "Program review"], ["fault", "Lift cues"]]) {
+        const v = last(p[k] || []) || 0;
+        cards.append(tile(v + " of " + need[k], label + " this week", v >= need[k] ? "done" : ""));
+      }
+    } else {
+      cards.append(tile(days + " of 5", "Days done this week"));
+    }
+    cards.append(
       tile(agree === null || agree === undefined ? "–" : agree + "%", "Agreed with Kedge this week"));
     if (p.own) cards.append(tile(sum(p.own), "Own cases, all time", last(p.own) + " this week"));
     if (p.qualifyingWeeks !== undefined) cards.append(tile(p.qualifyingWeeks, "Qualifying weeks", p.qualifyingWeeks < 26 ? "1.5% at 26" : "3% at 52"));
