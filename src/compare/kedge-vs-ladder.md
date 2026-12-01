@@ -23,6 +23,7 @@ On Ladder you join a coach's team and everyone on it follows the same program th
 | Food logging | <span class="y" role="img" aria-label="Yes">✓</span> | <span class="y" role="img" aria-label="Yes">✓</span> |
 | Form check on your video | <span class="y" role="img" aria-label="Yes">✓</span> | <span class="n" role="img" aria-label="No">✗</span> |
 | Private coach chat | <span class="y" role="img" aria-label="Yes">✓</span> | <span class="n" role="img" aria-label="No">✗</span><small>Team group chat</small> |
+| Community of lifters and trainers | <span class="y" role="img" aria-label="Yes">✓</span><small>Follow anyone</small> | <span class="y" role="img" aria-label="Yes">✓</span><small>Your team</small> |
 | Apple Watch | <span class="y" role="img" aria-label="Yes">✓</span> | <span class="y" role="img" aria-label="Yes">✓</span> |
 
 ## Why a plan built for you wins on a messy week
@@ -32,6 +33,8 @@ On Ladder you join a coach's team and everyone on it follows the same program th
 **Feedback on your lifts, not a demo video.** Film a set and Kedge gives you a form score, the one thing to fix first and a cue for the next set.
 
 **Your questions, answered about your plan.** Ask the coach in the app and get an answer about your program, not a thread with the whole team.
+
+**Your people, not one assigned team.** Follow the friends, lifters and trainers you choose, share your PRs and wins straight from the end of a workout, and cheer each other on, while your plan stays built for you.
 
 ## Is Ladder ever the better pick?
 
