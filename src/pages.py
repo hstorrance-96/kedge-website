@@ -47,6 +47,14 @@ GUIDE_CSS = """<style>
 .guide-list p { margin: 6px 0 0; color: var(--graphite); }
 </style>"""
 
+COMPARE_CSS = """<style>
+.doc table { width: 100%; border-collapse: collapse; margin: 24px 0 8px; font-size: 16px; }
+.doc th, .doc td { text-align: left; vertical-align: top; padding: 12px 10px; border-bottom: 1px solid var(--rule); }
+.doc thead th { font-weight: 800; border-bottom: 2px solid var(--ink); }
+.doc tbody td:first-child { font-weight: 700; width: 26%; }
+@media (max-width: 560px) { .doc table { font-size: 14px; } .doc th, .doc td { padding: 10px 6px; } }
+</style>"""
+
 
 def _meta(head, title, desc, url, kind="website"):
     t, d, u = html.escape(title), html.escape(desc, quote=True), html.escape(url, quote=True)
@@ -200,6 +208,32 @@ def build(shell, root, fill, support_extra):
         _write(root, path, page(shell, f'{meta["title"]} | Kedge', meta["description"], path, body, ld, "article", GUIDE_CSS))
         guides.append((meta, path, when))
         urls.append((SITE + path, meta.get("updated", meta["date"])))
+
+    # Comparison pages: src/compare/<slug>.md -> /compare/<slug>/. "status: draft" pages are built for Hunter to
+    # review but hidden from search (noindex), left out of the sitemap and not linked from anywhere. Changing the
+    # header to "status: live" (after he approves) indexes them and adds them to the sitemap.
+    for f in sorted((root / "compare").glob("*.md")) if (root / "compare").exists() else []:
+        meta, md = _front(f.read_text())
+        path, live = f"/compare/{f.stem}/", meta.get("status") == "live"
+        paras = md.strip().split("\n\n")
+        body_html = markdown.markdown("\n\n".join(paras[:-1]), extensions=["tables"]).replace("<p>", '<p class="lede">', 1)
+        src = ""
+        if meta["sources"]:
+            src = '<div class="sources"><h2>Where these facts come from</h2><ul>' + "".join(
+                f'<li><a href="{html.escape(u, quote=True)}" rel="nofollow noopener">{html.escape(l)}</a></li>'
+                for l, u in meta["sources"]) + "</ul></div>"
+        checked = datetime.date.fromisoformat(meta["checked"]).strftime("%B %-d, %Y")
+        body = (f'    <a class="back" href="/">← Back to Kedge</a>\n<h1>{html.escape(meta["title"])}</h1>\n'
+                f'<p class="meta">By Kedge · Prices and features checked {checked}</p>\n{body_html}\n'
+                f'<div class="try">{markdown.markdown(paras[-1])}<a class="btn" href="/#join">Get my free month</a></div>\n'
+                f'{src}\n<p class="meta" style="margin-top:32px">Other apps\' names belong to their owners. Kedge isn\'t '
+                f'affiliated with them. Prices change, so check each app\'s own page before you buy.</p>')
+        out = page(shell, f'{meta["title"]} | Kedge', meta["description"], path, body, None, "article", GUIDE_CSS + COMPARE_CSS)
+        if not live:
+            out = out.replace("</title>", '</title>\n<meta name="robots" content="noindex, nofollow">', 1)
+        _write(root, path, out)
+        if live:
+            urls.append((SITE + path, meta.get("updated", meta["checked"])))
 
     guides.sort(key=lambda g: (g[2], g[0]["title"]), reverse=True)
     items = "\n".join(f'<li><a href="{p}">{html.escape(m["title"])}</a><p>{html.escape(m["description"])}</p></li>'
