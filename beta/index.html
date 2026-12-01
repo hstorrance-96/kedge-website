@@ -117,6 +117,9 @@ document.getElementById("beta").addEventListener("submit", function (e) {
   if (f._gotcha.value || Date.now() - LOADED < 3000) { done(); return; }
   var gear = Array.prototype.map.call(f.querySelectorAll('input[name=wearable]:checked'), function (c) { return c.value; }).join(", ");
   note.textContent = "Signing you up…";
+  // The confirmation email to the signer (Dec 1). Formspree below still sends Hunter his note.
+  fetch("https://jkaszobhblvpupaayyoy.supabase.co/functions/v1/waitlist", { method: "POST", headers: { "Content-Type": "application/json" },
+    body: JSON.stringify({ email: email, beta: true, name: name }) }).catch(function () {});
   fetch(ENDPOINT, { method: "POST", headers: { "Content-Type": "application/json", "Accept": "application/json" },
     body: JSON.stringify({ _subject: "Kedge beta signup", list: "BETA", name: name, email: email, experience: f.experience.value, wearables: gear || "Not given", _gotcha: "" }) })
     .then(function (r) { if (!r.ok) throw new Error(); try { window.umami && window.umami.track("beta-signup"); } catch (x) {} done(); })
