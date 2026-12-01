@@ -3,7 +3,7 @@ title: "Kedge vs Ladder: a team program or a plan built around you?"
 description: Kedge vs Ladder compared on how the plan is built, whether it adapts, food logging, form checks and coach chat, and why Kedge fits a busy week better.
 date: 2026-12-01
 checked: 2026-12-01
-status: draft
+status: live
 cta_title: Get a plan that's only yours. Your first month is on us.
 sources:
   - Ladder on the US App Store (prices, features), checked Dec 1, 2026 | https://apps.apple.com/us/app/-/id1502936453

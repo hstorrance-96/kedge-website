@@ -3,7 +3,7 @@ title: "Kedge vs Fitbod: which strength app fits a messy week?"
 description: Kedge vs Fitbod compared on workouts, food logging, form checks, coach chat and Apple Watch, and why Kedge does more for a busy week.
 date: 2026-12-01
 checked: 2026-12-01
-status: draft
+status: live
 cta_title: Train the week you actually have. Your first month is on us.
 sources:
   - Fitbod on the US App Store (prices, features), checked Dec 1, 2026 | https://apps.apple.com/us/app/fitbod-gym-fitness-planner/id1041517543
