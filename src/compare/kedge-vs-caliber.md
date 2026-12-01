@@ -11,21 +11,22 @@ sources:
   - Caliber plans and pricing (help center) | https://caliberstrong.freshdesk.com/support/solutions/articles/48001257778-account-management-user-guide
   - Kedge pricing and features | https://kedge.fit/
 ---
-Caliber has a solid free app and some of the best human coaches online. The catch is where the good stuff lives: chatting with a coach and getting your own form reviewed are part of Premium coaching, which starts at $200 a month. Kedge includes coach chat, form checks, food logging and a plan that adapts to your week in one membership.
+Caliber has a solid free app and some of the best human coaches online. The catch is where the good stuff lives: chatting with a coach and getting your own form reviewed are part of Premium coaching, which starts at $200 a month. Kedge includes coach chat, form checks, food logging and a plan that adapts to your week in one membership, for less than a week of Caliber Premium.
 
 ## Side by side
 
-| | Kedge | Caliber |
-|---|---|---|
-| Price | $29.99/mo or $199.99/yr | Free; Plus $12/mo; 1-on-1 coaching from $200/mo |
-| Builds your program | <span class="y" role="img" aria-label="Yes">✓</span> | <span class="y" role="img" aria-label="Yes">✓</span> |
-| Adjusts for workouts outside the program | <span class="y" role="img" aria-label="Yes">✓</span> | <span class="n" role="img" aria-label="No">✗</span><small>A Premium coach can</small> |
-| Adjusts for bad sleep | <span class="y" role="img" aria-label="Yes">✓</span> | <span class="n" role="img" aria-label="No">✗</span><small>A Premium coach can</small> |
-| Food logging | <span class="y" role="img" aria-label="Yes">✓</span> | <span class="n" role="img" aria-label="No">✗</span><small>Syncs from other apps</small> |
-| Form check on your video | <span class="y" role="img" aria-label="Yes">✓</span> | <span class="y" role="img" aria-label="Yes">✓</span><small>Premium only, $200+/mo</small> |
-| In-app coach chat | <span class="y" role="img" aria-label="Yes">✓</span> | <span class="y" role="img" aria-label="Yes">✓</span><small>Premium only, $200+/mo</small> |
-| Community of lifters and trainers | <span class="y" role="img" aria-label="Yes">✓</span> | <span class="y" role="img" aria-label="Yes">✓</span><small>Private circles with friends</small> |
-| Android | Coming 2027 | <span class="y" role="img" aria-label="Yes">✓</span> |
+|  | Kedge | Caliber Plus | Caliber Premium |
+|---|---|---|---|
+| Price | $29.99/mo or $199.99/yr | $12/mo or $72/yr | From $200/mo |
+| Builds your program | <span class="y" role="img" aria-label="Yes">✓</span> | <span class="y" role="img" aria-label="Yes">✓</span> | <span class="y" role="img" aria-label="Yes">✓</span> |
+| Adjusts for workouts outside the program | <span class="y" role="img" aria-label="Yes">✓</span> | <span class="n" role="img" aria-label="No">✗</span> | <small>Your coach can</small> |
+| Adjusts for bad sleep | <span class="y" role="img" aria-label="Yes">✓</span> | <span class="n" role="img" aria-label="No">✗</span> | <small>Your coach can</small> |
+| Food logging | <span class="y" role="img" aria-label="Yes">✓</span> | <span class="n" role="img" aria-label="No">✗</span><small>Syncs from other apps</small> | <span class="n" role="img" aria-label="No">✗</span><small>Syncs from other apps</small> |
+| Form check on your video | <span class="y" role="img" aria-label="Yes">✓</span> | <span class="n" role="img" aria-label="No">✗</span> | <span class="y" role="img" aria-label="Yes">✓</span> |
+| In-app coach chat | <span class="y" role="img" aria-label="Yes">✓</span> | <span class="n" role="img" aria-label="No">✗</span> | <span class="y" role="img" aria-label="Yes">✓</span> |
+| 1-on-1 human coach | <span class="n" role="img" aria-label="No">✗</span> | <span class="n" role="img" aria-label="No">✗</span> | <span class="y" role="img" aria-label="Yes">✓</span> |
+| Community of lifters and trainers | <span class="y" role="img" aria-label="Yes">✓</span> | <span class="y" role="img" aria-label="Yes">✓</span> | <span class="y" role="img" aria-label="Yes">✓</span> |
+| Android | Coming 2027 | <span class="y" role="img" aria-label="Yes">✓</span> | <span class="y" role="img" aria-label="Yes">✓</span> |
 
 ## What you get without the Premium price
 
