@@ -5,7 +5,6 @@
 set -euo pipefail
 cd "$(dirname "$0")"
 GIT=(git -c user.name="Hunter Torrance" -c user.email="info@kedge.fit")
-TRAILER=$'\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>'
 build() {
   python3 src/ambassadors/build.py >/dev/null
   python3 src/build.py
@@ -17,7 +16,7 @@ build() {
 git pull -q --rebase origin main
 build
 "${GIT[@]}" add -A
-"${GIT[@]}" diff --cached --quiet || "${GIT[@]}" commit -qm "Rebuild pages${TRAILER}"
+"${GIT[@]}" diff --cached --quiet || "${GIT[@]}" commit -qm "Rebuild pages"
 git -c push.negotiate=true push -q origin main
 git checkout -q follow-feed
 git pull -q --rebase origin follow-feed
@@ -29,7 +28,7 @@ if grep -rlq "^<<<<<<<" --include=*.html --include=*.py --include=*.js --include
 fi
 build
 "${GIT[@]}" add -A
-"${GIT[@]}" diff --cached --quiet || "${GIT[@]}" commit -qm "Rebuild pages${TRAILER}"
+"${GIT[@]}" diff --cached --quiet || "${GIT[@]}" commit -qm "Rebuild pages"
 git -c push.negotiate=true push -q origin follow-feed
 git checkout -q main
 echo "published"
