@@ -3,7 +3,7 @@ title: "Kedge vs Future: do you need a $179 human coach?"
 description: Kedge vs Future compared on price, how fast the plan adapts, food logging, form checks and coach chat, and when Kedge gives you more for far less.
 date: 2026-12-01
 checked: 2026-12-01
-status: draft
+status: live
 cta_title: Real coaching without the $179 bill. Your first month is on us.
 sources:
   - Future's plans and prices on future.co, checked Dec 1, 2026 | https://www.future.co/
