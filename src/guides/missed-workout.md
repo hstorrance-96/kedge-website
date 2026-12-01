@@ -3,6 +3,7 @@ title: Missed a workout? What to do next
 description: Missed a lifting session? Don't double up. How to decide between training today, sliding your week or skipping it, without losing progress.
 card: "Don't double up. How to pick up the week without losing progress."
 date: 2026-11-30
+related: back-to-lifting-after-a-break, lifting-after-bad-sleep, progressive-overload
 ---
 Say you lift Monday, Wednesday and Friday. Wednesday you got stuck at work until eight, and the gym didn't happen. It's Thursday morning and you're doing the math on how to fit two workouts into one.
 

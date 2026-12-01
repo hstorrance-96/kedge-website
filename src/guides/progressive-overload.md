@@ -3,6 +3,7 @@ title: "Progressive overload: how to keep getting stronger"
 description: Progressive overload in plain English. Five ways to make training harder over time, how big your weight jumps should be, and what to do when you stall.
 card: "Five ways to make training harder over time, and what to do when you stall."
 date: 2026-11-30
+related: home-gym-strength-training, back-to-lifting-after-a-break, missed-workout
 ---
 Your body gets stronger because you asked it to do something hard. Once that thing gets easy, it stops bothering. Progressive overload is just asking for a little more, on purpose, so it keeps a reason to adapt.
 

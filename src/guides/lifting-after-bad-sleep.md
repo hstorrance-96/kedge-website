@@ -3,6 +3,7 @@ title: Should you lift after a bad night's sleep?
 description: Slept badly and wondering whether to train? What the research says about sleep and strength, and how to adjust today's workout so you still make progress.
 card: "What the research says, and how to adjust today's session."
 date: 2026-11-30
+related: missed-workout, back-to-lifting-after-a-break, progressive-overload
 sources:
   - Knowles et al. (2018), inadequate sleep and muscle strength, J Sci Med Sport | https://pubmed.ncbi.nlm.nih.gov/29422383/
   - Craven et al. (2022), effects of acute sleep loss on physical performance, a meta-analysis, Sports Medicine | https://pmc.ncbi.nlm.nih.gov/articles/PMC9584849/

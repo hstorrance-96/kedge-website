@@ -3,6 +3,7 @@ title: How to get back into lifting after a break
 description: Back in the gym after weeks off? How much strength you've actually lost, how much weight to take off, and how to rebuild without being wrecked by soreness.
 card: "How much strength you've really lost, and how much weight to take off."
 date: 2026-11-30
+related: missed-workout, progressive-overload, lifting-after-bad-sleep
 sources:
   - McMaster et al. (2013), strength and power retention in trained athletes, Sports Medicine | https://pubmed.ncbi.nlm.nih.gov/23529287/
   - Bosquet et al. (2013), effect of training cessation on muscular performance, a meta-analysis of 103 studies | https://onlinelibrary.wiley.com/doi/10.1111/sms.12047
