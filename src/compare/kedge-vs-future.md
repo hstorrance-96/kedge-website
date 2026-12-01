@@ -24,6 +24,7 @@ Future pairs you with a human coach, and its Core plan is $179 a month on its ow
 | Food logging | <span class="y" role="img" aria-label="Yes">✓</span> | <span class="y" role="img" aria-label="Yes">✓</span> |
 | Form check on your video | <span class="y" role="img" aria-label="Yes">✓</span> | <span class="n" role="img" aria-label="No">✗</span> |
 | In-app coach chat | <span class="y" role="img" aria-label="Yes">✓</span> | <span class="y" role="img" aria-label="Yes">✓</span> |
+| Community of lifters and trainers | <span class="y" role="img" aria-label="Yes">✓</span> | <span class="n" role="img" aria-label="No">✗</span> |
 | Apple Watch | <span class="y" role="img" aria-label="Yes">✓</span> | <span class="y" role="img" aria-label="Yes">✓</span> |
 
 ## What Kedge does that a weekly check-in can't
@@ -33,6 +34,8 @@ Future pairs you with a human coach, and its Core plan is $179 a month on its ow
 **It checks your actual form.** Film a set and get a score, the one thing to fix first, and a cue for the next set.
 
 **It's cheap enough to keep.** Programming, food logging, form checks and coach chat for about what one in-person session costs, so you're still training in March.
+
+**People who keep you going, not just one coach.** Follow friends, lifters and the trainers who coach on Kedge, share your PRs and wins straight from the end of a workout, and cheer each other on. Accountability from a whole community, without the $179 bill.
 
 ## Is Future ever the better pick?
 

@@ -22,6 +22,7 @@ Fitbod is a good workout generator. Kedge is a whole coach: it writes your progr
 | Food logging | <span class="y" role="img" aria-label="Yes">✓</span> | <span class="n" role="img" aria-label="No">✗</span> |
 | Form check on your video | <span class="y" role="img" aria-label="Yes">✓</span> | <span class="n" role="img" aria-label="No">✗</span> |
 | In-app coach chat | <span class="y" role="img" aria-label="Yes">✓</span> | <span class="n" role="img" aria-label="No">✗</span> |
+| Community of lifters and trainers | <span class="y" role="img" aria-label="Yes">✓</span> | <span class="n" role="img" aria-label="No">✗</span> |
 | Apple Watch | <span class="y" role="img" aria-label="Yes">✓</span> | <span class="y" role="img" aria-label="Yes">✓</span> |
 | Android | Coming 2027 | <span class="y" role="img" aria-label="Yes">✓</span> |
 
@@ -32,6 +33,8 @@ Fitbod is a good workout generator. Kedge is a whole coach: it writes your progr
 **Your food and your form in the same place.** Snap a photo of lunch or type "chicken bowl and a protein shake" and it's logged. Film a set of squats and get a form score, the one thing to fix first, and a cue for the next set.
 
 **A coach you can actually ask.** "My knee feels off, what should I swap?" gets an answer in seconds, in the app, about your plan.
+
+**People who keep you going.** Follow friends, lifters and the trainers who coach on Kedge, share your PRs and wins straight from the end of a workout, and cheer each other on. Training alone is easier to quit.
 
 ## Is Fitbod ever the better pick?
 
