@@ -17,9 +17,9 @@ On Ladder you join a coach's team and everyone on it follows the same program th
 |---|---|---|
 | Price | $29.99/mo or $199.99/yr | $29.99/mo or $179.99/yr (PRO) |
 | Plan built for you alone | <span class="y" role="img" aria-label="Yes">✓</span> | <span class="n" role="img" aria-label="No">✗</span><small>Shared by your team</small> |
+| Adjusts for workouts outside the program | <span class="y" role="img" aria-label="Yes">✓</span> | <span class="n" role="img" aria-label="No">✗</span> |
 | Adjusts for bad sleep | <span class="y" role="img" aria-label="Yes">✓</span> | <span class="n" role="img" aria-label="No">✗</span> |
 | Adjusts when you miss reps | <span class="y" role="img" aria-label="Yes">✓</span> | <span class="n" role="img" aria-label="No">✗</span> |
-| Plans around your other workouts | <span class="y" role="img" aria-label="Yes">✓</span> | <span class="n" role="img" aria-label="No">✗</span> |
 | Food logging | <span class="y" role="img" aria-label="Yes">✓</span> | <span class="y" role="img" aria-label="Yes">✓</span> |
 | Form check on your video | <span class="y" role="img" aria-label="Yes">✓</span><small>30 a month included</small> | <span class="n" role="img" aria-label="No">✗</span> |
 | Private coach chat | <span class="y" role="img" aria-label="Yes">✓</span> | <span class="n" role="img" aria-label="No">✗</span><small>Team group chat</small> |

@@ -18,6 +18,7 @@ Future pairs you with a human coach, and its Core plan is $179 a month on its ow
 |---|---|---|
 | Price | $29.99/mo or $199.99/yr | From $179/mo<small>From $99/mo billed yearly, per its App Store listing</small> |
 | Human coach | <span class="n" role="img" aria-label="No">✗</span><small>Rules reviewed by a certified trainer</small> | <span class="y" role="img" aria-label="Yes">✓</span> |
+| Adjusts for workouts outside the program | <span class="y" role="img" aria-label="Yes">✓</span> | <small>Your coach can, at check-ins</small> |
 | Adjusts for bad sleep on its own | <span class="y" role="img" aria-label="Yes">✓</span> | <span class="n" role="img" aria-label="No">✗</span><small>When your coach updates it</small> |
 | Adjusts when you miss reps | <span class="y" role="img" aria-label="Yes">✓</span> | <span class="n" role="img" aria-label="No">✗</span> |
 | Food logging | <span class="y" role="img" aria-label="Yes">✓</span> | <span class="y" role="img" aria-label="Yes">✓</span> |
