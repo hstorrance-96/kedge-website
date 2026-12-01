@@ -17,6 +17,7 @@ Fitbod is a good workout generator. Kedge is a whole coach: it writes your progr
 |---|---|---|
 | Price | $29.99/mo or $199.99/yr | $15.99/mo or $95.99/yr |
 | Builds your workouts | <span class="y" role="img" aria-label="Yes">✓</span> | <span class="y" role="img" aria-label="Yes">✓</span> |
+| Adjusts for workouts outside the program | <span class="y" role="img" aria-label="Yes">✓</span> | <span class="y" role="img" aria-label="Yes">✓</span> |
 | Adjusts for bad sleep | <span class="y" role="img" aria-label="Yes">✓</span> | <span class="n" role="img" aria-label="No">✗</span> |
 | Food logging | <span class="y" role="img" aria-label="Yes">✓</span> | <span class="n" role="img" aria-label="No">✗</span> |
 | Form check on your video | <span class="y" role="img" aria-label="Yes">✓</span><small>30 a month included</small> | <span class="n" role="img" aria-label="No">✗</span> |
