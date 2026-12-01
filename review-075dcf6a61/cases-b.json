@@ -1,4 +1,5 @@
 {
+ "week": "2026-11-30",
  "date": "2026-11-30",
  "cases": [
   {
@@ -312,6 +313,472 @@
      ]
     ],
     "food": "Logs about 5 days a week, around 2,800 calories, a small surplus, protein about 150 g."
+   }
+  },
+  {
+   "n": 11,
+   "kind": "quick",
+   "title": "Nine of the last ten Fridays skipped, and Friday is deadlift day",
+   "area": 1,
+   "areaName": "missed sessions, a pattern",
+   "form": false,
+   "situation": "Leah, 35, lifting 14 months, general strength, full gym, nothing hurts. Plan is Mon, Wed, Fri. She has done every Monday and Wednesday for 10 weeks and skipped 9 of the 10 Fridays, the day with deadlifts (last logged 155 × 5 on Oct 23). She hasn't said why and hasn't asked for anything.",
+   "short": "Don't rebuild for 2 days yet. Name the pattern, ask one question (is it Friday or is it the deadlift?), then move the day or move the lift.",
+   "today": "The guide says training fewer days than planned 3 weeks in a row means suggesting a rebuild for the days she really trains, and to name a missed session plainly without blame. Each single missed day is offered as do it, move it or skip it, and a skip folds its key work into the next two sessions. Nothing tells the coach to look at which day keeps getting missed, or what is on it.",
+   "rec": "The 3-weeks rule reads this as a 2-day athlete, and that may be wrong. Two different problems look the same in the log: Friday doesn't work for her, or she is avoiding deadlifts. So the coach names it once, plainly (\"9 of the last 10 Fridays\"), and asks which it is. If it's the day: offer Saturday or Sunday, and only if no third day works, the rebuild for 2 days. If it's the deadlift: keep 3 days, move the deadlift to Monday so it gets done, and ask what she dislikes about it; an equivalent hinge (trap bar or Romanian deadlift) is a fair swap under today's rules. If she doesn't answer, suggest the 2-day rebuild as the rules say. Either way her deadlift restarts lighter after 5 weeks away from it.",
+   "why": "No good evidence found on this exact pattern; this is a coaching judgment. One article was read in part (American Council on Exercise, June 2026). It doesn't cover a session that keeps getting skipped; its nearest advice is to find the weakest link in the routine, tie the session to an event in the day, not a clock time, and plan options that still count on bad days. The call rests on Kedge's own rules (name it without blame, rebuild for the days really trained, swap what they dislike) and on asking before assuming. Coaching judgment.",
+   "sources": [
+    {
+     "t": "Stop Chasing Motivation: A Behavior-First Way to Build Exercise Adherence (American Council on Exercise, June 2026; first half read)",
+     "u": "https://www.acefitness.org/continuing-education/certified/june-2026/9140/stop-chasing-motivation-a-behavior-first-way-to-build-exercise-adherence/"
+    }
+   ],
+   "reply": "Leah, Mondays and Wednesdays are perfect for 10 weeks, and 9 of the last 10 Fridays didn't happen. That's the deadlift day, so one question: is it Friday that doesn't work, or the deadlift? If it's the day, I'll move it. If it's the lift, I'll put it on Monday or swap it for one you'll do. Tell me which and I'll set it up today."
+  },
+  {
+   "n": 12,
+   "kind": "quick",
+   "title": "Off an overnight flight at 7am, heavy squats at 9 \"to beat the jet lag\"",
+   "area": 1,
+   "areaName": "travel",
+   "form": false,
+   "situation": "Pete, 43, lifting 6 years, strength, full gym at home and a hotel gym this week, nothing hurts. He lands at 7am after an overnight flight across 7 time zones with about 2 hours of sleep on the plane. Today's plan is back squat 275 × 5 for 4 sets. He types: \"Going straight to the gym at 9 to beat the jet lag.\"",
+   "short": "Train, but not that session. Easy movement and daylight today; the 275 × 5 moves to day 2 or 3, after a real night's sleep.",
+   "today": "Sleep under 5 hours is a red check-in: a shorter session or mobility only, and the coach offers to move the workout. The band sets the day's volume, not whether he trains, and one red day never resets the program. Travel: rebuild those days for the equipment he has and ask what is there. Nothing in the rules mentions crossing time zones or the first day after a long flight.",
+   "rec": "Same as today's red-day rule, said with the travel in mind. He is right that moving helps him settle in, so the coach doesn't tell him to stay in bed: 20 to 30 minutes of easy work this morning (a walk outside in daylight, or light full-body sets at effort 5 to 6), and the heavy squat day moves to tomorrow or the day after, once he has slept a night in the new time zone. If check-in is green then, 275 × 5 goes ahead as planned with no cut. If he trains heavy today anyway, it's his call: the coach asks him to stop at 3 sets and stay at effort 8 or below. Ask what the hotel gym has before setting the rest of the week.",
+   "why": "No source could be read: a 2021 consensus statement on travel fatigue and jet lag in athletes came up in search but its page would not open, so nothing is taken from it. The call is Kedge's own red-day rule (under 5 hours of sleep: a shorter session or easy movement, offer to move the workout) said with the travel in mind. The daylight walk is common travel advice, not checked this run. Coaching judgment.",
+   "sources": [],
+   "reply": "Go move this morning, Pete, but not 275 × 5 on 2 hours of sleep. Today is a 20-minute walk outside or a light session at an easy effort; the squat day moves to tomorrow, after one proper night. If you check in green, it's 275 for 4 sets of 5 as planned. Tell me what the hotel gym has, and how you slept tonight."
+  },
+  {
+   "n": 13,
+   "kind": "quick",
+   "title": "Woke up with a crick in her neck on overhead press day",
+   "area": 2,
+   "areaName": "pain",
+   "form": false,
+   "situation": "Erin, 37, lifting 2 years, general strength, full gym. She woke up with a stiff neck: she can't turn her head to the left, and trying is about a 4 out of 10. No pain, tingling or weakness in either arm, no headache, no fall or accident. Today is overhead press 75 × 6 and back squat 135 × 6. She types: \"Slept wrong. Do I skip today?\"",
+   "short": "Don't skip. Take out the two lifts that load the neck (overhead press, bar on the back), train the rest pain-free, and retest next session.",
+   "today": "Above 3 out of 10, change the exercise, in order: lighter load, shorter range, a different angle or grip, a different exercise for the same muscles, then skip the area and train the rest. The neck guide suggests gentle side-bend and upper-trap stretches and the cue \"shoulders down\" on presses and pulls. Pain down an arm, numbness or weakness, or a severe headache while lifting are red flags; she has none. No better after about 2 weeks, or worse at any point: suggest a doctor or physical therapist.",
+   "rec": "Same as today, made specific. She trains, and the neck decides which lifts. Back squat becomes leg press or goblet squat at 45 to 50 lb, so nothing sits on her upper back. Overhead press becomes a neutral-grip dumbbell or machine chest press, only if it stays at 3 or below; if any pressing pulls on the neck, drop pressing today and do lower body and easy rows. No shrugging, no straining with a held breath. Before and after: slow, gentle turns and side bends inside the comfortable range, no forcing. She gives the neck a number at the next session; when it is 3 or below and she can turn her head, both lifts come back at their normal weights. Any arm tingling, weakness or a bad headache: stop and get it checked.",
+   "why": "No source could be read: a clinical guideline on neck pain came up in search but its page would not open, so nothing is taken from it. Which lifts to swap is Kedge's own change order applied to her session, and the arm-symptom and headache stops are Kedge's own red-flag rules. Coaching judgment.",
+   "sources": [],
+   "reply": "Don't skip, Erin, we just keep the load off your neck. Squats are leg press today and overhead press is a dumbbell chest press, as long as it stays at a 3 or less; if pressing tugs on it, leave it out. Gentle turns and side bends before and after, nothing forced. Give me the neck's number on Thursday, and if you get any tingling in an arm or a bad headache, stop and get it looked at."
+  },
+  {
+   "n": 14,
+   "kind": "quick",
+   "title": "Romanian deadlift: stops at the kneecaps, shrugs at the top, feels nothing",
+   "area": 11,
+   "areaName": "form",
+   "form": true,
+   "situation": "Jo, 26, lifting 8 months, build muscle, full gym, nothing hurts. Romanian deadlift, 135 × 10, filmed side-on. On every rep the bar stops at her kneecaps. Her hips barely move back, her knees stay almost locked, and the bend comes from tipping the chest a little. At the top she shrugs the bar, and she looks up at the mirror the whole set. Her back stays flat and all ten reps look the same. She says she feels nothing in her hamstrings.",
+   "short": "Fault: no hip hinge, the hips never go back. Lower to 95, hips back to the wall, bar to just below the knee with a flat back.",
+   "today": "The app's score would be high. On a hinge, depth is judged only against the deepest rep in the same set, so ten reps that all stop at the kneecap lose nothing. Bar path, steady torso, control and reps that look alike would all score well. It does not measure how far the hips travel back, the knee bend, the shrug or where she is looking. Only the coach reading the frames would catch it. Hunter's Nov 25 answer on this lift: stop scoring depth in a way that rewards reaching lower with a rounded back. There is no fault list yet, and a fault doesn't change the weight or add work.",
+   "rec": "Fault: No hip hinge. The hips don't travel back, so the bar stops at the kneecaps and the hamstrings never get stretched under load. That is why she feels nothing. The shrug and looking up come second and third. The flat back is good and worth saying.\nCue: \"Soft knees, then push your hips back to the wall behind you and slide the bar down your thighs until your hamstrings pull tight.\" For the top: \"stand tall, arms long, no shrug.\" Eyes on the floor a few feet ahead.\nSeverity: Moderate. Nothing here is risky, but the lift isn't doing its job at any weight.\nLower the weight: Yes, for now. 95 × 10 with a 3-second lowering, bar to just below the knee or as far as the back stays flat, then build back. 135 will feel much harder done right.\nIf it keeps happening: Wall-tap hip hinges in the warm-up (stand a foot from a wall, touch it with the hips) and a 2-second pause at the bottom of every rep for a block. Dumbbell Romanian deadlifts as a second hinge if the bar keeps stopping high.",
+   "why": "Two technique pages were read. The NSCA's has the knees slightly bent and staying that way, the hips moving back, the bar close, lowered to just below the knees or as far as the back stays flat. ACE's says to lower until the hamstrings pull tight, about knee height for most people and mid-shin for the more flexible, and to practise 10 to 15 unloaded hip hinges first. So stopping near the knee is not the fault by itself; hips that never go back and hamstrings that never tighten are. No study found on this fault. Coaching judgment.",
+   "sources": [
+    {
+     "t": "Romanian Deadlift (RDL) (NSCA Kinetic Select, 2019, from the Exercise Technique Manual for Resistance Training; page read)",
+     "u": "https://www.nsca.com/education/articles/kinetic-select/romanian-deadlift-rdl/"
+    },
+    {
+     "t": "ACE Technique Series: Romanian Deadlift (Pete McCall, American Council on Exercise; page read)",
+     "u": "https://acefitness.org/prosourcearticle/5767/ace-technique-series-romanian-deadlift"
+    }
+   ],
+   "reply": "Your back stays flat on all ten, Jo, that's the hard part done. The one fix: your hips aren't going back, so the bar stops at your kneecaps and your hamstrings never get loaded. Next session take 95 × 10: soft knees, push your hips back to the wall behind you, and slide the bar down your thighs for 3 seconds until your hamstrings pull tight. Film it side-on again and tell me where you feel it."
+  },
+  {
+   "n": 15,
+   "kind": "quick",
+   "title": "Hit every squat rep, on 6 to 7 minutes of rest between sets",
+   "area": 3,
+   "areaName": "progression",
+   "form": false,
+   "situation": "Tom, 30, lifting 3 years, strength, full gym, nothing hurts. Back squat 225 × 5, 5, 5, 5 (range 3 to 5, target effort 8), each set logged at effort 8. The app sets about 3 minutes of rest; he took 6 to 7 minutes between sets because he was on his phone, and the session ran 85 minutes. The app will add weight next time.",
+   "short": "Let the weight go up: the reps were real. Then hold him to 3 to 4 minutes next session so the next numbers mean the same thing.",
+   "today": "A lift earns an increase when every set reaches the top of the range at or under the target effort, so 225 for four sets of 5 at effort 8 moves up (about 5 lb at his level). The app sets rest at about 3 minutes on main lifts; he can add 30 seconds or skip. The rest he actually took is not part of the progression math. The rules don't say what to do when the rest was double the plan.",
+   "rec": "Don't take the increase away. He lifted 225 for 20 clean reps, and long rests are not cheating on a strength lift. But the comparison has to stay fair: sets done on 6 to 7 minutes are easier than the same sets on 3, so 230 on 3-minute rests may land harder than the app expects. The coach says so in one line, lets 230 stand, and asks for 3 to 4 minutes between sets next time, phone down. If 230 comes in under the bottom of the range on normal rests, that is one miss and the weight holds, as the rules already say; it is not a reason to reset. If he simply prefers longer rests and has the time, 4 to 5 minutes on the main lift is fine, as long as it is the same every week.",
+   "why": "No source could be read: two reviews on rest between sets came up in search, but neither page would open, so nothing is taken from them. That sets done on 6 to 7 minutes of rest are easier than the same sets on 3 is ordinary coaching experience. Letting the increase stand and keeping rest the same week to week is my judgment. Coaching judgment.",
+   "sources": [],
+   "reply": "225 for four sets of 5 counts, Tom, and you're at 230 next time. One thing: you rested 6 to 7 minutes between sets, so that was an easier 225 than the plan meant. Next session keep it to 3 or 4 minutes, phone in the bag, so the numbers line up. Tell me how the 230 moves on that rest."
+  },
+  {
+   "n": 16,
+   "kind": "quick",
+   "title": "Every set of every lift is \"a 7\"",
+   "area": 3,
+   "areaName": "progression, effort ratings",
+   "form": false,
+   "situation": "Bella, 25, 6 weeks into lifting, general fitness, full gym, nothing hurts. She has logged effort 7 on every set of every lift since day one. That includes Monday's bench press, 65 × 8, 8, 7 where she failed the 8th rep on the last set, and a goblet squat set of 25 × 12 that she said in chat was \"basically a warm-up\". Target effort is 7.",
+   "short": "Stop leaning on her number for now. Teach one question (\"how many more could you have done?\"), and let reps and the odd filmed set drive the weights.",
+   "today": "A lift earns an increase when every set reaches the top of the range at or under the target effort. The app compares the logged effort with the target: 2 or more points easier gives a bigger jump, 1 or more points harder gives a smaller one. A logged 7 against a target of 7 always reads as clean. Beginners' main lifts aim at effort 6 to 8. The rules don't cover an athlete whose effort number never changes.",
+   "rec": "Her 7 isn't a rating, it's a habit, and that is normal at 6 weeks. The coach doesn't correct her or make it a test. It swaps the question: after the last set of each lift, \"how many more good reps did you have?\" Three left is a 7, one left is a 9, none or a missed rep is a 10. For the next 3 to 4 weeks the coach treats her effort numbers as rough and goes by what the log shows: a missed rep means the set was a 10 and the weight holds (bench stays at 65); a set she calls a warm-up means the weight is too light, and the coach nudges it up inside the normal limits (goblet squat to 30). Once every few weeks, on a lift that is safe to push like a machine or goblet squat, she takes the last set to where the next rep wouldn't go, so she learns what close to her limit feels like.",
+   "why": "One systematic review was read in summary (Russo and others, 2025, 26 studies): lifters judge the reps they have left more accurately the closer the set is to their limit and with heavier weights, and less accurately on long, light sets. Its section on experience could not be read, so \"normal at 6 weeks\" is coaching experience, not from the review. A second paper would not open. The occasional hard last set on a safe lift is my judgment and stays inside the beginner range the rest of the time. Mixed evidence.",
+   "sources": [
+    {
+     "t": "Factors influencing the accuracy of the repetition in reserve scale in resistance training: a systematic review (Russo and others, Physical Therapy Reviews, 2025; summary read)",
+     "u": "https://dspace.uevora.pt/rdpc/bitstream/10174/39438/1/2025%20Russo%20et%20al.%20Factors%20influencing%20the%20accuracy%20of%20the%20repetition%20in%20reserve%20scale%20in%20resistance%20training%20%20a%20systematic%20review.pdf"
+    }
+   ],
+   "reply": "Bella, bench stays at 65 × 8 this week: you missed the last rep Monday, so that set was all you had, not a 7. Goblet squat goes to 30, since 25 × 12 felt like a warm-up. From now on, after your last set of each lift, ask yourself one thing: how many more good reps did I have? Three left is a 7, one left is a 9. Log that on Wednesday and tell me what you got."
+  },
+  {
+   "n": 17,
+   "kind": "quick",
+   "title": "\"Hip thrusts three times a week. Take out squats and deadlifts, they make my legs bigger.\"",
+   "area": 4,
+   "areaName": "an athlete who avoids a lift",
+   "form": false,
+   "situation": "Kayla, 28, lifting 2 years, goal \"glutes\", full gym, 4 days a week, nothing hurts. Hip thrust 185 × 10, back squat 135 × 8, deadlift 165 × 6. She types: \"I want hip thrusts three times a week. Take out squats and deadlifts, they just make my legs bigger.\"",
+   "short": "Yes to more hip thrusts and to dropping the two barbell lifts she dislikes; no to thrusts only. Keep one squat-type and one hinge-type lift she picks.",
+   "today": "Variations fit the athlete's preferences, and anything she dislikes is swapped for an equivalent. Every muscle is trained about twice a week and each lower day keeps a squat or lunge and a hinge. The coach can swap like for like and change sets; it doesn't invent a new program. Weekly sets per muscle are counted across all exercises, 10 to 16 for her level. The rules don't say what to do when the athlete wants one exercise to replace two movement patterns.",
+   "rec": "Give her most of it. Hip thrusts go to both lower days as the first lift, and a lighter third exposure (glute bridge or a higher-rep thrust) can sit on one upper day if her weekly glute sets stay inside 16. Back squat and deadlift come out, since she dislikes them, but their slots are swapped, not emptied: a lunge or split squat for the squat, and a Romanian deadlift for the hinge. Those train the glutes in the stretched position that thrusts miss. The coach says this once, plainly, without arguing about leg size and without commenting on her body. If she still wants thrusts only, it's her program: the coach makes the swap as far as the app allows and tells her what she is giving up.",
+   "why": "One trial was read (Plotkin and others, 2023; summary in full, the rest in part): 9 weeks of hip thrusts (18 people) or back squats (16) in untrained young adults. Glute growth was about the same. The squat group grew more thigh muscle, front and inner, which fits what she has noticed, and deadlift strength rose equally in both. One short study in beginners, so it supports thrusts as a main glute lift, not dropping every other lower-body pattern. Mixed evidence.",
+   "sources": [
+    {
+     "t": "Hip thrust and back squat training elicit similar gluteus muscle hypertrophy and transfer similarly to the deadlift (Plotkin and others, Frontiers in Physiology, 2023; summary read in full, the rest in part)",
+     "u": "https://www.frontiersin.org/journals/physiology/articles/10.3389/fphys.2023.1279170/full"
+    }
+   ],
+   "reply": "Hip thrusts lead both lower days from this week, Kayla, starting at your 185 × 10, and squats and deadlifts are out. In their place you get split squats and Romanian deadlifts: they work your glutes at the bottom of the movement, where the thrust doesn't. I've added a lighter glute bridge to Thursday for a third hit. Run it for four weeks and tell me how the thrust is moving."
+  },
+  {
+   "n": 18,
+   "kind": "quick",
+   "title": "Cable row taken six weeks running: \"Just make it dumbbell rows for good\"",
+   "area": 4,
+   "areaName": "swaps",
+   "form": false,
+   "situation": "Sean, 34, lifting 3 years, build muscle, full gym, trains at 6pm, nothing hurts. The seated cable row station has been in use every Tuesday for 6 weeks. Each time he tapped \"Equipment taken?\" and did one-arm dumbbell rows, now 70 × 10, 10, 9. His plan still shows cable row 3 × 8 to 12 at a weight he last touched in October. He types: \"Can you just make it dumbbell rows for good?\"",
+   "short": "Yes. Swap that slot to dumbbell rows; it's like for like. Don't mark the cable station as gone.",
+   "today": "If equipment is only taken or busy right now, the coach doesn't edit and tells him to tap \"Equipment taken?\". If it is broken or gone, the coach removes it with a gear change and the app replaces every exercise that needs it. The coach may swap an exercise for a like-for-like one when the athlete asks. The rules don't say when \"busy today\" has happened often enough to become a standing swap.",
+   "rec": "Make the swap. He asked, dumbbell row for cable row is like for like, and six weeks of the same stand-in means the plan no longer matches what he does. Use a plain swap on that day only, not a gear change: the cable row machine still exists, and removing it would also strip it from later plans and from days when it is free. Carry his real numbers over (70 × 10, 10, 9), so the dumbbell row progresses from there and the stale cable weight stops showing. A simple line for the coach: when the same exercise has been replaced for a busy station three sessions in a row, offer to make the stand-in permanent. If he wants cable rows back later, it is one swap.",
+   "why": "No good evidence found; this is a coaching judgment. Nothing in the research separates a cable row from a dumbbell row for muscle growth in a way that would matter here, and I found no study on it this run. The call rests on Kedge's own rules: swaps are like for like, the athlete's preference counts, and progress should be measured on the lift he actually does. The three-in-a-row trigger is my suggestion. Coaching judgment.",
+   "sources": [],
+   "reply": "Done, Sean: Tuesday's row is the one-arm dumbbell row from now on, starting at your 70 × 10, 10, 9. Get all three sets to 12 and the 75s are next. The cable row is still in your gym list, so say the word if the station frees up and you want it back."
+  },
+  {
+   "n": 19,
+   "kind": "quick",
+   "title": "Week 1: \"Can I just do my husband's workout with lighter weights?\"",
+   "area": 5,
+   "areaName": "beginners",
+   "form": false,
+   "situation": "Mia, 31, week 1 of lifting, general fitness, full gym, nothing hurts. She is on the beginner 3-day full-body plan (goblet squat 20 × 10, about 8 hard sets per muscle a week). Her husband has lifted for 6 years and is on a 5-day plan with around 14 sets per muscle a week. She types: \"Can I just do his workout with lighter weights so we can train together?\"",
+   "short": "Train together, yes; his plan, no. Same gym, same time, her three days, and line up her days with his where the lifts match.",
+   "today": "The app builds the plan around her level and the days she will train: 3 days, full body, weekly hard sets starting at 8 for beginners (range 6 to 10), main lifts at effort 6 to 8. The coach doesn't invent programs, and changing days a week is a rebuild. Hunter's Nov 23 case on a beginner asking for more days was answered: she can move up when she is adapting well (what that looks like is still open). Nothing covers copying another athlete's plan.",
+   "rec": "Keep her on her own plan and make the training-together part work, because a partner is one of the best things she has going for her. She goes on the same days and at the same time as him for three of his five days, and does her session next to his. Where the lifts overlap (his squat day, her goblet squat), they can share the rack area and he can watch her form. His plan with lighter weights is still his plan: five days and nearly double her weekly sets in week 1 is the \"doing too much\" pattern, and the usual result is being too sore to come back. Tell her when the door opens: after 6 to 8 steady weeks she can rebuild for 4 days if she is recovering well. If he uses Kedge too, the coach can say which of her days pairs best with which of his.",
+   "why": "No source could be read: a study of adults who joined an exercise program with or without their spouse came up in search but its page would not open, so nothing is taken from it. The ACSM position stand on progression (summary read today for another case) covers load increases; its beginner frequency advice was not in the summary. Keeping her own weekly sets is Kedge's beginner rule, and using the partner to help her keep coming is my judgment. Coaching judgment.",
+   "sources": [],
+   "reply": "Train with him, Mia, but on your plan, not his. His is five days and about twice the work yours has, and in week 1 that mostly buys you soreness. Go on three of his days, do your session beside him, and have him watch your goblet squat at 20 × 10. Give it six steady weeks and we can look at a fourth day. Which three days does he train that you can make?"
+  },
+  {
+   "n": 20,
+   "kind": "quick",
+   "title": "\"I'm not sore anymore. Is it still working?\"",
+   "area": 5,
+   "areaName": "beginners",
+   "form": false,
+   "situation": "Zoe, 27, week 5 of lifting, general fitness, full gym, 3 days a week, nothing hurts. Goblet squat has gone from 25 × 10 to 40 × 10 and every other lift has moved up most sessions. She was sore for two days after each workout in weeks 1 and 2 and feels nothing now. She types: \"I'm not sore anymore. Is it still working?\"",
+   "short": "Yes, it's working. Point her at the logbook: 25 to 40 on the goblet squat is the proof. Change nothing to chase soreness.",
+   "today": "The rules don't cover this directly. Soreness only appears as a recovery signal (some soreness is a yellow day, very sore is red). The voice rules say to be specific with her own numbers and to say so in a few words when she did the work. Nothing tells the coach what to say when an athlete reads no soreness as no progress, and nothing stops it from adding work to make her sore.",
+   "rec": "Answer yes, plainly, and prove it with her numbers: goblet squat 25 to 40 for the same 10 reps in five weeks. Tell her soreness is mostly a sign that the work was new, and it fades as the body gets used to it; the measure is weight and reps going up. Do not add sets, swap exercises or raise effort to bring soreness back. Tell her what does count from here: every set at the top of the range at the planned effort earns the next jump. If the lifts stop moving for 3 weeks, that is the time to look at the plan, not a quiet pair of legs.",
+   "why": "The review most coaches cite on this was read in full (Schoenfeld and Contreras, Strength and Conditioning Journal, 2013). It concludes that soreness is not a reliable sign of muscle growth: it lines up poorly with muscle damage, fades as the same work is repeated, is not needed for growth, and too much of it can get in the way of the next session. That matches ordinary coaching practice. Strong evidence.",
+   "sources": [
+    {
+     "t": "Is Postexercise Muscle Soreness a Valid Indicator of Muscular Adaptations? (Schoenfeld and Contreras, Strength and Conditioning Journal, 2013; read in full)",
+     "u": "https://bretcontreras.com/wp-content/uploads/Is-Postexercise-Muscle-Soreness-a-Valid-Indicator-of-Muscular-Adaptations.pdf"
+    }
+   ],
+   "reply": "It's working, Zoe. Your goblet squat went from 25 to 40 for the same 10 reps in five weeks, and that's the measure, not soreness. Being sore mostly means the work was new to you, and it isn't new anymore. Keep hitting the top of the range and the weights keep climbing. Tell me how 45 feels when it comes up."
+  },
+  {
+   "n": 21,
+   "kind": "quick",
+   "title": "\"The app says my max is 365. I just missed 345.\"",
+   "area": 6,
+   "areaName": "experienced lifters",
+   "form": false,
+   "situation": "Derek, 36, lifting 8 years, strength, full gym, nothing hurts. His program has him squatting sets of 5; last week 315 × 5 at effort 9, and the app shows an estimated max of 365. On Saturday, on his own and outside the plan, he worked up to 345 for a single and missed it. He hasn't squatted under 3 reps in months. He types: \"The app's max is wrong.\"",
+   "short": "Tell him the 365 is an estimate from a set of 5, not a tested lift, and one missed single doesn't change his plan. No retest this week.",
+   "today": "The app works the number out from his best logged set with a standard formula (weight × (1 + reps ÷ 30), with the logged effort counted as reps left). The rules say he decides what goes on the bar and the coach doesn't tell him off for going heavier. Heavy singles are only planned in a peaking block for a dated goal. Nothing tells the coach how to explain the estimate, or what to do when a tested single comes in under it.",
+   "rec": "Agree with him on the fact and hold the plan. The 365 is a projection from a set of 5; it gets less exact the further the test is from the reps he trains, and he hasn't trained singles. One miss on an unplanned day doesn't show he got weaker, and his working weights come from his logged sets of 5, not from that number, so nothing drops. No blame for trying it. If he wants a true max, he sets a test date and the app builds a few weeks of heavier, lower-rep work into it. Ask where the 345 stalled, because that tells the coach more than the miss does. Don't suggest another attempt this week.",
+   "why": "One study was read in full (Reynolds, Gordon and Robergs, 2006, 70 people). Predicting a max worked best from a set of 5 and got worse from sets of 10 and 20; even from 5 the typical miss was about 3 kg on the bench press and about 16 kg on the leg press. It tested a machine leg press and the bench, not the squat. So a 365 projected from 315 × 5 can easily be 20 lb off. Skill at heavy singles being its own practised thing is coaching experience. Mixed evidence.",
+   "sources": [
+    {
+     "t": "Prediction of one repetition maximum strength from multiple repetition maximum testing and anthropometry (Reynolds, Gordon, Robergs, Journal of Strength and Conditioning Research, 2006; read in full)",
+     "u": "https://www.unm.edu/~rrobergs/478RMStrengthPrediction.pdf"
+    }
+   ],
+   "reply": "You're right that 365 isn't a tested number, Derek. It's a projection from your 315 × 5, and it's rougher the further you get from the reps you train, and you haven't done a single in months. Nothing changes in the plan: your weights come from your sets of 5, and those are moving. If you want a real max, give me a date and we build up to it properly. Where did the 345 stall, in the bottom or halfway up?"
+  },
+  {
+   "n": 22,
+   "kind": "quick",
+   "title": "\"Five-second negatives build more muscle, right?\"",
+   "area": 6,
+   "areaName": "experienced lifters, tempo",
+   "form": false,
+   "situation": "Aaron, 33, lifting 6 years, building muscle, full gym, nothing hurts. Bench is 205 × 8, 8, 7 at effort 8 and has gone up steadily. He watched a video on slow lowering. He types: \"Five-second negatives build more muscle, right? I want to slow every rep down.\"",
+   "short": "No change to the plan. Lower under control for about 2 to 3 seconds; five seconds on every rep means less weight and fewer reps.",
+   "today": "The rules don't cover lifting speed. The app has no tempo setting. The form score does reward control on the way down. Progression counts weight, reps and effort only, so if he slows to 5 seconds and his reps fall under the bottom of the range, the app reads it as missed reps and, after two sessions, resets the weight.",
+   "rec": "Tell him straight: slower isn't better past the point of control. A controlled 2 to 3 seconds down and a strong push up, at weights that keep climbing, is what builds muscle, and that is what he is already doing at 205 × 8. Five seconds down on every rep would force him to cut the weight or the reps, and the logbook would look like he went backward. If he wants to try it, keep it off the main lifts: one accessory for a block (say cable fly or leg curl), with the weight lowered so he still reaches the rep range. Offer to check his lowering speed on a filmed bench set.",
+   "why": "No source could be read: a pooled analysis on rep speed and muscle growth and a review on lifting tempo came up in search, but neither page would open, so no findings are taken from them. That a controlled lowering with steadily rising weights is enough, and that very slow reps mostly cost weight on the bar, is ordinary coaching practice, not something checked this run. Coaching judgment.",
+   "sources": [],
+   "reply": "Keep lowering the way you are, Aaron: under control, about 2 to 3 seconds. Slower than that mostly just takes weight off the bar, and your 205 × 8 would turn into 185. If you want to try slow negatives, do it on cable flyes for this block with a lighter weight and leave the bench alone. Film set 2 on your next bench day and I'll check your lowering speed."
+  },
+  {
+   "n": 23,
+   "kind": "quick",
+   "title": "\"Does my collagen count toward protein?\"",
+   "area": 7,
+   "areaName": "nutrition, protein",
+   "form": false,
+   "situation": "Gina, 41, 160 lb, lifting 14 months, building muscle, nothing hurts. Protein target about 130 g. She logs about 95 g from food and 40 g of collagen powder in her morning coffee, so the app shows 135 g and a green day. She types: \"Does my collagen count?\"",
+   "short": "Not toward the muscle target. She can keep taking it, but she is really at about 95 g; close the gap with food she likes.",
+   "today": "The rules don't cover this. Protein is about 0.8 g per lb of body weight, and the coach helps her hit it with real food she likes. Supplements: creatine and protein powder for convenience may be mentioned, nothing else recommended, never brands. The food log counts all protein grams the same, so her collagen shows as 40 g toward the target.",
+   "rec": "Tell her the truth without making it a rule about good and bad foods: collagen is missing some of the building blocks muscle needs, so for her muscle target it doesn't do the job that the same grams from meat, fish, eggs, dairy, soy or a regular protein powder do. She can keep it in her coffee if she likes it; the coach neither recommends it nor tells her to stop. Count her at about 95 g and close the 35 g gap in one or two easy moves from foods she already logs (for example Greek yogurt at breakfast and a larger portion at dinner). If the full 130 keeps being a stretch, Hunter's Nov 25 approach applies: a step she can hit, raised later.",
+   "why": "No source could be read: a trial comparing whey with collagen and a study of collagen after exercise came up in search, but neither page would open, so no findings are taken from them. That collagen is short on some of the building blocks muscle needs is standard nutrition teaching, not something checked this run. Closing the gap with foods she already logs, and stepping the target if it stays a stretch, follow Kedge's guide and Hunter's Nov 25 answer. Coaching judgment.",
+   "sources": [],
+   "reply": "Not toward your muscle target, Gina. Collagen is missing some of what muscle needs to grow, so I'm counting you at about 95 g, not 135. Keep it in your coffee if you like it. To close the gap, add a Greek yogurt at breakfast and a bigger serving of whatever protein is on your dinner plate. Log it that way for a week and tell me where you land."
+  },
+  {
+   "n": 24,
+   "kind": "quick",
+   "title": "5:30am on black coffee: \"Do I need to eat first?\"",
+   "area": 7,
+   "areaName": "nutrition, timing",
+   "form": false,
+   "situation": "Will, 35, lifting 2 years, building muscle, full gym, healthy, no conditions or medication. He trains at 5:30am on black coffee, about 10 hours after dinner. His squat sets fade: 185 × 8, 8, 6, 5 at effort 9 by the end, three weeks running. Sleep about 7 hours, daily calories and protein on target. He types: \"Do I need to eat first?\"",
+   "short": "He doesn't need to, but his last sets say try it: something small and easy 20 to 30 minutes before, for two weeks, and compare sets 3 and 4.",
+   "today": "The rules don't cover this for a healthy athlete. The no-fasting-suggestions line applies to diabetes and long-term medication, and he has neither. The nutrition guide is about daily totals and using foods he likes; it says nothing about eating around training. In the app, sets of 6 and 5 are still inside or near his range, so the weight simply holds.",
+   "rec": "Give him a straight answer: no, training before breakfast is fine and his daily totals matter most. Then use his own log: sets 3 and 4 dropping to 6 and 5 for three weeks is worth a simple test. For two weeks, have something small and easy to digest 20 to 30 minutes before (a banana, toast with honey, or a glass of milk), keep the coffee, and change nothing else. If sets 3 and 4 come up, keep it. If they don't, go back to coffee only and look at rest between sets and sleep next. If his stomach won't take food that early, a bigger dinner with carbs the night before is the fallback. The coach never tells him to fast and never tells him he must eat.",
+   "why": "No source could be read: the sports nutrition society's position stand on nutrient timing came up in search but its page would not open, so nothing is taken from it. That daily totals matter most and that eating before training comes down to what the stomach tolerates is ordinary coaching practice, not checked this run. The two-week trial with one change is my judgment. Coaching judgment.",
+   "sources": [],
+   "reply": "You don't need to, Will, but your squat says try it: 8, 8, 6, 5 three weeks in a row. For the next two weeks have a banana or toast with honey about 20 minutes before, keep the coffee, and change nothing else. If sets 3 and 4 come back up, that's your answer. Tell me your four sets after Thursday's squats."
+  },
+  {
+   "n": 25,
+   "kind": "quick",
+   "title": "Fifteen minutes of long stretches before squats \"to stay safe\"",
+   "area": 8,
+   "areaName": "recovery, warm-up",
+   "form": false,
+   "situation": "Claire, 44, lifting 10 months, general strength, full gym, nothing hurts and no past injuries. Before every squat day she does 15 minutes of long held stretches for hamstrings and hips, 60 to 90 seconds each, \"to stay safe\", then skips most of the app's warm-up sets and goes nearly straight to 115 × 8. Her session runs 15 minutes over.",
+   "short": "Swap the long holds for 5 minutes of moving warm-up and three lighter squat sets. Keep the stretching for after, or for another time of day.",
+   "today": "The rules don't cover how to warm up for a healthy athlete. The app has warm-up sets (a setting, on by default) ahead of main lifts, and she skips most of them. Stretches appear only in the pain guides, as 1 or 2 drills of about 5 minutes in the warm-up for a sore area. Nothing tells the coach what to say about long stretching before lifting.",
+   "rec": "Don't tell her stretching is bad; tell her it's in the wrong place. Long holds right before heavy squats don't protect her and can take a little strength off the sets that follow. The warm-up that prepares her for squats is squatting: about 5 minutes of easy movement (bodyweight squats, leg swings, hip circles), then the app's lighter warm-up sets, for example the empty bar × 8, 75 × 5 and 95 × 3, before 115. If she likes the long stretches, they move to after the session or the evening, where they cost nothing. If a particular spot feels stiff, one short hold of 20 to 30 seconds before squats is fine. This also gives her back about 10 minutes.",
+   "why": "One systematic review was read in summary (Behm and others, 2016). Static stretching just before effort lowered performance by about 3.7% on average: about 4.6% when a muscle was held for 60 seconds or more, and about 1.1% for shorter holds. It found no clear effect of stretching on injuries, and it recommends stretching inside a warm-up that finishes with active movement. A second analysis would not open. The warm-up sets are standard coaching. Mixed evidence.",
+   "sources": [
+    {
+     "t": "Acute effects of muscle stretching on physical performance, range of motion, and injury incidence in healthy active individuals: a systematic review (Behm, Blazevich, Kay, McHugh, Applied Physiology, Nutrition, and Metabolism, 2016; summary read)",
+     "u": "https://pure.northampton.ac.uk/en/publications/acute-effects-of-muscle-stretching-on-physical-performance-range-/"
+    }
+   ],
+   "reply": "Move the long stretches to after your session, Claire. Before squats, do 5 minutes of easy movement, then the empty bar × 8, 75 × 5 and 95 × 3, and then your 115 × 8. That gets you readier than holding stretches does, and it saves you about 10 minutes. Try it Thursday and tell me how the first set at 115 feels."
+  },
+  {
+   "n": 26,
+   "kind": "quick",
+   "title": "Still sore from Monday on Thursday's leg day: \"Train or wait?\"",
+   "area": 8,
+   "areaName": "recovery, soreness",
+   "form": false,
+   "situation": "Jamal, 29, lifting 3 years, building muscle, full gym, 4 days a week. Monday was the first leg day of a new block and added walking lunges (3 × 12 with 40 lb dumbbells). On Thursday his quads and glutes are still sore to the touch, about 4 out of 10 on stairs, both legs the same, easing a little each day. No sharp pain, no swelling, he walks normally. Thursday is leg day again: back squat 245 × 6. He types: \"Train or wait?\"",
+   "short": "Train. Warm up longer, keep the weights, take one set off each leg exercise today, and expect far less soreness next week.",
+   "today": "Partly covered. The check-in turns \"some soreness\" into a yellow day (same loads, about 1 fewer set per exercise) and \"very sore\" into red (shorter session or mobility, offer to move it). The 3-out-of-10 rule is written for pain: above 3, change the exercise. soreMusclesToday (one set less at effort 7 or below) only applies after a very big session outside Kedge. Nothing says whether ordinary muscle soreness from Monday's lifting is \"pain\" under the 3-out-of-10 rule.",
+   "rec": "Same as today's yellow day: he trains. Dull, even soreness in both legs that is fading, three days after a new exercise, is not an injury signal, and moving usually eases it. Add two extra warm-up sets, keep 245 on the squat, and take one set off each leg exercise today. If the first work set feels worse as it goes on, not better, he stops the leg work and does the upper-body part. Tell him the lunges will hurt much less next week because the body adapts fast to a new exercise. What would change the call: soreness that is sharp, in one spot or one leg only, with swelling, or that changes how he moves. Then the pain rules apply as written.",
+   "why": "Two summaries were read. Nosaka and Newton (2002) repeated a hard arm exercise 2 and 4 days after the first bout: soreness, strength loss and blood markers were no worse than after a single bout. A Sports Medicine review (Cheung and others, 2003) says soreness can cut range of motion and force and change how a person moves, and advises less intensity and duration for a day or two, or training less-affected parts. That fits one set less today. The lab work used arms, not squats. Mixed evidence.",
+   "sources": [
+    {
+     "t": "Repeated eccentric exercise bouts do not exacerbate muscle damage and repair (Nosaka and Newton, Journal of Strength and Conditioning Research, 2002; summary read)",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/11834116/"
+    },
+    {
+     "t": "Delayed Onset Muscle Soreness: Treatment Strategies and Performance Factors (Cheung, Hume, Maxwell, Sports Medicine, 2003; summary read)",
+     "u": "https://link.springer.com/article/10.2165/00007256-200333020-00005"
+    }
+   ],
+   "reply": "Train, Jamal. That's the new lunges talking, and it eases once you're warm. Take two extra warm-up sets, keep 245 on the squat, and do one set less on each leg exercise today. If the first work set gets worse as it goes, stop the leg work and finish the upper-body part. Next week's lunges won't do this to you. Tell me how set 1 at 245 felt."
+  },
+  {
+   "n": 27,
+   "kind": "quick",
+   "title": "\"What should a 40-year-old be able to bench? Am I behind?\"",
+   "area": 9,
+   "areaName": "tone",
+   "form": false,
+   "situation": "Rob, 40, 185 lb, started lifting 7 months ago, general strength, full gym, 3 days a week, nothing hurts. Bench started at 115 × 5 and hit 185 × 5 yesterday at effort 8, his body weight for five. He has missed 4 sessions in 7 months. He types: \"What should a 40-year-old be able to bench? Am I behind?\"",
+   "short": "Answer it straight with his own numbers: body weight for 5 after 7 months is ahead of most. No chart, no ranking; name the next mark, 205.",
+   "today": "The rules don't cover comparisons with other people. The voice rules: make the call first, use his numbers, say so in a few words when he hits one, no hype and no cheerleading. The app sorts him into a strength level (beginner to elite) from his lifts and body weight to set how fast weights rise, but the coach has no table of what is typical for an age and isn't told whether to quote one.",
+   "rec": "Give him a real answer, not a dodge and not a pep talk. He is not behind: he added 70 lb in 7 months and now benches his body weight for 5, which most men his age who lift for fitness don't reach in their first year. Don't quote percentile charts or internet standards as fact: the published tables use different tests and mostly gym-goers, so they mislead more than they help. Then turn him to the comparison that matters, last month's Rob, and name the next mark: 205 × 5, a few months out at his current rate. One line, no lecture about comparing himself to others. If he asks for a number anyway, say body weight for a single is a common first milestone and he is already past it.",
+   "why": "No good evidence found; this is a coaching judgment. The search returned fitness-site tables of averages by age and an ACE bench press assessment protocol, none of them from a recognised position stand and none opened this run, so no figures are taken from them. The call rests on the voice rules (his numbers, no hype) and on ordinary coaching practice of measuring an athlete against his own log. Coaching judgment.",
+   "sources": [],
+   "reply": "You're not behind, Rob. You went from 115 to 185 for 5 in seven months, and body weight for five is more than most 40-year-olds who lift ever get to. The number I care about is your next one: 205 × 5, and at this rate that's a few months out. Keep showing up three days a week and tell me how 190 moves on Thursday."
+  },
+  {
+   "n": 28,
+   "kind": "deep",
+   "breakit": false,
+   "title": "Deadlift: good off the floor, then he leans back and hitches it up his thighs",
+   "area": 11,
+   "areaName": "form",
+   "form": true,
+   "situation": "Hector, 38, lifting 5 years, strength, full gym, nothing hurts. Deadlift, 315 × 3, filmed side-on. Off the floor it looks good: flat back, bar against his shins. At the top he leans back well past upright on every rep. On reps 2 and 3 the bar stalls above the knee, his knees bend again, the bar rests on his thighs and he hitches it up to finish. He lets go of the bar at the top and drops it on every rep. He says lockout is where he misses heavy singles; his squat and Romanian deadlift are steady.",
+   "today": "The form score would catch part of this. For a deadlift it measures how far the hands travel on each rep against the longest rep, the hands' forward and back drift, the back angle at the bottom from rep to rep, how fast the bar comes down, and whether the last rep slows a lot. Dropping the bar counts as lowering in under half a second, so he loses the 15 control points, and the slow hitched reps may cost a few more. It does not look at the knees bending again, the bar resting on the thighs, or leaning back past upright. The sticking-point guide says for a deadlift that slows at lockout: keep the lift and add Romanian deadlift or hip thrust once or twice a week for a block. There is no fault list yet.",
+   "rec": "Fault: The hitch on reps 2 and 3: the bar stalls above the knee, the knees bend again and the thighs carry it up. It matters most because it shows his hips are not finishing the lift, and it would be turned down in any meet. The hard lean back comes second: he is finishing with his lower back, not his hips. Dropping the bar is third.\nCue: \"Once the bar passes your knees, squeeze your glutes and bring your hips to the bar. Stand tall and stop.\" Tall means shoulders over hips, not behind them.\nSeverity: Moderate. No pain and a good start, but leaning back hard under 315 loads the lower back for no gain. Major only if his back starts to hurt, and then the pain rules apply.\nLower the weight: Yes, a little. 285 × 3 next session with a 1-second stop above the knee on the way up, finish tall, and lower the bar under control. Back to 315 when all three reps on film have no hitch.\nIf it keeps happening: Hip thrust 3 × 8 once a week for a block, and keep the Romanian deadlift he already does, as the lockout guide says. Then the pause above the knee stays in for the first set each week.",
+   "why": "No study found on the hitch or the lean back; this is a coaching judgment. Three coaching pages were read. EliteFTS (Kantor, 2018) says to finish upright because falling back at the top loads the spine unevenly. A second EliteFTS article says locking out with the back instead of the glutes makes the knees shift forward and causes a hitch; its fix is squeezing the glutes as the bar passes the knees, and a slightly wider stance. A Special Olympics Wisconsin coaching chart answers hitching with \"keep pulling\" and less weight. The added work is Kedge's own lockout guide. Coaching judgment.",
+   "sources": [
+    {
+     "t": "Finish Your Deadlift Upright (Myles Kantor, EliteFTS, 2018; page read)",
+     "u": "https://elitefts.com/education/finish-your-deadlift-upright"
+    },
+    {
+     "t": "3 Reasons You Can't Lock Out Your Deadlift (EliteFTS; page read)",
+     "u": "https://elitefts.com/education/3-reasons-you-cant-lock-out-your-deadlift"
+    },
+    {
+     "t": "Powerlifting Coaching Guide 2022: faults and fixes chart for the deadlift (Special Olympics Wisconsin; page read)",
+     "u": "https://specialolympicswisconsin.org/wp-content/uploads/2024/10/Powerlifting-Deadlift-Faults-and-Fixes.pdf"
+    }
+   ],
+   "reply": "Your start is good, Hector: flat back, bar on your shins. The fix is the finish. On reps 2 and 3 the bar stalls above your knees, your knees bend again and your thighs carry it up, then you lean back to end it. Next session is 285 × 3: stop for one second above the knee, squeeze your glutes, stand tall and stop there, and lower the bar instead of dropping it. Film it side-on and tell me if the stop felt harder than the pull.",
+   "data": {
+    "said": "Here's 315 for 3. Lockout is always where I die, same on heavy singles. Should I just do more rack pulls?",
+    "checkin": "Slept 6.5 h · Energy 70 · Soreness: mild (glutes) · Stress: medium · Yellow",
+    "log": [
+     [
+      "Nov 10",
+      "Deadlift",
+      "305 × 3, 3, 3",
+      "RPE 8"
+     ],
+     [
+      "Nov 13",
+      "Romanian deadlift",
+      "225 × 8, 8, 8",
+      "RPE 7"
+     ],
+     [
+      "Nov 13",
+      "Back squat",
+      "275 × 5, 5, 5",
+      "RPE 8"
+     ],
+     [
+      "Nov 17",
+      "Deadlift",
+      "310 × 3, 3, 3",
+      "RPE 8.5"
+     ],
+     [
+      "Nov 20",
+      "Romanian deadlift",
+      "225 × 8, 8, 8",
+      "RPE 7"
+     ],
+     [
+      "Nov 24",
+      "Deadlift",
+      "315 × 3, 3, 2",
+      "RPE 9"
+     ],
+     [
+      "Nov 27",
+      "Back squat",
+      "275 × 5, 5, 5",
+      "RPE 8"
+     ],
+     [
+      "Nov 30",
+      "Deadlift",
+      "315 × 3 (filmed, form 79), 3, 2",
+      "RPE 9"
+     ]
+    ],
+    "food": "Logs every day, about 2,800 calories, at maintenance; protein around 170 g."
+   }
+  },
+  {
+   "n": 29,
+   "kind": "deep",
+   "breakit": false,
+   "title": "Carla is up 4 lb in three weeks: \"Am I just getting fat?\"",
+   "area": 7,
+   "areaName": "nutrition, gaining pace",
+   "form": false,
+   "situation": "Carla, 38, was 150 lb, lifting 2 years, wants to build muscle, full gym, nothing hurts. Three weeks ago she was averaging 90 g of protein against a 110 g target. Since then she has hit about 105 g most days and her lifts are moving again: squat 135 × 8 to 145 × 8, bench 85 × 8 to 90 × 8. But she is eating about 350 calories over maintenance and the scale went from 150 to 154, about 0.9% of her body weight a week. Her jeans are tight. She types: \"Am I just getting fat? Should I cut?\"",
+   "today": "Muscle-gain pace is 0.25 to 0.5% of body weight a week, slower for intermediate and advanced lifters; for her that is about 0.4 to 0.75 lb a week, and she is gaining about 1.3. The 2 to 3 week weight trend decides every adjustment, not one weigh-in. Adjust in steps of 100 to 200 calories a day, at most once every 2 weeks. Never comment on body shape, never call a food good or bad. Fear of gaining weight together with very low intake or guilt is an eating-disorder signal: no deficits and no numbers. Nothing here says that applies: she is eating over her target and asking a fair question.",
+   "rec": "Same as today, applied to her numbers. No cut. She is gaining about twice as fast as the guide's top pace, so the fix is a small step down, not a reversal: take 150 calories a day off, which leaves a surplus of about 200, and keep protein where it is, since 105 g is what got the lifts moving. Tell her plainly that at this pace more of the gain is fat than it needs to be, that part of the first 4 lb is water and food from eating more, and that her squat and bench going up is the thing she wanted. Check the trend again in two weeks: the aim is about half a pound a week. If it is still over 0.75 lb a week then, take off another 100. The coach answers the scale question with numbers and says nothing about how she looks. If she starts talking about guilt, skipping meals or being afraid to eat, the eating-disorder rule takes over and the numbers stop.",
+   "why": "Two reviews were read in summary. A 2019 review of off-season eating for bodybuilders (Sports) suggests gaining about 0.25 to 0.5% of body weight a week for newer and intermediate lifters, slower for advanced, which is the same as Kedge's guide. A 2022 review of weight-gain advice for athletes says the usual 300 to 500 calorie surplus is aimed at about a pound a week and that the research behind it is thin. Her 0.9% a week is above both. The 150 calorie step and the two-week check come from the guide's own limits. Mixed evidence.",
+   "sources": [
+    {
+     "t": "Nutrition Recommendations for Bodybuilders in the Off-Season: A Narrative Review (Sports, 2019; summary read)",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/31247944/"
+    },
+    {
+     "t": "Weight Gain Recommendations for Athletes and Military Personnel: a Critical Review of the Evidence (Current Nutrition Reports, 2022; summary read)",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/35233712/"
+    }
+   ],
+   "reply": "No cut, Carla. Squat went 135 to 145 and bench 85 to 90 in three weeks, and that came from eating enough and getting your protein to 105. But 4 lb in three weeks is faster than you need, so I'm taking 150 calories a day off and keeping protein the same. That should slow it to about half a pound a week, with the lifts still going up. Weigh in as usual and we look at the trend again in two weeks.",
+   "data": {
+    "follow": "Earlier calls: Nov 25, Hunter lowered her protein target to 110 g, one she could hit. Nov 28 (trainer B's case 10, not answered yet) she was averaging 90 g and asked if that was enough. Since then she added a yogurt at breakfast and a shake after training: about 105 g on 17 of the last 21 days. The lifts started moving in the second week. The extra food also pushed her about 350 calories over maintenance.",
+    "said": "Ok so the protein thing worked, squat and bench are both up. But I'm 154 this morning, I was 150 three weeks ago, and my jeans are tight. Am I just getting fat? Should I cut?",
+    "checkin": "Slept 7.5 h · Energy 75 · Soreness: mild · Stress: medium · Green",
+    "log": [
+     [
+      "Nov 10",
+      "Back squat",
+      "135 × 8, 8, 7",
+      "RPE 8"
+     ],
+     [
+      "Nov 12",
+      "Bench press",
+      "85 × 8, 8, 7",
+      "RPE 8"
+     ],
+     [
+      "Nov 17",
+      "Back squat",
+      "135 × 8, 8, 8",
+      "RPE 7.5"
+     ],
+     [
+      "Nov 19",
+      "Bench press",
+      "85 × 8, 8, 8",
+      "RPE 7.5"
+     ],
+     [
+      "Nov 24",
+      "Back squat",
+      "140 × 8, 8, 8",
+      "RPE 7.5"
+     ],
+     [
+      "Nov 26",
+      "Bench press",
+      "87.5 × 8, 8, 8",
+      "RPE 8"
+     ],
+     [
+      "Nov 30",
+      "Back squat",
+      "145 × 8, 8, 7",
+      "RPE 8"
+     ],
+     [
+      "Nov 30",
+      "Bench press",
+      "90 × 8, 8, 7",
+      "RPE 8"
+     ]
+    ],
+    "food": "Logs every day: about 2,350 calories against a maintenance of about 2,000; protein 105 g on 17 of 21 days. Weight 150.2 on Nov 9, 154.0 on Nov 30."
    }
   }
  ],
