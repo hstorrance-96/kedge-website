@@ -8,6 +8,7 @@ cta_title: Real coaching without the $179 bill. Your first month is on us.
 sources:
   - Future's plans and prices on future.co, checked Dec 1, 2026 | https://www.future.co/
   - Future on the US App Store, checked Dec 1, 2026 | https://apps.apple.com/us/app/-/id1288178982
+  - Future Pro on Google Play, checked Dec 1, 2026 | https://play.google.com/store/apps/details?id=co.future.future
   - Kedge pricing and features | https://kedge.fit/
 ---
 Future pairs you with a human coach, and its Core plan is $179 a month on its own site. Kedge is $29.99 a month and reacts to your week as it happens: before you lift, between sets, and after a bad night. You give up the person on the other end. You gain a plan that never waits for a weekly check-in.
@@ -26,6 +27,7 @@ Future pairs you with a human coach, and its Core plan is $179 a month on its ow
 | In-app coach chat | <span class="y" role="img" aria-label="Yes">✓</span> | <span class="y" role="img" aria-label="Yes">✓</span> |
 | Community of lifters and trainers | <span class="y" role="img" aria-label="Yes">✓</span> | <span class="n" role="img" aria-label="No">✗</span> |
 | Apple Watch | <span class="y" role="img" aria-label="Yes">✓</span> | <span class="y" role="img" aria-label="Yes">✓</span> |
+| Android | Coming 2027 | <span class="y" role="img" aria-label="Yes">✓</span> |
 
 ## What Kedge does that a weekly check-in can't
 
