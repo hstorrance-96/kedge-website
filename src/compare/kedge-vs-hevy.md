@@ -3,7 +3,7 @@ title: "Kedge vs Hevy: a workout log or a coach?"
 description: Kedge vs Hevy compared on programming, adapting to your week, food logging, form checks, coach chat and community, and what you get when the app does the thinking.
 date: 2026-12-01
 checked: 2026-12-01
-status: draft
+status: live
 cta_title: Stop planning your own workouts. Your first month is on us.
 sources:
   - Hevy on the US App Store (prices, features), checked Dec 1, 2026 | https://apps.apple.com/us/app/hevy-gym-log-workout-tracker/id1458862350

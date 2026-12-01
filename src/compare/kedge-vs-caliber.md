@@ -3,7 +3,7 @@ title: "Kedge vs Caliber: coaching without the $200 tier"
 description: Kedge vs Caliber compared on price, adapting to your week, food logging, form checks, coach chat and community, and where Kedge includes what Caliber charges $200 a month for.
 date: 2026-12-01
 checked: 2026-12-01
-status: draft
+status: live
 cta_title: Coaching-level features at app price. Your first month is on us.
 sources:
   - Caliber on the US App Store (prices, features), checked Dec 1, 2026 | https://apps.apple.com/us/app/caliber/id1482405410
