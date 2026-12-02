@@ -8,7 +8,7 @@
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: https:; media-src https://jkaszobhblvpupaayyoy.supabase.co; connect-src https://jkaszobhblvpupaayyoy.supabase.co; frame-src 'self'; base-uri 'none'; form-action 'none'">
 <title>Kedge admin</title>
 <link rel="icon" href="/favicon.svg">
-<link rel="stylesheet" href="admin.css?v=20261202b">
+<link rel="stylesheet" href="admin.css?v=20261202c">
 </head>
 <body>
 <header class="top">
@@ -107,6 +107,11 @@
       </div>
       <ul id="health-list" class="checks"></ul>
     </div>
+    <div class="row" style="margin-top:10px">
+      <button id="run-collect" class="ghost">Collect numbers now</button>
+      <button id="run-inbox" class="ghost">Check agent inbox now</button>
+      <span id="runmsg" class="muted small"></span>
+    </div>
   </section>
 
   <section id="members">
@@ -189,15 +194,6 @@
     <div id="feed" class="items"></div>
   </section>
 
-  <section>
-    <h2>Connections</h2>
-    <ul id="connections" class="connections"></ul>
-    <div class="row">
-      <button id="run-collect" class="ghost">Collect numbers now</button>
-      <button id="run-inbox" class="ghost">Check agent inbox now</button>
-      <span id="runmsg" class="muted small"></span>
-    </div>
-  </section>
   </div>
 </main>
 
@@ -219,9 +215,9 @@
   </article>
 </template>
 
-<script src="school.js?v=20261202b"></script>
-<script src="ambassadors.js?v=20261202b"></script>
-<script src="moderation.js?v=20261202b"></script>
-<script src="admin.js?v=20261202b"></script>
+<script src="school.js?v=20261202c"></script>
+<script src="ambassadors.js?v=20261202c"></script>
+<script src="moderation.js?v=20261202c"></script>
+<script src="admin.js?v=20261202c"></script>
 </body>
 </html>

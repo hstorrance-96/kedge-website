@@ -138,7 +138,7 @@ function render() {
   const latest = (data.history || [])[0];
   $("asof").textContent = latest ? `Live now · nightly snapshot ${latest.day}` : "Live now";
 
-  renderHealth(data.health);
+  renderHealth(withConnections(data.health, data));
   renderExpiries(data.expiries || []);
 
   const snap = latest?.data || {};
@@ -236,15 +236,6 @@ function render() {
     d.append(box); $("feed").append(d);
   }
   window.renderSchool?.(items, itemCard);
-
-  const conn = $("connections"); conn.replaceChildren();
-  const names = { github: "GitHub (agents' inbox, merging)", email: "Brevo email (notifications)", waitlist: "Brevo waitlist list",
-    sentry: "Sentry (crashes)", revenuecat: "RevenueCat (subscriptions)" };
-  for (const [k, label] of Object.entries(names)) conn.append(el("li", data.connected?.[k] ? { class: "on" } : {}, label));
-  const pool = data.offerCodesLeft || {};
-  conn.append(el("li", (pool.friend > 0 && pool.referrer > 0) ? { class: "on" } : {},
-    `Referral free-month codes left: ${pool.friend ?? 0} for friends, ${pool.referrer ?? 0} for referrers`));
-  conn.append(el("li", pool.ambassador > 0 ? { class: "on" } : {}, `Ambassador Coach Pro codes left: ${pool.ambassador ?? 0}`));
 
   // Reported coach replies
   const reports = data.reports || [];
@@ -372,6 +363,22 @@ function itemCard(it) {
 // ── Health line and expiries ──────────────────────────────────────
 const HEALTH_TITLE = { ok: "Everything is working", warn: "Something needs a look", bad: "Something is broken" };
 const STATE_WORD = { ok: "Working", warn: "Needs a look", bad: "Broken", off: "Not set up" };
+
+// The connections that aren't health checks yet, as extra rows in the same list (Hunter, Dec 2: all in one place).
+function withConnections(h, d) {
+  if (!h) return h;
+  const pool = d.offerCodesLeft || {};
+  const extra = [
+    d.connected?.waitlist
+      ? { name: "Waitlist list", state: "ok", detail: "Brevo's waitlist list is connected." }
+      : { name: "Waitlist list", state: "off", detail: "Brevo's waitlist list isn't connected." },
+    { name: "Referral codes", state: (pool.friend > 0 && pool.referrer > 0) ? "ok" : "off",
+      detail: `Free-month codes left: ${pool.friend ?? 0} for friends, ${pool.referrer ?? 0} for referrers.` },
+    { name: "Ambassador codes", state: pool.ambassador > 0 ? "ok" : "off", detail: `Coach Pro codes left: ${pool.ambassador ?? 0}.` },
+  ];
+  const have = new Set(h.checks.map((c) => c.name));
+  return { ...h, checks: [...h.checks, ...extra.filter((c) => !have.has(c.name))] };
+}
 
 function renderHealth(h) {
   const list = $("health-list"); list.replaceChildren();
