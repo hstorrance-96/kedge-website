@@ -517,14 +517,33 @@ for (const who of ["beta", "waitlist"]) {
 
 // Members: everyone in one table, filter by name or email, switch Beta tester and free Coach Pro one at a time or in bulk.
 let members = [];
+let realMembers = [];
+let sampleMode = false;
 const picked = new Set();
+// 15 made-up members to preview the table. Never sent to the server.
+function sampleMembers() {
+  const names = ["Marcus Bell", "Dana Ortiz", "Tyler Nguyen", "Priya Shah", "Jordan Reese", "Sam Keller", "Alexis Moore",
+    "Chris Patel", "Morgan Lee", null, "Riley Brooks", "Devin Carter", "Jamie Fox", "Taylor Kim", "Casey Wright"];
+  const plans = [null, "monthly", null, "yearly", null, null, "monthly", null, null, null, "yearly", null, null, null, null];
+  return names.map((n, i) => ({
+    id: `sample-${i}`, name: n, email: `${(n || "new.lifter").toLowerCase().replace(/ /g, ".")}@example.com`,
+    joined: new Date(Date.UTC(2026, 11, 1) - i * 86_400_000 * 2).toISOString(), subscription: plans[i],
+    betaTester: i % 3 === 0, freeCoachPro: i === 0 || i === 4,
+  }));
+}
+function setSample(on) {
+  sampleMode = on; picked.clear();
+  members = on ? sampleMembers() : realMembers;
+  $("mem-sample").hidden = !on; $("mem-msg").textContent = "";
+  drawMembers();
+}
 const shown = () => {
   const q = ($("mem-q")?.value || "").trim().toLowerCase();
   return q ? members.filter((m) => `${m.name || ""} ${m.email || ""}`.toLowerCase().includes(q)) : members;
 };
 async function loadComp() {
   if (!$("mem-rows")) return;
-  try { members = (await call({ action: "members" })).members; drawMembers(); }
+  try { realMembers = (await call({ action: "members" })).members; if (!sampleMode) members = realMembers; drawMembers(); }
   catch (e) { $("mem-msg").textContent = e.message; }
 }
 function memSwitch(m, field, label) {
@@ -536,9 +555,11 @@ function memSwitch(m, field, label) {
 function drawMembers() {
   const body = $("mem-rows"); body.replaceChildren();
   const list = shown();
-  if (!list.length) {
-    const td = el("td", { colspan: "7", class: "muted" }, members.length ? "No members match." : "No members yet.");
-    const tr = el("tr"); tr.append(td); body.append(tr);
+  $("mem-empty").hidden = members.length > 0;
+  $("mem-total").textContent = members.length ? (list.length === members.length ? `${members.length} members` : `${list.length} of ${members.length}`) : "";
+  document.querySelector("#members .mem-wrap").hidden = members.length === 0;
+  if (members.length && !list.length) {
+    const tr = el("tr"); tr.append(el("td", { colspan: "7", class: "muted" }, "No members match.")); body.append(tr);
   }
   for (const m of list) {
     const tr = el("tr", picked.has(m.id) ? { class: "picked" } : {});
@@ -558,11 +579,18 @@ function drawMembers() {
 }
 function bulkBar() {
   $("mem-bulk").hidden = picked.size === 0;
-  $("mem-count").textContent = `${picked.size} selected`;
+  $("mem-count").textContent = `${picked.size} selected${sampleMode ? " (sample)" : ""}`;
 }
 async function setMembers(ids, field, on) {
   const what = field === "beta" ? "Beta tester" : "Free Coach Pro";
+  if (!ids.length) return;
   if (ids.length > 1 && !confirm(`Turn ${what} ${on ? "on" : "off"} for ${ids.length} members?`)) return;
+  if (sampleMode) {
+    const key = field === "beta" ? "betaTester" : "freeCoachPro";
+    for (const m of members) if (ids.includes(m.id)) m[key] = on;
+    $("mem-msg").textContent = `Sample only: ${what} ${on ? "on" : "off"} for ${ids.length}. Nothing saved.`;
+    return drawMembers();
+  }
   try {
     const out = await call({ action: "membersSet", ids, field, on, note: ids.length > 1 ? "Bulk from Members table" : "" });
     if (out.error) { $("mem-msg").textContent = out.error; return; }
@@ -574,6 +602,8 @@ async function setMembers(ids, field, on) {
 }
 $("mem-q")?.addEventListener("input", drawMembers);
 $("mem-all")?.addEventListener("change", (ev) => { for (const m of shown()) ev.target.checked ? picked.add(m.id) : picked.delete(m.id); drawMembers(); });
+$("mem-sample-on")?.addEventListener("click", () => setSample(true));
+$("mem-sample-off")?.addEventListener("click", () => setSample(false));
 $("mem-clear")?.addEventListener("click", () => { picked.clear(); drawMembers(); });
 for (const b of document.querySelectorAll("#mem-bulk button[data-field]")) {
   b.addEventListener("click", () => setMembers([...picked], b.dataset.field, b.dataset.on === "true"));
