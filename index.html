@@ -468,6 +468,7 @@ section { padding: 128px 0; }
 .invited { margin: 0 0 12px; font-weight: 600; color: var(--blue); }
 .call .invited { color: #fff; }
 </style>
+<script defer src="/t.js?v=1"></script>
 </head>
 <body>
 <header class="top">
@@ -790,7 +791,10 @@ if (INVITE) {
 
 // Umami Cloud: counts visits and signups per headline.
 var UMAMI_ID = "c7f8feaa-1248-434c-9dfb-aab343dc529a";
-function track(name, data) { try { if (window.umami) window.umami.track(name, data); } catch (e) {} }
+function track(name, data) {
+  try { if (window.umami) window.umami.track(name, data); } catch (e) {}
+  try { if (name !== "headline-view" && window.kedgeEvent) window.kedgeEvent(name); } catch (e) {}   // our own counter (/t.js)
+}
 if (UMAMI_ID && !/\/(preview|new)\//.test(location.pathname)) {
   var um = document.createElement("script");
   um.defer = true; um.src = "https://cloud.umami.is/script.js"; um.setAttribute("data-website-id", UMAMI_ID);
