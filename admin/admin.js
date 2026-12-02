@@ -50,7 +50,7 @@ async function load() {
   try {
     data = await call({ action: "overview" });
   } catch (e) {
-    if (e.locked) { clearToken(); return showLocked("That password didn't work."); }
+    $("app").hidden = false; $("health-title").textContent = `Couldn't load: ${e.message}`; $("health-dot").className = "dot bad"; return;
     $("runmsg").textContent = e.message; return;
   }
   $("locked").hidden = true; $("app").hidden = false; $("refresh").hidden = false; $("signout").hidden = false;
@@ -486,13 +486,6 @@ for (const b of document.querySelectorAll(".tabs button")) {
     tab = b.dataset.agent;
     for (const x of document.querySelectorAll(".tabs button")) x.setAttribute("aria-selected", String(x === b));
     if (data) render();
-  });
-}
-for (const [id, action] of [["run-collect", "collect"], ["run-inbox", "inbox"]]) {
-  $(id).addEventListener("click", async () => {
-    $("runmsg").textContent = "Running…";
-    try { const r = await call({ action }); $("runmsg").textContent = JSON.stringify(r); await load(); }
-    catch (e) { $("runmsg").textContent = e.message; }
   });
 }
 
