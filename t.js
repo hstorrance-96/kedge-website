@@ -10,6 +10,15 @@
   var path = location.pathname;
   if (location.hostname !== "kedge.fit" || /^\/(preview|new|admin|review-)/.test(path) || navigator.webdriver) return;
 
+  // The owner's own browsers are not counted. Opening the admin dashboard marks a browser; so does visiting
+  // kedge.fit/?count=off once (kedge.fit/?count=on turns counting back on). Umami honours the same switch.
+  try {
+    var sw = new URLSearchParams(location.search).get("count");
+    if (sw === "off") { localStorage.setItem("kskip", "1"); localStorage.setItem("umami.disabled", "1"); }
+    if (sw === "on") { localStorage.removeItem("kskip"); localStorage.removeItem("umami.disabled"); }
+    if (localStorage.getItem("kskip") === "1") { document.cookie = "kvid=; Max-Age=0; Path=/; SameSite=Lax; Secure"; return; }
+  } catch (e) { /* storage off: count as usual */ }
+
   function rid() {
     var a = new Uint8Array(12); crypto.getRandomValues(a);
     return Array.prototype.map.call(a, function (b) { return ("0" + b.toString(16)).slice(-2); }).join("");
