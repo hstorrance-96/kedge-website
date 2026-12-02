@@ -8,7 +8,7 @@
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: https:; media-src https://jkaszobhblvpupaayyoy.supabase.co; connect-src https://jkaszobhblvpupaayyoy.supabase.co; frame-src 'self'; base-uri 'none'; form-action 'none'">
 <title>Kedge admin</title>
 <link rel="icon" href="/favicon.svg">
-<link rel="stylesheet" href="admin.css?v=20261202o">
+<link rel="stylesheet" href="admin.css?v=20261202p">
 </head>
 <body>
 <header class="top">
@@ -33,11 +33,38 @@
   <nav class="pages" role="tablist" aria-label="Dashboard pages">
     <button role="tab" data-page="dash" aria-selected="true">Dashboard</button>
     <button role="tab" data-page="cal" aria-selected="false">Calendar <span id="calcount" class="count"></span></button>
+    <button role="tab" data-page="traffic" aria-selected="false">Traffic</button>
     <button role="tab" data-page="deadlines" aria-selected="false">Deadlines <span id="deadlinecount" class="count"></span></button>
     <button role="tab" data-page="school" aria-selected="false">Coach school <span id="schoolcount" class="count"></span></button>
     <button role="tab" data-page="amb" aria-selected="false">Ambassadors <span id="ambcount" class="count"></span></button>
     <button role="tab" data-page="mod" aria-selected="false">Moderation <span id="modcount" class="count"></span></button>
   </nav>
+
+  <div id="page-traffic" hidden>
+  <section>
+    <h2>Website traffic</h2>
+    <p class="muted small">Who came to kedge.fit, which page they landed on, and where they came from. Counted by Umami, without cookies. Tap a page to see where its visitors came from.</p>
+    <div class="chips" id="traffic-range" role="group" aria-label="Time range"></div>
+    <p id="traffic-msg" class="msg" role="status"></p>
+    <div id="traffic-kpis" class="cards"></div>
+  </section>
+  <section>
+    <h2>Pages</h2>
+    <div id="traffic-pages"></div>
+  </section>
+  <section id="traffic-one" hidden>
+    <h2 id="traffic-one-title">Page</h2>
+    <div id="traffic-one-body"></div>
+  </section>
+  <section>
+    <h2>Where visitors came from</h2>
+    <div id="traffic-sources"></div>
+  </section>
+  <section>
+    <h2>Sign-ups and other actions</h2>
+    <div id="traffic-events"></div>
+  </section>
+  </div>
 
   <div id="page-amb" hidden>
   <section class="amb-search"><input id="amb-q" type="search" placeholder="Search by name or email (any part)" autocomplete="off" aria-label="Search ambassadors"></section>
@@ -222,9 +249,10 @@
   </article>
 </template>
 
-<script src="school.js?v=20261202o"></script>
-<script src="ambassadors.js?v=20261202o"></script>
-<script src="moderation.js?v=20261202o"></script>
-<script src="admin.js?v=20261202o"></script>
+<script src="traffic.js?v=20261202p"></script>
+<script src="school.js?v=20261202p"></script>
+<script src="ambassadors.js?v=20261202p"></script>
+<script src="moderation.js?v=20261202p"></script>
+<script src="admin.js?v=20261202p"></script>
 </body>
 </html>

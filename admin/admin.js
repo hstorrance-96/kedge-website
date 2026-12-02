@@ -474,6 +474,8 @@ for (const b of document.querySelectorAll(".pages button")) {
     $("page-cal").hidden = b.dataset.page !== "cal";
     if (b.dataset.page === "cal") loadCalendar();
     $("page-deadlines").hidden = b.dataset.page !== "deadlines";
+    $("page-traffic").hidden = b.dataset.page !== "traffic";
+    if (b.dataset.page === "traffic") window.loadTraffic?.();
     $("page-dash").hidden = b.dataset.page !== "dash";
     $("page-school").hidden = b.dataset.page !== "school";
     $("page-amb").hidden = b.dataset.page !== "amb";
