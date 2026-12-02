@@ -244,3 +244,17 @@ table.mem input[type=checkbox] { width: 18px; height: 18px; accent-color: var(--
 .switch[aria-checked="true"] { background: var(--volt); }
 .switch[aria-checked="true"]::after { left: 21px; }
 @media (prefers-reduced-motion: reduce) { .switch::after { transition: none; } }
+.chips { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 10px; }
+.chips button { background: var(--panel2); color: var(--muted); border: 1px solid var(--line); border-radius: 99px; padding: 5px 12px; font-size: 13px; }
+.chips button[aria-pressed="true"] { background: var(--volt); color: #fff; border-color: var(--volt); }
+.tag { display: inline-block; border: 1px solid var(--line); border-radius: 99px; padding: 0 8px; font-size: 12px; color: var(--muted); margin-right: 4px; }
+.tag.member { color: var(--good); border-color: var(--good); }
+.tag.amb { color: var(--volt-soft); border-color: var(--volt-soft); }
+.tag.beta { color: var(--warn); border-color: var(--warn); }
+.switch[aria-checked="false"].off-bad { background: var(--bad); }
+table.mem td.na { color: var(--muted); }
+table.mem td.who { white-space: normal; min-width: 130px; }
+table.mem td.who .nm { display: block; }
+table.mem td.who .tags { display: flex; flex-wrap: wrap; gap: 3px; margin-top: 2px; }
+table.mem td.who .tag { margin: 0; font-size: 11px; }
+table.mem td.who .tag { white-space: nowrap; }

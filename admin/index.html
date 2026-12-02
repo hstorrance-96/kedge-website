@@ -8,7 +8,7 @@
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: https:; media-src https://jkaszobhblvpupaayyoy.supabase.co; connect-src https://jkaszobhblvpupaayyoy.supabase.co; frame-src 'self'; base-uri 'none'; form-action 'none'">
 <title>Kedge admin</title>
 <link rel="icon" href="/favicon.svg">
-<link rel="stylesheet" href="admin.css">
+<link rel="stylesheet" href="admin.css?v=20261202">
 </head>
 <body>
 <header class="top">
@@ -111,29 +111,39 @@
 
   <section id="members">
     <h2>Members</h2>
-    <p class="muted small">Free Coach Pro gives the monthly plan's limits with no App Store purchase; keep it for trainers, testers and people working on Kedge. Every Coach Pro switch is logged. Beta tester shows the badge on their profile.</p>
+    <p class="muted small">Everyone in one sheet: app members, the waitlist, beta sign-ups and ambassadors, one row per email. The switches work for people with an app account. Free Coach Pro is for trainers, testers and people working on Kedge, and every switch is logged. Posting off stops their posts and comments; turning it back on clears their strikes and emails them.</p>
     <div class="mem-tools">
-      <input id="mem-q" type="search" placeholder="Filter by name or email" autocomplete="off" aria-label="Filter members">
+      <input id="mem-q" type="search" placeholder="Search name or email" autocomplete="off" aria-label="Search members">
       <span id="mem-total" class="muted small"></span>
     </div>
-    <p id="mem-sample" class="sample" hidden>Sample members, made up to preview the table. Nothing you switch here is saved. <button type="button" class="more" id="mem-sample-off">Hide samples</button></p>
+    <div class="chips" id="mem-types" role="group" aria-label="Show">
+      <button type="button" data-type="all" aria-pressed="true">All</button>
+      <button type="button" data-type="member" aria-pressed="false">In the app</button>
+      <button type="button" data-type="waitlist" aria-pressed="false">Waitlist</button>
+      <button type="button" data-type="beta" aria-pressed="false">Beta sign-ups</button>
+      <button type="button" data-type="ambassador" aria-pressed="false">Ambassadors</button>
+    </div>
+    <p id="mem-sample" class="sample" hidden>Sample people, made up to preview the sheet. Nothing you switch here is saved. <button type="button" class="more" id="mem-sample-off">Hide samples</button></p>
     <div id="mem-bulk" class="bulk" hidden>
       <div class="bulk-head"><b id="mem-count"></b><button type="button" class="more" id="mem-clear">Clear</button></div>
       <div class="bulk-row"><span>Beta tester</span>
         <div class="seg"><button type="button" data-field="beta" data-on="true">On</button><button type="button" data-field="beta" data-on="false">Off</button></div></div>
       <div class="bulk-row"><span>Free Coach Pro</span>
         <div class="seg"><button type="button" data-field="coach" data-on="true">On</button><button type="button" data-field="coach" data-on="false">Off</button></div></div>
+      <div class="bulk-row"><span>Posting and comments</span>
+        <div class="seg"><button type="button" data-field="post" data-on="true">On</button><button type="button" data-field="post" data-on="false">Off</button></div></div>
     </div>
     <div class="mem-wrap">
       <table class="mem">
         <thead><tr>
           <th><input type="checkbox" id="mem-all" aria-label="Select all shown"></th>
-          <th>Name</th><th>Beta tester</th><th>Free Coach Pro</th><th>Email</th><th>Plan</th><th>Joined</th>
+          <th>Name</th><th>Beta</th><th>Coach Pro</th><th>Posting</th><th class="num">Strikes</th><th>Email</th><th>Plan</th><th>Joined</th>
         </tr></thead>
         <tbody id="mem-rows"></tbody>
       </table>
     </div>
-    <p id="mem-empty" class="empty" hidden>No members yet: accounts appear here once people sign in to the app. <button type="button" class="more" id="mem-sample-on">Preview with sample members</button></p>
+    <p id="mem-empty" class="empty" hidden>Nobody yet. <button type="button" class="more" id="mem-sample-on">Preview with sample people</button></p>
+    <p class="small"><button type="button" class="more" id="mem-sample-on2">Preview with sample people</button></p>
     <p id="mem-msg" class="muted small" role="status"></p>
   </section>
 
@@ -147,13 +157,6 @@
       <button id="founder-waitlist" type="button">Email the waitlist</button>
     </div>
     <p id="founder-msg" class="muted small" role="status"></p>
-  </section>
-
-  <section>
-    <h2>Review emails</h2>
-    <p class="muted small">Sends every email members and ambassadors can get to info@kedge.fit, one at a time, numbered, with sample details. Reply to each with your notes.</p>
-    <button id="preview-emails" type="button">Send me every email</button>
-    <p id="preview-msg" class="muted small" role="status"></p>
   </section>
 
   <section>
@@ -218,9 +221,9 @@
   </article>
 </template>
 
-<script src="school.js"></script>
-<script src="ambassadors.js"></script>
-<script src="moderation.js"></script>
-<script src="admin.js"></script>
+<script src="school.js?v=20261202"></script>
+<script src="ambassadors.js?v=20261202"></script>
+<script src="moderation.js?v=20261202"></script>
+<script src="admin.js?v=20261202"></script>
 </body>
 </html>
