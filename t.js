@@ -59,7 +59,11 @@
   // ── This page view ──
   var id = uuid(), q = new URLSearchParams(location.search), ref = "";
   try { if (document.referrer) ref = new URL(document.referrer).hostname; } catch (e) { /* none */ }
-  var view = { k: "v", id: id, visit: visit, path: path, ref: ref, us: q.get("utm_source") || "", um: q.get("utm_medium") || "", uc: q.get("utm_campaign") || "" };
+  // Apps often hide where a tap came from, but the big networks add their own marker to the link. Use it when
+  // there is no source tag and no referring site.
+  var us = q.get("utm_source") || "";
+  if (!us && !ref) us = q.has("fbclid") ? "meta" : q.has("twclid") ? "x" : q.has("li_fat_id") ? "linkedin" : (q.has("gclid") || q.has("gbraid")) ? "google" : q.has("msclkid") ? "bing" : "";
+  var view = { k: "v", id: id, visit: visit, path: path, ref: ref, us: us, um: q.get("utm_medium") || "", uc: q.get("utm_campaign") || "" };
   if (visitor) view.visitor = visitor;
   send(view);
 
