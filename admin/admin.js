@@ -515,56 +515,66 @@ for (const who of ["beta", "waitlist"]) {
   });
 }
 
-// Free Coach Pro for reviewers: search accounts, switch on with a note, switch off.
+// Members: everyone in one table, filter by name or email, switch Beta tester and free Coach Pro one at a time or in bulk.
+let members = [];
+const picked = new Set();
+const shown = () => {
+  const q = ($("mem-q")?.value || "").trim().toLowerCase();
+  return q ? members.filter((m) => `${m.name || ""} ${m.email || ""}`.toLowerCase().includes(q)) : members;
+};
 async function loadComp() {
-  const list = $("comp-on"); if (!list) return;
-  try {
-    const out = await call({ action: "compList" });
-    list.replaceChildren();
-    if (!out.on.length) list.append(el("li", { class: "muted" }, "Nobody yet."));
-    for (const p of out.on) {
-      const li = el("li");
-      li.append(el("span", {}, `${p.name || "No name"} — ${p.note || "no note"} (since ${when(p.since)}) `));
-      const off = el("button", { type: "button", class: "ghost" }, "Turn off");
-      off.addEventListener("click", () => setComp(p.id, false, ""));
-      li.append(off); list.append(li);
-    }
-  } catch (e) { $("comp-msg").textContent = e.message; }
+  if (!$("mem-rows")) return;
+  try { members = (await call({ action: "members" })).members; drawMembers(); }
+  catch (e) { $("mem-msg").textContent = e.message; }
 }
-async function setComp(id, on, note) {
-  try {
-    const out = await call({ action: "compSet", id, on, note });
-    $("comp-msg").textContent = out.error || (on ? "Switched on." : "Switched off.");
-    loadComp(); if (on) $("comp-results").replaceChildren();
-  } catch (e) { $("comp-msg").textContent = e.message; }
+function memSwitch(m, field, label) {
+  const key = field === "beta" ? "betaTester" : "freeCoachPro";
+  const b = el("button", { type: "button", class: "switch", role: "switch", "aria-checked": String(m[key]), "aria-label": `${label} for ${m.name || m.email || "this member"}` });
+  b.addEventListener("click", () => setMembers([m.id], field, !m[key]));
+  return b;
 }
-$("comp-find")?.addEventListener("submit", async (ev) => {
-  ev.preventDefault();
-  const box = $("comp-results"); box.replaceChildren();
+function drawMembers() {
+  const body = $("mem-rows"); body.replaceChildren();
+  const list = shown();
+  if (!list.length) {
+    const td = el("td", { colspan: "7", class: "muted" }, members.length ? "No members match." : "No members yet.");
+    const tr = el("tr"); tr.append(td); body.append(tr);
+  }
+  for (const m of list) {
+    const tr = el("tr", picked.has(m.id) ? { class: "picked" } : {});
+    const box = el("input", { type: "checkbox", "aria-label": `Select ${m.name || m.email || "member"}` });
+    box.checked = picked.has(m.id);
+    box.addEventListener("change", () => { box.checked ? picked.add(m.id) : picked.delete(m.id); tr.classList.toggle("picked", box.checked); bulkBar(); });
+    const cells = [el("td"), el("td", {}, m.name || "No name"), el("td"), el("td"), el("td", { class: "email", title: m.email || "" }, m.email || "–"),
+      el("td", {}, m.subscription ? `Pays (${m.subscription})` : (m.freeCoachPro ? "Free Coach Pro" : "None")),
+      el("td", {}, m.joined ? new Date(m.joined).toLocaleDateString(undefined, { month: "short", day: "numeric", year: "numeric" }) : "–")];
+    cells[0].append(box); cells[2].append(memSwitch(m, "beta", "Beta tester")); cells[3].append(memSwitch(m, "coach", "Free Coach Pro"));
+    tr.append(...cells); body.append(tr);
+  }
+  const all = $("mem-all");
+  all.checked = list.length > 0 && list.every((m) => picked.has(m.id));
+  all.indeterminate = !all.checked && list.some((m) => picked.has(m.id));
+  bulkBar();
+}
+function bulkBar() {
+  $("mem-bulk").hidden = picked.size === 0;
+  $("mem-count").textContent = `${picked.size} selected`;
+}
+async function setMembers(ids, field, on) {
+  const what = field === "beta" ? "Beta tester" : "Free Coach Pro";
+  if (ids.length > 1 && !confirm(`Turn ${what} ${on ? "on" : "off"} for ${ids.length} members?`)) return;
   try {
-    const out = await call({ action: "findAccount", q: $("comp-q").value });
-    if (!out.people.length) box.append(el("li", { class: "muted" }, "No accounts match."));
-    for (const p of out.people) {
-      const li = el("li");
-      li.append(el("span", {}, `${p.name || "No name"}${p.email ? " · " + p.email : ""}${p.subscription ? " · pays (" + p.subscription + ")" : ""} `));
-      if (p.freeCoachPro) { li.append(el("span", { class: "muted" }, "On")); }
-      else {
-        const note = el("input", { type: "text", placeholder: "Who and why" });
-        const on = el("button", { type: "button" }, "Turn on");
-        on.addEventListener("click", () => setComp(p.id, true, note.value));
-        li.append(note, on);
-      }
-      // The Beta tester badge: the member's phone picks it up the next time it checks its badges.
-      const beta = el("button", { type: "button", class: "ghost" }, p.betaTester ? "Take back Beta tester badge" : "Give Beta tester badge");
-      beta.addEventListener("click", async () => {
-        try {
-          const r = await call({ action: "betaSet", id: p.id, on: !p.betaTester });
-          p.betaTester = r.on; beta.textContent = r.on ? "Take back Beta tester badge" : "Give Beta tester badge";
-          $("comp-msg").textContent = r.on ? "Beta tester badge given." : "Beta tester badge taken back.";
-        } catch (e) { $("comp-msg").textContent = e.message; }
-      });
-      li.append(beta);
-      box.append(li);
-    }
-  } catch (e) { $("comp-msg").textContent = e.message; }
-});
+    const out = await call({ action: "membersSet", ids, field, on, note: ids.length > 1 ? "Bulk from Members table" : "" });
+    if (out.error) { $("mem-msg").textContent = out.error; return; }
+    const key = field === "beta" ? "betaTester" : "freeCoachPro";
+    for (const m of members) if (ids.includes(m.id)) m[key] = on;
+    $("mem-msg").textContent = `${what} ${on ? "on" : "off"} for ${out.changed} member${out.changed === 1 ? "" : "s"}.`;
+    drawMembers();
+  } catch (e) { $("mem-msg").textContent = e.message; }
+}
+$("mem-q")?.addEventListener("input", drawMembers);
+$("mem-all")?.addEventListener("change", (ev) => { for (const m of shown()) ev.target.checked ? picked.add(m.id) : picked.delete(m.id); drawMembers(); });
+$("mem-clear")?.addEventListener("click", () => { picked.clear(); drawMembers(); });
+for (const b of document.querySelectorAll("#mem-bulk button[data-field]")) {
+  b.addEventListener("click", () => setMembers([...picked], b.dataset.field, b.dataset.on === "true"));
+}
