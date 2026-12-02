@@ -8,7 +8,7 @@
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: https:; media-src https://jkaszobhblvpupaayyoy.supabase.co; connect-src https://jkaszobhblvpupaayyoy.supabase.co; frame-src 'self'; base-uri 'none'; form-action 'none'">
 <title>Kedge admin</title>
 <link rel="icon" href="/favicon.svg">
-<link rel="stylesheet" href="admin.css?v=20261202e">
+<link rel="stylesheet" href="admin.css?v=20261202f">
 </head>
 <body>
 <header class="top">
@@ -109,6 +109,19 @@
     </div>
   </section>
 
+  <section>
+    <h2>Numbers <span id="asof" class="muted small"></span></h2>
+    <div id="cards" class="cards"></div>
+    <div class="charts">
+      <figure><figcaption>Users (last 30 days)</figcaption><div id="chart-users"></div></figure>
+      <figure><figcaption>AI spend this month, $</figcaption><div id="chart-spend"></div></figure>
+    </div>
+    <div class="grid2">
+      <div><h3>AI spend by plan</h3><table id="spend"></table></div>
+      <div><h3>Crashes, last 24 hours</h3><div id="crashes"></div></div>
+    </div>
+  </section>
+
   <section id="members">
     <h2>Members</h2>
     <p class="muted small">Everyone in one sheet: app members, the waitlist, beta sign-ups and ambassadors, one row per email. The switches work for people with an app account. Free Coach Pro is for trainers, testers and people working on Kedge, and every switch is logged. Posting off stops their posts and comments; turning it back on clears their strikes and emails them.</p>
@@ -158,17 +171,7 @@
   </section>
 
   <section>
-    <h2>Numbers <span id="asof" class="muted small"></span></h2>
-    <div id="cards" class="cards"></div>
-    <div class="charts">
-      <figure><figcaption>Users (last 30 days)</figcaption><div id="chart-users"></div></figure>
-      <figure><figcaption>AI spend this month, $</figcaption><div id="chart-spend"></div></figure>
-    </div>
-    <div class="grid2">
-      <div><h3>AI spend by plan</h3><table id="spend"></table></div>
-      <div><h3>Crashes, last 24 hours</h3><div id="crashes"></div></div>
-    </div>
-    <h3>Coaching stats (groups of 20+ people)</h3>
+    <h2>Coaching stats <span class="muted small">(groups of 20+ people)</span></h2>
     <div id="coaching"></div>
   </section>
 
@@ -210,9 +213,9 @@
   </article>
 </template>
 
-<script src="school.js?v=20261202e"></script>
-<script src="ambassadors.js?v=20261202e"></script>
-<script src="moderation.js?v=20261202e"></script>
-<script src="admin.js?v=20261202e"></script>
+<script src="school.js?v=20261202f"></script>
+<script src="ambassadors.js?v=20261202f"></script>
+<script src="moderation.js?v=20261202f"></script>
+<script src="admin.js?v=20261202f"></script>
 </body>
 </html>
