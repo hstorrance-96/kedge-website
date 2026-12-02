@@ -173,10 +173,10 @@ function render() {
     t.append(r);
   }
 
+  // Crashes sit in the status panel, under the Crash reports row; only shown when there are some.
   const cr = $("crashes"); cr.replaceChildren();
-  if (!crashes.connected) cr.append(el("p", { class: "empty" }, "Sentry isn't connected yet (SENTRY_TOKEN)."));
-  else if (!crashes.top?.length) cr.append(el("p", { class: "empty" }, "No unresolved crashes."));
-  else for (const c of crashes.top) {
+  if (crashes.connected && crashes.top?.length) cr.append(el("h3", {}, "Crashes, last 24 hours"));
+  if (crashes.connected && crashes.top?.length) for (const c of crashes.top) {
     const p = el("p"); const a = el("a", { href: c.link || "#", target: "_blank", rel: "noopener" }, c.title);
     p.append(a, el("span", { class: "muted small" }, ` · ${c.events} events on ${c.devices} devices`)); cr.append(p);
   }

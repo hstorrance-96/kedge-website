@@ -258,3 +258,5 @@ table.mem td.who .tag { white-space: nowrap; }
 /* Hide or show the working checks on every screen size; the choice is remembered. */
 .health:not(.all) .checks li.ok, .health:not(.all) .checks li.off { display: none; }
 .showall { display: block; background: none; color: var(--volt-soft); padding: 8px 0 0; font-weight: 500; font-size: 14px; }
+.crash-list h3 { margin: 12px 0 4px; }
+.crash-list p { margin: 2px 0; }

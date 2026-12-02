@@ -8,7 +8,7 @@
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: https:; media-src https://jkaszobhblvpupaayyoy.supabase.co; connect-src https://jkaszobhblvpupaayyoy.supabase.co; frame-src 'self'; base-uri 'none'; form-action 'none'">
 <title>Kedge admin</title>
 <link rel="icon" href="/favicon.svg">
-<link rel="stylesheet" href="admin.css?v=20261202f">
+<link rel="stylesheet" href="admin.css?v=20261202g">
 </head>
 <body>
 <header class="top">
@@ -106,6 +106,7 @@
         <span id="health-when" class="muted small"></span>
       </div>
       <ul id="health-list" class="checks"></ul>
+      <div id="crashes" class="crash-list"></div>
     </div>
   </section>
 
@@ -116,10 +117,7 @@
       <figure><figcaption>Users (last 30 days)</figcaption><div id="chart-users"></div></figure>
       <figure><figcaption>AI spend this month, $</figcaption><div id="chart-spend"></div></figure>
     </div>
-    <div class="grid2">
-      <div><h3>AI spend by plan</h3><table id="spend"></table></div>
-      <div><h3>Crashes, last 24 hours</h3><div id="crashes"></div></div>
-    </div>
+    <h3>AI spend by plan</h3><table id="spend"></table>
   </section>
 
   <section id="members">
@@ -213,9 +211,9 @@
   </article>
 </template>
 
-<script src="school.js?v=20261202f"></script>
-<script src="ambassadors.js?v=20261202f"></script>
-<script src="moderation.js?v=20261202f"></script>
-<script src="admin.js?v=20261202f"></script>
+<script src="school.js?v=20261202g"></script>
+<script src="ambassadors.js?v=20261202g"></script>
+<script src="moderation.js?v=20261202g"></script>
+<script src="admin.js?v=20261202g"></script>
 </body>
 </html>
