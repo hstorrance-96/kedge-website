@@ -1,6 +1,6 @@
 ---
-title: How to keep lifting through the holidays
-description: Busy December? How little lifting it takes to hold your strength, what to cut first, and how to train around travel, parties and closed gyms.
+title: How to lift through the holidays without losing strength
+description: Working out during the holidays? How little lifting it takes to keep your strength, what to cut first, and how to train around travel, parties and closed gyms.
 card: "How little it takes to hold your strength through December."
 related: missed-workout, back-to-lifting-after-a-break, home-gym-strength-training
 date: 2026-12-02
@@ -8,11 +8,11 @@ sources:
   - Spiering et al. (2021), the minimal dose of exercise needed to maintain strength and endurance, J Strength Cond Res | https://pubmed.ncbi.nlm.nih.gov/33629972/
   - Ogasawara et al. (2013), muscle growth after 6 months of continuous vs periodic strength training, Eur J Appl Physiol | https://link.springer.com/article/10.1007/s00421-012-2511-9
 ---
-Plan to hold, not to build. Between mid-December and New Year's most people lose a few sessions to travel, parties and gyms on holiday hours, and that's fine. Keeping your strength takes far less training than building it, so one or two short, heavy sessions a week will get you to January about where you left November.
+Plan to hold, not to build. Between mid-December and New Year's, most people working out during the holidays lose a few sessions to travel, parties and gyms on holiday hours, and that's fine. Keeping your strength takes far less training than building it, so one or two short, heavy sessions a week will get you to January about where you left November.
 
 ## How little lifting keeps your strength?
 
-Less than you'd guess. A 2021 review in the Journal of Strength and Conditioning Research looked at how much training people need just to hold on to what they've built. In younger adults, strength and muscle size held for up to 32 weeks on one session a week with one set per exercise. Older lifters needed more: up to two sessions a week and two or three sets per exercise.
+Less than you'd guess. A 2021 review in the Journal of Strength and Conditioning Research looked at how much training people need just to hold on to what they've built. In younger adults, strength and muscle size held for up to 32 weeks on one session a week with one set per exercise. Older adults needed more to keep their muscle size: up to two sessions a week and two or three sets per exercise.
 
 There was a condition attached, and it's the part people skip. The weights stayed heavy. The review's main conclusion was that intensity is what keeps your performance, even when you cut how often you train and how many sets you do.
 
@@ -52,9 +52,9 @@ The one to watch is a run of late nights. One costs you a bit. Four in a row and
 
 ## What about the food?
 
-Eat it. One big dinner isn't what decides how your January goes, and nobody needs a plan for a slice of pie. What helps your training is boring: some protein at most meals, water between drinks, and your usual eating on the ordinary days in between the parties.
+Eat it. One big dinner isn't what decides how your January goes, and nobody needs a plan for a slice of pie. What helps your training is boring: some protein at most meals, water between drinks, and your usual meals on the ordinary days between parties.
 
-## Set it up before December gets busy
+## Set it up now, before December gets busy
 
 Sit down this weekend with your calendar. Mark the days you're traveling and the nights you're out. Pick two training days a week you're sure of and make those your heavy days. If a third happens, good.
 
