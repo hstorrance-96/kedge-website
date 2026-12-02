@@ -1,5 +1,5 @@
-// Traffic tab: visits per page on kedge.fit and where they came from. The numbers come from Umami through the admin
-// function, so the Umami key never reaches this browser.
+// Traffic tab: visits per page on kedge.fit, where they came from, how long they stayed and where they went next.
+// The numbers come from our own counter (/t.js on the site) through the admin function.
 "use strict";
 (() => {
   const E = (tag, attrs = {}, text) => {
@@ -10,7 +10,8 @@
   };
   const host = (id) => document.getElementById(id);
   const RANGES = [[1, "Today"], [7, "7 days"], [30, "30 days"], [90, "90 days"]];
-  const EVENT = { "beta-signup": "Waitlist sign-ups", "ambassador-apply": "Ambassador applications", "headline-view": "Home page headline shown" };
+  const EVENT = { "waitlist-signup": "Waitlist sign-ups", "beta-signup": "Beta sign-ups", "ambassador-apply": "Ambassador applications" };
+  const time = (s) => (!s ? "–" : s < 60 ? s + " sec" : Math.floor(s / 60) + " min " + String(s % 60).padStart(2, "0") + " sec");
   const num = (n) => Number(n || 0).toLocaleString("en-US");
   let days = 30, out = null, open = "";
 
@@ -60,26 +61,21 @@
     for (const n of [kpis, pages, sources, events]) n.replaceChildren();
     host("traffic-one").hidden = true;
     if (!out) { msg.textContent = "Loading…"; return; }
-    if (out.connected === false) {
-      msg.textContent = "Not connected yet. Create an API key in Umami (Settings, then API keys) and save it in Supabase as the secret UMAMI_API_KEY. The numbers appear here after that.";
-      return;
-    }
-    if (out.error) { msg.textContent = "Umami didn't answer (" + out.error + "). Check that the UMAMI_API_KEY secret is current."; return; }
+    if (out.error) { msg.textContent = "The visit counts couldn't be read (" + out.error + ")."; return; }
     msg.textContent = "";
     const t = out.totals || {};
-    kpis.append(tile(num(t.visitors), "Visitors"), tile(num(t.visits), "Visits"), tile(num(t.pageviews), "Page views"));
+    kpis.append(tile(num(t.visitors), "Visitors"), tile(num(t.visits), "Visits"), tile(num(t.pageviews), "Page views"), tile(num(t.returning), "Came back another day"));
 
-    pages.append(table(["Page", "Views", "Visits that started here"], (out.pages || []).map((p) => {
+    pages.append(table(["Page", "Views", "Visits that started here", "Average time", "Sign-ups it led to"], (out.pages || []).map((p) => {
       const td = E("td"), b = E("button", { type: "button", class: "ghost small-btn" }, pageName(p.path));
       b.title = p.path;
       b.addEventListener("click", () => loadOne(p.path));
       td.append(b);
-      return row([td, num(p.views), num(p.entries)]);
-    }), "No visits counted in this range yet."));
+      return row([td, num(p.views), num(p.entries), time(p.avgSeconds), num(p.signups)]);
+    }), "No visits counted in this range yet. Counting started December 2, 2026."));
 
-    const src = (out.channels || []).length ? [E("p", { class: "muted small" }, "By type: " + out.channels.map((c) => c.name + " " + num(c.count)).join(", "))] : [];
-    sources.append(...src, table(["Came from", "Visitors"], (out.sources || []).map((s) => row([sourceName(s.name), num(s.count)])),
-      "No outside sources yet. Visits with no source are people who typed the address or tapped a link in an app that hides where it came from."));
+    sources.append(table(["Came from", "Visits"], (out.sources || []).map((s) => row([sourceName(s.name), num(s.count)])), "No visits yet."),
+      E("p", { class: "muted small" }, "\"Direct or unknown\" is people who typed the address, or tapped a link in an app that hides where it came from. Links with a source tag are always named."));
 
     events.append(table(["Action", "Times"], (out.events || []).map((e) => row([EVENT[e.name] || e.name, num(e.count)])), "None in this range."));
   }
@@ -99,12 +95,14 @@
       const one = await call({ action: "traffic", days: String(days), path });
       if (open !== path) return;
       body.replaceChildren();
-      if (one.error) { body.append(E("p", { class: "msg" }, "Umami didn't answer (" + one.error + ").")); return; }
-      const t = one.totals || {};
+      if (one.error) { body.append(E("p", { class: "msg" }, "The visit counts couldn't be read (" + one.error + ").")); return; }
       const cards = E("div", { class: "cards" });
-      cards.append(tile(num(t.visitors), "Visitors"), tile(num(t.pageviews), "Views"));
-      body.append(cards, table(["Came from", "Visitors"], (one.sources || []).map((s) => row([sourceName(s.name), num(s.count)])),
-        "No outside source recorded for this page in this range."));
+      cards.append(tile(num(one.views), "Views"), tile(time(one.avgSeconds), "Average time on page"));
+      body.append(cards,
+        E("h3", {}, "Where its visitors came from"),
+        table(["Came from", "Visits"], (one.sources || []).map((s) => row([sourceName(s.name), num(s.count)])), "No visits to this page in this range."),
+        E("h3", {}, "Where they went next"),
+        table(["Next page", "Times"], (one.next || []).map((n) => row([n.name.startsWith("/") ? pageName(n.name) : n.name, num(n.count)])), "Nothing yet."));
     } catch (e) { body.replaceChildren(E("p", { class: "msg" }, e.message)); }
   }
   window.loadTraffic = load;
