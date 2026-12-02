@@ -394,13 +394,20 @@ function renderHealth(h) {
       el("span", { class: "muted" }, c.detail));
     list.append(li);
   }
-  // Phones show problems only; this line opens the rest (hidden on wider screens by CSS).
+  // Problems always show; the working and not-set-up checks hide behind one button. The choice is remembered.
   const fine = h.checks.filter((c) => c.state === "ok" || c.state === "off").length;
-  $("health").classList.remove("all");
+  let showAll = false;
+  try { showAll = localStorage.getItem("kedgeShowAllChecks") === "1"; } catch { /* ignore */ }
+  $("health").classList.toggle("all", showAll);
   const old = $("health").querySelector(".showall"); if (old) old.remove();
   if (fine) {
-    const b = el("button", { type: "button", class: "showall" }, `Show ${fine} other check${fine === 1 ? "" : "s"}`);
-    b.addEventListener("click", () => { const all = $("health").classList.toggle("all"); b.textContent = all ? "Hide working checks" : `Show ${fine} other check${fine === 1 ? "" : "s"}`; });
+    const label = (all) => all ? "Hide working checks" : `Show ${fine} working check${fine === 1 ? "" : "s"}`;
+    const b = el("button", { type: "button", class: "showall" }, label(showAll));
+    b.addEventListener("click", () => {
+      const all = $("health").classList.toggle("all");
+      b.textContent = label(all);
+      try { localStorage.setItem("kedgeShowAllChecks", all ? "1" : "0"); } catch { /* ignore */ }
+    });
     $("health").append(b);
   }
 }

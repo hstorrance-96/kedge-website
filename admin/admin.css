@@ -159,8 +159,6 @@ caption.empty { text-align: left; }
   .checks li .dot { align-self: center; }
   .checks li .state { grid-column: 3; grid-row: 1; font-size: 13px; }
   .checks li .muted { grid-column: 2 / 4; font-size: 13px; }
-  .health:not(.all) .checks li.ok, .health:not(.all) .checks li.off { display: none; }
-  .showall { display: block; background: none; color: var(--volt-soft); padding: 8px 0 0; font-weight: 500; font-size: 14px; }
 
   /* Numbers: three across, smaller. */
   #cards { grid-template-columns: repeat(3, 1fr); gap: 8px; }
@@ -188,7 +186,6 @@ caption.empty { text-align: left; }
   .amb header { flex-wrap: wrap; }
   .amb .codein { flex: 1 1 120px; }
 }
-@media (min-width: 641px) { .showall { display: none; } }
 
 /* Ready to post */
 .posttext { white-space: pre-wrap; background: var(--panel2); border: 1px solid var(--line); border-radius: 10px; padding: 10px 12px; font: 15px/1.5 var(--body); margin: 8px 0; user-select: text; -webkit-user-select: text; }
@@ -258,3 +255,6 @@ table.mem td.who .nm { display: block; }
 table.mem td.who .tags { display: flex; flex-wrap: wrap; gap: 3px; margin-top: 2px; }
 table.mem td.who .tag { margin: 0; font-size: 11px; }
 table.mem td.who .tag { white-space: nowrap; }
+/* Hide or show the working checks on every screen size; the choice is remembered. */
+.health:not(.all) .checks li.ok, .health:not(.all) .checks li.off { display: none; }
+.showall { display: block; background: none; color: var(--volt-soft); padding: 8px 0 0; font-weight: 500; font-size: 14px; }
