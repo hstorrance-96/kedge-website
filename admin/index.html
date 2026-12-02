@@ -8,7 +8,7 @@
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: https:; media-src https://jkaszobhblvpupaayyoy.supabase.co; connect-src https://jkaszobhblvpupaayyoy.supabase.co; frame-src 'self'; base-uri 'none'; form-action 'none'">
 <title>Kedge admin</title>
 <link rel="icon" href="/favicon.svg">
-<link rel="stylesheet" href="admin.css?v=20261202h">
+<link rel="stylesheet" href="admin.css?v=20261202i">
 </head>
 <body>
 <header class="top">
@@ -32,7 +32,7 @@
 <main id="app" hidden>
   <nav class="pages" role="tablist" aria-label="Dashboard pages">
     <button role="tab" data-page="dash" aria-selected="true">Dashboard</button>
-    <button role="tab" data-page="waiting" aria-selected="false">Waiting for you <span id="waitcount" class="count"></span></button>
+    <button role="tab" data-page="cal" aria-selected="false">Calendar <span id="calcount" class="count"></span></button>
     <button role="tab" data-page="deadlines" aria-selected="false">Deadlines <span id="deadlinecount" class="count"></span></button>
     <button role="tab" data-page="school" aria-selected="false">Coach school <span id="schoolcount" class="count"></span></button>
     <button role="tab" data-page="amb" aria-selected="false">Ambassadors <span id="ambcount" class="count"></span></button>
@@ -64,7 +64,24 @@
   </section>
   </div>
 
-  <div id="page-waiting" hidden>
+  <div id="page-cal" hidden>
+  <section>
+    <div class="cal-head">
+      <button type="button" class="ghost" id="cal-prev" aria-label="Previous month">‹</button>
+      <h2 id="cal-title">Calendar</h2>
+      <button type="button" class="ghost" id="cal-next" aria-label="Next month">›</button>
+    </div>
+    <p class="muted small">Every scheduled post. Darker days have more posts; days ahead with nothing scheduled are outlined. Hover a day (tap on a phone) to see what's going out.</p>
+    <div class="chips" id="cal-ch" role="group" aria-label="Show"></div>
+    <div class="cal" id="cal-grid" role="grid"></div>
+    <div class="cal-key small muted"><span><i class="k0"></i>Nothing</span><span><i class="k1"></i>1</span><span><i class="k2"></i>2</span><span><i class="k3"></i>3+</span></div>
+    <div id="cal-day" class="cal-day" aria-live="polite"></div>
+    <div id="cal-tip" class="cal-tip" hidden></div>
+    <p id="cal-msg" class="muted small" role="status"></p>
+  </section>
+  </div>
+
+  <div id="page-waiting" hidden aria-hidden="true"><span id="waitcount"></span>
   <section>
     <h2>Waiting for you</h2>
     <p class="muted small">Things the agents need you to approve or reject. Nothing ships, sends or posts until you do.</p>
@@ -199,9 +216,9 @@
   </article>
 </template>
 
-<script src="school.js?v=20261202h"></script>
-<script src="ambassadors.js?v=20261202h"></script>
-<script src="moderation.js?v=20261202h"></script>
-<script src="admin.js?v=20261202h"></script>
+<script src="school.js?v=20261202i"></script>
+<script src="ambassadors.js?v=20261202i"></script>
+<script src="moderation.js?v=20261202i"></script>
+<script src="admin.js?v=20261202i"></script>
 </body>
 </html>

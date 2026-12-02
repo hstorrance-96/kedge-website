@@ -470,7 +470,8 @@ $("refresh").addEventListener("click", load);
 for (const b of document.querySelectorAll(".pages button")) {
   b.addEventListener("click", () => {
     for (const x of document.querySelectorAll(".pages button")) x.setAttribute("aria-selected", String(x === b));
-    $("page-waiting").hidden = b.dataset.page !== "waiting";
+    $("page-cal").hidden = b.dataset.page !== "cal";
+    if (b.dataset.page === "cal") loadCalendar();
     $("page-deadlines").hidden = b.dataset.page !== "deadlines";
     $("page-dash").hidden = b.dataset.page !== "dash";
     $("page-school").hidden = b.dataset.page !== "school";
@@ -589,3 +590,89 @@ $("mem-clear")?.addEventListener("click", () => { picked.clear(); drawMembers();
 for (const b of document.querySelectorAll("#mem-bulk button[data-field]")) {
   b.addEventListener("click", () => setMembers(members.filter((m) => picked.has(m.key) && m.id).map((m) => m.id), b.dataset.field, b.dataset.on === "true"));
 }
+
+// ── Calendar: a month heat map of every scheduled post (ops/social/scheduled.json) ──
+const CAL_CHANNELS = { instagram: "Instagram", facebook: "Facebook", x: "X", linkedin: "LinkedIn", threads: "Threads", tiktok: "TikTok", reddit: "Reddit" };
+const CH_COLOR = { instagram: "#E1306C", facebook: "#4C8DF6", x: "#EEF1F6", linkedin: "#38A0E8", threads: "#B07CFF", tiktok: "#4ED3C8", reddit: "#FF7A45" };
+let calPosts = [], calMonth = null, calCh = "all", calSel = null;
+const ymd = (d) => `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(d.getDate()).padStart(2, "0")}`;
+async function loadCalendar() {
+  if (!calMonth) { const t = new Date(); calMonth = new Date(t.getFullYear(), t.getMonth(), 1); }
+  try {
+    const out = await call({ action: "calendar" });
+    calPosts = (out.posts || []).filter((p) => p.date && p.status !== "cancelled");
+    $("cal-msg").textContent = out.connected === false ? "GitHub isn't connected, so the schedule can't be read." : "";
+  } catch (e) { $("cal-msg").textContent = e.message; }
+  drawCalendar();
+}
+function calFor(day) { return calPosts.filter((p) => p.date === day && (calCh === "all" || p.channel === calCh)); }
+function drawCalendar() {
+  const chips = $("cal-ch"); chips.replaceChildren();
+  for (const [k, label] of [["all", "All"], ...Object.entries(CAL_CHANNELS)]) {
+    const b = el("button", { type: "button", "aria-pressed": String(calCh === k) }, label);
+    b.addEventListener("click", () => { calCh = k; drawCalendar(); });
+    chips.append(b);
+  }
+  $("cal-title").textContent = calMonth.toLocaleDateString(undefined, { month: "long", year: "numeric" });
+  const grid = $("cal-grid"); grid.replaceChildren();
+  for (const d of ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"]) grid.append(el("div", { class: "dow" }, d));
+  const first = new Date(calMonth); const start = new Date(first); start.setDate(1 - ((first.getDay() + 6) % 7));
+  const today = ymd(new Date());
+  let upcomingEmpty = 0;
+  for (let i = 0; i < 42; i++) {
+    const d = new Date(start); d.setDate(start.getDate() + i);
+    if (i >= 35 && d.getMonth() !== calMonth.getMonth()) break;
+    const key = ymd(d), posts = calFor(key), n = posts.length;
+    const inMonth = d.getMonth() === calMonth.getMonth(), past = key < today;
+    const cls = ["day", inMonth ? "" : "out", past ? "past" : "", key === today ? "today" : "", n ? `h${Math.min(n, 3)}` : (!past ? "gap" : ""), calSel === key ? "sel" : ""].filter(Boolean).join(" ");
+    if (inMonth && !past && !n) upcomingEmpty++;
+    const cell = el("button", { type: "button", class: cls, "aria-label": `${d.toDateString()}: ${n ? `${n} post${n === 1 ? "" : "s"}` : "nothing scheduled"}` });
+    cell.append(el("span", { class: "n" }, String(d.getDate())));
+    const dots = el("span", { class: "ch" });
+    for (const p of posts) { const dot = el("i"); dot.style.background = CH_COLOR[p.channel] || "#fff"; dots.append(dot); }
+    cell.append(dots);
+    cell.addEventListener("click", () => { calSel = key; drawCalendar(); showDay(key); });
+    cell.addEventListener("mouseenter", (ev) => tip(ev, key, posts));
+    cell.addEventListener("mousemove", (ev) => moveTip(ev));
+    cell.addEventListener("mouseleave", () => { $("cal-tip").hidden = true; });
+    grid.append(cell);
+  }
+  $("calcount").textContent = "";
+  if (calSel) showDay(calSel); else $("cal-day").replaceChildren();
+  const where = calCh === "all" ? "" : ` on ${CAL_CHANNELS[calCh]}`;
+  if (!$("cal-msg").textContent || $("cal-msg").dataset.auto) {
+    $("cal-msg").dataset.auto = "1";
+    $("cal-msg").textContent = upcomingEmpty ? `${upcomingEmpty} day${upcomingEmpty === 1 ? "" : "s"} left this month with nothing scheduled${where}.` : `Every day left this month has a post${where}.`;
+  }
+}
+function postLine(p) {
+  return `${p.time ? p.time + " · " : ""}${CAL_CHANNELS[p.channel] || p.channel}${p.status === "posted" ? " · posted" : ""}: ${p.title || (p.text || "").slice(0, 80)}`;
+}
+function tip(ev, key, posts) {
+  const t = $("cal-tip"); t.replaceChildren();
+  t.append(el("div", {}, new Date(`${key}T12:00:00`).toLocaleDateString(undefined, { weekday: "long", month: "short", day: "numeric" })));
+  if (!posts.length) t.append(el("div", { class: "muted" }, "Nothing scheduled."));
+  for (const p of posts) t.append(el("div", {}, postLine(p)));
+  t.hidden = false; moveTip(ev);
+}
+function moveTip(ev) {
+  const t = $("cal-tip"); const x = Math.min(ev.clientX + 14, window.innerWidth - 340);
+  t.style.left = `${x}px`; t.style.top = `${ev.clientY + 14}px`;
+}
+function showDay(key) {
+  const box = $("cal-day"); box.replaceChildren();
+  const posts = calFor(key).sort((a, b) => (a.time || "").localeCompare(b.time || ""));
+  box.append(el("h3", {}, new Date(`${key}T12:00:00`).toLocaleDateString(undefined, { weekday: "long", month: "long", day: "numeric" })));
+  if (!posts.length) box.append(el("p", { class: "empty" }, "Nothing scheduled. Ask Claude to queue something for this day."));
+  for (const p of posts) {
+    const card = el("div", { class: "cal-post" });
+    const h = el("header"); const dot = el("i", { style: `display:inline-block;width:9px;height:9px;border-radius:50%;background:${CH_COLOR[p.channel] || "#fff"}` });
+    h.append(dot, el("b", {}, CAL_CHANNELS[p.channel] || p.channel), el("span", {}, `${p.time || ""}${p.status === "posted" ? " · posted" : " · scheduled"}`));
+    card.append(h);
+    if (p.title) card.append(el("p", {}, p.title));
+    if (p.text) card.append(el("p", { class: "muted" }, p.text));
+    box.append(card);
+  }
+}
+$("cal-prev")?.addEventListener("click", () => { calMonth = new Date(calMonth.getFullYear(), calMonth.getMonth() - 1, 1); calSel = null; drawCalendar(); });
+$("cal-next")?.addEventListener("click", () => { calMonth = new Date(calMonth.getFullYear(), calMonth.getMonth() + 1, 1); calSel = null; drawCalendar(); });
