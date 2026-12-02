@@ -120,8 +120,9 @@
     for (const [status, title, hint] of groups) {
       const rows = view.filter((a) => a.status === status);
       const s = E("details", { class: "amblist" });
-      s.open = !closedLists.has(status);
-      s.addEventListener("toggle", () => { s.open ? closedLists.delete(status) : closedLists.add(status); });
+      // While searching, lists with a match open and empty ones close; otherwise each keeps how you left it.
+      s.open = query() ? rows.length > 0 : !closedLists.has(status);
+      s.addEventListener("toggle", () => { if (query()) return; s.open ? closedLists.delete(status) : closedLists.add(status); });
       const sum = E("summary"); sum.append(E("h2", {}, `${title} (${rows.length})`)); s.append(sum);
       s.append(E("p", { class: "muted small" }, hint));
       if (!rows.length) s.append(E("p", { class: "empty" }, "None right now."));
@@ -131,8 +132,8 @@
     // Payouts due this month: everyone with at least the minimum due, ready or not, so nothing is forgotten.
     const due = view.filter((a) => a.money && a.money.dueNow >= minPayout);
     const ps = E("details", { class: "amblist" });
-    ps.open = !closedLists.has("payouts");
-    ps.addEventListener("toggle", () => { ps.open ? closedLists.delete("payouts") : closedLists.add("payouts"); });
+    ps.open = query() ? due.length > 0 : !closedLists.has("payouts");
+    ps.addEventListener("toggle", () => { if (query()) return; ps.open ? closedLists.delete("payouts") : closedLists.add("payouts"); });
     const psum = E("summary"); psum.append(E("h2", {}, `Payouts due (${due.length})`)); ps.append(psum);
     ps.append(E("p", { class: "muted small" }, `Pay by the 15th for everything earned before the 1st. Under ${money(minPayout)} waits until next month. Send the money yourself, then record it here.`));
     if (!due.length) ps.append(E("p", { class: "empty" }, "Nothing due right now."));
