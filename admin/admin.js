@@ -3,6 +3,8 @@
 const API = "https://jkaszobhblvpupaayyoy.supabase.co/functions/v1/admin";
 const AGENT = { ops: "App ops", trainer: "Trainer", marketing: "Marketing" };
 const $ = (id) => document.getElementById(id);
+// This browser belongs to the owner: leave its visits out of the website traffic counts (see /t.js).
+try { localStorage.setItem("kskip", "1"); localStorage.setItem("umami.disabled", "1"); } catch { /* storage off */ }
 let token = "";
 let data = null;
 let tab = "all";
