@@ -10,8 +10,8 @@
   };
   const day = (iso) => (iso ? new Date(iso).toLocaleDateString("en-US", { month: "short", day: "numeric" }) : "");
   let list = [], flash = "", minPayout = 25, w9Service = null;
-  // Which cards and lists are open, kept across reloads of the tab. Cards start closed; lists start open.
-  const openCards = new Set(), closedLists = new Set();
+  // Which cards and lists are open, kept across reloads of the tab. Everything starts closed.
+  const openCards = new Set(), openLists = new Set();
   const money = (n) => "$" + Number(n || 0).toFixed(2);
   // A starting suggestion for the custom code: KEDGE + their first name, letters only, at most 12 characters.
   const suggest = (name) => ("KEDGE" + (name.split(/\s+/)[0] || "").toUpperCase().replace(/[^A-Z0-9]/g, "")).slice(0, 12);
@@ -103,7 +103,13 @@
   }
   // The search box filters every list at once; matching cards open so you see their details.
   const query = () => (document.getElementById("amb-q")?.value || "").trim().toLowerCase();
-  const matches = (a) => { const q = query(); return !q || `${a.name || ""} ${a.email || ""}`.toLowerCase().includes(q); };
+  // Partial matches: every word typed must appear somewhere in the name or email, in any order ("dan gmail" finds
+  // Dan O'Brien at dobrien@gmail.com; "brien" finds him too).
+  const matches = (a) => {
+    const words = query().split(/\s+/).filter(Boolean);
+    const hay = `${a.name || ""} ${a.email || ""} ${a.accepted_name || ""} ${a.code || ""}`.toLowerCase();
+    return words.every((w) => hay.includes(w));
+  };
   document.getElementById("amb-q")?.addEventListener("input", () => render());
   function render() {
     const view = list.filter(matches);
@@ -121,8 +127,8 @@
       const rows = view.filter((a) => a.status === status);
       const s = E("details", { class: "amblist" });
       // While searching, lists with a match open and empty ones close; otherwise each keeps how you left it.
-      s.open = query() ? rows.length > 0 : !closedLists.has(status);
-      s.addEventListener("toggle", () => { if (query()) return; s.open ? closedLists.delete(status) : closedLists.add(status); });
+      s.open = query() ? rows.length > 0 : openLists.has(status);
+      s.addEventListener("toggle", () => { if (query()) return; s.open ? openLists.add(status) : openLists.delete(status); });
       const sum = E("summary"); sum.append(E("h2", {}, `${title} (${rows.length})`)); s.append(sum);
       s.append(E("p", { class: "muted small" }, hint));
       if (!rows.length) s.append(E("p", { class: "empty" }, "None right now."));
@@ -132,8 +138,8 @@
     // Payouts due this month: everyone with at least the minimum due, ready or not, so nothing is forgotten.
     const due = view.filter((a) => a.money && a.money.dueNow >= minPayout);
     const ps = E("details", { class: "amblist" });
-    ps.open = query() ? due.length > 0 : !closedLists.has("payouts");
-    ps.addEventListener("toggle", () => { if (query()) return; ps.open ? closedLists.delete("payouts") : closedLists.add("payouts"); });
+    ps.open = query() ? due.length > 0 : openLists.has("payouts");
+    ps.addEventListener("toggle", () => { if (query()) return; ps.open ? openLists.add("payouts") : openLists.delete("payouts"); });
     const psum = E("summary"); psum.append(E("h2", {}, `Payouts due (${due.length})`)); ps.append(psum);
     ps.append(E("p", { class: "muted small" }, `Pay by the 15th for everything earned before the 1st. Under ${money(minPayout)} waits until next month. Send the money yourself, then record it here.`));
     if (!due.length) ps.append(E("p", { class: "empty" }, "Nothing due right now."));
