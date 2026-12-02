@@ -294,3 +294,17 @@ table.mem td.who .tag { white-space: nowrap; }
 .cal-tip div + div { margin-top: 6px; }
 @media (max-width: 640px) { .cal .day { min-height: 48px; padding: 4px; } .cal .day .n { font-size: 12px; } .cal-tip { display: none !important; } }
 select { font: inherit; color: var(--text); background: var(--panel2); border: 1px solid var(--line); border-radius: 10px; padding: 10px 12px; }
+
+/* Ambassadors: lists and applicant cards open and close */
+details.amblist { margin-top: 28px; }
+details.amblist > summary { list-style: none; cursor: pointer; display: flex; align-items: center; gap: 8px; }
+details.amblist > summary::-webkit-details-marker, details.amb > summary::-webkit-details-marker { display: none; }
+details.amblist > summary::before, details.amb > summary::before { content: "▸"; color: var(--muted); transition: transform .15s; display: inline-block; }
+details.amblist[open] > summary::before, details.amb[open] > summary::before { transform: rotate(90deg); }
+details.amblist > summary h2 { margin: 0; }
+details.amb { margin-top: 10px; }
+details.amb > summary.ambsum { list-style: none; cursor: pointer; display: flex; gap: 10px; align-items: center; flex-wrap: wrap; font-size: 14px; color: var(--muted); }
+details.amb > summary.ambsum b { color: var(--text); font-size: 16px; }
+details.amb[open] > summary.ambsum { margin-bottom: 8px; }
+@media (prefers-reduced-motion: reduce) { details.amblist > summary::before, details.amb > summary::before { transition: none; } }
+.amb-search { margin-top: 16px; }

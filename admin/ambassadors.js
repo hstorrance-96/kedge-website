@@ -10,6 +10,8 @@
   };
   const day = (iso) => (iso ? new Date(iso).toLocaleDateString("en-US", { month: "short", day: "numeric" }) : "");
   let list = [], flash = "", minPayout = 25, w9Service = null;
+  // Which cards and lists are open, kept across reloads of the tab. Cards start closed; lists start open.
+  const openCards = new Set(), closedLists = new Set();
   const money = (n) => "$" + Number(n || 0).toFixed(2);
   // A starting suggestion for the custom code: KEDGE + their first name, letters only, at most 12 characters.
   const suggest = (name) => ("KEDGE" + (name.split(/\s+/)[0] || "").toUpperCase().replace(/[^A-Z0-9]/g, "")).slice(0, 12);
@@ -41,9 +43,12 @@
     return b;
   }
   function card(a) {
-    const c = E("article", { class: "item amb" });
-    const h = E("header");
+    const c = E("details", { class: "item amb" });
+    if (openCards.has(a.id) || query()) c.open = true;
+    c.addEventListener("toggle", () => { c.open ? openCards.add(a.id) : openCards.delete(a.id); });
+    const h = E("summary", { class: "ambsum" });
     h.append(E("b", {}, a.name), E("span", {}, a.email), E("span", { class: "spacer" }), E("span", {}, "Applied " + day(a.applied_at)));
+    if (a.payoutBlockers?.length && a.status === "active") h.append(E("span", { class: "warnline small" }, "needs paperwork"));
     c.append(h);
     for (const r of [row("Links", a.links), row("Audience", a.audience), row("Describes them", a.roles), row("Why", a.why)]) if (r) c.append(r);
     if (a.accepted_at) c.append(row("Accepted", `${day(a.accepted_at)}, signed as "${a.accepted_name}" (version ${a.agreement_version})`));
@@ -96,7 +101,12 @@
     c.append(btns, E("p", { class: "ambmsg small muted" }));
     return c;
   }
+  // The search box filters every list at once; matching cards open so you see their details.
+  const query = () => (document.getElementById("amb-q")?.value || "").trim().toLowerCase();
+  const matches = (a) => { const q = query(); return !q || `${a.name || ""} ${a.email || ""}`.toLowerCase().includes(q); };
+  document.getElementById("amb-q")?.addEventListener("input", () => render());
   function render() {
+    const view = list.filter(matches);
     const host = document.getElementById("amb");
     if (!host) return;
     host.replaceChildren();
@@ -108,17 +118,23 @@
       ["active", "Active ambassadors", "The W-9 is requested by email when their first earnings come in, and marks itself on file. Get payout details before their first payout. Never keep a Social Security number in email or here."],
     ];
     for (const [status, title, hint] of groups) {
-      const rows = list.filter((a) => a.status === status);
-      const s = E("section");
-      s.append(E("h2", {}, `${title} (${rows.length})`), E("p", { class: "muted small" }, hint));
+      const rows = view.filter((a) => a.status === status);
+      const s = E("details", { class: "amblist" });
+      s.open = !closedLists.has(status);
+      s.addEventListener("toggle", () => { s.open ? closedLists.delete(status) : closedLists.add(status); });
+      const sum = E("summary"); sum.append(E("h2", {}, `${title} (${rows.length})`)); s.append(sum);
+      s.append(E("p", { class: "muted small" }, hint));
       if (!rows.length) s.append(E("p", { class: "empty" }, "None right now."));
       for (const a of rows) s.append(card(a));
       host.append(s);
     }
     // Payouts due this month: everyone with at least the minimum due, ready or not, so nothing is forgotten.
-    const due = list.filter((a) => a.money && a.money.dueNow >= minPayout);
-    const ps = E("section");
-    ps.append(E("h2", {}, `Payouts due (${due.length})`), E("p", { class: "muted small" }, `Pay by the 15th for everything earned before the 1st. Under ${money(minPayout)} waits until next month. Send the money yourself, then record it here.`));
+    const due = view.filter((a) => a.money && a.money.dueNow >= minPayout);
+    const ps = E("details", { class: "amblist" });
+    ps.open = !closedLists.has("payouts");
+    ps.addEventListener("toggle", () => { ps.open ? closedLists.delete("payouts") : closedLists.add("payouts"); });
+    const psum = E("summary"); psum.append(E("h2", {}, `Payouts due (${due.length})`)); ps.append(psum);
+    ps.append(E("p", { class: "muted small" }, `Pay by the 15th for everything earned before the 1st. Under ${money(minPayout)} waits until next month. Send the money yourself, then record it here.`));
     if (!due.length) ps.append(E("p", { class: "empty" }, "Nothing due right now."));
     for (const a of due) {
       const r = E("article", { class: "item amb" });
@@ -142,7 +158,7 @@
     }
     host.insertBefore(ps, host.children[flash ? 1 : 0] || null);
 
-    const old = list.filter((a) => a.status === "declined" || a.status === "ended");
+    const old = view.filter((a) => a.status === "declined" || a.status === "ended");
     if (old.length) {
       const d = E("details"); d.append(E("summary", {}, `Declined or ended (${old.length})`));
       for (const a of old) d.append(E("p", { class: "small muted" }, `${a.name} · ${a.email} · ${a.status} ${day(a.ended_at || a.applied_at)}` + (a.money ? ` · earned ${money(a.money.earned)}, paid ${money(a.money.paid)}` : "")));
