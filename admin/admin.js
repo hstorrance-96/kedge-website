@@ -496,21 +496,6 @@ if (token) load(); else showLocked();
 
 // Review emails: the server sends each one to Hunter's inbox, numbered, about a second apart.
 
-// Founding members, launch week: two one-time emails (beta testers, then the waitlist).
-for (const who of ["beta", "waitlist"]) {
-  $(`founder-${who}`)?.addEventListener("click", async () => {
-    const b = $(`founder-${who}`), msg = $("founder-msg");
-    const redeem = $("founder-link").value.trim(), until = $("founder-until").value.trim();
-    const label = who === "beta" ? "every beta tester" : "everyone on the waitlist";
-    if (!confirm(`Send the founding-member email to ${label} now? It only goes out once.`)) return;
-    b.disabled = true; msg.textContent = "Sending…";
-    try {
-      const out = await call({ action: "founderEmail", who, redeem, until });
-      msg.textContent = out.result || out.error;
-    } catch (e) { msg.textContent = e.locked ? "Unlock the dashboard first." : e.message; }
-    finally { b.disabled = false; }
-  });
-}
 
 // Members: everyone in one sheet (app members, waitlist, beta sign-ups, ambassadors), search, filter by type,
 // switch Beta tester, free Coach Pro and posting one at a time or in bulk. Switches only apply to app accounts.
