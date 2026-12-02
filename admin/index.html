@@ -112,14 +112,17 @@
   <section id="members">
     <h2>Members</h2>
     <p class="muted small">Free Coach Pro gives the monthly plan's limits with no App Store purchase; keep it for trainers, testers and people working on Kedge. Every Coach Pro switch is logged. Beta tester shows the badge on their profile.</p>
-    <input id="mem-q" type="search" placeholder="Filter by name or email" autocomplete="off" aria-label="Filter members">
+    <div class="mem-tools">
+      <input id="mem-q" type="search" placeholder="Filter by name or email" autocomplete="off" aria-label="Filter members">
+      <span id="mem-total" class="muted small"></span>
+    </div>
+    <p id="mem-sample" class="sample" hidden>Sample members, made up to preview the table. Nothing you switch here is saved. <button type="button" class="more" id="mem-sample-off">Hide samples</button></p>
     <div id="mem-bulk" class="bulk" hidden>
-      <b id="mem-count"></b>
-      <button type="button" class="ghost" data-field="beta" data-on="true">Beta tester on</button>
-      <button type="button" class="ghost" data-field="beta" data-on="false">Beta tester off</button>
-      <button type="button" class="ghost" data-field="coach" data-on="true">Free Coach Pro on</button>
-      <button type="button" class="ghost" data-field="coach" data-on="false">Free Coach Pro off</button>
-      <button type="button" class="more" id="mem-clear">Clear</button>
+      <div class="bulk-head"><b id="mem-count"></b><button type="button" class="more" id="mem-clear">Clear</button></div>
+      <div class="bulk-row"><span>Beta tester</span>
+        <div class="seg"><button type="button" data-field="beta" data-on="true">On</button><button type="button" data-field="beta" data-on="false">Off</button></div></div>
+      <div class="bulk-row"><span>Free Coach Pro</span>
+        <div class="seg"><button type="button" data-field="coach" data-on="true">On</button><button type="button" data-field="coach" data-on="false">Off</button></div></div>
     </div>
     <div class="mem-wrap">
       <table class="mem">
@@ -130,6 +133,7 @@
         <tbody id="mem-rows"></tbody>
       </table>
     </div>
+    <p id="mem-empty" class="empty" hidden>No members yet: accounts appear here once people sign in to the app. <button type="button" class="more" id="mem-sample-on">Preview with sample members</button></p>
     <p id="mem-msg" class="muted small" role="status"></p>
   </section>
 
