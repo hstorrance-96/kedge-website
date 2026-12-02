@@ -109,14 +109,28 @@
     </div>
   </section>
 
-  <section>
-    <h2>Free Coach Pro and the Beta tester badge</h2>
-    <p class="muted small">Find a trainer's account after they sign in with Apple, then switch it on. They get Coach Pro with the monthly plan's limits and no App Store purchase. Every switch is logged. The same search gives or takes back the Beta tester badge.</p>
-    <form id="comp-find"><input id="comp-q" type="text" placeholder="Name or email" autocomplete="off"> <button type="submit" class="ghost">Find</button></form>
-    <ul id="comp-results" class="checks"></ul>
-    <h3 class="small">Switched on</h3>
-    <ul id="comp-on" class="checks"></ul>
-    <p id="comp-msg" class="muted small" role="status"></p>
+  <section id="members">
+    <h2>Members</h2>
+    <p class="muted small">Free Coach Pro gives the monthly plan's limits with no App Store purchase; keep it for trainers, testers and people working on Kedge. Every Coach Pro switch is logged. Beta tester shows the badge on their profile.</p>
+    <input id="mem-q" type="search" placeholder="Filter by name or email" autocomplete="off" aria-label="Filter members">
+    <div id="mem-bulk" class="bulk" hidden>
+      <b id="mem-count"></b>
+      <button type="button" class="ghost" data-field="beta" data-on="true">Beta tester on</button>
+      <button type="button" class="ghost" data-field="beta" data-on="false">Beta tester off</button>
+      <button type="button" class="ghost" data-field="coach" data-on="true">Free Coach Pro on</button>
+      <button type="button" class="ghost" data-field="coach" data-on="false">Free Coach Pro off</button>
+      <button type="button" class="more" id="mem-clear">Clear</button>
+    </div>
+    <div class="mem-wrap">
+      <table class="mem">
+        <thead><tr>
+          <th><input type="checkbox" id="mem-all" aria-label="Select all shown"></th>
+          <th>Name</th><th>Beta tester</th><th>Free Coach Pro</th><th>Email</th><th>Plan</th><th>Joined</th>
+        </tr></thead>
+        <tbody id="mem-rows"></tbody>
+      </table>
+    </div>
+    <p id="mem-msg" class="muted small" role="status"></p>
   </section>
 
   <section>

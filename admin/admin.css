@@ -217,3 +217,19 @@ details.earlier > summary { cursor: pointer; color: var(--muted); padding: 8px 0
 details.earlier .item { opacity: .8; }
 .markall { justify-self: start; margin-bottom: 2px; }
 #founder-link, #founder-until { display: block; width: 100%; margin: 4px 0 10px; }
+
+/* Members table */
+#mem-q { margin-bottom: 10px; }
+.bulk { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; background: var(--panel); border: 1px solid var(--line); border-radius: 14px; padding: 10px 12px; margin-bottom: 10px; }
+.bulk b { margin-right: 4px; }
+.mem-wrap { overflow-x: auto; max-height: 70vh; overflow-y: auto; border: 1px solid var(--line); border-radius: 14px; }
+table.mem th { position: sticky; top: 0; background: var(--panel); z-index: 1; white-space: nowrap; }
+table.mem td { white-space: nowrap; vertical-align: middle; }
+table.mem td.email { max-width: 240px; overflow: hidden; text-overflow: ellipsis; }
+table.mem tr.picked td { background: var(--panel2); }
+table.mem input[type=checkbox] { width: 18px; height: 18px; accent-color: var(--volt); }
+.switch { position: relative; width: 44px; height: 26px; border-radius: 99px; padding: 0; background: var(--line); border: 0; }
+.switch::after { content: ""; position: absolute; top: 3px; left: 3px; width: 20px; height: 20px; border-radius: 50%; background: #fff; transition: left .15s; }
+.switch[aria-checked="true"] { background: var(--volt); }
+.switch[aria-checked="true"]::after { left: 21px; }
+@media (prefers-reduced-motion: reduce) { .switch::after { transition: none; } }
