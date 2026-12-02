@@ -508,38 +508,10 @@ for (const who of ["beta", "waitlist"]) {
 // Members: everyone in one sheet (app members, waitlist, beta sign-ups, ambassadors), search, filter by type,
 // switch Beta tester, free Coach Pro and posting one at a time or in bulk. Switches only apply to app accounts.
 let members = [];
-let realMembers = [];
-let sampleMode = false;
 let memType = "all";
 const picked = new Set();
 const KEYS = { beta: "betaTester", coach: "freeCoachPro", post: "canPost" };
 const LABELS = { beta: "Beta tester", coach: "Free Coach Pro", post: "Posting and comments" };
-// 15 made-up people to preview the sheet. Never sent to the server.
-function sampleMembers() {
-  const rows = [
-    ["Marcus Bell", "m", "monthly"], ["Dana Ortiz", "mb", null], ["Tyler Nguyen", "w", null], ["Priya Shah", "ma", "yearly"],
-    ["Jordan Reese", "mb", null], ["Sam Keller", "b", null], ["Alexis Moore", "m", "monthly"], ["Chris Patel", "w", null],
-    ["Morgan Lee", "a", null], [null, "m", null], ["Riley Brooks", "mw", "yearly"], ["Devin Carter", "w", null],
-    ["Jamie Fox", "m", null], ["Taylor Kim", "b", null], ["Casey Wright", "m", null],
-  ];
-  return rows.map(([n, t, plan], i) => {
-    const member = t.includes("m");
-    return {
-      key: `sample-${i}`, id: member ? `sample-${i}` : null, name: n,
-      email: `${(n || "new.lifter").toLowerCase().replace(/ /g, ".")}@example.com`,
-      joined: new Date(Date.UTC(2026, 11, 1) - i * 86_400_000 * 2).toISOString(),
-      member, waitlist: t.includes("w"), beta: t.includes("b"), ambassador: t.includes("a") ? "active" : null,
-      subscription: plan, betaTester: member && i % 3 === 1, freeCoachPro: i === 1 || i === 4,
-      canPost: i !== 12, strikes: i === 12 ? 2 : (i === 6 ? 1 : 0),
-    };
-  });
-}
-function setSample(on) {
-  sampleMode = on; picked.clear();
-  members = on ? sampleMembers() : realMembers;
-  $("mem-sample").hidden = !on; $("mem-msg").textContent = "";
-  drawMembers();
-}
 const matchesType = (m) => memType === "all" || (memType === "member" ? m.member : memType === "ambassador" ? !!m.ambassador : m[memType]);
 const shown = () => {
   const q = ($("mem-q")?.value || "").trim().toLowerCase();
@@ -549,7 +521,7 @@ async function loadComp() {
   if (!$("mem-rows")) return;
   try {
     const out = await call({ action: "members" });
-    realMembers = out.members; if (!sampleMode) members = realMembers;
+    members = out.members;
     drawMembers();
     if (out.problems?.length) $("mem-msg").textContent = `Couldn't load everything: ${out.problems.join("; ")}`;
   } catch (e) { $("mem-msg").textContent = e.message; }
@@ -575,7 +547,6 @@ function drawMembers() {
   const body = $("mem-rows"); body.replaceChildren();
   const list = shown();
   $("mem-empty").hidden = members.length > 0;
-  $("mem-sample-on2").parentElement.hidden = members.length === 0 || sampleMode || realMembers.length >= 15;
   $("mem-total").textContent = members.length ? (list.length === members.length ? `${members.length} people` : `${list.length} of ${members.length}`) : "";
   document.querySelector("#members .mem-wrap").hidden = members.length === 0;
   for (const b of document.querySelectorAll("#mem-types button")) b.setAttribute("aria-pressed", String(b.dataset.type === memType));
@@ -604,18 +575,13 @@ function drawMembers() {
 function bulkBar() {
   $("mem-bulk").hidden = picked.size === 0;
   const inApp = members.filter((m) => picked.has(m.key) && m.id).length;
-  $("mem-count").textContent = `${picked.size} selected${inApp < picked.size ? ` (${inApp} in the app)` : ""}${sampleMode ? " · sample" : ""}`;
+  $("mem-count").textContent = `${picked.size} selected${inApp < picked.size ? ` (${inApp} in the app)` : ""}`;
 }
 async function setMembers(ids, field, on) {
   const what = LABELS[field];
   if (!ids.length) { $("mem-msg").textContent = "None of the people you picked have an app account yet."; return; }
   if (ids.length > 1 && !confirm(`Turn ${what} ${on ? "on" : "off"} for ${ids.length} people?`)) return;
   const apply = () => { for (const m of members) if (ids.includes(m.id)) { m[KEYS[field]] = on; if (field === "post" && on) m.strikes = 0; } };
-  if (sampleMode) {
-    apply();
-    $("mem-msg").textContent = `Sample only: ${what} ${on ? "on" : "off"} for ${ids.length}. Nothing saved.`;
-    return drawMembers();
-  }
   try {
     const out = await call({ action: "membersSet", ids, field, on, note: ids.length > 1 ? "Bulk from Members sheet" : "" });
     if (out.error) { $("mem-msg").textContent = out.error; return; }
@@ -625,11 +591,8 @@ async function setMembers(ids, field, on) {
   } catch (e) { $("mem-msg").textContent = e.message; }
 }
 for (const b of document.querySelectorAll("#mem-types button")) b.addEventListener("click", () => { memType = b.dataset.type; drawMembers(); });
-$("mem-sample-on2")?.addEventListener("click", () => setSample(true));
 $("mem-q")?.addEventListener("input", drawMembers);
 $("mem-all")?.addEventListener("change", (ev) => { for (const m of shown()) ev.target.checked ? picked.add(m.key) : picked.delete(m.key); drawMembers(); });
-$("mem-sample-on")?.addEventListener("click", () => setSample(true));
-$("mem-sample-off")?.addEventListener("click", () => setSample(false));
 $("mem-clear")?.addEventListener("click", () => { picked.clear(); drawMembers(); });
 for (const b of document.querySelectorAll("#mem-bulk button[data-field]")) {
   b.addEventListener("click", () => setMembers(members.filter((m) => picked.has(m.key) && m.id).map((m) => m.id), b.dataset.field, b.dataset.on === "true"));
