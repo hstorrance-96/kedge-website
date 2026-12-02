@@ -41,6 +41,8 @@ You keep ownership of what you put in the app (videos, photos, messages, logs). 
 
 Don't misuse the app: no illegal activity, no attempts to break, reverse-engineer, scrape or overload it, no using it to harass anyone, no uploading content you don't have the right to, and no trying to make the AI produce harmful content. We may limit or suspend accounts that do.
 
+**Community content: zero tolerance.** Before your first post or comment, the app asks you to agree to the community rules. There is zero tolerance for objectionable content (sexual content, nudity, hate, harassment, threats, violence, content involving minors, and anything illegal) and for abusive users. Posts, captions, photos, videos, comments, names and profile photos are checked automatically before others see them, and anything that breaks the rules is hidden. Any member can report a post, comment or person, and can block anyone: blocking hides that person's content from you right away and also reports them to us. A person at Kedge reviews every report within 24 hours. We remove content that breaks the rules and can turn off posting or close the account of the person who posted it; serious violations close the account right away. To reach us about content, email info@kedge.fit.
+
 ## 9. Third-party services
 
 Connections to Apple Health, Apple Watch, Oura, WHOOP and others are governed by those companies' own terms. We're not responsible for their services or data.
