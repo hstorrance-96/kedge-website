@@ -508,22 +508,26 @@ section#pricing { border-top: 0; padding-top: 16px; }
 <li>Subscription status from Apple. We never see your payment card.</li>
 </ul>
 <p>We don't collect your precise location, contacts or advertising identifiers, and we don't track you across other apps or websites.</p>
+<p>One exception stays on your phone: if you turn on the Road warrior badge in Settings, the app checks your approximate location once when you finish a workout, keeps only a rough area (about 35 miles across) on your iPhone to count places you train while traveling, and never sends it to us or anyone. Turning it off deletes those areas.</p>
 <h2>How we use it</h2>
 <ul>
 <li>To build and adjust your training and nutrition plan, answer your questions and review your form.</li>
 <li>To keep you safe, for example by avoiding exercises that conflict with an injury or condition you've told us about.</li>
 <li>To run the app: accounts, subscriptions, reminders you've allowed, support and security.</li>
+<li>To email you, if Sign in with Apple shared an email address with us: account emails (such as a welcome note, a heads-up before a free trial ends, or a payment Apple couldn't take), and a few reminders and updates, such as when you haven't trained in two weeks, after your plan ends, or a monthly recap of your workouts and badges. For these we use only your plan status, the dates and number of your workouts, and badges you've earned; never your weight, food or health data. Every reminder has an unsubscribe link; account emails don't stop while you have an account.</li>
 <li>To improve the coaching: we look at group statistics, such as how often people finish planned workouts or how hard sets feel, only for groups of 20 or more people and with no names, contact details, messages or individual records. Coach replies you report to us are reviewed to fix mistakes.</li>
 </ul>
 <p>We don't use your data for advertising, and we don't sell or rent it.</p>
 <h2>Sharing with Anthropic (third-party AI)</h2>
-<p>The coach is powered by Claude, from Anthropic, PBC. Before the coach works, the app asks your explicit permission to send Anthropic the data it needs: your messages, workouts, meals and food photos, check-ins, health answers, connected wearable data, and frames from videos you film. Anthropic processes it only to produce the coach's replies, under terms that prohibit training its models on it. You can turn this off in Account at any time; the coach pauses until you turn it back on.</p>
+<p>The coach is powered by Claude, from Anthropic, PBC, a separate company. Before anything is sent, the app asks your explicit permission, with a choice to allow it or continue without AI. With your permission we send Anthropic the data the coach needs: what you type or say to the coach and your onboarding answers, your workouts, check-ins, injuries and health answers, data from Apple Health and other connected wearables (such as sleep, resting heart rate, HRV, VO2 max, body fat and workouts), meals you log and food photos, frames from sets you film for a form review, and the posts, comments and profile photos you share in the community feed, which are checked automatically before others see them. Anthropic processes it only to produce responses for Kedge, under terms that prohibit training its models on it. Your health data is never used for advertising or sold. You can turn this off at any time in Progress › Account; nothing more is sent to Anthropic after that. Without it, Kedge still builds and adjusts your program and logs workouts and food, while the coach chat, meal photo estimates, form reviews and posting are paused until you turn it back on.</p>
 <h2>Posts, comments and followers</h2>
 <p><strong>Anything you post is public to the people who can see it. They can view it and could save or share it, so don't post anything you want kept private.</strong> Nothing goes on your profile unless you post it. A post shows the workout or record you picked, plus any caption, photo or video you add (including a set you filmed for form review, if you choose to post it; that uploads the video); it never includes your weight, food, sleep or health details. By default you approve each follower, and only approved followers see your posts and comments on them; if you turn approval off, anyone on Kedge can follow you and see your posts. Comments are visible to the people who can see that post. We count views, cheers and comments on each post to show you how it's doing and to mark posts that are trending. If you share a video outside Kedge, it ends with a short Kedge card showing your name and invite code.</p>
 <p>To keep the community safe, every comment, caption, photo, video, profile photo and name is checked automatically before anyone else sees it, using Claude from Anthropic under the same no-training terms (for a video, we send a few still frames). Anything that breaks our community rules is hidden. The first time, its poster gets a warning; the second time, they lose the ability to comment and post. A name that does not pass is shown to others as "Kedge member". Reported posts, comments and videos, and anything hidden automatically, may be reviewed by us. Deleting a post deletes its caption, video and comments; deleting your account deletes all of your posts, comments and follows.</p>
 <h2>Other service providers</h2>
-<p>We use a small number of providers to run the app, under contracts that limit them to providing that service: cloud hosting and database (Supabase), subscription management (RevenueCat, which receives your purchase records from Apple), crash reporting (Sentry, which receives technical details about crashes but no account, workout, food, health or chat data), email for support (Brevo), and the USDA FoodData Central database for food lookups (we send only the barcode or food name). On our website, Brevo stores the email address you give the waitlist form, along with which version of the page you saw and any invite code, to send your confirmation and launch emails (our own server keeps only a scrambled fingerprint of the address, so nobody can join twice); we use it only to tell you about Kedge's launch and your waitlist offer, and you can unsubscribe from any email or ask us to delete it. Umami (a cookie-free analytics service) counts visits and which page version you saw; it doesn't identify you or follow you to other sites. If you apply to our beta program, Formspree passes us what you enter; if you apply to our ambassador program, your application is stored on our own server (such as your name, email, social media links and answers). We use it only to review your application and run that program. Ambassadors fill in their tax form (IRS Form W-9) on a secure page run by TaxBandits, a tax-form service, which keeps the form; we never store a Social Security number or other tax ID on our website, our server or in the app. Payout details are handled directly with us.</p>
+<p>We use a small number of providers to run the app, under contracts that limit them to providing that service: cloud hosting and database (Supabase), subscription management (RevenueCat, which receives your purchase records from Apple), crash reporting (Sentry, which receives technical details about crashes but no account, workout, food, health or chat data), email (Brevo, which sends our account emails and reminders), and the USDA FoodData Central database for food lookups (we send only the barcode or food name). On our website, Brevo stores the email address you give the waitlist form, along with which version of the page you saw and any invite code, to send your confirmation and launch emails (our own server keeps only a scrambled fingerprint of the address, so nobody can join twice); we use it only to tell you about Kedge's launch and your waitlist offer, and you can unsubscribe from any email or ask us to delete it. Umami (a cookie-free analytics service) counts visits and which page version you saw; it doesn't identify you or follow you to other sites. If you apply to our beta program, Formspree passes us what you enter; if you apply to our ambassador program, your application is stored on our own server (such as your name, email, social media links and answers). We use it only to review your application and run that program. Ambassadors fill in their tax form (IRS Form W-9) on a secure page run by TaxBandits, a tax-form service, which keeps the form; we never store a Social Security number or other tax ID on our website, our server or in the app. Payout details are handled directly with us.</p>
 <p>We may also disclose data if required by law, to protect someone's safety, or as part of a sale or merger of our business, in which case this policy will continue to apply.</p>
+<h2>Refund requests to Apple</h2>
+<p>Refunds for purchases made in the app are decided by Apple. If you turn on "Help Apple with refund requests" in the app's Settings and then ask Apple for a refund, we tell Apple what it needs to decide. For a chat boost or a form-review top-up: how much of it you had used, that it worked, and the outcome we ask for (a full refund if unused, the unused part if less than half was used, no refund if half or more was used). For your Coach Pro plan: that it worked, and that we ask Apple to refund the part of the plan you haven't used yet. Nothing else is shared: never your chats, workouts, food or health. It's off unless you turn it on, and you can turn it off at any time. Apple handles that information under its own privacy policy; to see or delete it, visit privacy.apple.com.</p>
 <h2>Apple Health (HealthKit) data</h2>
 <p>Data we read from Apple Health is used only to coach you. We never use it for advertising or marketing, never sell it, never share it with data brokers, and never store it in iCloud. It's shared with Anthropic only as described above and only with your permission.</p>
 <h2>Consumer health data</h2>
@@ -532,7 +536,7 @@ section#pricing { border-top: 0; padding-top: 16px; }
 <p>We keep your data while your account is active. If you delete your account, we delete your data within 30 days, except what we must keep for legal, tax or fraud reasons. One thing we keep for fraud reasons: if you used a friend's invite code or paid for a subscription, we keep a scrambled, one-way code made from your Sign in with Apple ID, with the date. It has no name, email or other data attached and can't be turned back into your Apple ID. It exists only so the same person can't delete their account and claim another free month. Backups clear within a further 35 days. Form-review frames are deleted after 90 days unless you save the review.</p>
 <h2>Your choices and rights</h2>
 <ul>
-<li><strong>In the app:</strong> edit your profile, disconnect any service, turn off AI sharing, turn off notifications, export your data (paid subscribers; it comes as a .zip with spreadsheets and a complete JSON copy), and delete your account (everyone, free). Anyone, subscribed or not, can email us for a free copy of their data, including anything we keep only on our servers.</li>
+<li><strong>In the app:</strong> edit your profile, disconnect any service, turn off AI sharing, turn off notifications, unsubscribe from reminder emails (the link in any of them), export your data (paid subscribers; it comes as a .zip with spreadsheets and a complete JSON copy), and delete your account (everyone, free). Anyone, subscribed or not, can email us for a free copy of their data, including anything we keep only on our servers.</li>
 <li><strong>By request:</strong> depending on where you live (for example California, Colorado, Virginia, Washington, the EU or UK), you may have rights to access, correct, delete or port your data, and to opt out of certain processing. Email <a href="mailto:info@kedge.fit">info@kedge.fit</a> and we'll respond within the time the law requires (usually 30–45 days). We won't treat you differently for using these rights.</li>
 </ul>
 <h2>Security</h2>
@@ -542,7 +546,7 @@ section#pricing { border-top: 0; padding-top: 16px; }
 <h2>Changes</h2>
 <p>If we make important changes, we'll tell you in the app before they take effect.</p>
 <h2>Contact</h2>
-<p>Kedge Fit LLC · 2728 Geneva St, Dearborn, MI 48124 · <a href="mailto:info@kedge.fit">info@kedge.fit</a></p>
+<p>Kedge Fit LLC · Detroit, Michigan · <a href="mailto:info@kedge.fit">info@kedge.fit</a></p>
   </div>
 </main>
 <main class="doc" id="doc-terms" hidden>
@@ -575,7 +579,8 @@ section#pricing { border-top: 0; padding-top: 16px; }
 <p>When you post, the people who can see your post (your approved followers, or anyone on Kedge if you turn follower approval off) can view it and comment on it. You give us a limited license to show it to them for as long as it stays posted. You can delete a post or comment at any time.</p>
 <h2>8. Acceptable use</h2>
 <p>Don't misuse the app: no illegal activity, no attempts to break, reverse-engineer, scrape or overload it, no using it to harass anyone, no uploading content you don't have the right to, and no trying to make the AI produce harmful content. We may limit or suspend accounts that do.</p>
-<p><strong>Community rules for posts and comments.</strong> No harassment, threats, hate, sexual content, nudity, spam, ads, or anything about another person's body or weight that they didn't ask for. Don't post other people without their permission. Treat anything you post as public. Comments, captions, photos and videos are checked automatically before others see them; anything that breaks these rules is hidden, and the poster may lose the ability to comment, add captions or post photos and videos, or lose access to posting entirely. You can report any post or comment and block anyone; blocked people can't find you, follow you or see your posts. If you think we got it wrong, email us at the address below.</p>
+<p><strong>Community rules for posts and comments.</strong> The full <a href="#community-rules">Community Rules</a> are part of these Terms. In short: No harassment, threats, hate, sexual content, nudity, spam, ads, or anything about another person's body or weight that they didn't ask for. Don't post other people without their permission. Treat anything you post as public. Comments, captions, photos and videos are checked automatically before others see them; anything that breaks these rules is hidden, and the poster may lose the ability to comment, add captions or post photos and videos, or lose access to posting entirely. You can report any post or comment and block anyone; blocked people can't find you, follow you or see your posts. If you think we got it wrong, email us at the address below.</p>
+<p><strong>Community content: zero tolerance.</strong> Before your first post or comment, the app asks you to agree to the community rules. There is zero tolerance for objectionable content (sexual content, nudity, hate, harassment, threats, violence, content involving minors, and anything illegal) and for abusive users. Posts, captions, photos, videos, comments, names and profile photos are checked automatically before others see them, and anything that breaks the rules is hidden. Any member can report a post, comment or person, and can block anyone: blocking hides that person's content from you right away and also reports them to us. A person at Kedge reviews every report within 24 hours. We remove content that breaks the rules and can turn off posting or close the account of the person who posted it; serious violations close the account right away. To reach us about content, email info@kedge.fit.</p>
 <h2>9. Third-party services</h2>
 <p>Connections to Apple Health, Apple Watch, Oura, WHOOP and others are governed by those companies' own terms. We're not responsible for their services or data.</p>
 <h2>10. Changes and availability</h2>
@@ -595,7 +600,7 @@ section#pricing { border-top: 0; padding-top: 16px; }
 <h2>Apple-specific terms</h2>
 <p>These terms are between you and us, not Apple. Apple isn't responsible for the app or its content, has no obligation to provide support, and isn't responsible for any claims about the app (including product liability, legal compliance or intellectual property). If the app fails to meet a warranty, you may notify Apple for a refund of the purchase price, if any; Apple has no other warranty obligation. Apple and its subsidiaries are third-party beneficiaries of these terms and may enforce them. You confirm you're not in a US-embargoed country or on a US prohibited-party list.</p>
 <h2>Contact</h2>
-<p>Kedge Fit LLC · 2728 Geneva St, Dearborn, MI 48124 · <a href="mailto:info@kedge.fit">info@kedge.fit</a></p>
+<p>Kedge Fit LLC · Detroit, Michigan · <a href="mailto:info@kedge.fit">info@kedge.fit</a></p>
   </div>
 </main>
 <main class="doc" id="doc-health-data" hidden>
@@ -658,7 +663,6 @@ section#pricing { border-top: 0; padding-top: 16px; }
 <ul>
 <li><strong>In the app:</strong> Account › Delete account, or Account › Export my data.</li>
 <li><strong>By email:</strong> <a href="mailto:info@kedge.fit">info@kedge.fit</a>, subject line "Health data request".</li>
-<li><strong>By mail:</strong> Kedge Fit LLC, 2728 Geneva St, Dearborn, MI 48124.</li>
 </ul>
 <p>We'll verify your identity (usually by confirming from the email on your account) and respond within 45 days. If we need more time, we'll tell you why, and we may extend by another 45 days when reasonably necessary.</p>
 <h2>Appeals</h2>
@@ -668,7 +672,57 @@ section#pricing { border-top: 0; padding-top: 16px; }
 <h2>Changes</h2>
 <p>We'll tell you in the app before any material change to how we collect, use or share consumer health data, and ask again for consent where the law requires it.</p>
 <h2>Contact</h2>
-<p>Kedge Fit LLC · 2728 Geneva St, Dearborn, MI 48124 · <a href="mailto:info@kedge.fit">info@kedge.fit</a></p>
+<p>Kedge Fit LLC · Detroit, Michigan · <a href="mailto:info@kedge.fit">info@kedge.fit</a></p>
+  </div>
+</main>
+<main class="doc" id="doc-community-rules" hidden>
+  <div class="wrap">
+    <a class="back" href="#">← Back to Kedge</a>
+<h1>Community Rules</h1>
+<p>Effective date: November 29, 2026</p>
+<p>Kedge has a feed where members share workouts, records and progress, and cheer each other on. These rules cover everything other members can see: your name, profile photo, posts, captions, photos, videos and comments. They are part of the Terms of Service.</p>
+<h2>The short version</h2>
+<p>Be the person you'd want training next to you. Share your work, cheer for other people, and keep it about training.</p>
+<h2>What's welcome</h2>
+<ul>
+<li>Workouts, records, form videos, progress and finished training blocks.</li>
+<li>Honest, useful feedback on a lift when someone has shared one.</li>
+<li>Ordinary gym talk, including being tired, sore or frustrated, and swearing that isn't aimed at anyone.</li>
+<li>Training photos in normal gym clothing.</li>
+</ul>
+<h2>What isn't allowed</h2>
+<ul>
+<li><strong>Harassment.</strong> No insults, bullying or pile-ons aimed at a person.</li>
+<li><strong>Hate.</strong> Nothing that attacks people for who they are.</li>
+<li><strong>Comments about someone's body or weight</strong> that they didn't ask for.</li>
+<li><strong>Sexual content or come-ons.</strong> No nudity. Kedge isn't a dating app.</li>
+<li><strong>Threats,</strong> or encouraging violence or self-harm.</li>
+<li><strong>Dangerous advice.</strong> No encouraging starving, purging or other dangerous eating, no drug misuse, and no sourcing or dosing of steroids or other performance drugs.</li>
+<li><strong>Medical claims,</strong> or telling someone to train through pain or ignore an injury.</li>
+<li><strong>Selling and spam.</strong> No ads, links, discount codes or contact details.</li>
+<li><strong>Other people's private information,</strong> and no posting other people without their permission. Never film in a locker room or anywhere people are changing.</li>
+<li><strong>Children.</strong> Kedge is for adults. Don't post photos or videos where a child is the subject.</li>
+<li><strong>Pretending to be Kedge.</strong> No names like "Kedge Support", "Admin" or "Official Coach".</li>
+<li><strong>Anything illegal.</strong></li>
+</ul>
+<h2>How the rules are applied</h2>
+<ul>
+<li><strong>Everything is checked before others see it.</strong> Names, profile photos, captions, photos, videos and comments go through an automatic check. Anything that breaks these rules is hidden from other members, and you're told when that happens.</li>
+<li><strong>First time:</strong> what you posted is hidden and you get a warning.</li>
+<li><strong>Second time:</strong> commenting and posting are turned off for your account. You can still use the rest of Kedge and still cheer for other people.</li>
+<li><strong>Reports are read by a person.</strong> If something is reported, someone at Kedge looks at it and can remove it, turn off posting for the account, or close the account.</li>
+</ul>
+<p>Automatic checks make mistakes. If you think we got one wrong, email <a href="mailto:info@kedge.fit">info@kedge.fit</a> and a person will look at it.</p>
+<h2>Report and block</h2>
+<ul>
+<li><strong>Report</strong> any post or comment from its menu. The person you report isn't told who reported them.</li>
+<li><strong>Block</strong> anyone from their profile or from the menu on one of their posts. Someone you block can't find you, follow you or see your posts, and you won't see theirs.</li>
+</ul>
+<h2>Who sees what you post</h2>
+<p>Your posts are seen by your approved followers, or by anyone on Kedge if you turn follower approval off. Treat anything you post as something that could be passed on. You can delete a post or comment at any time.</p>
+<h2>Changes</h2>
+<p>If these rules change, the date at the top changes with them, and we'll tell you in the app about anything important.</p>
+<p>Questions: <a href="mailto:info@kedge.fit">info@kedge.fit</a>.</p>
   </div>
 </main>
 <main class="doc" id="doc-support" hidden>
@@ -676,7 +730,6 @@ section#pricing { border-top: 0; padding-top: 16px; }
     <a class="back" href="#">← Back to Kedge</a>
 <h1>Support</h1>
 <p><strong>Contact us:</strong> <a href="mailto:info@kedge.fit">info@kedge.fit</a>. We answer within 1–2 business days.</p>
-<p><strong>Mail:</strong> Kedge Fit LLC, 2728 Geneva St, Dearborn, MI 48124</p>
 <p><strong>Phone:</strong> (313) 546-0718</p>
 <p><strong>Medical emergency?</strong> Stop exercising and call 911 or your local emergency number. The app can't help in an emergency.</p>
 <h2>Subscriptions and billing</h2>
@@ -704,10 +757,11 @@ section#pricing { border-top: 0; padding-top: 16px; }
 
 <footer>
   <div class="wrap">
-    <span>© 2026 Kedge Fit LLC</span>
+    <span>© 2026 Kedge Fit</span>
     <nav aria-label="Legal">
       <a href="#privacy">Privacy Policy</a>
       <a href="#health-data">Consumer Health Data</a>
+      <a href="#community-rules">Community Rules</a>
       <a href="#terms">Terms of Service</a>
       <a href="#support">Support</a>
     </nav>
@@ -737,7 +791,7 @@ if (UMAMI_ID && !/\/classic\//.test(location.pathname)) {
 }
 var PAGE_LOADED = Date.now();
 
-var views = ["privacy", "terms", "health-data", "support"];
+var views = ["privacy", "terms", "health-data", "community-rules", "support"];
 function route() {
   var h = (location.hash || "").replace("#", "");
   var isDoc = views.indexOf(h) !== -1;

@@ -19,7 +19,7 @@ import datetime, html, json, pathlib, re
 import markdown
 
 SITE = "https://kedge.fit"
-ORG = {"@type": "Organization", "@id": f"{SITE}/#org", "name": "Kedge Fit LLC", "url": f"{SITE}/",
+ORG = {"@type": "Organization", "@id": f"{SITE}/#org", "name": "Kedge Fit", "url": f"{SITE}/",
        "logo": f"{SITE}/apple-touch-icon.png"}
 LEGAL = [("privacy", "privacy.md", "Privacy Policy"), ("terms", "terms.md", "Terms of Service"),
          ("health-data", "health-data.md", "Consumer Health Data Privacy Policy"),

@@ -4,11 +4,10 @@ import html as html_mod, json, os, pathlib, re, markdown
 ROOT = pathlib.Path(__file__).parent  # src/; writes ../index.html
 EMAIL = "info@kedge.fit"
 MAILTO = '<a href="mailto:info@kedge.fit">info@kedge.fit</a>'
-ADDR_REQ = '2728 Geneva St, Dearborn, MI 48124'
+ADDR_REQ = 'Detroit, Michigan'   # city only: the street address stays off the public site (Hunter, Dec 2)
 
 REPL = [
-    ("- **By mail:** [COMPANY NAME, LLC], [MAILING ADDRESS].",
-     "- **By mail:** Kedge Fit LLC, 2728 Geneva St, Dearborn, MI 48124."),
+    ("- **By mail:** [COMPANY NAME, LLC], [MAILING ADDRESS].\n", ""),
     ("{{APP}}", "Kedge"),
     ("[COMPANY NAME, LLC]", "Kedge Fit LLC"),
     ("[MAILING ADDRESS]", ADDR_REQ),
@@ -24,7 +23,7 @@ REPL = [
     ("[35]", "35"),
 ]
 
-SUPPORT_BTN = '\n\n**Mail:** Kedge Fit LLC, 2728 Geneva St, Dearborn, MI 48124\n\n**Phone:** (313) 546-0718\n'
+SUPPORT_BTN = '\n\n**Phone:** (313) 546-0718\n'
 
 DOCS = [("privacy", "privacy.md"), ("terms", "terms.md"), ("health-data", "health-data.md"),
         ("community-rules", "community-rules.md"), ("support", "support.md")]
