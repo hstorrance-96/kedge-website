@@ -66,6 +66,9 @@ COMPARE_CSS = """<style>
 </style>"""
 
 
+UMAMI_ID = "c7f8feaa-1248-434c-9dfb-aab343dc529a"   # same public ID as src/template.html
+
+
 def _meta(head, title, desc, url, kind="website"):
     t, d, u = html.escape(title), html.escape(desc, quote=True), html.escape(url, quote=True)
     head = re.sub(r"<title>.*?</title>", f"<title>{t}</title>", head, count=1, flags=re.S)
@@ -88,6 +91,8 @@ def page(shell, title, desc, path, body, ld=None, kind="website", css=""):
     if ld:
         head += '<script type="application/ld+json">' + json.dumps(ld, ensure_ascii=False, separators=(",", ":")) + "</script>\n"
     head += css
+    # Count visits on every inner page too (same cookie-free Umami tag as the home page), so each guide shows up on its own.
+    head += '<script defer src="https://cloud.umami.is/script.js" data-website-id="' + UMAMI_ID + '"></script>\n'
     rest = re.sub(r'<main id="home">.*?</main>', f'<main class="doc">\n  <div class="wrap">\n{body}\n  </div>\n</main>', rest, count=1, flags=re.S)
     rest = re.sub(r"<script>.*?</script>\n?", "", rest, flags=re.S)          # home-page behaviour only
     rest = rest.replace('<a class="mark" href="#">', '<a class="mark" href="/">').replace('href="#join"', 'href="/#join"')
