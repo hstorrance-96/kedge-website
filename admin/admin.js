@@ -430,7 +430,7 @@ function renderDueSoon(rows) {
 function renderExpiries(rows) {
   const t = $("expiries"); t.replaceChildren();
   if (!rows.length) { t.append(el("caption", { class: "empty" }, "No deadlines listed yet.")); return; }
-  const head = el("tr"); ["What", "Date", "Time left", "Note", ""].forEach((h) => head.append(el("th", {}, h))); t.append(head);
+  const head = el("tr"); ["What", "Next date", "Repeats", "Time left", "Note", ""].forEach((h) => head.append(el("th", {}, h))); t.append(head);
   for (const r of rows) {
     const tr = el("tr");
     const left = timeLeft(r), date = niceDate(r.expires_on);
@@ -441,7 +441,8 @@ function renderExpiries(rows) {
       try { await call({ action: "removeExpiry", id: r.id }); await load(); } catch (e) { $("expiry-msg").textContent = e.message; done.disabled = false; }
     });
     cell.append(done);
-    tr.append(el("td", {}, r.label), el("td", {}, date), el("td", { class: "left " + r.state }, left), el("td", { class: "muted" }, r.note || ""), cell);
+    const REP = { weekly: "Every week", monthly: "Every month", quarterly: "Every 3 months", yearly: "Every year" };
+    tr.append(el("td", {}, r.label), el("td", {}, date), el("td", { class: "muted" }, REP[r.repeats] || "One time"), el("td", { class: "left " + r.state }, left), el("td", { class: "muted" }, r.note || ""), cell);
     t.append(tr);
   }
 }
@@ -450,7 +451,7 @@ $("expiry-form").addEventListener("submit", async (e) => {
   e.preventDefault();
   $("expiry-msg").textContent = "";
   try {
-    await call({ action: "addExpiry", label: $("expiry-label").value, expires_on: $("expiry-date").value, note: $("expiry-note").value });
+    await call({ action: "addExpiry", label: $("expiry-label").value, expires_on: $("expiry-date").value, repeats: $("expiry-repeats").value, note: $("expiry-note").value });
     $("expiry-form").reset();
     await load();
   } catch (err) { $("expiry-msg").textContent = err.message; }
