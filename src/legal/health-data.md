@@ -1,8 +1,8 @@
 # Consumer Health Data Privacy Policy
 
-Effective date: [DATE]
+Effective date: November 19, 2026
 
-This policy is for people in Washington, Nevada, Connecticut and other states with consumer health data laws, including Washington's My Health My Data Act. It applies to everyone who uses {{APP}}, wherever they live, and supplements our main [Privacy Policy](#privacy). If the two conflict on consumer health data, this policy wins.
+This policy is for people in Washington, Nevada, Connecticut and other states with consumer health data laws, including Washington's My Health My Data Act. It applies to everyone who uses Kedge, wherever they live, and supplements our main [Privacy Policy](#privacy). If the two conflict on consumer health data, this policy wins.
 
 "Consumer health data" means personal information that identifies, or could reasonably identify, you and relates to your past, present or future physical or mental health.
 
@@ -39,7 +39,7 @@ We don't use consumer health data for advertising or marketing, and we don't use
 We share consumer health data only with your consent, and only with:
 
 - **Anthropic, PBC**, which provides the Claude AI model that powers the coach. It processes your data only to generate the coach's replies and doesn't train its models on it.
-- **Service providers (processors)** that run the app for us under contracts limiting them to that purpose: cloud hosting and database ([PROVIDER]), subscription management ([PROVIDER]) and crash reporting ([PROVIDER]).
+- **Service providers (processors)** that run the app for us under contracts limiting them to that purpose: cloud hosting and database (Supabase), subscription management (RevenueCat) and crash reporting (Sentry).
 - **Authorities**, if the law requires it, or to protect someone's life or safety.
 
 We have no affiliates that receive consumer health data. **We do not sell consumer health data**, and we would never do so without your separate, signed written authorization as the law requires.
@@ -66,18 +66,17 @@ You have the right to:
 ## How to make a request
 
 - **In the app:** Account › Delete account, or Account › Export my data.
-- **By email:** [PRIVACY EMAIL], subject line "Health data request".
-- **By mail:** [COMPANY NAME, LLC], [MAILING ADDRESS].
+- **By email:** <a href="mailto:info@kedge.fit">info@kedge.fit</a>, subject line "Health data request".
 
 We'll verify your identity (usually by confirming from the email on your account) and respond within 45 days. If we need more time, we'll tell you why, and we may extend by another 45 days when reasonably necessary.
 
 ## Appeals
 
-If we decline your request, you can appeal by emailing [PRIVACY EMAIL] with the subject line "Health data appeal" within 45 days of our decision. We'll respond in writing within 45 days, explaining what we did and why. If you're unhappy with the result, you may contact your state's Attorney General: Washington residents at atg.wa.gov, Nevada residents at ag.nv.gov, and Connecticut residents at portal.ct.gov/ag.
+If we decline your request, you can appeal by emailing <a href="mailto:info@kedge.fit">info@kedge.fit</a> with the subject line "Health data appeal" within 45 days of our decision. We'll respond in writing within 45 days, explaining what we did and why. If you're unhappy with the result, you may contact your state's Attorney General: Washington residents at atg.wa.gov, Nevada residents at ag.nv.gov, and Connecticut residents at portal.ct.gov/ag.
 
 ## Security and retention
 
-Consumer health data is encrypted in transit and at rest, kept separate from other account data, and accessible only to people who need it to run the service. We keep it while your account is active and delete it within [30] days of account deletion (backups within a further [35] days).
+Consumer health data is encrypted in transit and at rest, kept separate from other account data, and accessible only to people who need it to run the service. We keep it while your account is active and delete it within 30 days of account deletion (backups within a further 35 days).
 
 ## Changes
 
@@ -85,4 +84,4 @@ We'll tell you in the app before any material change to how we collect, use or s
 
 ## Contact
 
-[COMPANY NAME, LLC] · [MAILING ADDRESS] · [PRIVACY EMAIL]
+Kedge Fit LLC · Detroit, Michigan · <a href="mailto:info@kedge.fit">info@kedge.fit</a>
