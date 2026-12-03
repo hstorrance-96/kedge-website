@@ -1,6 +1,6 @@
 # Support
 
-**Contact us:** [SUPPORT EMAIL]. We answer within 1–2 business days.
+**Contact us:** <a href="mailto:info@kedge.fit">info@kedge.fit</a>. We answer within 1–2 business days.
 
 **Medical emergency?** Stop exercising and call 911 or your local emergency number. The app can't help in an emergency.
 
@@ -8,7 +8,7 @@
 
 **How much does it cost?** $29.99 a month or $199.99 a year (US prices), after a 7-day free trial. One plan, everything included.
 
-**How do I cancel?** Subscriptions are managed by Apple. On your iPhone, go to Settings › [your name] › Subscriptions › {{APP}} › Cancel Subscription. Cancel at least 24 hours before renewal to avoid the next charge. Deleting the app or your account doesn't cancel the subscription.
+**How do I cancel?** Subscriptions are managed by Apple. On your iPhone, go to Settings › [your name] › Subscriptions › Kedge › Cancel Subscription. Cancel at least 24 hours before renewal to avoid the next charge. Deleting the app or your account doesn't cancel the subscription.
 
 **Can I get a refund?** Apple handles all refunds. Request one at reportaproblem.apple.com.
 

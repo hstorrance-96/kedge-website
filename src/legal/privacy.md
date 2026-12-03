@@ -2,7 +2,7 @@
 
 Effective date: December 2, 2026
 
-[COMPANY NAME, LLC] ("we", "us") makes the {{APP}} app, an AI fitness and nutrition coach for adults. This policy explains what we collect, why, who we share it with, and the choices you have.
+Kedge Fit LLC ("we", "us") makes the Kedge app, an AI fitness and nutrition coach for adults. This policy explains what we collect, why, who we share it with, and the choices you have.
 
 ## The short version
 
@@ -74,12 +74,12 @@ Some US states, including Washington, Nevada and Connecticut, give extra rights 
 
 ## How long we keep it
 
-We keep your data while your account is active. If you delete your account, we delete your data within [30] days, except what we must keep for legal, tax or fraud reasons. One thing we keep for fraud reasons: if you used a friend's invite code or paid for a subscription, we keep a scrambled, one-way code made from your Sign in with Apple ID, with the date. It has no name, email or other data attached and can't be turned back into your Apple ID. It exists only so the same person can't delete their account and claim another free month. Backups clear within a further [35] days. Form-review frames are deleted after 90 days unless you save the review.
+We keep your data while your account is active. If you delete your account, we delete your data within 30 days, except what we must keep for legal, tax or fraud reasons. One thing we keep for fraud reasons: if you used a friend's invite code or paid for a subscription, we keep a scrambled, one-way code made from your Sign in with Apple ID, with the date. It has no name, email or other data attached and can't be turned back into your Apple ID. It exists only so the same person can't delete their account and claim another free month. Backups clear within a further 35 days. Form-review frames are deleted after 90 days unless you save the review.
 
 ## Your choices and rights
 
 - **In the app:** edit your profile, disconnect any service, turn off AI sharing, turn off notifications, unsubscribe from reminder emails (the link in any of them), export your data (paid subscribers; it comes as a .zip with spreadsheets and a complete JSON copy), and delete your account (everyone, free). Anyone, subscribed or not, can email us for a free copy of their data, including anything we keep only on our servers.
-- **By request:** depending on where you live (for example California, Colorado, Virginia, Washington, the EU or UK), you may have rights to access, correct, delete or port your data, and to opt out of certain processing. Email [PRIVACY EMAIL] and we'll respond within the time the law requires (usually 30–45 days). We won't treat you differently for using these rights.
+- **By request:** depending on where you live (for example California, Colorado, Virginia, Washington, the EU or UK), you may have rights to access, correct, delete or port your data, and to opt out of certain processing. Email <a href="mailto:info@kedge.fit">info@kedge.fit</a> and we'll respond within the time the law requires (usually 30–45 days). We won't treat you differently for using these rights.
 
 ## Security
 
@@ -87,7 +87,7 @@ We encrypt data in transit and at rest, keep health data separate and encrypted,
 
 ## Age limit
 
-{{APP}} is for adults 18 and older. We don't knowingly collect data from anyone under 18. If we learn we have, we'll delete it.
+Kedge is for adults 18 and older. We don't knowingly collect data from anyone under 18. If we learn we have, we'll delete it.
 
 ## Changes
 
@@ -95,4 +95,4 @@ If we make important changes, we'll tell you in the app before they take effect.
 
 ## Contact
 
-[COMPANY NAME, LLC] · [MAILING ADDRESS] · [PRIVACY EMAIL]
+Kedge Fit LLC · Detroit, Michigan · <a href="mailto:info@kedge.fit">info@kedge.fit</a>
