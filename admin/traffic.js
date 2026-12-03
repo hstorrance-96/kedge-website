@@ -64,7 +64,8 @@
     if (out.error) { msg.textContent = "The visit counts couldn't be read (" + out.error + ")."; return; }
     msg.textContent = "";
     const t = out.totals || {};
-    kpis.append(tile(num(t.visitors), "Visitors"), tile(num(t.visits), "Visits"), tile(num(t.pageviews), "Page views"), tile(num(t.returning), "Came back another day"));
+    kpis.append(tile(num(t.visitors), "Visitors"), tile(num(t.visits), "Visits"), tile(num(t.pageviews), "Page views"), tile(num(t.returning), "Came back another day"),
+      tile(num(t.waitlist), "Waitlist sign-ups"), tile(num(t.beta), "Beta sign-ups"), tile((t.rate || 0) + "%", "Visitors who signed up"));
 
     pages.append(table(["Page", "Views", "Visits that started here", "Average time", "Sign-ups it led to"], (out.pages || []).map((p) => {
       const td = E("td"), b = E("button", { type: "button", class: "ghost small-btn" }, pageName(p.path));
@@ -74,8 +75,8 @@
       return row([td, num(p.views), num(p.entries), time(p.avgSeconds), num(p.signups)]);
     }), "No visits counted in this range yet. Counting started December 2, 2026."));
 
-    sources.append(table(["Came from", "Visits"], (out.sources || []).map((s) => row([sourceName(s.name), num(s.count)])), "No visits yet."),
-      E("p", { class: "muted small" }, "\"Direct or unknown\" is people who typed the address, or tapped a link in an app that hides where it came from. Links with a source tag are always named."));
+    sources.append(table(["Came from", "Visits", "Sign-ups"], (out.sources || []).map((s) => row([sourceName(s.name), num(s.count), num(s.signups)])), "No visits yet."),
+      E("p", { class: "muted small" }, "\"Direct or unknown\" is people who typed the address, or tapped a link in an app that hides where it came from. Links with a source tag are always named. A sign-up counts for the source and page that first brought that person in. Counting started December 2, 2026, so earlier waitlist sign-ups aren't here."));
 
     events.append(table(["Action", "Times"], (out.events || []).map((e) => row([EVENT[e.name] || e.name, num(e.count)])), "None in this range."));
   }
