@@ -48,7 +48,7 @@ We have no affiliates that receive consumer health data. **We do not sell consum
 
 We ask for your consent in the app before collecting consumer health data and before sharing it with Anthropic. You can withdraw consent at any time:
 
-- turn off **Account › AI coaching data** to stop sharing with Anthropic;
+- turn off **Account › AI coaching** to stop sharing with Anthropic;
 - disconnect any wearable in **Account › Devices**;
 - or delete your account.
 

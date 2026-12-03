@@ -32,7 +32,7 @@
 
 **Who sees my data?** Your coach runs on Claude, made by Anthropic. With your permission, the app sends Anthropic what it needs to coach you, and Anthropic doesn't train its models on it. We never sell your data. Full details are in the [Privacy Policy](#privacy) and [Consumer Health Data Privacy Policy](#health-data).
 
-**How do I turn off AI sharing?** Account › AI coaching data. The coach pauses until you turn it back on.
+**How do I turn off AI sharing?** Account › AI coaching. The coach pauses until you turn it back on.
 
 **How do I export my data?** Account › Export my data. You get a .zip with spreadsheets that open in Excel, Numbers or Google Sheets, a complete copy in JSON, and your form-review stills. One-tap export comes with a subscription; anyone can email info@kedge.fit for a free copy.
 
