@@ -225,7 +225,7 @@ def build(shell, root, fill, support_extra):
         body = (f'    <a class="back" href="/guides/">← All guides</a>\n<h1>{html.escape(meta["title"])}</h1>\n'
                 f'<p class="meta">{_byline(meta, when)}</p>\n{body_html}\n'
                 f'<div class="try">{markdown.markdown(kedge)}<a class="btn" href="/#join">Get my free month</a>'
-                f'<p class="more">New here? <a href="/">See how Kedge plans around your week</a>.</p></div>\n'
+                f'<p class="more">Subscribing members get their first month free. New here? <a href="/">See how Kedge plans around your week</a>.</p></div>\n'
                 f'{_related(slug, meta, all_guides)}\n'
                 f'{src}\n<p class="meta" style="margin-top:32px">General information, not medical advice.</p>')
         ld = {"@context": "https://schema.org", "@graph": [
@@ -262,7 +262,7 @@ def build(shell, root, fill, support_extra):
                 f'<p class="meta">By Kedge · Prices and features checked {checked}</p>\n{body_html}\n'
                 f'<section class="cta-big"><h2>{html.escape(meta.get("cta_title", "Your first month is free."))}</h2>'
                 f'{markdown.markdown(paras[-1])}<a class="btn" href="/#join">Get my free month</a>'
-                f'<p class="small">Join the waitlist now. No card needed.</p></section>\n'
+                f'<p class="small">Join the waitlist now. Subscribing members get their first month free.</p></section>\n'
                 f'{src}\n<p class="meta" style="margin-top:32px">Other apps\' names belong to their owners. Kedge isn\'t '
                 f'affiliated with them. Prices change, so check each app\'s own page before you buy.</p>')
         out = page(shell, f'{meta["title"]} | Kedge', meta["description"], path, body, None, "article", GUIDE_CSS + COMPARE_CSS)
