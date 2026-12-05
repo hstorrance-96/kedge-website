@@ -8,7 +8,7 @@
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: https:; media-src https://jkaszobhblvpupaayyoy.supabase.co; connect-src https://jkaszobhblvpupaayyoy.supabase.co; frame-src 'self'; base-uri 'none'; form-action 'none'">
 <title>Kedge admin</title>
 <link rel="icon" href="/favicon.svg">
-<link rel="stylesheet" href="admin.css?v=20261202s">
+<link rel="stylesheet" href="admin.css?v=20261205t">
 </head>
 <body>
 <header class="top">
@@ -186,6 +186,9 @@
     </div>
     <div id="mem-bulk" class="bulk" hidden>
       <div class="bulk-head"><b id="mem-count"></b><button type="button" class="more" id="mem-clear">Clear</button></div>
+      <p class="muted bulk-note" id="mem-note" hidden>The switches only change app accounts. People who aren't in the app yet need a TestFlight invite first.</p>
+      <div class="bulk-row" id="mem-tf-row" hidden><span id="mem-tf-label">TestFlight</span>
+        <button type="button" class="tf-btn" id="mem-tf">Invite to TestFlight</button></div>
       <div class="bulk-row"><span>Beta tester</span>
         <div class="seg"><button type="button" data-field="beta" data-on="true">On</button><button type="button" data-field="beta" data-on="false">Off</button></div></div>
       <div class="bulk-row"><span>Free Coach Pro</span>
@@ -249,10 +252,10 @@
   </article>
 </template>
 
-<script src="traffic.js?v=20261202s"></script>
-<script src="school.js?v=20261202s"></script>
-<script src="ambassadors.js?v=20261202s"></script>
-<script src="moderation.js?v=20261202s"></script>
-<script src="admin.js?v=20261202s"></script>
+<script src="traffic.js?v=20261205t"></script>
+<script src="school.js?v=20261205t"></script>
+<script src="ambassadors.js?v=20261205t"></script>
+<script src="moderation.js?v=20261205t"></script>
+<script src="admin.js?v=20261205t"></script>
 </body>
 </html>

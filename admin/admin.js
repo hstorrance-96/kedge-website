@@ -525,6 +525,7 @@ async function loadComp() {
   } catch (e) { $("mem-msg").textContent = e.message; }
 }
 function memSwitch(m, field) {
+  if (!m.id && field === "beta" && m.beta) return tfCell(m);
   if (!m.id) return el("span", { title: "Not in the app yet" }, "–");
   const key = KEYS[field];
   const b = el("button", { type: "button", class: "switch", role: "switch", "aria-checked": String(!!m[key]), "aria-label": `${LABELS[field]} for ${m.name || m.email || "this member"}` });
@@ -574,6 +575,58 @@ function bulkBar() {
   $("mem-bulk").hidden = picked.size === 0;
   const inApp = members.filter((m) => picked.has(m.key) && m.id).length;
   $("mem-count").textContent = `${picked.size} selected${inApp < picked.size ? ` (${inApp} in the app)` : ""}`;
+  $("mem-note").hidden = inApp === picked.size;
+  const invitable = tfPicked();
+  $("mem-tf-row").hidden = invitable.length === 0;
+  $("mem-tf-label").textContent = `TestFlight (${invitable.length} not in the app yet)`;
+}
+
+// TestFlight invites: for beta sign-ups who aren't in the app yet. The server starts the "TestFlight invite" workflow
+// (it holds the App Store Connect key), then the row asks how it went until Apple answers.
+const tfPicked = () => members.filter((m) => picked.has(m.key) && m.beta && !m.id && m.email);
+const shortDate = (d) => new Date(d).toLocaleDateString(undefined, { month: "short", day: "numeric" });
+const tfState = {};  // runId -> "running" | text
+function tfCell(m) {
+  if (m.invitedAt) {
+    const s = m.inviteRun ? tfState[m.inviteRun] : null;
+    const label = s === "running" ? "Inviting…" : `Invited ${shortDate(m.invitedAt)}`;
+    const span = el("span", { class: "tf-done", title: typeof s === "string" && s !== "running" ? s : "Sent to Apple. Tap to invite again." }, label);
+    span.style.cursor = "pointer";
+    span.addEventListener("click", () => tfInvite([m]));
+    return span;
+  }
+  const b = el("button", { type: "button", class: "tf-btn", "aria-label": `Invite ${m.name || m.email} to TestFlight` }, "Invite");
+  b.addEventListener("click", () => tfInvite([m]));
+  return b;
+}
+async function tfInvite(list) {
+  const who = list.length === 1 ? (list[0].name || list[0].email) : `${list.length} people`;
+  if (!confirm(`Invite ${who} to the TestFlight beta? Apple emails them the download link once the build is approved for outside testers.`)) return;
+  $("mem-msg").textContent = "Asking Apple…";
+  try {
+    const out = await call({ action: "tfInvite", emails: list.map((m) => m.email) });
+    const now = new Date().toISOString();
+    for (const s of out.started || []) {
+      const m = members.find((x) => x.email === s.email);
+      if (m) { m.invitedAt = now; m.inviteRun = s.runId; }
+      if (s.runId) { tfState[s.runId] = "running"; tfWatch(s.runId); }
+    }
+    $("mem-msg").textContent = out.error || `Invite started for ${out.started.length} ${out.started.length === 1 ? "person" : "people"}. Apple's answer shows here in about a minute.`;
+    drawMembers();
+  } catch (e) { $("mem-msg").textContent = e.message; }
+}
+async function tfWatch(runId, tries = 0) {
+  await new Promise((r) => setTimeout(r, tries ? 15000 : 30000));
+  try {
+    const out = await call({ action: "tfInviteResult", runId });
+    if (out.status !== "completed") { if (tries < 12) return tfWatch(runId, tries + 1); tfState[runId] = "Still waiting on GitHub."; }
+    else {
+      const text = (out.lines || []).join(" ") || (out.conclusion === "success" ? "Done." : "Something went wrong.");
+      tfState[runId] = text;
+      $("mem-msg").textContent = out.conclusion === "success" ? text : `Invite failed: ${text}`;
+    }
+  } catch (e) { tfState[runId] = e.message; }
+  drawMembers();
 }
 async function setMembers(ids, field, on) {
   const what = LABELS[field];
@@ -592,6 +645,7 @@ for (const b of document.querySelectorAll("#mem-types button")) b.addEventListen
 $("mem-q")?.addEventListener("input", drawMembers);
 $("mem-all")?.addEventListener("change", (ev) => { for (const m of shown()) ev.target.checked ? picked.add(m.key) : picked.delete(m.key); drawMembers(); });
 $("mem-clear")?.addEventListener("click", () => { picked.clear(); drawMembers(); });
+$("mem-tf")?.addEventListener("click", () => tfInvite(tfPicked()));
 for (const b of document.querySelectorAll("#mem-bulk button[data-field]")) {
   b.addEventListener("click", () => setMembers(members.filter((m) => picked.has(m.key) && m.id).map((m) => m.id), b.dataset.field, b.dataset.on === "true"));
 }
