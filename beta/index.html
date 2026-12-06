@@ -85,18 +85,7 @@ footer .wrap { display: flex; flex-wrap: wrap; gap: 8px 20px; justify-content: s
 
   <form id="beta" novalidate>
     <h2>Join the beta</h2>
-    <div><label for="name">First name</label><input id="name" name="name" type="text" autocomplete="given-name" required></div>
-    <div><label for="email">Email for the TestFlight invite</label><input id="email" name="email" type="email" autocomplete="email" required></div>
-    <div><label for="exp">How long have you been lifting?</label>
-      <select id="exp" name="experience"><option value="">Pick one</option><option>Just starting</option><option>Under a year</option><option>1 to 3 years</option><option>3+ years</option></select></div>
-    <fieldset><legend>What do you wear? Pick any.</legend>
-      <div class="chips">
-        <label><input type="checkbox" name="wearable" value="Apple Watch">Apple Watch</label>
-        <label><input type="checkbox" name="wearable" value="WHOOP">WHOOP</label>
-        <label><input type="checkbox" name="wearable" value="Oura">Oura</label>
-        <label><input type="checkbox" name="wearable" value="Garmin">Garmin</label>
-        <label><input type="checkbox" name="wearable" value="None">None</label>
-      </div></fieldset>
+    <div><label for="email">Your email (Apple sends the TestFlight invite here)</label><input id="email" name="email" type="email" autocomplete="email" required></div>
     <input class="hp" type="text" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true">
     <button type="submit">Sign me up</button>
     <p class="note" id="note" role="status"></p>
@@ -119,9 +108,9 @@ var UMAMI_ID = "c7f8feaa-1248-434c-9dfb-aab343dc529a";
 document.getElementById("beta").addEventListener("submit", function (e) {
   e.preventDefault();
   var f = e.target, note = document.getElementById("note");
-  var name = f.name.value.trim(), email = f.email.value.trim();
+  // Email only (Hunter, Dec 6): fewer fields, more sign-ups.
+  var email = f.email.value.trim();
   note.className = "note";
-  if (!name) { note.textContent = "Add your first name."; note.classList.add("err"); f.name.focus(); return; }
   if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) { note.textContent = "Enter an email address like you@example.com."; note.classList.add("err"); f.email.focus(); return; }
   var shown = false, serverSaid = null;
   var show = function () {
@@ -136,15 +125,14 @@ document.getElementById("beta").addEventListener("submit", function (e) {
     var box = document.getElementById("joined"); box.hidden = false; box.focus();
   };
   if (f._gotcha.value || Date.now() - LOADED < 3000) { show(); return; }
-  var gear = Array.prototype.map.call(f.querySelectorAll('input[name=wearable]:checked'), function (c) { return c.value; }).join(", ");
   note.textContent = "Signing you up…";
   f.querySelector("button").disabled = true;
   // The confirmation email to the signer (Dec 1). Formspree below still sends Hunter his note.
   var server = fetch("https://jkaszobhblvpupaayyoy.supabase.co/functions/v1/waitlist", { method: "POST", headers: { "Content-Type": "application/json" },
-    body: JSON.stringify({ email: email, beta: true, name: name }) })
+    body: JSON.stringify({ email: email, beta: true }) })
     .then(function (r) { return r.ok ? r.json() : {}; }).then(function (d) { serverSaid = d && d.status; }).catch(function () {});
   var note2 = fetch(ENDPOINT, { method: "POST", headers: { "Content-Type": "application/json", "Accept": "application/json" },
-    body: JSON.stringify({ _subject: "Kedge beta signup", list: "BETA", name: name, email: email, experience: f.experience.value, wearables: gear || "Not given", _gotcha: "" }) })
+    body: JSON.stringify({ _subject: "Kedge beta signup", list: "BETA", email: email, _gotcha: "" }) })
     .then(function (r) { if (!r.ok) throw new Error(); try { window.umami && window.umami.track("beta-signup"); } catch (x) {} try { window.kedgeEvent && window.kedgeEvent("beta-signup"); } catch (x) {} });
   note2.then(function () { return Promise.race([server, new Promise(function (ok) { setTimeout(ok, 4000); })]); }).then(show)
     .catch(function () { f.querySelector("button").disabled = false; note.textContent = "That didn't go through. Please try again in a minute."; note.classList.add("err"); });
