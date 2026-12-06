@@ -10,6 +10,7 @@ build() {
   python3 src/build.py
   KEDGE_TEMPLATE=template-v1.html KEDGE_OUT=v1/index.html python3 src/build.py >/dev/null
   python3 src/badges/build.py >/dev/null
+  python3 src/beta_links.py >/dev/null
   rm -rf src/__pycache__
 }
 [ "$(git branch --show-current)" = main ] || { echo "run this on main"; exit 1; }
