@@ -1,0 +1,100 @@
+# Política de Privacidad
+
+Esta es una traducción de la versión en inglés, que ofrecemos para tu comodidad. Si las dos versiones difieren, prevalece la versión en inglés, salvo que la ley del lugar donde resides exija otra cosa. [Versión en inglés](/privacy/)
+
+Fecha de entrada en vigor: 5 de diciembre de 2026
+
+Kedge Fit LLC ("nosotros", "nos") crea la app Kedge, un coach de fitness y nutrición con IA para adultos. Esta política explica qué recopilamos, para qué, con quién lo compartimos y qué opciones tienes.
+
+## La versión corta
+
+- Recopilamos lo que le das a la app (entrenamientos, comidas, revisiones, chat, fotogramas de las series que grabas) y lo que eliges conectar (Apple Health, Oura, WHOOP).
+- Lo usamos para entrenarte. Nada más.
+- Tu coach funciona con Claude, un modelo de IA creado por Anthropic. Con tu permiso, le enviamos a Anthropic lo que el coach necesita para responderte. Anthropic no entrena sus modelos con esos datos.
+- Nunca vendemos tus datos, nunca usamos tus datos de salud para publicidad y nunca compartimos datos de Apple Health con anunciantes ni con intermediarios de datos (data brokers).
+- Puedes desactivar el envío de datos a la IA, exportar tus datos o eliminar tu cuenta en cualquier momento desde la app.
+
+## Qué recopilamos
+
+**Lo que tú nos das:**
+
+- Datos de la cuenta: nombre, correo electrónico (o un correo de retransmisión privada de Apple si usas Iniciar sesión con Apple).
+- Perfil y objetivos: edad, estatura, peso, experiencia, objetivos, equipo, horario, hábitos alimenticios y alimentos que no te gustan.
+- Respuestas del cuestionario de salud: estado de embarazo, condiciones de salud, lesiones y cualquier cosa que le cuentes al coach sobre dolor o molestias musculares.
+- Datos de entrenamiento: entrenamientos, series, pesos, repeticiones, calificaciones de esfuerzo, revisiones y puntajes de energía.
+- Datos de nutrición: comidas, fotos de alimentos, códigos de barras que escaneas, alimentos guardados.
+- Chat y voz: mensajes que escribes o le dices al coach. La voz se convierte en texto para responderte; no conservamos las grabaciones de audio después de eso.
+- Fotogramas fijos de las series que grabas para la revisión de técnica. Tus videos se quedan en tu teléfono; la app envía solo fotogramas fijos y datos de la posición del cuerpo para la revisión, y eliminamos los fotogramas después de 90 días, a menos que guardes la revisión.
+
+**De los servicios que conectas (solo si los activas):**
+
+- Apple Health: entrenamientos, pasos, frecuencia cardíaca, sueño, peso corporal y datos similares que permitas.
+- Oura y WHOOP: datos de sueño, recuperación, preparación (readiness) y frecuencia cardíaca.
+- Apple Health, si lo conectas: sueño, frecuencia cardíaca, frecuencia cardíaca en reposo, VFC (variabilidad de la frecuencia cardíaca), frecuencia respiratoria, temperatura de la muñeca, peso, grasa corporal, VO2 máx., entrenamientos de otras apps y (solo si lo activas) comidas registradas por otras apps. Kedge escribe de vuelta una sola cosa: tus entrenamientos terminados en Kedge, lo cual puedes desactivar en Dispositivos conectados.
+- Apple Watch: frecuencia cardíaca y movimiento durante los entrenamientos.
+
+**Automáticamente:**
+
+- Tipo de dispositivo, versión de la app e informes de fallos, para poder corregir errores.
+- Estado de la suscripción, que nos proporciona Apple. Nunca vemos tu tarjeta de pago.
+
+No recopilamos tu ubicación precisa, tus contactos ni identificadores publicitarios, y no te rastreamos en otras apps ni sitios web.
+
+Hay una excepción que se queda en tu teléfono: si activas la insignia Guerrero de la ruta en Ajustes, la app consulta tu ubicación aproximada una vez cuando terminas un entrenamiento, guarda solo un área aproximada (de unas 35 millas de ancho) en tu iPhone para contar los lugares donde entrenas mientras viajas, y nunca nos la envía a nosotros ni a nadie. Al desactivarla se eliminan esas áreas.
+
+## Cómo lo usamos
+
+- Para crear y ajustar tu plan de entrenamiento y nutrición, responder tus preguntas y revisar tu técnica.
+- Para cuidar tu seguridad, por ejemplo evitando ejercicios que choquen con una lesión o condición que nos hayas contado.
+- Para operar la app: cuentas, suscripciones, recordatorios que hayas permitido, soporte y seguridad.
+- Para enviarte correos electrónicos, si Iniciar sesión con Apple compartió una dirección de correo con nosotros: correos de la cuenta (como una nota de bienvenida, un aviso antes de que termine una prueba gratuita o un pago que Apple no pudo cobrar), y algunos recordatorios y novedades, como cuando llevas dos semanas sin entrenar, después de que termina tu plan o un resumen mensual de tus entrenamientos e insignias. Para estos usamos solo el estado de tu plan, las fechas y la cantidad de tus entrenamientos y las insignias que has ganado; nunca tu peso, tu alimentación ni tus datos de salud. Cada recordatorio tiene un enlace para cancelar la suscripción; los correos de la cuenta no se detienen mientras tengas una cuenta.
+- Para mejorar el entrenamiento: revisamos estadísticas de grupo, como con qué frecuencia las personas terminan los entrenamientos planeados o qué tan difíciles se sienten las series, solo para grupos de 20 personas o más y sin nombres, datos de contacto, mensajes ni registros individuales. Las respuestas del coach que nos reportas se revisan para corregir errores.
+
+No usamos tus datos para publicidad, y no los vendemos ni los alquilamos.
+
+## Envío de datos a Anthropic (IA de terceros)
+
+El coach funciona con Claude, de Anthropic, PBC, una empresa independiente. Antes de enviar cualquier cosa, la app te pide tu permiso explícito, con la opción de permitirlo o continuar sin IA. Con tu permiso, le enviamos a Anthropic los datos que el coach necesita: lo que escribes o le dices al coach y tus respuestas del registro inicial, tus entrenamientos, revisiones, lesiones y respuestas de salud, datos de Apple Health y de otros dispositivos portátiles (wearables) conectados (como sueño, frecuencia cardíaca en reposo, VFC, VO2 máx., grasa corporal y entrenamientos), las comidas que registras y las fotos de alimentos, fotogramas de las series que grabas para una revisión de técnica, y las publicaciones, comentarios y fotos de perfil que compartes en el feed de la comunidad, que se revisan automáticamente antes de que otros los vean. Anthropic los procesa solo para generar respuestas para Kedge, bajo condiciones que le prohíben entrenar sus modelos con ellos. Tus datos de salud nunca se usan para publicidad ni se venden. Puedes desactivar esto en cualquier momento en Cuenta › Entrenamiento con IA; después de eso no se envía nada más a Anthropic. Sin esto, Kedge sigue creando y ajustando tu programa y registrando entrenamientos y comidas, mientras que el chat con el coach, las estimaciones a partir de fotos de comidas, las revisiones de técnica y las publicaciones quedan en pausa hasta que lo vuelvas a activar.
+
+## Otros proveedores de servicios
+
+Usamos una cantidad reducida de proveedores para operar la app, bajo contratos que los limitan a prestar ese servicio: alojamiento en la nube y base de datos (Supabase), gestión de suscripciones (RevenueCat, que recibe de Apple tus registros de compra), informes de fallos (Sentry, que recibe detalles técnicos sobre los fallos, pero ningún dato de la cuenta, entrenamientos, alimentación, salud ni chat), correo electrónico (Brevo, que envía nuestros correos de la cuenta y recordatorios) y la base de datos USDA FoodData Central para buscar alimentos (solo enviamos el código de barras o el nombre del alimento). Cuando le pides a tu coach que encuentre un gimnasio en algún lugar al que viajas, el nombre de ese lugar (la ciudad o el hotel que escribiste) se busca con los servicios públicos de búsqueda de OpenStreetMap; no se envía nada sobre ti ni sobre tu cuenta junto con él. En nuestro sitio web, Brevo guarda la dirección de correo que ingresas en el formulario de la lista de espera, junto con la versión de la página que viste y cualquier código de invitación, para enviarte tu confirmación y los correos del lanzamiento (nuestro propio servidor guarda solo una huella codificada de la dirección, para que nadie pueda inscribirse dos veces); al inscribirte, aceptas recibir correos de Kedge: tu oferta de la lista de espera, noticias del lanzamiento, novedades del producto y marketing, como ofertas y promociones. Cada uno de esos correos tiene un enlace para cancelar la suscripción, y también puedes pedirnos que eliminemos tu dirección. Contamos las visitas a nuestro sitio web nosotros mismos y con Umami (un servicio de analítica sin cookies): qué página abriste, el sitio o enlace que te trajo, cuánto tiempo estuvo la página en pantalla y a qué página fuiste después, guardado bajo un identificador aleatorio por hasta 13 meses. No guardamos tu dirección IP, tu nombre ni tu correo con esa información, y no te sigue a otros sitios. Para distinguir una visita repetida de una nueva, nuestro contador coloca una cookie propia (first-party) que contiene un identificador aleatorio durante 90 días. A los visitantes de Europa y del Reino Unido se les pregunta antes de colocarla, los navegadores que envían una señal Global Privacy Control o Do Not Track no la reciben, y puedes borrarla en tu navegador en cualquier momento. Si solicitas entrar a nuestro programa beta, Formspree nos transmite lo que ingresas; si solicitas entrar a nuestro programa de embajadores, tu solicitud se guarda en nuestro propio servidor (como tu nombre, correo electrónico, enlaces a redes sociales y respuestas). La usamos solo para revisar tu solicitud y administrar ese programa. Los embajadores llenan su formulario fiscal (formulario W-9 del IRS) en una página segura operada por TaxBandits, un servicio de formularios fiscales, que conserva el formulario; nunca guardamos un número de Seguro Social ni otro número de identificación fiscal en nuestro sitio web, en nuestro servidor ni en la app. Los datos para pagos se manejan directamente con nosotros.
+
+También podemos divulgar datos si la ley lo exige, para proteger la seguridad de alguien o como parte de una venta o fusión de nuestro negocio, en cuyo caso esta política seguirá aplicándose.
+
+## Solicitudes de reembolso a Apple
+
+Los reembolsos de compras hechas en la app los decide Apple. Si activas "Ayudar a Apple con solicitudes de reembolso" en los Ajustes de la app y luego le pides un reembolso a Apple, le decimos a Apple lo que necesita para decidir. Para un impulso de chat o una recarga de revisiones de técnica: cuánto habías usado, que funcionó y el resultado que pedimos (un reembolso completo si no se usó, la parte no usada si se usó menos de la mitad, ningún reembolso si se usó la mitad o más). Para tu plan Coach Pro: que funcionó, y que le pedimos a Apple que reembolse la parte del plan que todavía no has usado. No se comparte nada más: nunca tus chats, entrenamientos, alimentación ni salud. Está desactivado a menos que lo actives, y puedes desactivarlo en cualquier momento. Apple maneja esa información conforme a su propia política de privacidad; para verla o eliminarla, visita privacy.apple.com.
+
+## Datos de Apple Health (HealthKit)
+
+Los datos que leemos de Apple Health se usan solo para entrenarte. Nunca los usamos para publicidad ni marketing, nunca los vendemos, nunca los compartimos con intermediarios de datos y nunca los guardamos en iCloud. Se comparten con Anthropic solo como se describe arriba y solo con tu permiso.
+
+## Datos de salud del consumidor
+
+Algunos estados de EE. UU., entre ellos Washington, Nevada y Connecticut, otorgan derechos adicionales sobre los datos de salud. Recopilamos datos de salud del consumidor solo para brindarte el entrenamiento que pides, con tu consentimiento, y los compartimos solo con Anthropic y con nuestros proveedores de servicios, como se describe arriba. Consulta nuestra [Política de Privacidad de Datos de Salud del Consumidor](#health-data) para ver los detalles y cómo ejercer tus derechos.
+
+## Cuánto tiempo lo conservamos
+
+Conservamos tus datos mientras tu cuenta esté activa. Si eliminas tu cuenta, eliminamos tus datos en un plazo de 30 días, excepto lo que debamos conservar por motivos legales, fiscales o de prevención de fraude. Hay algo que conservamos por motivos de prevención de fraude: si usaste el código de invitación de un amigo o pagaste una suscripción, conservamos un código codificado de un solo sentido generado a partir de tu ID de Iniciar sesión con Apple, junto con la fecha. No tiene nombre, correo ni ningún otro dato asociado, y no se puede volver a convertir en tu Apple ID. Existe solo para que la misma persona no pueda eliminar su cuenta y reclamar otro mes gratis. Las copias de seguridad se borran en un plazo adicional de 35 días. Los fotogramas de las revisiones de técnica se eliminan después de 90 días, a menos que guardes la revisión.
+
+## Tus opciones y derechos
+
+- **En la app:** editar tu perfil, desconectar cualquier servicio, desactivar el envío de datos a la IA, desactivar las notificaciones, cancelar la suscripción a los correos de recordatorio (con el enlace que viene en cualquiera de ellos), exportar tus datos (suscriptores de pago; se entregan en un archivo .zip con hojas de cálculo y una copia completa en JSON) y eliminar tu cuenta (todos, gratis). Cualquier persona, tenga suscripción o no, puede escribirnos por correo electrónico para pedir una copia gratuita de sus datos, incluido todo lo que guardamos solo en nuestros servidores.
+- **Mediante solicitud:** según dónde vivas (por ejemplo, California, Colorado, Virginia, Washington, la Unión Europea o el Reino Unido), puedes tener derecho a acceder a tus datos, corregirlos, eliminarlos o transferirlos (portabilidad), y a excluirte (opt out) de ciertos tratamientos. Escribe a <a href="mailto:info@kedge.fit">info@kedge.fit</a> y responderemos dentro del plazo que exija la ley (normalmente de 30 a 45 días). No te trataremos de forma diferente por ejercer estos derechos.
+
+## Seguridad
+
+Ciframos los datos en tránsito y en reposo, mantenemos los datos de salud separados y cifrados, limitamos quién puede acceder a ellos y guardamos la clave del servicio de IA en nuestros servidores, nunca en la app. Ningún sistema es perfectamente seguro; si una filtración de datos te afecta, te lo notificaremos como lo exija la ley.
+
+## Límite de edad
+
+Kedge es para adultos de 18 años o más. No recopilamos a sabiendas datos de ninguna persona menor de 18 años. Si nos enteramos de que lo hicimos, los eliminaremos.
+
+## Cambios
+
+Si hacemos cambios importantes, te avisaremos en la app antes de que entren en vigor.
+
+## Contacto
+
+Kedge Fit LLC · Detroit, Michigan · <a href="mailto:info@kedge.fit">info@kedge.fit</a>
