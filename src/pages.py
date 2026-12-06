@@ -24,6 +24,18 @@ ORG = {"@type": "Organization", "@id": f"{SITE}/#org", "name": "Kedge Fit", "url
 LEGAL = [("privacy", "privacy.md", "Privacy Policy"), ("terms", "terms.md", "Terms of Service"),
          ("health-data", "health-data.md", "Consumer Health Data Privacy Policy"),
          ("community-rules", "community-rules.md", "Community Rules"), ("support", "support.md", "Support")]
+LANG_TAG = {"es": "es", "pt": "pt-BR", "fr": "fr-CA"}
+LEGAL_LANGS = [
+    ("es", "Volver a Kedge", [
+        ("privacy", "Política de privacidad", "Cómo Kedge recopila, usa y protege tus datos. Tus datos nunca se venden."),
+        ("terms", "Términos del servicio", "Los términos para usar Kedge, el coach de fuerza para iPhone y Apple Watch.")]),
+    ("pt", "Voltar ao Kedge", [
+        ("privacy", "Política de Privacidade", "Como o Kedge coleta, usa e protege seus dados. Seus dados nunca são vendidos."),
+        ("terms", "Termos de Serviço", "Os termos para usar o Kedge, o treinador de força para iPhone e Apple Watch.")]),
+    ("fr", "Retour à Kedge", [
+        ("privacy", "Politique de confidentialité", "Comment Kedge recueille, utilise et protège vos renseignements. Vos données ne sont jamais vendues."),
+        ("terms", "Conditions d’utilisation", "Les conditions d’utilisation de Kedge, le coach de musculation pour iPhone et Apple Watch.")]),
+]
 GUIDE_CSS = """<style>
 .doc .meta { color: var(--graphite); font-size: 15px; margin: 0 0 32px; }
 .doc .lede { font-size: 21px; }
@@ -197,6 +209,9 @@ def build(shell, root, fill, support_extra):
         md = fill((root / "legal" / fn).read_text())
         if slug == "support":
             md = md.replace("We answer within 1–2 business days.", "We answer within 1–2 business days." + support_extra, 1)
+        # The home page's #anchors become real pages here.
+        for a in ("privacy", "terms", "health-data", "support", "community-rules"):
+            md = md.replace(f"](#{a})", f"](/{a}/)")
         body = '    <a class="back" href="/">← Back to Kedge</a>\n' + markdown.markdown(md)
         desc = {"privacy": "How Kedge collects, uses and protects your data. Your data is never sold.",
                 "terms": "The terms for using Kedge, the strength training coach for iPhone and Apple Watch.",
@@ -205,6 +220,26 @@ def build(shell, root, fill, support_extra):
                 "support": "Get help with Kedge: email, phone and mail. We answer within 1–2 business days."}[slug]
         _write(root, f"/{slug}/", page(shell, f"{title} | Kedge", desc, f"/{slug}/", body))
         urls.append((f"{SITE}/{slug}/", None))
+
+    # Translated Privacy Policy and Terms (Hunter, Dec 6: for Spanish, Brazilian Portuguese and Canadian French sign-ups).
+    # src/legal/<lang>/<doc>.md -> /<lang>/privacy/ and /<lang>/terms/. The English pages control (each says so).
+    for lang, back, texts in LEGAL_LANGS:
+        for slug, title, desc in texts:
+            src = root / "legal" / lang / f"{slug}.md"
+            if not src.exists():
+                continue
+            md = fill(src.read_text())
+            # Links between policies: the home page's #anchors become real pages (Health data is English only).
+            md = md.replace("](#health-data)", "](/health-data/)").replace("](#privacy)", f"](/{lang}/privacy/)") \
+                   .replace("](#terms)", f"](/{lang}/terms/)").replace("](#support)", "](/support/)")
+            body = f'    <a class="back" href="/">← {back}</a>\n' + markdown.markdown(md)
+            path = f"/{lang}/{slug}/"
+            text = page(shell, f"{title} | Kedge", desc, path, body)
+            text = re.sub(r'<html lang="[^"]*">', f'<html lang="{LANG_TAG[lang]}">', text, count=1)
+            text = text.replace("</head>", f'<link rel="alternate" hreflang="en" href="{SITE}/{slug}/">\n'
+                                           f'<link rel="alternate" hreflang="{LANG_TAG[lang]}" href="{SITE}{path}">\n</head>', 1)
+            _write(root, path, text)
+            urls.append((SITE + path, None))
 
     all_guides = _guides(root)
     guides = []

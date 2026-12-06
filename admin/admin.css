@@ -225,6 +225,10 @@ details.earlier .item { opacity: .8; }
 .bulk { display: grid; gap: 8px; background: var(--panel); border: 1px solid var(--volt); border-radius: 14px; padding: 10px 12px; margin-bottom: 10px; }
 .bulk-head { display: flex; justify-content: space-between; align-items: center; }
 .bulk-head .more { padding: 0; }
+.bulk-note { margin: 0; font-size: 13px; }
+.tf-btn { border: 1px solid var(--volt); background: transparent; color: inherit; border-radius: 99px; padding: 5px 12px; font: inherit; font-size: 13px; white-space: nowrap; cursor: pointer; }
+.tf-btn:disabled { opacity: .5; cursor: default; }
+.tf-done { font-size: 12px; white-space: nowrap; }
 .bulk-row { display: flex; justify-content: space-between; align-items: center; gap: 10px; }
 .seg { display: inline-flex; border: 1px solid var(--line); border-radius: 10px; overflow: hidden; }
 .seg button { background: var(--panel2); color: var(--text); border-radius: 0; padding: 6px 16px; font-size: 14px; }
