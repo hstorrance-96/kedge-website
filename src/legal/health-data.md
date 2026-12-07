@@ -1,6 +1,6 @@
 # Consumer Health Data Privacy Policy
 
-Effective date: November 19, 2026
+Effective date: December 7, 2026
 
 This policy is for people in Washington, Nevada, Connecticut and other states with consumer health data laws, including Washington's My Health My Data Act. It applies to everyone who uses Kedge, wherever they live, and supplements our main [Privacy Policy](#privacy). If the two conflict on consumer health data, this policy wins.
 
@@ -13,7 +13,9 @@ This policy is for people in Washington, Nevada, Connecticut and other states wi
 - **Body measurements:** height, weight and body-weight trends.
 - **Biometric and wearable data you connect:** heart rate, heart-rate variability, sleep, recovery and readiness scores, and activity from Apple Health, Apple Watch, Oura or WHOOP, plus breathing rate, wrist temperature, body fat and VO2 max from Apple Health. We use these to suggest lighter days and to set calorie and protein targets; they are never sold or used for ads.
 - **Exercise and nutrition data:** workouts, effort ratings, energy check-ins, meals, food photos and calorie and macro estimates, to the extent they reveal information about your health.
-- **Form-review media:** video frames of you lifting, and body-position (pose) data extracted from them on your phone.
+- **Form-review media:** video frames of you lifting, and body-position (pose) data extracted from them on your phone, plus the scores and fixes from your reviews, which the coach uses to adjust your weights.
+
+If you turn on cycle reading in Connected devices, the app reads your period start dates from Apple Health on your phone only; we never receive them.
 
 We don't collect precise location, genetic data or biometric identifiers used to recognize you (such as face geometry), and we don't use geofences around health care facilities.
 
