@@ -2,7 +2,7 @@
 
 Esta é uma tradução da versão em inglês, fornecida por conveniência. Se as duas divergirem, prevalece a versão em inglês, exceto quando a lei do seu local de residência exigir o contrário. [Versão em inglês](/privacy/)
 
-Data de vigência: 5 de dezembro de 2026
+Data de vigência: 7 de dezembro de 2026
 
 A Kedge Fit LLC ("nós") desenvolve o app Kedge, um coach de condicionamento físico e nutrição com IA para adultos. Esta política explica o que coletamos, por quê, com quem compartilhamos e as escolhas que você tem.
 
@@ -30,7 +30,7 @@ A Kedge Fit LLC ("nós") desenvolve o app Kedge, um coach de condicionamento fí
 
 - Apple Health: treinos, passos, frequência cardíaca, sono, peso corporal e dados semelhantes que você permitir.
 - Oura e WHOOP: dados de sono, recuperação, prontidão e frequência cardíaca.
-- Apple Health, se você o conectar: sono, frequência cardíaca, frequência cardíaca em repouso, HRV, frequência respiratória, temperatura do pulso, peso, gordura corporal, VO2 máx., treinos de outros apps e (somente se você ativar) refeições registradas por outros apps. O Kedge grava de volta uma única coisa: seus treinos concluídos no Kedge, o que você pode desativar em Connected devices.
+- Apple Health, se você o conectar: sono, passos, frequência cardíaca, frequência cardíaca em repouso, HRV, frequência respiratória, temperatura do pulso, peso, gordura corporal, VO2 máx., treinos de outros apps e (somente se você ativar) refeições registradas por outros apps. O Kedge grava de volta uma única coisa: seus treinos concluídos no Kedge, o que você pode desativar em Connected devices.
 - Apple Watch: frequência cardíaca e movimento durante os treinos.
 
 **Automaticamente:**
@@ -42,9 +42,11 @@ Não coletamos sua localização precisa, seus contatos ou identificadores de pu
 
 Uma exceção fica no seu celular: se você ativar o selo Road warrior em Configurações, o app verifica sua localização aproximada uma vez quando você termina um treino, guarda apenas uma área aproximada (com cerca de 35 milhas de diâmetro) no seu iPhone para contar os lugares onde você treina enquanto viaja, e nunca a envia para nós nem para ninguém. Desativá-lo exclui essas áreas.
 
+O mesmo vale para o seu ciclo: se você ativar "Usar meu ciclo do Apple Saúde" em Connected devices, o app lê do Apple Health as datas de início das suas últimas menstruações para saber em que fase do ciclo você está. Ele usa isso só para explicar um dia de pouca disposição e deixar você treinar pela sensação; não muda seu plano. As datas ficam no seu iPhone e nunca são enviadas para nós, para a Anthropic nem para ninguém. Desativar faz o app parar de lê-las.
+
 ## Como usamos os dados
 
-- Para criar e ajustar seu plano de treino e nutrição, responder às suas perguntas e analisar sua execução.
+- Para criar e ajustar seu plano de treino e nutrição, responder às suas perguntas e analisar sua execução. Isso inclui mudar seu plano quando você conta ao coach ou ao check-in de domingo sobre uma meta ou evento, uma viagem, uma semana corrida ou difícil, ou uma dor; usar suas análises de execução recentes para ajustar pesos e adicionar correções; e usar seus passos para definir sua meta de calorias.
 - Para manter você em segurança, por exemplo, evitando exercícios que entrem em conflito com uma lesão ou condição sobre a qual você nos informou.
 - Para operar o app: contas, assinaturas, lembretes que você permitiu, suporte e segurança.
 - Para enviar e-mails a você, se o Iniciar sessão com a Apple tiver compartilhado um endereço de e-mail conosco: e-mails da conta (como uma mensagem de boas-vindas, um aviso antes do fim de um teste gratuito ou um pagamento que a Apple não conseguiu cobrar) e alguns lembretes e novidades, como quando você não treina há duas semanas, depois que seu plano termina ou um resumo mensal dos seus treinos e selos. Para isso, usamos apenas o status do seu plano, as datas e a quantidade dos seus treinos e os selos que você conquistou; nunca seu peso, sua alimentação ou seus dados de saúde. Todo lembrete tem um link para cancelar a inscrição; os e-mails da conta não param enquanto você tiver uma conta.
@@ -54,7 +56,7 @@ Não usamos seus dados para publicidade e não os vendemos nem alugamos.
 
 ## Compartilhamento com a Anthropic (IA de terceiros)
 
-O coach funciona com o Claude, da Anthropic, PBC, uma empresa separada. Antes de qualquer envio, o app pede sua permissão explícita, com a opção de permitir ou continuar sem IA. Com a sua permissão, enviamos à Anthropic os dados de que o coach precisa: o que você digita ou fala para o coach e suas respostas do cadastro inicial, seus treinos, check-ins, lesões e respostas de saúde, dados do Apple Health e de outros wearables conectados (como sono, frequência cardíaca em repouso, HRV, VO2 máx., gordura corporal e treinos), refeições que você registra e fotos de alimentos, quadros de séries que você filma para uma análise de execução, e as publicações, comentários e fotos de perfil que você compartilha no feed da comunidade, que são verificados automaticamente antes que outras pessoas os vejam. A Anthropic processa esses dados somente para gerar respostas para o Kedge, sob termos que proíbem treinar seus modelos com eles. Seus dados de saúde nunca são usados para publicidade nem vendidos. Você pode desativar isso a qualquer momento em Account › AI coaching; depois disso, nada mais é enviado à Anthropic. Sem isso, o Kedge continua criando e ajustando seu programa e registrando treinos e alimentação, enquanto o chat com o coach, as estimativas de refeições por foto, as análises de execução e as publicações ficam pausados até que você reative.
+O coach funciona com o Claude, da Anthropic, PBC, uma empresa separada. Antes de qualquer envio, o app pede sua permissão explícita, com a opção de permitir ou continuar sem IA. Com a sua permissão, enviamos à Anthropic os dados de que o coach precisa: o que você digita ou fala para o coach e suas respostas do cadastro inicial, seus treinos, check-ins, lesões e respostas de saúde, dados do Apple Health e de outros wearables conectados (como sono, frequência cardíaca em repouso, HRV, VO2 máx., gordura corporal e treinos), sua média de passos diários, suas metas e qualquer evento para o qual você treine (com os detalhes que você der, como data, esporte e federação), resumos das suas análises de execução anteriores (notas e o que melhorar), refeições que você registra e fotos de alimentos, quadros de séries que você filma para uma análise de execução, e as publicações, comentários e fotos de perfil que você compartilha no feed da comunidade, que são verificados automaticamente antes que outras pessoas os vejam. A Anthropic processa esses dados somente para gerar respostas para o Kedge, sob termos que proíbem treinar seus modelos com eles. Seus dados de saúde nunca são usados para publicidade nem vendidos. Você pode desativar isso a qualquer momento em Account › AI coaching; depois disso, nada mais é enviado à Anthropic. Sem isso, o Kedge continua criando e ajustando seu programa e registrando treinos e alimentação, enquanto o chat com o coach, as estimativas de refeições por foto, as análises de execução e as publicações ficam pausados até que você reative.
 
 ## Outros prestadores de serviços
 

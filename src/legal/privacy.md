@@ -1,6 +1,6 @@
 # Privacy Policy
 
-Effective date: December 5, 2026
+Effective date: December 7, 2026
 
 Kedge Fit LLC ("we", "us") makes the Kedge app, an AI fitness and nutrition coach for adults. This policy explains what we collect, why, who we share it with, and the choices you have.
 
@@ -29,7 +29,7 @@ Kedge Fit LLC ("we", "us") makes the Kedge app, an AI fitness and nutrition coac
 
 - Apple Health: workouts, steps, heart rate, sleep, body weight and similar data you allow.
 - Oura and WHOOP: sleep, recovery, readiness and heart-rate data.
-- Apple Health, if you connect it: sleep, heart rate, resting heart rate, HRV, breathing rate, wrist temperature, weight, body fat, VO2 max, workouts from other apps, and (only if you turn it on) meals other apps logged. Kedge writes one thing back: your finished Kedge workouts, which you can turn off in Connected devices.
+- Apple Health, if you connect it: sleep, steps, heart rate, resting heart rate, HRV, breathing rate, wrist temperature, weight, body fat, VO2 max, workouts from other apps, and (only if you turn it on) meals other apps logged. Kedge writes one thing back: your finished Kedge workouts, which you can turn off in Connected devices.
 - Apple Watch: heart rate and motion during workouts.
 
 **Automatically:**
@@ -41,9 +41,11 @@ We don't collect your precise location, contacts or advertising identifiers, and
 
 One exception stays on your phone: if you turn on the Road warrior badge in Settings, the app checks your approximate location once when you finish a workout, keeps only a rough area (about 35 miles across) on your iPhone to count places you train while traveling, and never sends it to us or anyone. Turning it off deletes those areas.
 
+The same goes for your cycle: if you turn on "Use my cycle from Apple Health" in Connected devices, the app reads the start dates of your recent periods from Apple Health to work out which part of your cycle you're in. It uses this only to explain a low-readiness day and let you train by feel; it doesn't change your plan. The dates stay on your iPhone and are never sent to us, to Anthropic or to anyone else. Turning it off stops the reading.
+
 ## How we use it
 
-- To build and adjust your training and nutrition plan, answer your questions and review your form.
+- To build and adjust your training and nutrition plan, answer your questions and review your form. This includes changing your plan when you tell the coach or the Sunday check-in about a goal or event, a trip, a busy or hard week, or an ache; using your recent form reviews to adjust weights and add fixes; and using your step count to set your calorie target.
 - To keep you safe, for example by avoiding exercises that conflict with an injury or condition you've told us about.
 - To run the app: accounts, subscriptions, reminders you've allowed, support and security.
 - To email you, if Sign in with Apple shared an email address with us: account emails (such as a welcome note, a heads-up before a free trial ends, or a payment Apple couldn't take), and a few reminders and updates, such as when you haven't trained in two weeks, after your plan ends, or a monthly recap of your workouts and badges. For these we use only your plan status, the dates and number of your workouts, and badges you've earned; never your weight, food or health data. Every reminder has an unsubscribe link; account emails don't stop while you have an account.
@@ -53,7 +55,7 @@ We don't use your data for advertising, and we don't sell or rent it.
 
 ## Sharing with Anthropic (third-party AI)
 
-The coach is powered by Claude, from Anthropic, PBC, a separate company. Before anything is sent, the app asks your explicit permission, with a choice to allow it or continue without AI. With your permission we send Anthropic the data the coach needs: what you type or say to the coach and your onboarding answers, your workouts, check-ins, injuries and health answers, data from Apple Health and other connected wearables (such as sleep, resting heart rate, HRV, VO2 max, body fat and workouts), meals you log and food photos, frames from sets you film for a form review, and the posts, comments and profile photos you share in the community feed, which are checked automatically before others see them. Anthropic processes it only to produce responses for Kedge, under terms that prohibit training its models on it. Your health data is never used for advertising or sold. You can turn this off at any time in Account › AI coaching; nothing more is sent to Anthropic after that. Without it, Kedge still builds and adjusts your program and logs workouts and food, while the coach chat, meal photo estimates, form reviews and posting are paused until you turn it back on.
+The coach is powered by Claude, from Anthropic, PBC, a separate company. Before anything is sent, the app asks your explicit permission, with a choice to allow it or continue without AI. With your permission we send Anthropic the data the coach needs: what you type or say to the coach and your onboarding answers, your workouts, check-ins, injuries and health answers, data from Apple Health and other connected wearables (such as sleep, resting heart rate, HRV, VO2 max, body fat and workouts), your average daily steps, your goals and any event you're training for (with the details you give, such as its date, sport and federation), summaries of your past form reviews (scores and what to work on), meals you log and food photos, frames from sets you film for a form review, and the posts, comments and profile photos you share in the community feed, which are checked automatically before others see them. Anthropic processes it only to produce responses for Kedge, under terms that prohibit training its models on it. Your health data is never used for advertising or sold. You can turn this off at any time in Account › AI coaching; nothing more is sent to Anthropic after that. Without it, Kedge still builds and adjusts your program and logs workouts and food, while the coach chat, meal photo estimates, form reviews and posting are paused until you turn it back on.
 
 ## Posts, comments and followers
 
