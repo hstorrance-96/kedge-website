@@ -7,6 +7,7 @@ status: live
 cta_title: Train the week you actually have. Your first month is on us.
 sources:
   - Fitbod on the US App Store (prices, features), checked Dec 1, 2026 | https://apps.apple.com/us/app/fitbod-gym-fitness-planner/id1041517543
+  - MyFitnessPal on the US App Store (Premium prices), checked Dec 6, 2026 | https://apps.apple.com/us/app/myfitnesspal-calorie-counter/id341232718
   - Kedge pricing and features | https://kedge.fit/
 ---
 Fitbod is a good workout generator. Kedge is a whole coach: it writes your program, changes it when your sleep or schedule falls apart, logs your food, checks your form from a video, and answers your questions in a chat. Fitbod costs less because it does one of those jobs. Kedge replaces the three or four apps you'd need to cover the rest.
@@ -15,7 +16,7 @@ Fitbod is a good workout generator. Kedge is a whole coach: it writes your progr
 
 | | Kedge | Fitbod |
 |---|---|---|
-| Price | $29.99/mo or $199.99/yr | $15.99/mo or $95.99/yr |
+| Price | $199.99/yr ($16.67/mo)<small>or $29.99 month to month</small> | $15.99/mo or $95.99/yr |
 | Builds your workouts | <span class="y" role="img" aria-label="Yes">✓</span> | <span class="y" role="img" aria-label="Yes">✓</span> |
 | Adjusts for workouts outside the program | <span class="y" role="img" aria-label="Yes">✓</span> | <span class="y" role="img" aria-label="Yes">✓</span> |
 | Adjusts for bad sleep | <span class="y" role="img" aria-label="Yes">✓</span> | <span class="n" role="img" aria-label="No">✗</span> |
@@ -25,6 +26,18 @@ Fitbod is a good workout generator. Kedge is a whole coach: it writes your progr
 | Community of lifters and trainers | <span class="y" role="img" aria-label="Yes">✓</span> | <span class="n" role="img" aria-label="No">✗</span> |
 | Apple Watch | <span class="y" role="img" aria-label="Yes">✓</span> | <span class="y" role="img" aria-label="Yes">✓</span> |
 | Android | Coming 2027 | <span class="y" role="img" aria-label="Yes">✓</span> |
+
+## What Kedge replaces
+
+Kedge is $199.99 a year, which works out to $16.67 a month. To get close with separate apps, you'd pay for:
+
+| What you need | Separate app | Price per year |
+|---|---|---|
+| A workout planner | Fitbod | $95.99 |
+| A food and macro tracker | MyFitnessPal Premium | $49.99 to $79.99 |
+| **Total** | | **$145.98 to $175.98** |
+
+That's two subscriptions and two apps to keep in sync, and still no form checks and no coach to ask. Kedge does all four in one app for $199.99 a year.
 
 ## What you get for the difference
 
