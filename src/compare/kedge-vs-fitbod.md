@@ -10,13 +10,13 @@ sources:
   - MyFitnessPal on the US App Store (Premium prices), checked Dec 6, 2026 | https://apps.apple.com/us/app/myfitnesspal-calorie-counter/id341232718
   - Kedge pricing and features | https://kedge.fit/
 ---
-Fitbod is a good workout generator. Kedge is a whole coach: it writes your program, changes it when your sleep or schedule falls apart, logs your food, checks your form from a video, and answers your questions in a chat. Fitbod costs less because it does one of those jobs. Kedge replaces the three or four apps you'd need to cover the rest.
+Fitbod is a good workout generator. Kedge is a whole coach: it writes your program, changes it when your sleep or schedule falls apart, logs your food, checks your form from a video, and answers your questions in a chat. Fitbod costs less on its own because it does one of those jobs. Kedge replaces the three or four apps you'd need to cover the rest.
 
 ## Side by side
 
 | | Kedge | Fitbod |
 |---|---|---|
-| Price | $199.99/yr ($16.67/mo)<small>or $29.99 month to month</small> | $15.99/mo or $95.99/yr |
+| Price | $149.99/yr ($12.50/mo)<small>or $19.99 month to month</small> | $15.99/mo or $95.99/yr |
 | Builds your workouts | <span class="y" role="img" aria-label="Yes">✓</span> | <span class="y" role="img" aria-label="Yes">✓</span> |
 | Adjusts for workouts outside the program | <span class="y" role="img" aria-label="Yes">✓</span> | <span class="y" role="img" aria-label="Yes">✓</span> |
 | Adjusts for bad sleep | <span class="y" role="img" aria-label="Yes">✓</span> | <span class="n" role="img" aria-label="No">✗</span> |
@@ -29,7 +29,7 @@ Fitbod is a good workout generator. Kedge is a whole coach: it writes your progr
 
 ## What Kedge replaces
 
-Kedge is $199.99 a year, which works out to $16.67 a month. To get close with separate apps, you'd pay for:
+Kedge is $149.99 a year, which works out to $12.50 a month. To get close with separate apps, you'd pay for:
 
 | What you need | Separate app | Price per year |
 |---|---|---|
@@ -37,7 +37,7 @@ Kedge is $199.99 a year, which works out to $16.67 a month. To get close with se
 | A food and macro tracker | MyFitnessPal Premium | $79.99 |
 | **Total** | | **$175.98** |
 
-That's $14.67 a month for two apps to keep in sync, and still no form checks and no coach to ask. Kedge does all four in one app for $199.99 a year.
+That's $14.67 a month for two apps to keep in sync, and still no form checks and no coach to ask. Kedge does all four in one app for $149.99 a year, $26 less than the two apps together.
 
 ## What you get for the difference
 

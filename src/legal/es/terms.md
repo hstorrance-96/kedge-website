@@ -28,7 +28,7 @@ Aceptas dar respuestas precisas en el cuestionario de salud y avisarle al coach 
 
 ## 6. Suscripciones y facturación
 
-- Kedge se ofrece como una suscripción de renovación automática (actualmente US$29.99 al mes o US$199.99 al año, en EE. UU.) después de una prueba gratuita de 7 días. Los precios pueden variar según el país y pueden cambiar; te avisaremos antes de que un cambio de precio te afecte.
+- Kedge se ofrece como una suscripción de renovación automática (actualmente US$19.99 al mes o US$149.99 al año, en EE. UU.) después de una prueba gratuita de 7 días. Los precios pueden variar según el país y pueden cambiar; te avisaremos antes de que un cambio de precio te afecte.
 - El pago se cobra a tu Apple ID al confirmar la compra. La suscripción se renueva automáticamente a menos que la canceles al menos 24 horas antes del final del período en curso. Adminístrala o cancélala en los ajustes de tu Apple ID.
 - Si cancelas durante la prueba, no se te cobrará. Si inicias una importación de historial durante la prueba, la suscripción de pago comienza de inmediato.
 - Los reembolsos los gestiona Apple conforme a sus políticas.

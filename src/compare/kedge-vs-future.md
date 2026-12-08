@@ -11,13 +11,13 @@ sources:
   - Future Pro on Google Play, checked Dec 1, 2026 | https://play.google.com/store/apps/details?id=co.future.future
   - Kedge pricing and features | https://kedge.fit/
 ---
-Future pairs you with a human coach, and its Core plan is $179 a month on its own site. Kedge is $29.99 a month and reacts to your week as it happens: before you lift, between sets, and after a bad night. You give up the person on the other end. You gain a plan that never waits for a weekly check-in.
+Future pairs you with a human coach, and its Core plan is $179 a month on its own site. Kedge is $19.99 a month and reacts to your week as it happens: before you lift, between sets, and after a bad night. You give up the person on the other end. You gain a plan that never waits for a weekly check-in.
 
 ## Side by side
 
 | | Kedge | Future |
 |---|---|---|
-| Price | $199.99/yr ($16.67/mo)<small>or $29.99 month to month</small> | From $179/mo<small>From $99/mo billed yearly, per its App Store listing</small> |
+| Price | $149.99/yr ($12.50/mo)<small>or $19.99 month to month</small> | From $179/mo<small>From $99/mo billed yearly, per its App Store listing</small> |
 | Human coach | <span class="n" role="img" aria-label="No">✗</span><small>Rules reviewed by a certified trainer</small> | <span class="y" role="img" aria-label="Yes">✓</span> |
 | Adjusts for workouts outside the program | <span class="y" role="img" aria-label="Yes">✓</span> | <small>Your coach can, at check-ins</small> |
 | Adjusts for bad sleep on its own | <span class="y" role="img" aria-label="Yes">✓</span> | <span class="n" role="img" aria-label="No">✗</span><small>When your coach updates it</small> |

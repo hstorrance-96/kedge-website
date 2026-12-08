@@ -17,7 +17,7 @@ Caliber has a solid free app and some of the best human coaches online. The catc
 
 |  | Kedge | Caliber Plus | Caliber Premium |
 |---|---|---|---|
-| Price | $199.99/yr ($16.67/mo)<small>or $29.99 month to month</small> | $12/mo or $72/yr | From $200/mo |
+| Price | $149.99/yr ($12.50/mo)<small>or $19.99 month to month</small> | $12/mo or $72/yr | From $200/mo |
 | Builds your program | <span class="y" role="img" aria-label="Yes">✓</span> | <span class="y" role="img" aria-label="Yes">✓</span> | <span class="y" role="img" aria-label="Yes">✓</span> |
 | Adjusts for workouts outside the program | <span class="y" role="img" aria-label="Yes">✓</span> | <span class="n" role="img" aria-label="No">✗</span> | <small>Your coach can</small> |
 | Adjusts for bad sleep | <span class="y" role="img" aria-label="Yes">✓</span> | <span class="n" role="img" aria-label="No">✗</span> | <small>Your coach can</small> |

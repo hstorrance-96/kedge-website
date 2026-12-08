@@ -9,13 +9,13 @@ sources:
   - Ladder on the US App Store (prices, features), checked Dec 1, 2026 | https://apps.apple.com/us/app/-/id1502936453
   - Kedge pricing and features | https://kedge.fit/
 ---
-On Ladder you join a coach's team and everyone on it follows the same program that week. Kedge writes a program for you alone and rewrites today's workout when your sleep, schedule or other training gets in the way. Same monthly price, very different idea of who the plan is for.
+On Ladder you join a coach's team and everyone on it follows the same program that week. Kedge writes a program for you alone and rewrites today's workout when your sleep, schedule or other training gets in the way. Kedge costs $10 a month less, and it has a very different idea of who the plan is for.
 
 ## Side by side
 
 | | Kedge | Ladder |
 |---|---|---|
-| Price | $199.99/yr ($16.67/mo)<small>or $29.99 month to month</small> | $29.99/mo or $179.99/yr (PRO) |
+| Price | $149.99/yr ($12.50/mo)<small>or $19.99 month to month</small> | $29.99/mo or $179.99/yr (PRO) |
 | Plan built for you alone | <span class="y" role="img" aria-label="Yes">✓</span> | <span class="n" role="img" aria-label="No">✗</span><small>Shared by your team</small> |
 | Adjusts for workouts outside the program | <span class="y" role="img" aria-label="Yes">✓</span> | <span class="n" role="img" aria-label="No">✗</span> |
 | Adjusts for bad sleep | <span class="y" role="img" aria-label="Yes">✓</span> | <span class="n" role="img" aria-label="No">✗</span> |
