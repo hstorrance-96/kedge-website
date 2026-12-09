@@ -321,7 +321,7 @@ function itemCard(it) {
     frame.srcdoc = it.action.html;
     act.append(frame);
   } else if (it.action?.type === "email") {
-    act.append(el("div", { class: "muted small" }, `Email to the waitlist · subject: ${it.action.subject}`));
+    act.append(el("div", { class: "muted small" }, `Email to ${(it.action.audience === "waitlist" ? "everyone on the waitlist" : "newsletter subscribers (waitlist people who ticked the box)")} · subject: ${it.action.subject}`));
     const frame = el("iframe", { sandbox: "", title: "Email preview", referrerpolicy: "no-referrer" });
     frame.srcdoc = it.action.html;
     act.append(frame);
@@ -340,14 +340,14 @@ function itemCard(it) {
   else {
     const approve = node.querySelector(".approve"), reject = node.querySelector(".reject"), note = node.querySelector("textarea");
     approve.textContent = it.kind === "report" ? "Mark read"
-      : it.pr_number ? "Approve and merge" : it.action?.type === "email" ? "Approve and send to waitlist"
+      : it.pr_number ? "Approve and merge" : it.action?.type === "email" ? (it.action.audience === "waitlist" ? "Approve and send to waitlist" : "Approve and send newsletter")
       : it.action?.type === "guide" ? "Approve and publish" : "Approve";
     if (it.kind === "report") {
       reject.remove();
       note.addEventListener("input", () => { approve.textContent = note.value.trim() ? "Send feedback and mark read" : "Mark read"; });
     }
     const go = async (decision) => {
-      if (decision === "approve" && it.action?.type === "email" && !confirm(`Send "${it.action.subject}" to everyone on the waitlist now?`)) return;
+      if (decision === "approve" && it.action?.type === "email" && !confirm(`Send "${it.action.subject}" to ${it.action.audience === "waitlist" ? "everyone on the waitlist" : "newsletter subscribers"} now?`)) return;
       approve.disabled = true; if (reject.isConnected) reject.disabled = true;
       try {
         const r = await call({ action: "decide", id: it.id, decision, note: note.value.trim() });
