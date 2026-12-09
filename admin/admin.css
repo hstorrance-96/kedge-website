@@ -252,6 +252,7 @@ table.mem input[type=checkbox] { width: 18px; height: 18px; accent-color: var(--
 .tag.member { color: var(--good); border-color: var(--good); }
 .tag.amb { color: var(--volt-soft); border-color: var(--volt-soft); }
 .tag.beta { color: var(--warn); border-color: var(--warn); }
+.tag.news { color: var(--good); border-color: var(--good); }
 .switch[aria-checked="false"].off-bad { background: var(--bad); }
 table.mem td.na { color: var(--muted); }
 table.mem td.who { white-space: normal; min-width: 130px; }

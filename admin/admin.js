@@ -542,6 +542,14 @@ function tags(m) {
   if (m.ambassador) t.append(el("span", { class: "tag amb" }, m.ambassador === "active" ? "Ambassador" : `Ambassador (${m.ambassador})`));
   return td;
 }
+// Newsletter: the box on the kedge.fit waitlist forms (Dec 9). Yes = ticked, No = left unticked,
+// "Not asked" = joined the waitlist before the box existed. Blank for people who aren't on the waitlist.
+function newsCell(m) {
+  if (!m.waitlist) return el("td", { class: "na" }, "–");
+  if (m.newsletter === true) { const td = el("td"); td.append(el("span", { class: "tag news" }, "Yes")); return td; }
+  if (m.newsletter === false) return el("td", {}, "No");
+  return el("td", { class: "muted", title: "Joined before the newsletter box was on the form" }, "Not asked");
+}
 function drawMembers() {
   const body = $("mem-rows"); body.replaceChildren();
   const list = shown();
@@ -550,7 +558,7 @@ function drawMembers() {
   document.querySelector("#members .mem-wrap").hidden = members.length === 0;
   for (const b of document.querySelectorAll("#mem-types button")) b.setAttribute("aria-pressed", String(b.dataset.type === memType));
   if (members.length && !list.length) {
-    const tr = el("tr"); tr.append(el("td", { colspan: "9", class: "muted" }, "Nobody matches.")); body.append(tr);
+    const tr = el("tr"); tr.append(el("td", { colspan: "10", class: "muted" }, "Nobody matches.")); body.append(tr);
   }
   for (const m of list) {
     const tr = el("tr", picked.has(m.key) ? { class: "picked" } : {});
@@ -562,6 +570,7 @@ function drawMembers() {
     tr.append(first, tags(m), sw("beta"), sw("coach"), sw("post"),
       el("td", { class: "num" + (m.id ? "" : " na") }, m.id ? String(m.strikes) : "–"),
       el("td", { class: "email", title: m.email || "" }, m.email || "–"),
+      newsCell(m),
       el("td", {}, m.subscription ? `Pays (${m.subscription})` : (m.freeCoachPro ? "Free Coach Pro" : (m.member ? "None" : "–"))),
       el("td", {}, m.joined ? new Date(m.joined).toLocaleDateString(undefined, { month: "short", day: "numeric", year: "numeric" }) : "–"));
     body.append(tr);

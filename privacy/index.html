@@ -77,6 +77,9 @@ p { margin: 0; }
 .form-note:empty { display: none; }
 .form-note.ok { color: var(--green); font-weight: 600; } .form-note.err { color: var(--red); font-weight: 600; }
 .fine { margin-top: 12px; font-size: 14px; color: var(--graphite); }
+.optin { display: flex; gap: 10px; align-items: flex-start; max-width: 500px; margin-top: 16px; font-size: 15px; line-height: 1.4; color: var(--ink); cursor: pointer; }
+.optin input { flex: none; width: 20px; height: 20px; margin: 1px 0 0; accent-color: var(--blue); cursor: pointer; }
+.optin input:focus-visible { outline: 3px solid var(--blue); outline-offset: 2px; }
 @media (max-width: 480px) { .signup { flex-direction: column; gap: 6px; } .signup button { width: 100%; } }
 
 /* a phone showing one app screen */
@@ -293,7 +296,8 @@ section { padding: 120px 0; }
 .call .sub { color: #DCE4FF; }
 .call .signup { border-color: #fff; background: #fff; }
 .call .signup button { background: var(--ink); } .call .signup button:hover { background: #000; }
-.call .fine, .call .form-note { color: #DCE4FF; } .call .form-note.ok, .call .form-note.err { color: #fff; }
+.call .fine, .call .form-note { color: #DCE4FF; }
+.call .optin { color: #fff; } .call .optin input { accent-color: var(--ink); } .call .form-note.ok, .call .form-note.err { color: #fff; }
 .prices { display: flex; flex-direction: column; }
 .price { display: grid; grid-template-columns: 1fr auto; align-items: baseline; gap: 4px 20px; padding: 22px 0; border-top: 2px solid rgba(255,255,255,.35); }
 .price:last-child { border-bottom: 2px solid rgba(255,255,255,.35); }
