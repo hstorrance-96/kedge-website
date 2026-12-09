@@ -28,6 +28,13 @@ This agreement starts when you accept it and Kedge activates your ambassador acc
 - **Switching plans:** if a monthly member switches to yearly, you keep what you've already earned and the yearly $45 is reduced by it, so the total stays $45.
 - Nothing is earned on renewals after the first year or on members who never pay.
 
+**Monthly top-ambassador bonus.** Each calendar month, the three ambassadors who brought in the most new members earn a bonus on top of the amounts above: $100 for first place, $50 for second and $30 for third.
+
+- **Who counts:** a member counts for the month they joined with your code or link, once they've made a payment that Apple didn't refund. You need at least 2 of them in the month to qualify.
+- **Ties** share the prizes for the places they fill. Two tied for first get $75 each, three tied for first get $60 each, and two tied for second get $40 each.
+- **When:** each month's bonus is worked out 45 days after the month ends, so members who joined late in the month have had time to finish their free month and pay. It's paid with the next monthly payout.
+- Kedge can change or end the bonus for future months by emailing you. A month that has already ended keeps the bonus as it stood.
+
 ## 4. Payouts, tax forms and refunds
 
 - **When:** Kedge pays once a month, by the 15th, for everything you earned the month before. Payouts start after Kedge launches on the App Store.
