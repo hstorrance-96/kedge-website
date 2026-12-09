@@ -324,6 +324,9 @@ section#pricing { border-top: 0; padding-top: 16px; }
   .slide .set .load { font-size: 18px; white-space: normal; line-height: 1.15; }
   .set.next { padding-left: 32px; padding-right: 24px; }
 }
+.optin { display: flex; gap: 10px; align-items: flex-start; max-width: 500px; margin-top: 16px; font-size: 13.5px; line-height: 1.45; cursor: pointer; }
+.optin input { flex: none; width: 18px; height: 18px; margin: 1px 0 0; accent-color: #2F5BEA; cursor: pointer; }
+.optin input:focus-visible { outline: 3px solid #2F5BEA; outline-offset: 2px; }
 </style>
 </head>
 <body>
@@ -360,8 +363,9 @@ section#pricing { border-top: 0; padding-top: 16px; }
           <button type="submit">Claim my free month</button>
         </form>
         <p class="form-note" id="form-note" role="status" aria-live="polite"></p>
+        <label class="optin" for="newsc1"><input id="newsc1" type="checkbox" name="newsletter"> <span>Also send me the Kedge newsletter: training tips, product news and offers. Unsubscribe any time.</span></label>
         <p class="fine">Your free month starts at launch. Then $19.99/mo or $149.99/yr, cancel anytime.</p>
-        <p class="fine consent">By joining, you agree to get emails from Kedge with updates, news and offers. Unsubscribe any time. <a href="/privacy/">Privacy Policy</a>.</p>
+        <p class="fine consent">We'll email you to confirm your spot and send your free-month code at launch. <a href="/privacy/">Privacy Policy</a>.</p>
       </div>
 
       <div class="carousel" id="carousel" aria-roledescription="carousel" aria-label="What Kedge does">
@@ -474,7 +478,7 @@ section#pricing { border-top: 0; padding-top: 16px; }
   <div class="wrap">
     <a class="back" href="#">← Back to Kedge</a>
 <h1>Privacy Policy</h1>
-<p>Effective date: November 19, 2026</p>
+<p>Effective date: December 7, 2026</p>
 <p>Kedge Fit LLC ("we", "us") makes the Kedge app, an AI fitness and nutrition coach for adults. This policy explains what we collect, why, who we share it with, and the choices you have.</p>
 <h2>The short version</h2>
 <ul>
@@ -499,7 +503,7 @@ section#pricing { border-top: 0; padding-top: 16px; }
 <ul>
 <li>Apple Health: workouts, steps, heart rate, sleep, body weight and similar data you allow.</li>
 <li>Oura and WHOOP: sleep, recovery, readiness and heart-rate data.</li>
-<li>Apple Health, if you connect it: sleep, heart rate, resting heart rate, HRV, breathing rate, wrist temperature, weight, body fat, VO2 max, workouts from other apps, and (only if you turn it on) meals other apps logged. Kedge writes one thing back: your finished Kedge workouts, which you can turn off in Connected devices.</li>
+<li>Apple Health, if you connect it: sleep, steps, heart rate, resting heart rate, HRV, breathing rate, wrist temperature, weight, body fat, VO2 max, workouts from other apps, and (only if you turn it on) meals other apps logged. Kedge writes one thing back: your finished Kedge workouts, which you can turn off in Connected devices.</li>
 <li>Apple Watch: heart rate and motion during workouts.</li>
 </ul>
 <p><strong>Automatically:</strong></p>
@@ -509,9 +513,10 @@ section#pricing { border-top: 0; padding-top: 16px; }
 </ul>
 <p>We don't collect your precise location, contacts or advertising identifiers, and we don't track you across other apps or websites.</p>
 <p>One exception stays on your phone: if you turn on the Road warrior badge in Settings, the app checks your approximate location once when you finish a workout, keeps only a rough area (about 35 miles across) on your iPhone to count places you train while traveling, and never sends it to us or anyone. Turning it off deletes those areas.</p>
+<p>The same goes for your cycle: if you turn on "Use my cycle from Apple Health" in Connected devices, the app reads the start dates of your recent periods from Apple Health to work out which part of your cycle you're in. It uses this only to explain a low-readiness day and let you train by feel; it doesn't change your plan. The dates stay on your iPhone and are never sent to us, to Anthropic or to anyone else. Turning it off stops the reading.</p>
 <h2>How we use it</h2>
 <ul>
-<li>To build and adjust your training and nutrition plan, answer your questions and review your form.</li>
+<li>To build and adjust your training and nutrition plan, answer your questions and review your form. This includes changing your plan when you tell the coach or the Sunday check-in about a goal or event, a trip, a busy or hard week, or an ache; using your recent form reviews to adjust weights and add fixes; and using your step count to set your calorie target.</li>
 <li>To keep you safe, for example by avoiding exercises that conflict with an injury or condition you've told us about.</li>
 <li>To run the app: accounts, subscriptions, reminders you've allowed, support and security.</li>
 <li>To email you, if Sign in with Apple shared an email address with us: account emails (such as a welcome note, a heads-up before a free trial ends, or a payment Apple couldn't take), and a few reminders and updates, such as when you haven't trained in two weeks, after your plan ends, or a monthly recap of your workouts and badges. For these we use only your plan status, the dates and number of your workouts, and badges you've earned; never your weight, food or health data. Every reminder has an unsubscribe link; account emails don't stop while you have an account.</li>
@@ -519,9 +524,9 @@ section#pricing { border-top: 0; padding-top: 16px; }
 </ul>
 <p>We don't use your data for advertising, and we don't sell or rent it.</p>
 <h2>Sharing with Anthropic (third-party AI)</h2>
-<p>The coach is powered by Claude, from Anthropic, PBC, a separate company. Before anything is sent, the app asks your explicit permission, with a choice to allow it or continue without AI. With your permission we send Anthropic the data the coach needs: what you type or say to the coach and your onboarding answers, your workouts, check-ins, injuries and health answers, data from Apple Health and other connected wearables (such as sleep, resting heart rate, HRV, VO2 max, body fat and workouts), meals you log and food photos, frames from sets you film for a form review, and the posts, comments and profile photos you share in the community feed, which are checked automatically before others see them. Anthropic processes it only to produce responses for Kedge, under terms that prohibit training its models on it. Your health data is never used for advertising or sold. You can turn this off at any time in Progress › Account; nothing more is sent to Anthropic after that. Without it, Kedge still builds and adjusts your program and logs workouts and food, while the coach chat, meal photo estimates, form reviews and posting are paused until you turn it back on.</p>
+<p>The coach is powered by Claude, from Anthropic, PBC, a separate company. Before anything is sent, the app asks your explicit permission, with a choice to allow it or continue without AI. With your permission we send Anthropic the data the coach needs: what you type or say to the coach and your onboarding answers, your workouts, check-ins, injuries and health answers, data from Apple Health and other connected wearables (such as sleep, resting heart rate, HRV, VO2 max, body fat and workouts), your average daily steps, your goals and any event you're training for (with the details you give, such as its date, sport and federation), summaries of your past form reviews (scores and what to work on), meals you log and food photos, frames from sets you film for a form review, and the posts, comments and profile photos you share in the community feed, which are checked automatically before others see them. Anthropic processes it only to produce responses for Kedge, under terms that prohibit training its models on it. Your health data is never used for advertising or sold. You can turn this off at any time in Account › AI coaching; nothing more is sent to Anthropic after that. Without it, Kedge still builds and adjusts your program and logs workouts and food, while the coach chat, meal photo estimates, form reviews and posting are paused until you turn it back on.</p>
 <h2>Other service providers</h2>
-<p>We use a small number of providers to run the app, under contracts that limit them to providing that service: cloud hosting and database (Supabase), subscription management (RevenueCat, which receives your purchase records from Apple), crash reporting (Sentry, which receives technical details about crashes but no account, workout, food, health or chat data), email (Brevo, which sends our account emails and reminders), and the USDA FoodData Central database for food lookups (we send only the barcode or food name). On our website, Brevo stores the email address you give the waitlist form, along with which version of the page you saw and any invite code, to send your confirmation and launch emails (our own server keeps only a scrambled fingerprint of the address, so nobody can join twice); we use it only to tell you about Kedge's launch and your waitlist offer, and you can unsubscribe from any email or ask us to delete it. Umami (a cookie-free analytics service) counts visits and which page version you saw; it doesn't identify you or follow you to other sites. If you apply to our beta program, Formspree passes us what you enter; if you apply to our ambassador program, your application is stored on our own server (such as your name, email, social media links and answers). We use it only to review your application and run that program. Ambassadors fill in their tax form (IRS Form W-9) on a secure page run by TaxBandits, a tax-form service, which keeps the form; we never store a Social Security number or other tax ID on our website, our server or in the app. Payout details are handled directly with us.</p>
+<p>We use a small number of providers to run the app, under contracts that limit them to providing that service: cloud hosting and database (Supabase), subscription management (RevenueCat, which receives your purchase records from Apple), crash reporting (Sentry, which receives technical details about crashes but no account, workout, food, health or chat data), email (Brevo, which sends our account emails and reminders), and the USDA FoodData Central database for food lookups (we send only the barcode or food name). When you ask your coach to find a gym somewhere you're travelling, the name of that place (the town or hotel you typed) is looked up with OpenStreetMap's public search services; nothing about you or your account is sent with it. On our website, Brevo stores the email address you give the waitlist form, along with which version of the page you saw and any invite code, to send your confirmation and launch emails (our own server keeps only a scrambled fingerprint of the address, so nobody can join twice); by joining you agree to get emails from Kedge: your waitlist offer, launch news, product updates, and marketing such as offers and promotions. Every one of those emails has an unsubscribe link, and you can also ask us to delete your address. We count visits to our website ourselves, and with Umami (a cookie-free analytics service): which page you opened, the site or link that brought you, how long the page was on screen and which page you went to next, kept under a random ID for up to 13 months. We don't store your IP address, name or email with it, and it doesn't follow you to other sites. To tell a return visit from a new one, our counter sets one first-party cookie holding a random ID for 90 days. Visitors in Europe and the UK are asked before it is set, browsers that send a Global Privacy Control or Do Not Track signal don't get it, and you can clear it in your browser at any time. If you apply to our beta program, Formspree passes us what you enter; if you apply to our ambassador program, your application is stored on our own server (such as your name, email, social media links and answers). We use it only to review your application and run that program. Ambassadors fill in their tax form (IRS Form W-9) on a secure page run by TaxBandits, a tax-form service, which keeps the form; we never store a Social Security number or other tax ID on our website, our server or in the app. Payout details are handled directly with us.</p>
 <p>We may also disclose data if required by law, to protect someone's safety, or as part of a sale or merger of our business, in which case this policy will continue to apply.</p>
 <h2>Refund requests to Apple</h2>
 <p>Refunds for purchases made in the app are decided by Apple. If you turn on "Help Apple with refund requests" in the app's Settings and then ask Apple for a refund, we tell Apple what it needs to decide. For a chat boost or a form-review top-up: how much of it you had used, that it worked, and the outcome we ask for (a full refund if unused, the unused part if less than half was used, no refund if half or more was used). For your Coach Pro plan: that it worked, and that we ask Apple to refund the part of the plan you haven't used yet. Nothing else is shared: never your chats, workouts, food or health. It's off unless you turn it on, and you can turn it off at any time. Apple handles that information under its own privacy policy; to see or delete it, visit privacy.apple.com.</p>
@@ -602,7 +607,7 @@ section#pricing { border-top: 0; padding-top: 16px; }
   <div class="wrap">
     <a class="back" href="#">← Back to Kedge</a>
 <h1>Consumer Health Data Privacy Policy</h1>
-<p>Effective date: November 19, 2026</p>
+<p>Effective date: December 7, 2026</p>
 <p>This policy is for people in Washington, Nevada, Connecticut and other states with consumer health data laws, including Washington's My Health My Data Act. It applies to everyone who uses Kedge, wherever they live, and supplements our main <a href="#privacy">Privacy Policy</a>. If the two conflict on consumer health data, this policy wins.</p>
 <p>"Consumer health data" means personal information that identifies, or could reasonably identify, you and relates to your past, present or future physical or mental health.</p>
 <h2>Consumer health data we collect</h2>
@@ -612,8 +617,9 @@ section#pricing { border-top: 0; padding-top: 16px; }
 <li><strong>Body measurements:</strong> height, weight and body-weight trends.</li>
 <li><strong>Biometric and wearable data you connect:</strong> heart rate, heart-rate variability, sleep, recovery and readiness scores, and activity from Apple Health, Apple Watch, Oura or WHOOP, plus breathing rate, wrist temperature, body fat and VO2 max from Apple Health. We use these to suggest lighter days and to set calorie and protein targets; they are never sold or used for ads.</li>
 <li><strong>Exercise and nutrition data:</strong> workouts, effort ratings, energy check-ins, meals, food photos and calorie and macro estimates, to the extent they reveal information about your health.</li>
-<li><strong>Form-review media:</strong> video frames of you lifting, and body-position (pose) data extracted from them on your phone.</li>
+<li><strong>Form-review media:</strong> video frames of you lifting, and body-position (pose) data extracted from them on your phone, plus the scores and fixes from your reviews, which the coach uses to adjust your weights.</li>
 </ul>
+<p>If you turn on cycle reading in Connected devices, the app reads your period start dates from Apple Health on your phone only; we never receive them.</p>
 <p>We don't collect precise location, genetic data or biometric identifiers used to recognize you (such as face geometry), and we don't use geofences around health care facilities.</p>
 <h2>Where it comes from</h2>
 <ul>
@@ -641,7 +647,7 @@ section#pricing { border-top: 0; padding-top: 16px; }
 <h2>Your consent</h2>
 <p>We ask for your consent in the app before collecting consumer health data and before sharing it with Anthropic. You can withdraw consent at any time:</p>
 <ul>
-<li>turn off <strong>Account › AI coaching data</strong> to stop sharing with Anthropic;</li>
+<li>turn off <strong>Account › AI coaching</strong> to stop sharing with Anthropic;</li>
 <li>disconnect any wearable in <strong>Account › Devices</strong>;</li>
 <li>or delete your account.</li>
 </ul>
@@ -691,7 +697,7 @@ section#pricing { border-top: 0; padding-top: 16px; }
 <p><strong>How do form reviews work?</strong> Film a set from the side, about 6–10 feet away, with your whole body in frame. The coach reviews key frames and marks what to fix. Your plan includes 60 a month, and you can buy 20 more anytime.</p>
 <h2>Data and privacy</h2>
 <p><strong>Who sees my data?</strong> Your coach runs on Claude, made by Anthropic. With your permission, the app sends Anthropic what it needs to coach you, and Anthropic doesn't train its models on it. We never sell your data. Full details are in the <a href="#privacy">Privacy Policy</a> and <a href="#health-data">Consumer Health Data Privacy Policy</a>.</p>
-<p><strong>How do I turn off AI sharing?</strong> Account › AI coaching data. The coach pauses until you turn it back on.</p>
+<p><strong>How do I turn off AI sharing?</strong> Account › AI coaching. The coach pauses until you turn it back on.</p>
 <p><strong>How do I export my data?</strong> Account › Export my data. You get a .zip with spreadsheets that open in Excel, Numbers or Google Sheets, a complete copy in JSON, and your form-review stills. One-tap export comes with a subscription; anyone can email info@kedge.fit for a free copy.</p>
 <p><strong>How do I delete my account?</strong> Account › Delete account. This deletes your data within 30 days. It's free and doesn't require contacting us. Remember to cancel your subscription in Apple settings too.</p>
 <h2>Devices</h2>
@@ -762,7 +768,7 @@ document.getElementById("waitlist").addEventListener("submit", function (e) {
   try { mine = JSON.parse(localStorage.getItem("kedge_joined") || "[]"); } catch (e) {}
   if (mine.indexOf(key) !== -1) { already(); return; }
   var remember = function () { try { mine.push(key); localStorage.setItem("kedge_joined", JSON.stringify(mine.slice(-20))); } catch (e) {} };
-  var once = function () { var b = { email: v, headline: HEADLINE.toUpperCase() + ": " + HEADLINES[HEADLINE] }; if (typeof INVITE !== "undefined" && INVITE) b.ref = INVITE; return fetch(ONCE_ENDPOINT, { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(b) }).then(function (r) { return r.ok ? r.json() : {}; }).catch(function () { return {}; }); };
+  var once = function () { var news = document.getElementById("news" + ((typeof form !== "undefined" && form.querySelector("#email2")) ? "v2" : "c1")); var b = { email: v, headline: HEADLINE.toUpperCase() + ": " + HEADLINES[HEADLINE], newsletter: !!(news && news.checked) }; if (typeof INVITE !== "undefined" && INVITE) b.ref = INVITE; return fetch(ONCE_ENDPOINT, { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(b) }).then(function (r) { return r.ok ? r.json() : {}; }).catch(function () { return {}; }); };
   // If our server is unreachable, the signup still goes through: Brevo gets the address and sends the confirmation.
   once().then(function (c) {
     remember();

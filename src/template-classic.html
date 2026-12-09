@@ -324,6 +324,9 @@ section#pricing { border-top: 0; padding-top: 16px; }
   .slide .set .load { font-size: 18px; white-space: normal; line-height: 1.15; }
   .set.next { padding-left: 32px; padding-right: 24px; }
 }
+.optin { display: flex; gap: 10px; align-items: flex-start; max-width: 500px; margin-top: 16px; font-size: 13.5px; line-height: 1.45; cursor: pointer; }
+.optin input { flex: none; width: 18px; height: 18px; margin: 1px 0 0; accent-color: #2F5BEA; cursor: pointer; }
+.optin input:focus-visible { outline: 3px solid #2F5BEA; outline-offset: 2px; }
 </style>
 </head>
 <body>
@@ -360,8 +363,9 @@ section#pricing { border-top: 0; padding-top: 16px; }
           <button type="submit">Claim my free month</button>
         </form>
         <p class="form-note" id="form-note" role="status" aria-live="polite"></p>
+        <label class="optin" for="newsc1"><input id="newsc1" type="checkbox" name="newsletter"> <span>Also send me the Kedge newsletter: training tips, product news and offers. Unsubscribe any time.</span></label>
         <p class="fine">Your free month starts at launch. Then $19.99/mo or $149.99/yr, cancel anytime.</p>
-        <p class="fine consent">By joining, you agree to get emails from Kedge with updates, news and offers. Unsubscribe any time. <a href="/privacy/">Privacy Policy</a>.</p>
+        <p class="fine consent">We'll email you to confirm your spot and send your free-month code at launch. <a href="/privacy/">Privacy Policy</a>.</p>
       </div>
 
       <div class="carousel" id="carousel" aria-roledescription="carousel" aria-label="What Kedge does">
@@ -534,7 +538,7 @@ document.getElementById("waitlist").addEventListener("submit", function (e) {
   try { mine = JSON.parse(localStorage.getItem("kedge_joined") || "[]"); } catch (e) {}
   if (mine.indexOf(key) !== -1) { already(); return; }
   var remember = function () { try { mine.push(key); localStorage.setItem("kedge_joined", JSON.stringify(mine.slice(-20))); } catch (e) {} };
-  var once = function () { var b = { email: v, headline: HEADLINE.toUpperCase() + ": " + HEADLINES[HEADLINE] }; if (typeof INVITE !== "undefined" && INVITE) b.ref = INVITE; return fetch(ONCE_ENDPOINT, { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(b) }).then(function (r) { return r.ok ? r.json() : {}; }).catch(function () { return {}; }); };
+  var once = function () { var news = document.getElementById("news" + ((typeof form !== "undefined" && form.querySelector("#email2")) ? "v2" : "c1")); var b = { email: v, headline: HEADLINE.toUpperCase() + ": " + HEADLINES[HEADLINE], newsletter: !!(news && news.checked) }; if (typeof INVITE !== "undefined" && INVITE) b.ref = INVITE; return fetch(ONCE_ENDPOINT, { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(b) }).then(function (r) { return r.ok ? r.json() : {}; }).catch(function () { return {}; }); };
   // If our server is unreachable, the signup still goes through: Brevo gets the address and sends the confirmation.
   once().then(function (c) {
     remember();
