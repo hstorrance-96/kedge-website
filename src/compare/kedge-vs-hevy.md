@@ -16,7 +16,7 @@ Hevy is one of the best workout logs out there: fast, cheap, and full of friends
 
 | | Kedge | Hevy |
 |---|---|---|
-| Price | $29.99/mo or $199.99/yr | Free; Pro $2.99/mo or $23.99/yr |
+| Price | $149.99/yr ($12.50/mo)<small>or $19.99 month to month</small> | Free; Pro $2.99/mo or $23.99/yr |
 | Builds your program | <span class="y" role="img" aria-label="Yes">✓</span> | <span class="y" role="img" aria-label="Yes">✓</span><small>Hevy Trainer, on Pro</small> |
 | Adjusts for bad sleep | <span class="y" role="img" aria-label="Yes">✓</span> | <span class="n" role="img" aria-label="No">✗</span> |
 | Food logging | <span class="y" role="img" aria-label="Yes">✓</span> | <span class="n" role="img" aria-label="No">✗</span> |

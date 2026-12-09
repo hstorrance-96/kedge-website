@@ -28,7 +28,7 @@ Vous acceptez de donner des réponses exactes au questionnaire de santé et d'in
 
 ## 6. Abonnements et facturation
 
-- Kedge est offert sous forme d'abonnement à renouvellement automatique (actuellement 29,99 $ US par mois ou 199,99 $ US par année, aux États-Unis) après un essai gratuit de 7 jours. Les prix peuvent varier selon le pays et peuvent changer; nous vous donnerons un préavis avant qu'un changement de prix ne vous touche.
+- Kedge est offert sous forme d'abonnement à renouvellement automatique (actuellement 19,99 $ US par mois ou 149,99 $ US par année, aux États-Unis) après un essai gratuit de 7 jours. Les prix peuvent varier selon le pays et peuvent changer; nous vous donnerons un préavis avant qu'un changement de prix ne vous touche.
 - Le paiement est facturé à votre identifiant Apple à la confirmation de l'achat. L'abonnement se renouvelle automatiquement, sauf si vous l'annulez au moins 24 heures avant la fin de la période en cours. Gérez ou annulez votre abonnement dans les réglages de votre identifiant Apple.
 - Si vous annulez pendant l'essai, aucuns frais ne vous seront facturés. Lancer une importation d'historique pendant l'essai déclenche immédiatement l'abonnement payant.
 - Les remboursements sont traités par Apple conformément à ses politiques.
