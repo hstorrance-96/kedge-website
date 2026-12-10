@@ -26,7 +26,7 @@
 
 **The coach got something wrong.** Tell it in chat, or long-press the reply and choose Report. Reports go straight to us and help improve the coaching.
 
-**How do form reviews work?** Film a set from the side, about 6–10 feet away, with your whole body in frame. The coach reviews key frames and marks what to fix. Your plan includes 60 a month, and you can buy 20 more anytime.
+**How do form reviews work?** Film a set from the side, about 6–10 feet away, with your whole body in frame. The coach reviews key frames and marks what to fix. Your plan includes 30 a month, and you can buy 20 more anytime.
 
 ## Data and privacy
 
