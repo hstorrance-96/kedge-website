@@ -24,7 +24,7 @@ ORG = {"@type": "Organization", "@id": f"{SITE}/#org", "name": "Kedge Fit", "url
 LEGAL = [("privacy", "privacy.md", "Privacy Policy"), ("terms", "terms.md", "Terms of Service"),
          ("health-data", "health-data.md", "Consumer Health Data Privacy Policy"),
          ("community-rules", "community-rules.md", "Community Rules"), ("support", "support.md", "Support"),
-         ("press", "press.md", "Press")]
+         ("press", "press.md", "Press"), ("about", "about.md", "About Kedge")]
 LANG_TAG = {"es": "es", "pt": "pt-BR", "fr": "fr-CA"}
 LEGAL_LANGS = [
     ("es", "Volver a Kedge", [
@@ -219,7 +219,8 @@ def build(shell, root, fill, support_extra):
                 "health-data": "How Kedge handles consumer health data under Washington's My Health My Data Act and similar laws.",
                 "community-rules": "The rules for posting and commenting on Kedge's follow feed.",
                 "support": "Get help with Kedge: email, phone and mail. We answer within 1–2 business days.",
-                "press": "Kedge press kit: key facts, the founder, logos and the press contact for the strength coach for iPhone and Apple Watch."}[slug]
+                "press": "Kedge press kit: key facts, the founder, logos and the press contact for the strength coach for iPhone and Apple Watch.",
+                "about": "Why Kedge exists: a strength coach for iPhone and Apple Watch, started by a Detroit powerlifter, that plans your lifting around a busy life."}[slug]
         _write(root, f"/{slug}/", page(shell, f"{title} | Kedge", desc, f"/{slug}/", body))
         urls.append((f"{SITE}/{slug}/", None))
 
