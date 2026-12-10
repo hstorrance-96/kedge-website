@@ -11,7 +11,7 @@ Kedge is a strength training coach for iPhone and Apple Watch: workout plans, nu
 - **Launch:** January 1, 2027, on the App Store (iPhone, with an Apple Watch app).
 - **Price:** $19.99 a month or $149.99 a year (US prices), after a 7-day free trial. One plan, everything included.
 - **Languages:** English, Spanish, Portuguese (Brazil), French, Japanese and Korean.
-- **Made by:** Kedge Fit LLC, Detroit, Michigan.
+- **Made by:** Kedge Fit LLC, Detroit, Michigan. Self-funded, with no outside investment.
 - **Coaching review:** coaching reviewed by a certified personal trainer (NASM-CPT).
 - **Works with:** Apple Health and Apple Watch. Oura and WHOOP are coming.
 

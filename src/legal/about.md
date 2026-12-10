@@ -26,6 +26,6 @@ Your weights and weekly work follow published strength-training research, adjust
 
 ## Who we are
 
-Kedge is made by Kedge Fit LLC in Detroit, Michigan. It launches on the App Store in January 2027, in English, Spanish, Portuguese (Brazil), French, Japanese and Korean.
+Kedge is made by Kedge Fit LLC in Detroit, Michigan, and is self-funded, with no outside investment. It launches on the App Store in January 2027, in English, Spanish, Portuguese (Brazil), French, Japanese and Korean.
 
 Questions or ideas? Email <a href="mailto:info@kedge.fit">info@kedge.fit</a>. Writing about Kedge? Our [press page](/press/) has key facts and logos.
