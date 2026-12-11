@@ -321,7 +321,7 @@ function itemCard(it) {
     frame.srcdoc = it.action.html;
     act.append(frame);
   } else if (it.action?.type === "email") {
-    act.append(el("div", { class: "muted small" }, `Email to the waitlist · subject: ${it.action.subject}`));
+    act.append(el("div", { class: "muted small" }, `Email to ${(it.action.audience === "waitlist" ? "everyone on the waitlist" : "newsletter subscribers (waitlist people who ticked the box)")} · subject: ${it.action.subject}`));
     const frame = el("iframe", { sandbox: "", title: "Email preview", referrerpolicy: "no-referrer" });
     frame.srcdoc = it.action.html;
     act.append(frame);
@@ -340,14 +340,14 @@ function itemCard(it) {
   else {
     const approve = node.querySelector(".approve"), reject = node.querySelector(".reject"), note = node.querySelector("textarea");
     approve.textContent = it.kind === "report" ? "Mark read"
-      : it.pr_number ? "Approve and merge" : it.action?.type === "email" ? "Approve and send to waitlist"
+      : it.pr_number ? "Approve and merge" : it.action?.type === "email" ? (it.action.audience === "waitlist" ? "Approve and send to waitlist" : "Approve and send newsletter")
       : it.action?.type === "guide" ? "Approve and publish" : "Approve";
     if (it.kind === "report") {
       reject.remove();
       note.addEventListener("input", () => { approve.textContent = note.value.trim() ? "Send feedback and mark read" : "Mark read"; });
     }
     const go = async (decision) => {
-      if (decision === "approve" && it.action?.type === "email" && !confirm(`Send "${it.action.subject}" to everyone on the waitlist now?`)) return;
+      if (decision === "approve" && it.action?.type === "email" && !confirm(`Send "${it.action.subject}" to ${it.action.audience === "waitlist" ? "everyone on the waitlist" : "newsletter subscribers"} now?`)) return;
       approve.disabled = true; if (reject.isConnected) reject.disabled = true;
       try {
         const r = await call({ action: "decide", id: it.id, decision, note: note.value.trim() });
@@ -542,6 +542,14 @@ function tags(m) {
   if (m.ambassador) t.append(el("span", { class: "tag amb" }, m.ambassador === "active" ? "Ambassador" : `Ambassador (${m.ambassador})`));
   return td;
 }
+// Newsletter: the box on the kedge.fit waitlist forms (Dec 9). Yes = ticked, No = left unticked,
+// "Not asked" = joined the waitlist before the box existed. Blank for people who aren't on the waitlist.
+function newsCell(m) {
+  if (!m.waitlist) return el("td", { class: "na" }, "–");
+  if (m.newsletter === true) { const td = el("td"); td.append(el("span", { class: "tag news" }, "Yes")); return td; }
+  if (m.newsletter === false) return el("td", {}, "No");
+  return el("td", { class: "muted", title: "Joined before the newsletter box was on the form" }, "Not asked");
+}
 function drawMembers() {
   const body = $("mem-rows"); body.replaceChildren();
   const list = shown();
@@ -550,7 +558,7 @@ function drawMembers() {
   document.querySelector("#members .mem-wrap").hidden = members.length === 0;
   for (const b of document.querySelectorAll("#mem-types button")) b.setAttribute("aria-pressed", String(b.dataset.type === memType));
   if (members.length && !list.length) {
-    const tr = el("tr"); tr.append(el("td", { colspan: "9", class: "muted" }, "Nobody matches.")); body.append(tr);
+    const tr = el("tr"); tr.append(el("td", { colspan: "10", class: "muted" }, "Nobody matches.")); body.append(tr);
   }
   for (const m of list) {
     const tr = el("tr", picked.has(m.key) ? { class: "picked" } : {});
@@ -562,6 +570,7 @@ function drawMembers() {
     tr.append(first, tags(m), sw("beta"), sw("coach"), sw("post"),
       el("td", { class: "num" + (m.id ? "" : " na") }, m.id ? String(m.strikes) : "–"),
       el("td", { class: "email", title: m.email || "" }, m.email || "–"),
+      newsCell(m),
       el("td", {}, m.subscription ? `Pays (${m.subscription})` : (m.freeCoachPro ? "Free Coach Pro" : (m.member ? "None" : "–"))),
       el("td", {}, m.joined ? new Date(m.joined).toLocaleDateString(undefined, { month: "short", day: "numeric", year: "numeric" }) : "–"));
     body.append(tr);

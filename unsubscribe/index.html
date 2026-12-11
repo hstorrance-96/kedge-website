@@ -31,6 +31,9 @@ a { color: #2450E0; }
 <script>
 var q = new URLSearchParams(location.search), u = q.get("u") || "", t = q.get("t") || "";
 var go = document.getElementById("go"), status = document.getElementById("status");
+// Newsletter links carry "n" + a waitlist address hash (Dec 9): they turn off only the newsletter.
+var news = u.charAt(0) === "n";
+if (news) document.getElementById("text").textContent = "You'll stop getting the Kedge newsletter. You'll still get emails about your waitlist spot and your free month.";
 if (!u || !t) { go.hidden = true; status.textContent = "This link is missing a part. Reply to any Kedge email and I'll turn these emails off for you."; }
 go.addEventListener("click", function () {
   go.disabled = true; status.textContent = "One moment…";
@@ -39,7 +42,7 @@ go.addEventListener("click", function () {
   }).then(function (r) {
     if (!r.ok) throw new Error(r.status);
     document.getElementById("title").textContent = "You're unsubscribed.";
-    document.getElementById("text").textContent = "You won't get Kedge's reminder or news emails any more. You'll still get emails about your account.";
+    document.getElementById("text").textContent = news ? "You won't get the Kedge newsletter any more. You'll still get emails about your waitlist spot and your free month." : "You won't get Kedge's reminder or news emails any more. You'll still get emails about your account.";
     go.hidden = true; status.textContent = "";
   }).catch(function () {
     go.disabled = false;

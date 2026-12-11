@@ -28,7 +28,7 @@ Você concorda em dar respostas precisas na avaliação de saúde e em informar 
 
 ## 6. Assinaturas e cobrança
 
-- O Kedge é oferecido como uma assinatura com renovação automática (atualmente US$ 29,99 por mês ou US$ 199,99 por ano, nos EUA) após um teste gratuito de 7 dias. Os preços podem variar conforme o país e podem mudar; avisaremos você antes que uma mudança de preço afete você.
+- O Kedge é oferecido como uma assinatura com renovação automática (atualmente US$ 19,99 por mês ou US$ 149,99 por ano, nos EUA) após um teste gratuito de 7 dias. Os preços podem variar conforme o país e podem mudar; avisaremos você antes que uma mudança de preço afete você.
 - O pagamento é cobrado no seu ID Apple na confirmação da compra. A assinatura é renovada automaticamente, a menos que você cancele pelo menos 24 horas antes do fim do período atual. Gerencie ou cancele nos ajustes do seu ID Apple.
 - Se você cancelar durante o teste, não será cobrado. Iniciar uma importação de histórico durante o teste inicia a assinatura paga imediatamente.
 - Os reembolsos são tratados pela Apple de acordo com as políticas dela.

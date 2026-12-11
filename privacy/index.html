@@ -77,6 +77,9 @@ p { margin: 0; }
 .form-note:empty { display: none; }
 .form-note.ok { color: var(--green); font-weight: 600; } .form-note.err { color: var(--red); font-weight: 600; }
 .fine { margin-top: 12px; font-size: 14px; color: var(--graphite); }
+.optin { display: flex; gap: 10px; align-items: flex-start; max-width: 500px; margin-top: 16px; font-size: 13.5px; line-height: 1.45; color: var(--ink); cursor: pointer; }
+.optin input { flex: none; width: 18px; height: 18px; margin: 1px 0 0; accent-color: var(--blue); cursor: pointer; }
+.optin input:focus-visible { outline: 3px solid var(--blue); outline-offset: 2px; }
 @media (max-width: 480px) { .signup { flex-direction: column; gap: 6px; } .signup button { width: 100%; } }
 
 /* a phone showing one app screen */
@@ -293,7 +296,8 @@ section { padding: 120px 0; }
 .call .sub { color: #DCE4FF; }
 .call .signup { border-color: #fff; background: #fff; }
 .call .signup button { background: var(--ink); } .call .signup button:hover { background: #000; }
-.call .fine, .call .form-note { color: #DCE4FF; } .call .form-note.ok, .call .form-note.err { color: #fff; }
+.call .fine, .call .form-note { color: #DCE4FF; }
+.call .optin { color: #fff; } .call .optin input { accent-color: var(--ink); } .call .form-note.ok, .call .form-note.err { color: #fff; }
 .prices { display: flex; flex-direction: column; }
 .price { display: grid; grid-template-columns: 1fr auto; align-items: baseline; gap: 4px 20px; padding: 22px 0; border-top: 2px solid rgba(255,255,255,.35); }
 .price:last-child { border-bottom: 2px solid rgba(255,255,255,.35); }
@@ -448,8 +452,9 @@ section { padding: 128px 0; }
 .sub, .lede { max-width: 32em; }
 .top { position: sticky; top: 0; z-index: 20; background: rgba(230,231,226,.9); -webkit-backdrop-filter: blur(10px); backdrop-filter: blur(10px); }
 .top .wrap { height: 64px; }
-.top .join { border: 0; padding: 9px 18px; border-radius: 999px; background: var(--ink); color: #fff; font-size: 15px; }
+.top .join { margin-left: auto; border: 0; padding: 9px 18px; border-radius: 999px; background: var(--ink); color: #fff; font-size: 15px; }
 .top .join:hover { background: var(--blue); color: #fff; }
+@media (max-width: 640px) { .top .join { padding: 8px 14px; font-size: 14px; } .top .mark svg { width: 140px !important; height: auto !important; } }
 .week .moment { margin-top: 6px; font-size: 17px; font-weight: 400; color: var(--graphite); }
 .week .did { margin-top: 6px; font-size: 19px; font-weight: 600; line-height: 1.4; color: var(--ink); }
 .also-head { margin-top: 96px; padding-top: 32px; border-top: 2px solid var(--ink); }
@@ -483,7 +488,7 @@ section { padding: 128px 0; }
   <div class="wrap">
     <a class="back" href="/">← Back to Kedge</a>
 <h1>Privacy Policy</h1>
-<p>Effective date: December 7, 2026</p>
+<p>Effective date: December 9, 2026</p>
 <p>Kedge Fit LLC ("we", "us") makes the Kedge app, an AI fitness and nutrition coach for adults. This policy explains what we collect, why, who we share it with, and the choices you have.</p>
 <h2>The short version</h2>
 <ul>
@@ -535,7 +540,7 @@ section { padding: 128px 0; }
 <p><strong>Anything you post is public to the people who can see it. They can view it and could save or share it, so don't post anything you want kept private.</strong> Nothing goes on your profile unless you post it. A post shows the workout or record you picked, plus any caption, photo or video you add (including a set you filmed for form review, if you choose to post it; that uploads the video); it never includes your weight, food, sleep or health details. By default you approve each follower, and only approved followers see your posts and comments on them; if you turn approval off, anyone on Kedge can follow you and see your posts. Comments are visible to the people who can see that post. We count views, cheers and comments on each post to show you how it's doing and to mark posts that are trending. If you share a video outside Kedge, it ends with a short Kedge card showing your name and invite code.</p>
 <p>To keep the community safe, every comment, caption, photo, video, profile photo and name is checked automatically before anyone else sees it, using Claude from Anthropic under the same no-training terms (for a video, we send a few still frames). Anything that breaks our community rules is hidden. The first time, its poster gets a warning; the second time, they lose the ability to comment and post. A name that does not pass is shown to others as "Kedge member". Reported posts, comments and videos, and anything hidden automatically, may be reviewed by us. Deleting a post deletes its caption, video and comments; deleting your account deletes all of your posts, comments and follows.</p>
 <h2>Other service providers</h2>
-<p>We use a small number of providers to run the app, under contracts that limit them to providing that service: cloud hosting and database (Supabase), subscription management (RevenueCat, which receives your purchase records from Apple), crash reporting (Sentry, which receives technical details about crashes but no account, workout, food, health or chat data), email (Brevo, which sends our account emails and reminders), and the USDA FoodData Central database for food lookups (we send only the barcode or food name). When you ask your coach to find a gym somewhere you're travelling, the name of that place (the town or hotel you typed) is looked up with OpenStreetMap's public search services; nothing about you or your account is sent with it. On our website, Brevo stores the email address you give the waitlist form, along with which version of the page you saw and any invite code, to send your confirmation and launch emails (our own server keeps only a scrambled fingerprint of the address, so nobody can join twice); by joining you agree to get emails from Kedge: your waitlist offer, launch news, product updates, and marketing such as offers and promotions. Every one of those emails has an unsubscribe link, and you can also ask us to delete your address. We count visits to our website ourselves, and with Umami (a cookie-free analytics service): which page you opened, the site or link that brought you, how long the page was on screen and which page you went to next, kept under a random ID for up to 13 months. We don't store your IP address, name or email with it, and it doesn't follow you to other sites. To tell a return visit from a new one, our counter sets one first-party cookie holding a random ID for 90 days. Visitors in Europe and the UK are asked before it is set, browsers that send a Global Privacy Control or Do Not Track signal don't get it, and you can clear it in your browser at any time. If you apply to our beta program, Formspree passes us what you enter; if you apply to our ambassador program, your application is stored on our own server (such as your name, email, social media links and answers). We use it only to review your application and run that program. Ambassadors fill in their tax form (IRS Form W-9) on a secure page run by TaxBandits, a tax-form service, which keeps the form; we never store a Social Security number or other tax ID on our website, our server or in the app. Payout details are handled directly with us.</p>
+<p>We use a small number of providers to run the app, under contracts that limit them to providing that service: cloud hosting and database (Supabase), subscription management (RevenueCat, which receives your purchase records from Apple), crash reporting (Sentry, which receives technical details about crashes but no account, workout, food, health or chat data), email (Brevo, which sends our account emails and reminders), and the USDA FoodData Central database for food lookups (we send only the barcode or food name). When you ask your coach to find a gym somewhere you're travelling, the name of that place (the town or hotel you typed) is looked up with OpenStreetMap's public search services; nothing about you or your account is sent with it. If you choose Samantha or Albert as your coach's voice, the words the coach is about to say aloud are sent to Cartesia, a voice service, to turn into speech; nothing else about you or your account goes with them, and nothing is sent if AI sharing is off. We keep the resulting audio on our own server so a line that's already been spoken isn't sent again. On our website, Brevo stores the email address you give the waitlist form, along with which version of the page you saw and any invite code, to send your confirmation and launch emails (our own server keeps only a scrambled fingerprint of the address, so nobody can join twice); by joining you agree to get emails from Kedge: your waitlist offer, launch news, product updates, and marketing such as offers and promotions. Every one of those emails has an unsubscribe link, and you can also ask us to delete your address. We count visits to our website ourselves, and with Umami (a cookie-free analytics service): which page you opened, the site or link that brought you, how long the page was on screen and which page you went to next, kept under a random ID for up to 13 months. We don't store your IP address, name or email with it, and it doesn't follow you to other sites. To tell a return visit from a new one, our counter sets one first-party cookie holding a random ID for 90 days. Visitors in Europe and the UK are asked before it is set, browsers that send a Global Privacy Control or Do Not Track signal don't get it, and you can clear it in your browser at any time. If you apply to our beta program, Formspree passes us what you enter; if you apply to our ambassador program, your application is stored on our own server (such as your name, email, social media links and answers). We use it only to review your application and run that program. Ambassadors fill in their tax form (IRS Form W-9) on a secure page run by TaxBandits, a tax-form service, which keeps the form; we never store a Social Security number or other tax ID on our website, our server or in the app. Payout details are handled directly with us.</p>
 <p>We may also disclose data if required by law, to protect someone's safety, or as part of a sale or merger of our business, in which case this policy will continue to apply.</p>
 <h2>Refund requests to Apple</h2>
 <p>Refunds for purchases made in the app are decided by Apple. If you turn on "Help Apple with refund requests" in the app's Settings and then ask Apple for a refund, we tell Apple what it needs to decide. For a chat boost or a form-review top-up: how much of it you had used, that it worked, and the outcome we ask for (a full refund if unused, the unused part if less than half was used, no refund if half or more was used). For your Coach Pro plan: that it worked, and that we ask Apple to refund the part of the plan you haven't used yet. Nothing else is shared: never your chats, workouts, food or health. It's off unless you turn it on, and you can turn it off at any time. Apple handles that information under its own privacy policy; to see or delete it, visit privacy.apple.com.</p>
@@ -570,11 +575,13 @@ section { padding: 128px 0; }
       <a href="/health-data/">Consumer Health Data</a>
       <a href="/community-rules/">Community Rules</a>
       <a href="/terms/">Terms of Service</a>
+      <a href="/about/">About</a>
       <a href="/support/">Support</a>
       <a href="/guides/">Guides</a>
       <a href="/compare/">Compare apps</a>
       <a href="/#faq">FAQ</a>
       <a href="/ambassadors/">Ambassadors</a>
+      <a href="https://kedge-fit-shop.fourthwall.com/?utm_source=kedge.fit&amp;utm_medium=footer&amp;utm_campaign=merch">Shop</a>
     </nav>
     <nav class="social" aria-label="Kedge on social media">
       <a href="https://www.instagram.com/kedgefit/" rel="me noopener" target="_blank" aria-label="Kedge on Instagram" title="Instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17.3" cy="6.7" r="1.3" fill="currentColor"/></svg></a>

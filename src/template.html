@@ -79,6 +79,9 @@ p { margin: 0; }
 .form-note:empty { display: none; }
 .form-note.ok { color: var(--green); font-weight: 600; } .form-note.err { color: var(--red); font-weight: 600; }
 .fine { margin-top: 12px; font-size: 14px; color: var(--graphite); }
+.optin { display: flex; gap: 10px; align-items: flex-start; max-width: 500px; margin-top: 16px; font-size: 13.5px; line-height: 1.45; color: var(--ink); cursor: pointer; }
+.optin input { flex: none; width: 18px; height: 18px; margin: 1px 0 0; accent-color: var(--blue); cursor: pointer; }
+.optin input:focus-visible { outline: 3px solid var(--blue); outline-offset: 2px; }
 @media (max-width: 480px) { .signup { flex-direction: column; gap: 6px; } .signup button { width: 100%; } }
 
 /* a phone showing one app screen */
@@ -295,7 +298,8 @@ section { padding: 120px 0; }
 .call .sub { color: #DCE4FF; }
 .call .signup { border-color: #fff; background: #fff; }
 .call .signup button { background: var(--ink); } .call .signup button:hover { background: #000; }
-.call .fine, .call .form-note { color: #DCE4FF; } .call .form-note.ok, .call .form-note.err { color: #fff; }
+.call .fine, .call .form-note { color: #DCE4FF; }
+.call .optin { color: #fff; } .call .optin input { accent-color: var(--ink); } .call .form-note.ok, .call .form-note.err { color: #fff; }
 .prices { display: flex; flex-direction: column; }
 .price { display: grid; grid-template-columns: 1fr auto; align-items: baseline; gap: 4px 20px; padding: 22px 0; border-top: 2px solid rgba(255,255,255,.35); }
 .price:last-child { border-bottom: 2px solid rgba(255,255,255,.35); }
@@ -450,8 +454,9 @@ section { padding: 128px 0; }
 .sub, .lede { max-width: 32em; }
 .top { position: sticky; top: 0; z-index: 20; background: rgba(230,231,226,.9); -webkit-backdrop-filter: blur(10px); backdrop-filter: blur(10px); }
 .top .wrap { height: 64px; }
-.top .join { border: 0; padding: 9px 18px; border-radius: 999px; background: var(--ink); color: #fff; font-size: 15px; }
+.top .join { margin-left: auto; border: 0; padding: 9px 18px; border-radius: 999px; background: var(--ink); color: #fff; font-size: 15px; }
 .top .join:hover { background: var(--blue); color: #fff; }
+@media (max-width: 640px) { .top .join { padding: 8px 14px; font-size: 14px; } .top .mark svg { width: 140px !important; height: auto !important; } }
 .week .moment { margin-top: 6px; font-size: 17px; font-weight: 400; color: var(--graphite); }
 .week .did { margin-top: 6px; font-size: 19px; font-weight: 600; line-height: 1.4; color: var(--ink); }
 .also-head { margin-top: 96px; padding-top: 32px; border-top: 2px solid var(--ink); }
@@ -507,8 +512,9 @@ section { padding: 128px 0; }
           <button type="submit">Get my free month</button>
         </form>
         <p class="form-note" role="status" aria-live="polite"></p>
-        <p class="fine">Subscribing members get their first month free. Apple Watch optional.</p>
-        <p class="fine consent">By joining, you agree to get emails from Kedge with updates, news and offers. Unsubscribe any time. <a href="/privacy/">Privacy Policy</a>.</p>
+        <label class="optin" for="news1"><input id="news1" type="checkbox" name="newsletter"> <span>Also send me the Kedge newsletter: training tips, product news and offers. Unsubscribe any time.</span></label>
+        <p class="fine">Free first month for waitlist members who subscribe at launch. Then $19.99/mo or $149.99/yr. Cancel anytime. Apple Watch optional.</p>
+        <p class="fine consent">We'll email you to confirm your spot and send your free-month code at launch. <a href="/privacy/">Privacy Policy</a>.</p>
       </div>
       <div class="rig">
         <div class="plate-big" aria-hidden="true">
@@ -692,7 +698,7 @@ section { padding: 128px 0; }
         <details class="qa"><summary>What if I have an injury or something hurts?</summary><div class="a"><p>Tell Kedge during setup and it works around the area, swapping in moves that don't load it. If a lift hurts mid-workout, tap Painful on that set and get a rehab plan that brings the lift back gradually. Kedge isn't medical care: for pain that's sharp, lasting or getting worse, see a doctor or physical therapist.</p></div></details>
         <details class="qa"><summary>How does the form check work?</summary><div class="a"><p>Film one set with your iPhone. Kedge gives you a form score, the one thing to fix and a cue to use on your next set.</p></div></details>
         <details class="qa"><summary>Is Kedge an AI personal trainer?</summary><div class="a"><p>Kedge uses AI for the coach chat, meal photo estimates and form reviews. It coaches under rules reviewed by a certified personal trainer, and your plan's weights and progressions follow those rules, not guesswork.</p></div></details>
-        <details class="qa"><summary>How much does Kedge cost?</summary><div class="a"><p>Coach Pro is $29.99 a month or $199.99 a year (about $16.67 a month), and both start with a 7-day free trial. Join the waitlist and your first month is free when Kedge launches.</p></div></details>
+        <details class="qa"><summary>How much does Kedge cost?</summary><div class="a"><p>Coach Pro is $19.99 a month or $149.99 a year (about $12.50 a month), and both start with a 7-day free trial. Join the waitlist and your first month is free when Kedge launches.</p></div></details>
         <details class="qa"><summary>When does Kedge launch, and is it on Android?</summary><div class="a"><p>Kedge launches on the App Store in January 2027. It needs an iPhone; there's no Android version yet.</p></div></details>
         <details class="qa"><summary>What happens to my data?</summary><div class="a"><p>Your data is never sold. Health data is used only to coach you. You can delete your account from the app at any time, and subscribers can export everything. The <a href="/privacy/">Privacy Policy</a> has the details.</p></div></details>
 <!--GUIDE_DECK-->
@@ -711,11 +717,12 @@ section { padding: 128px 0; }
           <button type="submit">Get my free month</button>
         </form>
         <p class="form-note" role="status" aria-live="polite"></p>
-        <p class="fine consent">By joining, you agree to get emails from Kedge with updates, news and offers. Unsubscribe any time. <a href="/privacy/">Privacy Policy</a>.</p>
+        <label class="optin" for="news2"><input id="news2" type="checkbox" name="newsletter"> <span>Also send me the Kedge newsletter: training tips, product news and offers. Unsubscribe any time.</span></label>
+        <p class="fine consent">We'll email you to confirm your spot and send your free-month code at launch. <a href="/privacy/">Privacy Policy</a>.</p>
       </div>
       <div class="prices" aria-label="Prices after the free month">
-        <div class="price"><b>Yearly</b><span class="amt">$16.67<small>/mo</small></span><span class="note">$199.99 billed yearly</span><span class="save">Save 44%</span></div>
-        <div class="price"><b>Monthly</b><span class="amt">$29.99<small>/mo</small></span><span class="note">Cancel anytime</span></div>
+        <div class="price"><b>Yearly</b><span class="amt">$12.50<small>/mo</small></span><span class="note">$149.99 billed yearly</span><span class="save">Save 37%</span></div>
+        <div class="price"><b>Monthly</b><span class="amt">$19.99<small>/mo</small></span><span class="note">Cancel anytime</span></div>
         <p class="fine">After launch, both plans start with a 7-day free trial. Needs an iPhone. Apple Watch and Apple Health are optional. Oura and WHOOP are coming. Your data is never sold.</p>
       </div>
     </div>
@@ -731,11 +738,13 @@ section { padding: 128px 0; }
       <a href="/health-data/">Consumer Health Data</a>
       <a href="/community-rules/">Community Rules</a>
       <a href="/terms/">Terms of Service</a>
+      <a href="/about/">About</a>
       <a href="/support/">Support</a>
       <a href="/guides/">Guides</a>
       <a href="/compare/">Compare apps</a>
       <a href="/#faq">FAQ</a>
       <a href="/ambassadors/">Ambassadors</a>
+      <a href="https://kedge-fit-shop.fourthwall.com/?utm_source=kedge.fit&amp;utm_medium=footer&amp;utm_campaign=merch">Shop</a>
     </nav>
     <nav class="social" aria-label="Kedge on social media">
       <a href="https://www.instagram.com/kedgefit/" rel="me noopener" target="_blank" aria-label="Kedge on Instagram" title="Instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17.3" cy="6.7" r="1.3" fill="currentColor"/></svg></a>
@@ -807,6 +816,8 @@ Array.prototype.forEach.call(document.querySelectorAll("form.signup"), function 
   form.addEventListener("submit", function (e) {
     e.preventDefault();
     var input = form.querySelector('input[type="email"]');
+    // The newsletter box sits under the form and starts unticked: joining the waitlist doesn't sign anyone up for it.
+    var news = form.parentElement.querySelector('.optin input');
     var note = form.nextElementSibling;
     var v = input.value.trim();
     note.className = "form-note";
@@ -820,7 +831,7 @@ Array.prototype.forEach.call(document.querySelectorAll("form.signup"), function 
     try { mine = JSON.parse(localStorage.getItem("kedge_joined") || "[]"); } catch (e) {}
     if (mine.indexOf(key) !== -1) { already(); return; }
     var remember = function () { try { mine.push(key); localStorage.setItem("kedge_joined", JSON.stringify(mine.slice(-20))); } catch (e) {} };
-    var once = function () { var b = { email: v, headline: HEADLINE.toUpperCase() + ": " + HEADLINES[HEADLINE] }; if (INVITE) b.ref = INVITE; return fetch(ONCE_ENDPOINT, { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(b) }).then(function (r) { return r.ok ? r.json() : {}; }).catch(function () { return {}; }); };
+    var once = function () { var b = { email: v, headline: HEADLINE.toUpperCase() + ": " + HEADLINES[HEADLINE], newsletter: !!(news && news.checked) }; if (INVITE) b.ref = INVITE; return fetch(ONCE_ENDPOINT, { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(b) }).then(function (r) { return r.ok ? r.json() : {}; }).catch(function () { return {}; }); };
     // If our server is unreachable, the signup still goes through: Brevo gets the address and sends the confirmation.
     once().then(function (c) {
       remember();

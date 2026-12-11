@@ -23,7 +23,8 @@ ORG = {"@type": "Organization", "@id": f"{SITE}/#org", "name": "Kedge Fit", "url
        "logo": f"{SITE}/apple-touch-icon.png"}
 LEGAL = [("privacy", "privacy.md", "Privacy Policy"), ("terms", "terms.md", "Terms of Service"),
          ("health-data", "health-data.md", "Consumer Health Data Privacy Policy"),
-         ("community-rules", "community-rules.md", "Community Rules"), ("support", "support.md", "Support")]
+         ("community-rules", "community-rules.md", "Community Rules"), ("support", "support.md", "Support"),
+         ("press", "press.md", "Press"), ("about", "about.md", "About Kedge")]
 LANG_TAG = {"es": "es", "pt": "pt-BR", "fr": "fr-CA"}
 LEGAL_LANGS = [
     ("es", "Volver a Kedge", [
@@ -217,7 +218,9 @@ def build(shell, root, fill, support_extra):
                 "terms": "The terms for using Kedge, the strength training coach for iPhone and Apple Watch.",
                 "health-data": "How Kedge handles consumer health data under Washington's My Health My Data Act and similar laws.",
                 "community-rules": "The rules for posting and commenting on Kedge's follow feed.",
-                "support": "Get help with Kedge: email, phone and mail. We answer within 1–2 business days."}[slug]
+                "support": "Get help with Kedge: email, phone and mail. We answer within 1–2 business days.",
+                "press": "Kedge press kit: key facts, the founder, logos and the press contact for the strength coach for iPhone and Apple Watch.",
+                "about": "Why Kedge exists: a strength coach for iPhone and Apple Watch, started by a Detroit powerlifter, that plans your lifting around a busy life."}[slug]
         _write(root, f"/{slug}/", page(shell, f"{title} | Kedge", desc, f"/{slug}/", body))
         urls.append((f"{SITE}/{slug}/", None))
 
@@ -260,7 +263,7 @@ def build(shell, root, fill, support_extra):
         body = (f'    <a class="back" href="/guides/">← All guides</a>\n<h1>{html.escape(meta["title"])}</h1>\n'
                 f'<p class="meta">{_byline(meta, when)}</p>\n{body_html}\n'
                 f'<div class="try">{markdown.markdown(kedge)}<a class="btn" href="/#join">Get my free month</a>'
-                f'<p class="more">Subscribing members get their first month free. New here? <a href="/">See how Kedge plans around your week</a>.</p></div>\n'
+                f'<p class="more">Free first month for waitlist members who subscribe at launch. Then $19.99/mo or $149.99/yr. Cancel anytime. New here? <a href="/">See how Kedge plans around your week</a>.</p></div>\n'
                 f'{_related(slug, meta, all_guides)}\n'
                 f'{src}\n<p class="meta" style="margin-top:32px">General information, not medical advice.</p>')
         ld = {"@context": "https://schema.org", "@graph": [
@@ -297,7 +300,7 @@ def build(shell, root, fill, support_extra):
                 f'<p class="meta">By Kedge · Prices and features checked {checked}</p>\n{body_html}\n'
                 f'<section class="cta-big"><h2>{html.escape(meta.get("cta_title", "Your first month is free."))}</h2>'
                 f'{markdown.markdown(paras[-1])}<a class="btn" href="/#join">Get my free month</a>'
-                f'<p class="small">Join the waitlist now. Subscribing members get their first month free.</p></section>\n'
+                f'<p class="small">Join the waitlist now. Free first month for waitlist members who subscribe at launch. Then $19.99/mo or $149.99/yr. Cancel anytime.</p></section>\n'
                 f'{src}\n<p class="meta" style="margin-top:32px">Other apps\' names belong to their owners. Kedge isn\'t '
                 f'affiliated with them. Prices change, so check each app\'s own page before you buy.</p>')
         out = page(shell, f'{meta["title"]} | Kedge', meta["description"], path, body, None, "article", GUIDE_CSS + COMPARE_CSS)

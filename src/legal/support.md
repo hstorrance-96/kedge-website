@@ -6,7 +6,7 @@
 
 ## Subscriptions and billing
 
-**How much does it cost?** $29.99 a month or $199.99 a year (US prices), after a 7-day free trial. One plan, everything included.
+**How much does it cost?** $19.99 a month or $149.99 a year (US prices), after a 7-day free trial. One plan, everything included.
 
 **How do I cancel?** Subscriptions are managed by Apple. On your iPhone, go to Settings › [your name] › Subscriptions › Kedge › Cancel Subscription. Cancel at least 24 hours before renewal to avoid the next charge. Deleting the app or your account doesn't cancel the subscription.
 
@@ -26,7 +26,7 @@
 
 **The coach got something wrong.** Tell it in chat, or long-press the reply and choose Report. Reports go straight to us and help improve the coaching.
 
-**How do form reviews work?** Film a set from the side, about 6–10 feet away, with your whole body in frame. The coach reviews key frames and marks what to fix. Your plan includes 60 a month, and you can buy 20 more anytime.
+**How do form reviews work?** Film a set from the side, about 6–10 feet away, with your whole body in frame. The coach reviews key frames and marks what to fix. Your plan includes 30 a month, and you can buy 20 more anytime.
 
 ## Data and privacy
 

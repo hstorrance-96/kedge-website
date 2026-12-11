@@ -241,6 +241,7 @@ section { padding: 120px 0; }
 .call .sub { color: #DCE4FF; }
 .call .signup { border-color: #fff; background: #fff; }
 .call .signup button { background: var(--ink); } .call .signup button:hover { background: #000; }
+.call .optin { color: #fff; } .call .optin input { accent-color: #111; }
 .call .fine, .call .form-note { color: #DCE4FF; } .call .form-note.ok, .call .form-note.err { color: #fff; }
 .prices { display: flex; flex-direction: column; }
 .price { display: grid; grid-template-columns: 1fr auto; align-items: baseline; gap: 4px 20px; padding: 22px 0; border-top: 2px solid rgba(255,255,255,.35); }
@@ -371,6 +372,9 @@ html, body { overflow-x: clip; }
 h2, .big, .mid { line-height: 1.04; }
 .hero h1 { line-height: 1.02; }
 .steps h3, .week h3 { line-height: 1.05; }
+.optin { display: flex; gap: 10px; align-items: flex-start; max-width: 500px; margin-top: 16px; font-size: 13.5px; line-height: 1.45; cursor: pointer; }
+.optin input { flex: none; width: 18px; height: 18px; margin: 1px 0 0; accent-color: #2F5BEA; cursor: pointer; }
+.optin input:focus-visible { outline: 3px solid #2F5BEA; outline-offset: 2px; }
 </style>
 </head>
 <body>
@@ -409,8 +413,9 @@ h2, .big, .mid { line-height: 1.04; }
           <button type="submit">Claim my free month</button>
         </form>
         <p class="form-note" role="status" aria-live="polite"></p>
+        <label class="optin" for="newsv1"><input id="newsv1" type="checkbox" name="newsletter"> <span>Also send me the Kedge newsletter: training tips, product news and offers. Unsubscribe any time.</span></label>
         <p class="fine">Waitlist members get the first month free at launch. For iPhone; Apple Watch optional.</p>
-        <p class="fine consent">By joining, you agree to get emails from Kedge with updates, news and offers. Unsubscribe any time. <a href="/privacy/">Privacy Policy</a>.</p>
+        <p class="fine consent">We'll email you to confirm your spot and send your free-month code at launch. <a href="/privacy/">Privacy Policy</a>.</p>
       </div>
       <div class="rig">
         <div class="plate-big" aria-hidden="true">
@@ -587,11 +592,12 @@ h2, .big, .mid { line-height: 1.04; }
           <button type="submit">Claim my free month</button>
         </form>
         <p class="form-note" role="status" aria-live="polite"></p>
-        <p class="fine consent">By joining, you agree to get emails from Kedge with updates, news and offers. Unsubscribe any time. <a href="/privacy/">Privacy Policy</a>.</p>
+        <label class="optin" for="newsv2"><input id="newsv2" type="checkbox" name="newsletter"> <span>Also send me the Kedge newsletter: training tips, product news and offers. Unsubscribe any time.</span></label>
+        <p class="fine consent">We'll email you to confirm your spot and send your free-month code at launch. <a href="/privacy/">Privacy Policy</a>.</p>
       </div>
       <div class="prices" aria-label="Prices after the free month">
-        <div class="price"><b>Yearly</b><span class="amt">$16.67<small>/mo</small></span><span class="note">$199.99 billed once a year</span><span class="save">Save 44%</span></div>
-        <div class="price"><b>Monthly</b><span class="amt">$29.99<small>/mo</small></span><span class="note">Cancel anytime</span></div>
+        <div class="price"><b>Yearly</b><span class="amt">$12.50<small>/mo</small></span><span class="note">$149.99 billed once a year</span><span class="save">Save 37%</span></div>
+        <div class="price"><b>Monthly</b><span class="amt">$19.99<small>/mo</small></span><span class="note">Cancel anytime</span></div>
         <p class="fine">After launch, both plans start with a 7-day free trial. Needs an iPhone. Apple Watch and Apple Health make it smarter but are optional; Oura and WHOOP are coming. Your data is never sold.</p>
       </div>
     </div>
@@ -664,7 +670,7 @@ Array.prototype.forEach.call(document.querySelectorAll("form.signup"), function 
     try { mine = JSON.parse(localStorage.getItem("kedge_joined") || "[]"); } catch (e) {}
     if (mine.indexOf(key) !== -1) { already(); return; }
     var remember = function () { try { mine.push(key); localStorage.setItem("kedge_joined", JSON.stringify(mine.slice(-20))); } catch (e) {} };
-    var once = function () { var b = { email: v, headline: HEADLINE.toUpperCase() + ": " + HEADLINES[HEADLINE] }; if (typeof INVITE !== "undefined" && INVITE) b.ref = INVITE; return fetch(ONCE_ENDPOINT, { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(b) }).then(function (r) { return r.ok ? r.json() : {}; }).catch(function () { return {}; }); };
+    var once = function () { var news = document.getElementById("news" + ((typeof form !== "undefined" && form.querySelector("#email2")) ? "v2" : "v1")); var b = { email: v, headline: HEADLINE.toUpperCase() + ": " + HEADLINES[HEADLINE], newsletter: !!(news && news.checked) }; if (typeof INVITE !== "undefined" && INVITE) b.ref = INVITE; return fetch(ONCE_ENDPOINT, { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(b) }).then(function (r) { return r.ok ? r.json() : {}; }).catch(function () { return {}; }); };
     // If our server is unreachable, the signup still goes through: Brevo gets the address and sends the confirmation.
     once().then(function (c) {
       remember();
