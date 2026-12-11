@@ -77,6 +77,7 @@ p { margin: 0; }
 .hp { position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden; }
 .form-note { margin-top: 10px; font-size: 15px; color: var(--graphite); min-height: 0; }
 .form-note:empty { display: none; }
+.form-note a { color: inherit; font-weight: 700; }
 .form-note.ok { color: var(--green); font-weight: 600; } .form-note.err { color: var(--red); font-weight: 600; }
 .fine { margin-top: 12px; font-size: 14px; color: var(--graphite); }
 .optin { display: flex; gap: 10px; align-items: flex-start; max-width: 500px; margin-top: 16px; font-size: 13.5px; line-height: 1.45; color: var(--ink); cursor: pointer; }
@@ -826,6 +827,14 @@ function route() {
 window.addEventListener("hashchange", route);
 route();
 
+// After a signup, point to the Kedge merch shop (Hunter, Dec 10). Tagged so the shop can count waitlist traffic.
+var SHOP_URL = "https://kedge-fit-shop.fourthwall.com/?utm_source=kedge.fit&utm_medium=waitlist-thanks&utm_campaign=merch";
+function shopLink(note) {
+  var a = document.createElement("a");
+  a.href = SHOP_URL; a.textContent = "grab a Find Your Kedge tee";
+  a.addEventListener("click", function () { track("shop-click", { from: "waitlist-thanks" }); });
+  note.appendChild(document.createTextNode(" While you wait, ")); note.appendChild(a); note.appendChild(document.createTextNode("."));
+}
 Array.prototype.forEach.call(document.querySelectorAll("form.signup"), function (form) {
   form.addEventListener("submit", function (e) {
     e.preventDefault();
@@ -840,7 +849,7 @@ Array.prototype.forEach.call(document.querySelectorAll("form.signup"), function 
     var trap = form.querySelector('input[name="_gotcha"]').value;
     if (trap || Date.now() - PAGE_LOADED < 3000) { note.textContent = "You're in. We'll email your free-month code at launch."; note.classList.add("ok"); input.value = ""; return; }
     note.textContent = "Adding you…";
-    var already = function () { note.textContent = "You're already on the list. Your free-month code comes at launch."; note.classList.add("ok"); input.value = ""; };
+    var already = function () { note.textContent = "You're already on the list. Your free-month code comes at launch."; note.classList.add("ok"); input.value = ""; shopLink(note); };
     var key = v.toLowerCase(), mine = [];
     try { mine = JSON.parse(localStorage.getItem("kedge_joined") || "[]"); } catch (e) {}
     if (mine.indexOf(key) !== -1) { already(); return; }
@@ -851,7 +860,7 @@ Array.prototype.forEach.call(document.querySelectorAll("form.signup"), function 
       remember();
       if (c.status === "exists") { already(); return; }
       sendConfirmation(v); track("waitlist-signup", { headline: HEADLINE.toUpperCase() });
-      note.textContent = "You're in. Check your inbox for your confirmation; your free-month code comes at launch."; note.classList.add("ok"); input.value = "";
+      note.textContent = "You're in. Check your inbox for your confirmation; your free-month code comes at launch."; note.classList.add("ok"); input.value = ""; shopLink(note);
     });
   });
 });
