@@ -493,6 +493,14 @@ h1, h2, h3 { line-height: 1.02; }
 .who .cards h3 { font-size: 30px; }
 .who .cards p { margin-top: 12px; font-size: 17px; line-height: 1.5; color: var(--graphite); }
 .call .consent a { color: #fff; }
+.shots { padding: 96px 0 24px; }
+.shots .row-s { display: grid; grid-template-columns: repeat(5, 1fr); gap: 18px; margin-top: 40px; list-style: none; padding: 0; }
+.shots .slot { aspect-ratio: 9 / 19.5; border-radius: 30px; border: 2px dashed var(--rule); background: var(--paper); display: flex; flex-direction: column; justify-content: center; padding: 18px; text-align: center; }
+.shots .slot b { font: 800 24px/1.05 var(--display); color: var(--ink); }
+.shots .slot span { margin-top: 10px; font-size: 13.5px; line-height: 1.4; color: var(--graphite); }
+.shots figure { margin: 0; } .shots .row-s > li { min-width: 0; }
+.shots figcaption { margin-top: 12px; font-size: 15px; font-weight: 600; text-align: center; }
+@media (max-width: 900px) { .shots .row-s { grid-template-columns: repeat(5, 72%); overflow-x: auto; scroll-snap-type: x mandatory; padding-bottom: 8px; } .shots figure { scroll-snap-align: start; } }
 .price.founderp { background: rgba(255,255,255,.12); border-radius: 14px; padding: 22px 16px; border-top: 0; margin-bottom: 4px; }
 @media (max-width: 900px) {
   .who .cards { grid-template-columns: 1fr; }
@@ -546,7 +554,6 @@ h1, h2, h3 { line-height: 1.02; }
         <p class="form-note" role="status" aria-live="polite"></p>
         <label class="optin" for="news1"><input id="news1" type="checkbox" name="newsletter"> <span>Also send me the Kedge newsletter: training tips, product news and offers. Unsubscribe any time.</span></label>
         <p class="offer">Reserve your free first month. Kedge launches <b>January 1, 2027</b>.</p>
-        <p class="founder-deal">Founder price: your first year for $99.99. First 500 members, until January 19.</p>
         <p class="fine">Subscribing waitlist members get their first month free. Then $19.99/mo, or $149.99/yr (about $12.50 a month). Cancel anytime. Apple Watch optional.</p>
         <p class="fine consent">We'll email you to confirm your spot and send your free-month code at launch. <a href="/privacy/">Privacy Policy</a>.</p>
         <div class="founder">
@@ -668,6 +675,21 @@ h1, h2, h3 { line-height: 1.02; }
     </div>
   </section>
 
+  <!-- Inside the app (Hunter, Dec 13): five real screenshots go in these slots; each slot says which screen. -->
+  <section class="shots" aria-labelledby="shots-h">
+    <div class="wrap">
+      <h2 class="mid" id="shots-h">Inside the app.</h2>
+      <p class="sub">What you'll actually use every day.</p>
+      <ul class="row-s">
+        <li><figure><div class="slot"><b>Screenshot needed: Workout</b><span>The set screen mid-workout: weight, reps and the target, ideally right after the coach adjusted a set.</span></div><figcaption>Every set, adjusted</figcaption></figure></li>
+        <li><figure><div class="slot"><b>Screenshot needed: Your program</b><span>Today with this week's plan, or the next workout opened to show its lifts.</span></div><figcaption>A program built for you</figcaption></figure></li>
+        <li><figure><div class="slot"><b>Screenshot needed: Food</b><span>The Food page with the day's meals and the calorie and protein totals.</span></div><figcaption>Food logged in a sentence</figcaption></figure></li>
+        <li><figure><div class="slot"><b>Screenshot needed: Coach chat</b><span>A short real conversation with the coach, like asking to swap a lift or cut the session to 30 minutes.</span></div><figcaption>A coach you can talk to</figcaption></figure></li>
+        <li><figure><div class="slot"><b>Screenshot needed: Form review</b><span>A form check result with the score, rep-by-rep scores and the one fix.</span></div><figcaption>Form checked from one video</figcaption></figure></li>
+      </ul>
+    </div>
+  </section>
+
   <section class="problem">
     <div class="wrap">
       <div>
@@ -740,7 +762,7 @@ h1, h2, h3 { line-height: 1.02; }
   <section class="faq" id="faq">
     <div class="wrap">
       <h2 class="mid">Questions.</h2>
-        <details class="qa"><summary>How much does Kedge cost?</summary><div class="a"><p>Coach Pro is $19.99 a month or $149.99 a year (about $12.50 a month), and both start with a 7-day free trial. The first 500 members can get their first year for $99.99 until January 19, 2027. Join the waitlist and your first month is free when Kedge launches.</p></div></details>
+        <details class="qa"><summary>How much does Kedge cost?</summary><div class="a"><p>Coach Pro is $19.99 a month or $149.99 a year (about $12.50 a month), and both start with a 7-day free trial. Join the waitlist and your first month is free when Kedge launches.</p></div></details>
         <details class="qa"><summary>When does Kedge launch, and is it on Android?</summary><div class="a"><p>Kedge launches on the App Store on January 1, 2027. It needs an iPhone; there's no Android version yet.</p></div></details>
         <details class="qa"><summary>What is Kedge?</summary><div class="a"><p>Kedge is a strength training coach for iPhone and Apple Watch. It writes your lifting program, tracks your nutrition and reviews your form from a short video, all in one app, and it changes the plan when your week doesn't go to plan.</p></div></details>
         <details class="qa"><summary>How does Kedge adjust my workouts?</summary><div class="a"><p>Each set adjusts to how the last one went, so missed reps lower the weight for the next set. Missed workouts move instead of piling up. A ten-second morning check-in, and your sleep from Apple Health if you share it, sets how hard today should be. After a week or more off, your first workout back eases you in with lighter weights.</p></div></details>
@@ -758,7 +780,7 @@ h1, h2, h3 { line-height: 1.02; }
     <div class="wrap">
       <div>
         <h2 class="big">Your first month is on us.</h2>
-        <p class="sub">Reserve your free first month now. Kedge launches January 1, 2027, and the founder price ends January 19.</p>
+        <p class="sub">Reserve your free first month now. Kedge launches January 1, 2027.</p>
         <form class="signup" novalidate>
           <label for="email2">Email address</label>
           <input id="email2" name="email" type="email" autocomplete="email" placeholder="you@example.com" required>
@@ -770,7 +792,7 @@ h1, h2, h3 { line-height: 1.02; }
         <p class="fine consent">We'll email you to confirm your spot and send your free-month code at launch. <a href="/privacy/">Privacy Policy</a>.</p>
       </div>
       <div class="prices" aria-label="Prices after the free month">
-        <div class="price founderp"><b>Founder year</b><span class="amt">$99.99<small>/yr</small></span><span class="note">First 500 members, until January 19, 2027</span><span class="save">About $8.33 a month</span></div>
+
         <div class="price"><b>Yearly</b><span class="amt">$12.50<small>/mo</small></span><span class="note">$149.99 billed yearly</span><span class="save">Save 37%</span></div>
         <div class="price"><b>Monthly</b><span class="amt">$19.99<small>/mo</small></span><span class="note">Cancel anytime</span></div>
         <p class="fine">After launch, both plans start with a 7-day free trial. Needs an iPhone. Apple Watch and Apple Health are optional. Oura and WHOOP are coming. Your data is never sold.</p>
