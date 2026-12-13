@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Kedge beta: help test the coach</title>
-<meta name="description" content="Help test Kedge before it launches: your program, nutrition and form coaching in one iPhone app.">
+<title>The Kedge beta is full</title>
+<meta name="description" content="The Kedge beta is full. Kedge launches on the App Store on January 1, 2027. Join the waitlist for a free first month.">
 <meta name="robots" content="noindex">
 <meta name="theme-color" content="#E6E7E2">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
@@ -12,8 +12,8 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Kedge">
 <meta property="og:url" content="https://kedge.fit/beta/">
-<meta property="og:title" content="Help test Kedge before it launches">
-<meta property="og:description" content="A strength coach for iPhone that rewrites your workout around the day you actually have. Join the beta.">
+<meta property="og:title" content="The Kedge beta is full">
+<meta property="og:description" content="Kedge launches on the App Store on January 1, 2027. Join the waitlist and get your first month free when you subscribe at launch.">
 <meta property="og:image" content="https://kedge.fit/og.png?v=7">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -63,6 +63,12 @@ button:hover { background: var(--blue-dark); }
 .hp { position: absolute; left: -9999px; }
 footer { margin-top: 72px; padding: 28px 0 40px; border-top: 1px solid var(--rule); font-size: 15px; color: var(--graphite); }
 footer .wrap { display: flex; flex-wrap: wrap; gap: 8px 20px; justify-content: space-between; }
+.cta { margin: 44px 0 0; display: flex; flex-wrap: wrap; gap: 12px; align-items: center; }
+.btn { display: inline-flex; align-items: center; justify-content: center; height: 54px; padding: 0 26px; border-radius: 10px; background: var(--blue); color: #fff; font: 700 18px var(--body); text-decoration: none; }
+.btn:hover { background: var(--blue-dark); }
+.btn.alt { background: transparent; color: var(--ink); border: 2px solid var(--ink); }
+.btn.alt:hover { background: var(--ink); color: #fff; }
+.cta-note { margin: 12px 0 0; font-size: 14px; color: var(--graphite); }
 </style>
 <script defer src="/t.js?v=3"></script>
 </head>
@@ -73,149 +79,68 @@ footer .wrap { display: flex; flex-wrap: wrap; gap: 8px 20px; justify-content: s
 </div></header>
 
 <main class="wrap">
-  <h1 data-t="h1">Help test Kedge before it launches.</h1>
-  <p class="lede" data-t="lede">Kedge is your strength coach, nutrition coach and form check in one iPhone app. It builds your program, then rewrites today's workout when you miss reps, sleep badly or run short on time. Coaching reviewed by a certified personal trainer. I'm looking for a small group to train with it for a few weeks and tell me what breaks.</p>
+  <h1 data-t="h1">The beta is full.</h1>
+  <p class="lede" data-t="lede">Thanks for wanting to help. Every tester spot is taken, and Kedge launches on the App Store on January 1, 2027.</p>
 
   <ul class="facts">
-    <li><b data-t="f1b">What you'll do</b><span data-t="f1">Train with Kedge for 3 to 4 weeks the way you normally would, then answer a few quick questions each week.</span></li>
-    <li><b data-t="f2b">What you need</b><span data-t="f2">An iPhone on iOS 17 or newer. An Apple Watch, WHOOP or Oura helps but isn't needed.</span></li>
-    <li><b data-t="f3b">Cost</b><span data-t="f3">Free during the beta. You install it through Apple's TestFlight app, and nothing is charged.</span></li>
-    <li><b data-t="f4b">What you get</b><span data-t="f4">Early access, your first year of Kedge for $99.99, then $149.99 a year, a Beta tester badge that stays on your profile, and a say in how the coach works.</span></li>
+    <li><b data-t="f1b">Launch</b><span data-t="f1">January 1, 2027, on the App Store for iPhone. Apple Watch optional.</span></li>
+    <li><b data-t="f2b">Coach Pro</b><span data-t="f2">$19.99 a month, or $149.99 a year (about $12.50 a month, 37% less). Both start with a 7-day free trial. Cancel anytime.</span></li>
+    <li><b data-t="f3b">Free first month</b><span data-t="f3">Join the waitlist and your first month is free when you subscribe at launch.</span></li>
   </ul>
 
-  <form id="beta" novalidate>
-    <h2 data-t="join">Join the beta</h2>
-    <div><label for="email" data-t="label">Your email (Apple sends the TestFlight invite here)</label><input id="email" name="email" type="email" autocomplete="email" required></div>
-    <input class="hp" type="text" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true">
-    <button type="submit" data-t="btn">Sign me up</button>
-    <p class="note" id="note" role="status"></p>
-    <p class="fine" data-t="fine">I'll only use your email for the beta and Kedge's launch. See the <a href="/privacy/">Privacy Policy</a>.</p>
-  </form>
-  <section id="joined" class="joined" hidden tabindex="-1" aria-live="polite">
-    <h2 data-t="in">You're in the Kedge beta.</h2>
-    <p id="joined-mail"></p>
-    <p data-t="invite">Your TestFlight invite will come from Apple when the beta opens. Check your spam folder if you don't see either email.</p>
-  </section>
+  <div class="cta">
+    <a class="btn" id="go-join" href="/#join" data-t="btn">Get my free month</a>
+    <a class="btn alt" id="go-home" href="/" data-t="home">Go to kedge.fit</a>
+  </div>
+  <p class="cta-note" data-t="note">Prices are in US dollars. Payment goes through your Apple ID.</p>
 </main>
 
 <footer><div class="wrap"><span>© 2026 Kedge Fit</span><a href="mailto:info@kedge.fit">info@kedge.fit</a><p style="flex-basis:100%;margin:8px 0 0;font-size:13px" data-t="foot">Coaching rules are reviewed by a personal trainer certified by the National Academy of Sports Medicine (NASM-CPT), an NCCA-accredited certification. Kedge is not medical advice.</p></div></footer>
 
 <script>
-// Six languages (Hunter, Dec 6): ?lang=es|pt|fr|ja|ko, else the browser's language, else English. English stays in the HTML.
+// The beta is full (Hunter, Dec 9). Six languages: ?lang=es|pt|fr|ja|ko, else the browser's language, else English.
 var WORDS = {
-es: { title: "Beta de Kedge: ayuda a probar el entrenador", h1: "Ayuda a probar Kedge antes del lanzamiento.",
-  lede: "Kedge es tu entrenador de fuerza, de nutrición y de técnica en una sola app para iPhone. Arma tu programa y reescribe el entrenamiento de hoy cuando fallas repeticiones, duermes mal o tienes poco tiempo. Entrenamiento revisado por un entrenador personal certificado. Busco un grupo pequeño que entrene con la app unas semanas y me diga qué falla.",
-  f1b: "Qué harás", f1: "Entrenar con Kedge de 3 a 4 semanas como lo harías normalmente y responder unas preguntas rápidas cada semana.",
-  f2b: "Qué necesitas", f2: "Un iPhone con iOS 17 o más reciente. Un Apple Watch, WHOOP u Oura ayuda, pero no es necesario.",
-  f3b: "Costo", f3: "Gratis durante la beta. Lo instalas con la app TestFlight de Apple y no se cobra nada.",
-  f4b: "Qué recibes", f4: "Acceso anticipado, tu primer año de Kedge por US$99.99, después US$149.99 al año, una insignia de Beta tester en tu perfil y voz en cómo funciona el entrenador.",
-  join: "Únete a la beta", label: "Tu correo (Apple te envía aquí la invitación de TestFlight)", btn: "Apúntame",
-  fine: 'Solo usaré tu correo para la beta y el lanzamiento de Kedge. Consulta la <a href="/es/privacy/">Política de privacidad</a>.',
-  "in": "Ya estás en la beta de Kedge.", invite: "Apple te enviará la invitación de TestFlight cuando abra la beta. Revisa la carpeta de spam si no ves ninguno de los dos correos.",
-  foot: "Las reglas de entrenamiento las revisa un entrenador personal certificado por la National Academy of Sports Medicine (NASM-CPT), una certificación acreditada por la NCCA. Kedge no es consejo médico.",
-  bad: "Escribe un correo como tu@ejemplo.com.", exists: "Ya estabas en la lista, así que no hay correo nuevo. Tu confirmación de info@kedge.fit se envió a ",
-  sent: "Te enviamos un correo de confirmación de info@kedge.fit a ", end: ".", wait: "Apuntándote…", fail: "No se pudo enviar. Inténtalo de nuevo en un minuto." },
-pt: { title: "Beta do Kedge: ajude a testar o treinador", h1: "Ajude a testar o Kedge antes do lançamento.",
-  lede: "O Kedge é seu treinador de força, de nutrição e de técnica em um só app para iPhone. Ele monta seu programa e reescreve o treino do dia quando você perde repetições, dorme mal ou está sem tempo. Treinos revisados por um personal trainer certificado. Procuro um grupo pequeno para treinar com o app por algumas semanas e me contar o que quebra.",
-  f1b: "O que você vai fazer", f1: "Treinar com o Kedge por 3 a 4 semanas do jeito de sempre e responder algumas perguntas rápidas por semana.",
-  f2b: "Do que você precisa", f2: "Um iPhone com iOS 17 ou mais recente. Um Apple Watch, WHOOP ou Oura ajuda, mas não é obrigatório.",
-  f3b: "Custo", f3: "Grátis durante a beta. Você instala pelo app TestFlight da Apple e nada é cobrado.",
-  f4b: "O que você ganha", f4: "Acesso antecipado, seu primeiro ano de Kedge por US$99.99, depois US$149.99 por ano, um selo de Beta tester no seu perfil e voz em como o treinador funciona.",
-  join: "Entre na beta", label: "Seu e-mail (a Apple manda o convite do TestFlight para cá)", btn: "Quero participar",
-  fine: 'Só vou usar seu e-mail para a beta e o lançamento do Kedge. Veja a <a href="/pt/privacy/">Política de Privacidade</a>.',
-  "in": "Você está na beta do Kedge.", invite: "A Apple vai mandar seu convite do TestFlight quando a beta abrir. Confira a pasta de spam se não encontrar algum dos e-mails.",
-  foot: "As regras de treino são revisadas por um personal trainer certificado pela National Academy of Sports Medicine (NASM-CPT), certificação credenciada pela NCCA. O Kedge não é orientação médica.",
-  bad: "Digite um e-mail como voce@exemplo.com.", exists: "Você já estava na lista, então não há e-mail novo. Sua confirmação de info@kedge.fit foi para ",
-  sent: "Acabamos de mandar um e-mail de confirmação de info@kedge.fit para ", end: ".", wait: "Inscrevendo você…", fail: "Não deu certo. Tente de novo em um minuto." },
-fr: { title: "Bêta de Kedge : aide à tester le coach", h1: "Aide-moi à tester Kedge avant son lancement.",
-  lede: "Kedge, c'est ton coach de musculation, de nutrition et de technique dans une seule appli iPhone. Il bâtit ton programme, puis réécrit l'entraînement du jour quand tu manques des répétitions, que tu dors mal ou que tu manques de temps. Coaching révisé par un entraîneur personnel certifié. Je cherche un petit groupe pour s'entraîner avec l'appli quelques semaines et me dire ce qui bloque.",
-  f1b: "Ce que tu feras", f1: "T'entraîner avec Kedge de 3 à 4 semaines comme d'habitude, puis répondre à quelques questions rapides chaque semaine.",
-  f2b: "Ce qu'il te faut", f2: "Un iPhone sous iOS 17 ou plus récent. Une Apple Watch, un WHOOP ou un Oura aide, mais ce n'est pas nécessaire.",
-  f3b: "Coût", f3: "Gratuit pendant la bêta. Tu l'installes avec l'appli TestFlight d'Apple et rien n'est facturé.",
-  f4b: "Ce que tu obtiens", f4: "Un accès anticipé, ta première année de Kedge à 99,99 $ US, puis 149,99 $ US par année, un badge Bêta-testeur sur ton profil et ton mot à dire sur le fonctionnement du coach.",
-  join: "Rejoins la bêta", label: "Ton courriel (Apple t'envoie l'invitation TestFlight ici)", btn: "Je m'inscris",
-  fine: 'J’utiliserai ton courriel seulement pour la bêta et le lancement de Kedge. Voir la <a href="/fr/privacy/">politique de confidentialité</a>.',
-  "in": "Tu fais partie de la bêta de Kedge.", invite: "Apple t'enverra ton invitation TestFlight à l'ouverture de la bêta. Vérifie tes pourriels si tu ne vois pas l'un des courriels.",
-  foot: "Les règles d'entraînement sont révisées par un entraîneur personnel certifié par la National Academy of Sports Medicine (NASM-CPT), une certification accréditée par la NCCA. Kedge ne remplace pas un avis médical.",
-  bad: "Entre un courriel comme toi@exemple.com.", exists: "Tu étais déjà sur la liste, alors il n'y a pas de nouveau courriel. Ta confirmation de info@kedge.fit a été envoyée à ",
-  sent: "On vient d'envoyer un courriel de confirmation de info@kedge.fit à ", end: ".", wait: "Inscription en cours…", fail: "Ça n'a pas fonctionné. Réessaie dans une minute." },
-ja: { title: "Kedgeベータ版：コーチのテストに参加", h1: "リリース前のKedgeを試してください。",
-  lede: "Kedgeは、筋トレ・栄養・フォームのコーチがひとつになったiPhoneアプリです。プログラムを組み、回数が届かなかった日や睡眠不足の日、時間がない日には、その日のメニューを組み直します。トレーニング内容は認定パーソナルトレーナーが確認しています。数週間使ってみて、不具合を教えてくれる少人数のグループを募集しています。",
-  f1b: "やること", f1: "3〜4週間、いつも通りKedgeでトレーニングし、毎週かんたんな質問に答えてください。",
-  f2b: "必要なもの", f2: "iOS 17以降のiPhone。Apple Watch、WHOOP、Ouraがあると便利ですが、なくても大丈夫です。",
-  f3b: "費用", f3: "ベータ期間中は無料です。AppleのTestFlightアプリからインストールし、料金はかかりません。",
-  f4b: "特典", f4: "先行アクセス、Kedgeの最初の1年がUS$99.99（2年目以降は年US$149.99）、プロフィールに残るベータテスターバッジ、そしてコーチの仕組みへの意見。",
-  join: "ベータに参加", label: "メールアドレス（AppleからTestFlightの招待がここに届きます）", btn: "参加する",
-  fine: 'メールアドレスはベータ版とKedgeのリリースのご連絡にのみ使います。<a href="/privacy/">プライバシーポリシー</a>（英語）。',
-  "in": "Kedgeベータ版に登録されました。", invite: "ベータ版が始まると、AppleからTestFlightの招待が届きます。メールが見当たらない場合は迷惑メールフォルダも確認してください。",
-  foot: "トレーニングのルールは、NCCA認定資格であるNational Academy of Sports Medicine（NASM-CPT）認定のパーソナルトレーナーが確認しています。Kedgeは医療上の助言ではありません。",
-  bad: "you@example.com のようなメールアドレスを入力してください。", exists: "すでに登録済みのため、新しいメールは送っていません。info@kedge.fit からの確認メールの送信先：",
-  sent: "info@kedge.fit から確認メールを送りました。送信先：", end: "", wait: "登録しています…", fail: "うまくいきませんでした。1分ほどしてからもう一度お試しください。" },
-ko: { title: "Kedge 베타: 코치 테스트에 참여하세요", h1: "출시 전에 Kedge를 테스트해 주세요.",
-  lede: "Kedge는 근력 운동, 영양, 자세 코치를 하나로 담은 iPhone 앱이에요. 프로그램을 짜 주고, 반복 횟수를 못 채웠거나 잠을 못 잤거나 시간이 부족한 날엔 오늘 운동을 다시 짜 줘요. 운동 내용은 공인 퍼스널 트레이너가 검토해요. 몇 주 동안 써 보고 안 되는 점을 알려 줄 소규모 그룹을 찾고 있어요.",
-  f1b: "하실 일", f1: "3~4주 동안 평소처럼 Kedge로 운동하고, 매주 간단한 질문 몇 개에 답해 주세요.",
-  f2b: "필요한 것", f2: "iOS 17 이상인 iPhone. Apple Watch, WHOOP, Oura가 있으면 좋지만 없어도 돼요.",
-  f3b: "비용", f3: "베타 기간 동안 무료예요. Apple의 TestFlight 앱으로 설치하고, 요금은 청구되지 않아요.",
-  f4b: "혜택", f4: "먼저 써 볼 기회, Kedge 첫해 US$99.99(이후 연 US$149.99), 프로필에 남는 베타 테스터 배지, 그리고 코치가 일하는 방식에 대한 의견을 낼 기회.",
-  join: "베타 참여하기", label: "이메일 (Apple이 여기로 TestFlight 초대를 보내요)", btn: "신청하기",
-  fine: '이메일은 베타와 Kedge 출시 안내에만 사용해요. <a href="/privacy/">개인정보 처리방침</a>(영문).',
-  "in": "Kedge 베타에 등록되었어요.", invite: "베타가 열리면 Apple이 TestFlight 초대를 보내요. 메일이 보이지 않으면 스팸함도 확인해 주세요.",
-  foot: "운동 규칙은 NCCA 인증 자격인 National Academy of Sports Medicine(NASM-CPT) 공인 퍼스널 트레이너가 검토해요. Kedge는 의학적 조언이 아니에요.",
-  bad: "you@example.com 같은 이메일 주소를 입력해 주세요.", exists: "이미 명단에 있어서 새 메일은 보내지 않았어요. info@kedge.fit의 확인 메일은 이 주소로 갔어요: ",
-  sent: "info@kedge.fit에서 확인 메일을 보냈어요: ", end: "", wait: "신청하는 중…", fail: "신청되지 않았어요. 1분 뒤에 다시 시도해 주세요." }
+es: { title: "La beta de Kedge está completa", h1: "La beta está completa.",
+  lede: "Gracias por querer ayudar. Todos los lugares para probarla están ocupados, y Kedge llega al App Store el 1 de enero de 2027.",
+  f1b: "Lanzamiento", f1: "1 de enero de 2027, en el App Store para iPhone. El Apple Watch es opcional.", f2b: "Coach Pro", f2: "US$19.99 al mes o US$149.99 al año (unos US$12.50 al mes, 37 % menos). Los dos empiezan con 7 días de prueba gratis. Cancela cuando quieras.", f3b: "Primer mes gratis", f3: "Únete a la lista de espera y tu primer mes es gratis si te suscribes en el lanzamiento.", btn: "Quiero mi mes gratis", home: "Ir a kedge.fit", note: "Precios en dólares estadounidenses. El pago se hace con tu Apple ID." },
+pt: { title: "A beta do Kedge está completa", h1: "A beta está completa.",
+  lede: "Obrigado por querer ajudar. Todas as vagas de teste foram preenchidas, e o Kedge chega à App Store em 1º de janeiro de 2027.",
+  f1b: "Lançamento", f1: "1º de janeiro de 2027, na App Store para iPhone. Apple Watch opcional.", f2b: "Coach Pro", f2: "US$19.99 por mês ou US$149.99 por ano (cerca de US$12.50 por mês, 37% a menos). Os dois começam com 7 dias de teste grátis. Cancele quando quiser.", f3b: "Primeiro mês grátis", f3: "Entre na lista de espera e seu primeiro mês é grátis se você assinar no lançamento.", btn: "Quero meu mês grátis", home: "Ir para kedge.fit", note: "Preços em dólares americanos. O pagamento é feito pelo seu ID Apple." },
+fr: { title: "La bêta de Kedge est complète", h1: "La bêta est complète.",
+  lede: "Merci de vouloir aider. Toutes les places de testeur sont prises, et Kedge arrive sur l'App Store le 1er janvier 2027.",
+  f1b: "Lancement", f1: "1er janvier 2027, sur l'App Store pour iPhone. Apple Watch facultative.", f2b: "Coach Pro", f2: "19,99 $ US par mois ou 149,99 $ US par année (environ 12,50 $ US par mois, 37 % de moins). Les deux commencent par un essai gratuit de 7 jours. Annulable en tout temps.", f3b: "Premier mois gratuit", f3: "Inscris-toi sur la liste d'attente et ton premier mois est gratuit si tu t'abonnes au lancement.", btn: "Mon mois gratuit", home: "Aller sur kedge.fit", note: "Prix en dollars américains. Le paiement passe par ton identifiant Apple." },
+ja: { title: "Kedgeのベータは満員です", h1: "ベータは満員になりました。",
+  lede: "ご協力の申し出ありがとうございます。テスター枠はすべて埋まりました。Kedgeは2027年1月1日にApp Storeで公開します。",
+  f1b: "公開日", f1: "2027年1月1日、iPhone向けにApp Storeで公開。Apple Watchはなくても使えます。", f2b: "Coach Pro", f2: "月額US$19.99、または年額US$149.99（月あたり約US$12.50、37%お得）。どちらも7日間の無料トライアル付き。いつでも解約できます。", f3b: "最初の1か月無料", f3: "ウェイトリストに登録し、公開時に登録すると最初の1か月が無料になります。", btn: "1か月無料を受け取る", home: "kedge.fitへ", note: "価格は米ドルです。支払いはApple IDで行われます。" },
+ko: { title: "Kedge 베타 모집이 마감되었어요", h1: "베타 모집이 마감되었어요.",
+  lede: "도와주시려는 마음 감사해요. 테스터 자리가 모두 찼고, Kedge는 2027년 1월 1일 App Store에 출시돼요.",
+  f1b: "출시", f1: "2027년 1월 1일, iPhone용 App Store. Apple Watch는 선택이에요.", f2b: "Coach Pro", f2: "월 US$19.99 또는 연 US$149.99(월 약 US$12.50, 37% 할인). 둘 다 7일 무료 체험으로 시작해요. 언제든 해지할 수 있어요.", f3b: "첫 달 무료", f3: "대기자 명단에 등록하고 출시 때 구독하면 첫 달이 무료예요.", btn: "첫 달 무료 받기", home: "kedge.fit으로 가기", note: "가격은 미국 달러 기준이에요. 결제는 Apple ID로 이뤄져요." }
 };
-var EN = { bad: "Enter an email address like you@example.com.", exists: "You were already on the list, so there's no new email. Your confirmation from info@kedge.fit went to ",
-  sent: "We just sent a confirmation email from info@kedge.fit to ", end: ".", wait: "Signing you up…", fail: "That didn't go through. Please try again in a minute." };
 var LANG = (function () {
   var want = (new URLSearchParams(location.search).get("lang") || "").toLowerCase();
   var list = want ? [want] : (navigator.languages || [navigator.language || "en"]);
   for (var i = 0; i < list.length; i++) { var l = String(list[i]).toLowerCase().slice(0, 2); if (l === "en") return "en"; if (WORDS[l]) return l; }
   return "en";
 })();
-function T(k) { return (WORDS[LANG] && WORDS[LANG][k] != null) ? WORDS[LANG][k] : EN[k]; }
 if (LANG !== "en") {
   document.documentElement.lang = LANG === "pt" ? "pt-BR" : LANG;
   document.title = WORDS[LANG].title;
-  document.querySelectorAll("[data-t]").forEach(function (el) { var w = WORDS[LANG][el.getAttribute("data-t")]; if (w != null) { if (/</.test(w)) el.innerHTML = w; else el.textContent = w; } });
+  document.querySelectorAll("[data-t]").forEach(function (el) { var w = WORDS[LANG][el.getAttribute("data-t")]; if (w != null) el.textContent = w; });
 }
+// Keep the post's tags on the way to the home page, so the sign-up still counts for the post that sent it.
+(function () {
+  var q = new URLSearchParams(location.search), keep = new URLSearchParams();
+  q.forEach(function (v, k) { if (/^utm_/.test(k)) keep.set(k, v); });
+  if (!keep.has("utm_source")) return;
+  if (!keep.has("utm_content")) keep.set("utm_content", "beta-full");
+  var qs = "?" + keep.toString();
+  document.getElementById("go-join").href = "/" + qs + "#join";
+  document.getElementById("go-home").href = "/" + qs;
+})();
 </script>
 <script>
-var ENDPOINT = "https://formspree.io/f/mzergwlr";
-var LOADED = Date.now();
 var UMAMI_ID = "c7f8feaa-1248-434c-9dfb-aab343dc529a";
 (function () { var s = document.createElement("script"); s.defer = true; s.src = "https://cloud.umami.is/script.js"; s.setAttribute("data-website-id", UMAMI_ID); document.head.appendChild(s); })();
-document.getElementById("beta").addEventListener("submit", function (e) {
-  e.preventDefault();
-  var f = e.target, note = document.getElementById("note");
-  // Email only (Hunter, Dec 6): fewer fields, more sign-ups.
-  var email = f.email.value.trim();
-  note.className = "note";
-  if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) { note.textContent = T("bad"); note.classList.add("err"); f.email.focus(); return; }
-  var shown = false, serverSaid = null;
-  var show = function () {
-    if (shown) return; shown = true;
-    var mail = document.getElementById("joined-mail"), who = document.createElement("b");
-    who.textContent = email;
-    mail.textContent = serverSaid === "exists"
-      ? T("exists")
-      : T("sent");
-    mail.appendChild(who); mail.appendChild(document.createTextNode(T("end")));
-    f.hidden = true;
-    var box = document.getElementById("joined"); box.hidden = false; box.focus();
-  };
-  if (f._gotcha.value || Date.now() - LOADED < 3000) { show(); return; }
-  note.textContent = T("wait");
-  f.querySelector("button").disabled = true;
-  // The confirmation email to the signer (Dec 1). Formspree below still sends Hunter his note.
-  var server = fetch("https://jkaszobhblvpupaayyoy.supabase.co/functions/v1/waitlist", { method: "POST", headers: { "Content-Type": "application/json" },
-    body: JSON.stringify({ email: email, beta: true, lang: LANG }) })
-    .then(function (r) { return r.ok ? r.json() : {}; }).then(function (d) { serverSaid = d && d.status; }).catch(function () {});
-  var note2 = fetch(ENDPOINT, { method: "POST", headers: { "Content-Type": "application/json", "Accept": "application/json" },
-    body: JSON.stringify({ _subject: "Kedge beta signup", list: "BETA", email: email, lang: LANG, _gotcha: "" }) })
-    .then(function (r) { if (!r.ok) throw new Error(); try { window.umami && window.umami.track("beta-signup"); } catch (x) {} try { window.kedgeEvent && window.kedgeEvent("beta-signup"); } catch (x) {} });
-  note2.then(function () { return Promise.race([server, new Promise(function (ok) { setTimeout(ok, 4000); })]); }).then(show)
-    .catch(function () { f.querySelector("button").disabled = false; note.textContent = T("fail"); note.classList.add("err"); });
-});
 </script>
 </body>
 </html>
