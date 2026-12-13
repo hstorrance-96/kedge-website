@@ -769,7 +769,8 @@ section { padding: 128px 0; }
 <li>Training data: workouts, sets, weights, reps, effort ratings, check-ins and energy scores.</li>
 <li>Nutrition data: meals, food photos, barcodes you scan, saved foods.</li>
 <li>Chat and voice: messages you type or speak to the coach. Voice is turned into text to answer you; we don't keep audio recordings after that.</li>
-<li>Still frames from sets you film for form review. Your videos stay on your phone; the app sends only still frames and body-position data for review, and we delete the frames after 90 days unless you save the review.</li>
+<li>Still frames from sets you film for form review. Videos you film for form review stay on your phone unless you choose to post one; the app sends only still frames and body-position data for review, and we delete the frames after 90 days unless you save the review.</li>
+<li>Posts, comments and follows, if you use them: what you choose to post (a win from a workout, such as a record, form score, streak or badge, plus a caption, a photo or video you upload, and the stats shown on it), comments and cheers you leave, who you follow and who follows you, and reports and blocks you make. Also a profile photo if you add one; your effort numbers (XP, level and training streak), which the people who can see your posts can see too; and the date of your latest workout (the date only, kept 120 days), used to find days you and someone you follow both trained.</li>
 </ul>
 <p><strong>From services you connect (only if you turn them on):</strong></p>
 <ul>
@@ -797,6 +798,9 @@ section { padding: 128px 0; }
 <p>We don't use your data for advertising, and we don't sell or rent it.</p>
 <h2>Sharing with Anthropic (third-party AI)</h2>
 <p>The coach is powered by Claude, from Anthropic, PBC, a separate company. Before anything is sent, the app asks your explicit permission, with a choice to allow it or continue without AI. With your permission we send Anthropic the data the coach needs: what you type or say to the coach and your onboarding answers, your workouts, check-ins, injuries and health answers, data from Apple Health and other connected wearables (such as sleep, resting heart rate, HRV, VO2 max, body fat and workouts), your average daily steps, your goals and any event you're training for (with the details you give, such as its date, sport and federation), summaries of your past form reviews (scores and what to work on), meals you log and food photos, frames from sets you film for a form review, and the posts, comments and profile photos you share in the community feed, which are checked automatically before others see them. Anthropic processes it only to produce responses for Kedge, under terms that prohibit training its models on it. Your health data is never used for advertising or sold. You can turn this off at any time in Account › AI coaching; nothing more is sent to Anthropic after that. Without it, Kedge still builds and adjusts your program and logs workouts and food, while the coach chat, meal photo estimates, form reviews and posting are paused until you turn it back on.</p>
+<h2>Posts, comments and followers</h2>
+<p><strong>Anything you post is public to the people who can see it. They can view it and could save or share it, so don't post anything you want kept private.</strong> Nothing goes on your profile unless you post it. A post shows the workout or record you picked, plus any caption, photo or video you add (including a set you filmed for form review, if you choose to post it; that uploads the video); it never includes your weight, food, sleep or health details. By default you approve each follower, and only approved followers see your posts and comments on them; if you turn approval off, anyone on Kedge can follow you and see your posts. Comments are visible to the people who can see that post. We count views, cheers and comments on each post to show you how it's doing and to mark posts that are trending. If you share a video outside Kedge, it ends with a short Kedge card showing your name and invite code.</p>
+<p>To keep the community safe, every comment, caption, photo, video, profile photo and name is checked automatically before anyone else sees it, using Claude from Anthropic under the same no-training terms (for a video, we send a few still frames). Anything that breaks our community rules is hidden. The first time, its poster gets a warning; the second time, they lose the ability to comment and post. A name that does not pass is shown to others as "Kedge member". Reported posts, comments and videos, and anything hidden automatically, may be reviewed by us. Deleting a post deletes its caption, video and comments; deleting your account deletes all of your posts, comments and follows.</p>
 <h2>Other service providers</h2>
 <p>We use a small number of providers to run the app, under contracts that limit them to providing that service: cloud hosting and database (Supabase), subscription management (RevenueCat, which receives your purchase records from Apple), crash reporting (Sentry, which receives technical details about crashes but no account, workout, food, health or chat data), email (Brevo, which sends our account emails and reminders), and the USDA FoodData Central database for food lookups (we send only the barcode or food name). When you ask your coach to find a gym somewhere you're travelling, the name of that place (the town or hotel you typed) is looked up with OpenStreetMap's public search services; nothing about you or your account is sent with it. If you choose Samantha or Albert as your coach's voice, the words the coach is about to say aloud are sent to Cartesia, a voice service, to turn into speech; nothing else about you or your account goes with them, and nothing is sent if AI sharing is off. We keep the resulting audio on our own server so a line that's already been spoken isn't sent again. On our website, Brevo stores the email address you give the waitlist form, along with which version of the page you saw and any invite code, to send your confirmation and launch emails (our own server keeps only a scrambled fingerprint of the address, so nobody can join twice); by joining you agree to get emails from Kedge: your waitlist offer, launch news, product updates, and marketing such as offers and promotions. Every one of those emails has an unsubscribe link, and you can also ask us to delete your address. We count visits to our website ourselves, and with Umami (a cookie-free analytics service): which page you opened, the site or link that brought you, how long the page was on screen and which page you went to next, kept under a random ID for up to 13 months. We don't store your IP address, name or email with it, and it doesn't follow you to other sites. To tell a return visit from a new one, our counter sets one first-party cookie holding a random ID for 90 days. Visitors in Europe and the UK are asked before it is set, browsers that send a Global Privacy Control or Do Not Track signal don't get it, and you can clear it in your browser at any time. If you apply to our beta program, Formspree passes us what you enter; if you apply to our ambassador program, your application is stored on our own server (such as your name, email, social media links and answers). We use it only to review your application and run that program. Ambassadors fill in their tax form (IRS Form W-9) on a secure page run by TaxBandits, a tax-form service, which keeps the form; we never store a Social Security number or other tax ID on our website, our server or in the app. Payout details are handled directly with us.</p>
 <p>We may also disclose data if required by law, to protect someone's safety, or as part of a sale or merger of our business, in which case this policy will continue to apply.</p>
@@ -850,8 +854,10 @@ section { padding: 128px 0; }
 </ul>
 <h2>7. Your content</h2>
 <p>You keep ownership of what you put in the app (videos, photos, messages, logs). You give us a limited license to store, process and transmit it, including to our AI provider, only to run and improve the app for you as described in the Privacy Policy. Only film yourself, or people who have agreed to be filmed, and follow your gym's rules about filming.</p>
+<p>When you post, the people who can see your post (your approved followers, or anyone on Kedge if you turn follower approval off) can view it and comment on it. You give us a limited license to show it to them for as long as it stays posted. You can delete a post or comment at any time.</p>
 <h2>8. Acceptable use</h2>
 <p>Don't misuse the app: no illegal activity, no attempts to break, reverse-engineer, scrape or overload it, no using it to harass anyone, no uploading content you don't have the right to, and no trying to make the AI produce harmful content. We may limit or suspend accounts that do.</p>
+<p><strong>Community rules for posts and comments.</strong> The full <a href="#community-rules">Community Rules</a> are part of these Terms. In short: No harassment, threats, hate, sexual content, nudity, spam, ads, or anything about another person's body or weight that they didn't ask for. Don't post other people without their permission. Treat anything you post as public. Comments, captions, photos and videos are checked automatically before others see them; anything that breaks these rules is hidden, and the poster may lose the ability to comment, add captions or post photos and videos, or lose access to posting entirely. You can report any post or comment and block anyone; blocked people can't find you, follow you or see your posts. If you think we got it wrong, email us at the address below.</p>
 <p><strong>Community content: zero tolerance.</strong> Before your first post or comment, the app asks you to agree to the community rules. There is zero tolerance for objectionable content (sexual content, nudity, hate, harassment, threats, violence, content involving minors, and anything illegal) and for abusive users. Posts, captions, photos, videos, comments, names and profile photos are checked automatically before others see them, and anything that breaks the rules is hidden. Any member can report a post, comment or person, and can block anyone: blocking hides that person's content from you right away and also reports them to us. A person at Kedge reviews every report within 24 hours. We remove content that breaks the rules and can turn off posting or close the account of the person who posted it; serious violations close the account right away. To reach us about content, email info@kedge.fit.</p>
 <h2>9. Third-party services</h2>
 <p>Connections to Apple Health, Apple Watch, Oura, WHOOP and others are governed by those companies' own terms. We're not responsible for their services or data.</p>
@@ -946,6 +952,56 @@ section { padding: 128px 0; }
 <p>We'll tell you in the app before any material change to how we collect, use or share consumer health data, and ask again for consent where the law requires it.</p>
 <h2>Contact</h2>
 <p>Kedge Fit LLC · Detroit, Michigan · <a href="mailto:info@kedge.fit">info@kedge.fit</a></p>
+  </div>
+</main>
+<main class="doc" id="doc-community-rules" hidden>
+  <div class="wrap">
+    <a class="back" href="#">← Back to Kedge</a>
+<h1>Community Rules</h1>
+<p>Effective date: November 29, 2026</p>
+<p>Kedge has a feed where members share workouts, records and progress, and cheer each other on. These rules cover everything other members can see: your name, profile photo, posts, captions, photos, videos and comments. They are part of the Terms of Service.</p>
+<h2>The short version</h2>
+<p>Be the person you'd want training next to you. Share your work, cheer for other people, and keep it about training.</p>
+<h2>What's welcome</h2>
+<ul>
+<li>Workouts, records, form videos, progress and finished training blocks.</li>
+<li>Honest, useful feedback on a lift when someone has shared one.</li>
+<li>Ordinary gym talk, including being tired, sore or frustrated, and swearing that isn't aimed at anyone.</li>
+<li>Training photos in normal gym clothing.</li>
+</ul>
+<h2>What isn't allowed</h2>
+<ul>
+<li><strong>Harassment.</strong> No insults, bullying or pile-ons aimed at a person.</li>
+<li><strong>Hate.</strong> Nothing that attacks people for who they are.</li>
+<li><strong>Comments about someone's body or weight</strong> that they didn't ask for.</li>
+<li><strong>Sexual content or come-ons.</strong> No nudity. Kedge isn't a dating app.</li>
+<li><strong>Threats,</strong> or encouraging violence or self-harm.</li>
+<li><strong>Dangerous advice.</strong> No encouraging starving, purging or other dangerous eating, no drug misuse, and no sourcing or dosing of steroids or other performance drugs.</li>
+<li><strong>Medical claims,</strong> or telling someone to train through pain or ignore an injury.</li>
+<li><strong>Selling and spam.</strong> No ads, links, discount codes or contact details.</li>
+<li><strong>Other people's private information,</strong> and no posting other people without their permission. Never film in a locker room or anywhere people are changing.</li>
+<li><strong>Children.</strong> Kedge is for adults. Don't post photos or videos where a child is the subject.</li>
+<li><strong>Pretending to be Kedge.</strong> No names like "Kedge Support", "Admin" or "Official Coach".</li>
+<li><strong>Anything illegal.</strong></li>
+</ul>
+<h2>How the rules are applied</h2>
+<ul>
+<li><strong>Everything is checked before others see it.</strong> Names, profile photos, captions, photos, videos and comments go through an automatic check. Anything that breaks these rules is hidden from other members, and you're told when that happens.</li>
+<li><strong>First time:</strong> what you posted is hidden and you get a warning.</li>
+<li><strong>Second time:</strong> commenting and posting are turned off for your account. You can still use the rest of Kedge and still cheer for other people.</li>
+<li><strong>Reports are read by a person.</strong> If something is reported, someone at Kedge looks at it and can remove it, turn off posting for the account, or close the account.</li>
+</ul>
+<p>Automatic checks make mistakes. If you think we got one wrong, email <a href="mailto:info@kedge.fit">info@kedge.fit</a> and a person will look at it.</p>
+<h2>Report and block</h2>
+<ul>
+<li><strong>Report</strong> any post or comment from its menu. The person you report isn't told who reported them.</li>
+<li><strong>Block</strong> anyone from their profile or from the menu on one of their posts. Someone you block can't find you, follow you or see your posts, and you won't see theirs.</li>
+</ul>
+<h2>Who sees what you post</h2>
+<p>Your posts are seen by your approved followers, or by anyone on Kedge if you turn follower approval off. Treat anything you post as something that could be passed on. You can delete a post or comment at any time.</p>
+<h2>Changes</h2>
+<p>If these rules change, the date at the top changes with them, and we'll tell you in the app about anything important.</p>
+<p>Questions: <a href="mailto:info@kedge.fit">info@kedge.fit</a>.</p>
   </div>
 </main>
 <main class="doc" id="doc-support" hidden>
