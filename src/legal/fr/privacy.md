@@ -2,7 +2,7 @@
 
 Ceci est une traduction de la version anglaise, fournie pour votre commodité. En cas de divergence entre les deux versions, la version anglaise prévaut, sauf si la loi de votre lieu de résidence exige qu'il en soit autrement. [Version anglaise](/privacy/)
 
-Date d'entrée en vigueur : 9 décembre 2026
+Date d'entrée en vigueur : 13 décembre 2026
 
 Kedge Fit LLC (« nous ») crée l'application Kedge, un coach de conditionnement physique et de nutrition fondé sur l'IA, destiné aux adultes. La présente politique explique ce que nous recueillons, pourquoi, avec qui nous le communiquons et les choix qui s'offrent à vous.
 
@@ -78,7 +78,7 @@ Certains États américains, dont l'État de Washington, le Nevada et le Connect
 
 ## Durée de conservation
 
-Nous conservons vos données tant que votre compte est actif. Si vous supprimez votre compte, nous supprimons vos données dans un délai de 30 jours, à l'exception de ce que nous devons conserver pour des raisons juridiques, fiscales ou liées à la fraude. Un élément que nous conservons pour des raisons liées à la fraude : si vous avez utilisé le code d'invitation d'un ami ou payé un abonnement, nous conservons un code brouillé et irréversible, généré à partir de votre identifiant Se connecter avec Apple, avec la date. Aucun nom, aucune adresse courriel ni aucune autre donnée n'y est associé, et il ne peut pas être reconverti en votre identifiant Apple. Il existe uniquement pour empêcher une même personne de supprimer son compte et de réclamer un autre mois gratuit. Les sauvegardes sont effacées dans un délai supplémentaire de 35 jours. Les images d'analyse de technique sont supprimées après 90 jours, sauf si vous enregistrez l'analyse.
+Nous conservons vos données tant que votre compte est actif. Si vous supprimez votre compte, nous supprimons vos données dans un délai de 30 jours, à l'exception de ce que nous devons conserver pour des raisons juridiques, fiscales ou liées à la fraude. Un élément que nous conservons pour des raisons liées à la fraude : lorsque vous supprimez votre compte, et si vous avez utilisé le code d'invitation d'un ami ou payé un abonnement, nous conservons un code brouillé et irréversible, généré à partir de votre identifiant Se connecter avec Apple, avec la date. Aucun nom, aucune adresse courriel ni aucune autre donnée n'y est associé, et il ne peut pas être reconverti en votre identifiant Apple. Il existe uniquement pour empêcher une même personne de supprimer son compte et de réclamer un autre mois gratuit : les codes d'amis sont réservés aux personnes qui découvrent Kedge. Les sauvegardes sont effacées dans un délai supplémentaire de 35 jours. Les images d'analyse de technique sont supprimées après 90 jours, sauf si vous enregistrez l'analyse.
 
 ## Vos choix et vos droits
 

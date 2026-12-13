@@ -2,7 +2,7 @@
 
 Esta é uma tradução da versão em inglês, fornecida por conveniência. Se as duas divergirem, prevalece a versão em inglês, exceto quando a lei do seu local de residência exigir o contrário. [Versão em inglês](/privacy/)
 
-Data de vigência: 9 de dezembro de 2026
+Data de vigência: 13 de dezembro de 2026
 
 A Kedge Fit LLC ("nós") desenvolve o app Kedge, um coach de condicionamento físico e nutrição com IA para adultos. Esta política explica o que coletamos, por quê, com quem compartilhamos e as escolhas que você tem.
 
@@ -78,7 +78,7 @@ Alguns estados dos EUA, incluindo Washington, Nevada e Connecticut, concedem dir
 
 ## Por quanto tempo guardamos os dados
 
-Guardamos seus dados enquanto sua conta estiver ativa. Se você excluir sua conta, excluiremos seus dados em até 30 dias, exceto o que precisamos manter por motivos legais, fiscais ou relacionados a fraudes. Uma coisa que mantemos por motivos relacionados a fraudes: se você usou o código de convite de um amigo ou pagou por uma assinatura, mantemos um código embaralhado e de mão única gerado a partir do seu ID do Iniciar sessão com a Apple, com a data. Ele não tem nome, e-mail ou outros dados vinculados e não pode ser convertido de volta no seu ID Apple. Ele existe apenas para que a mesma pessoa não possa excluir a conta e obter outro mês grátis. Os backups são apagados em até mais 35 dias. Os quadros das análises de execução são excluídos após 90 dias, a menos que você salve a análise.
+Guardamos seus dados enquanto sua conta estiver ativa. Se você excluir sua conta, excluiremos seus dados em até 30 dias, exceto o que precisamos manter por motivos legais, fiscais ou relacionados a fraudes. Uma coisa que mantemos por motivos relacionados a fraudes: quando você exclui sua conta, e se você usou o código de convite de um amigo ou pagou por uma assinatura, mantemos um código embaralhado e de mão única gerado a partir do seu ID do Iniciar sessão com a Apple, com a data. Ele não tem nome, e-mail ou outros dados vinculados e não pode ser convertido de volta no seu ID Apple. Ele existe apenas para que a mesma pessoa não possa excluir a conta e obter outro mês grátis: os códigos de amigos são para quem é novo no Kedge. Os backups são apagados em até mais 35 dias. Os quadros das análises de execução são excluídos após 90 dias, a menos que você salve a análise.
 
 ## Suas escolhas e seus direitos
 
