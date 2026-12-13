@@ -2,7 +2,7 @@
 
 Esta es una traducción de la versión en inglés, que ofrecemos para tu comodidad. Si las dos versiones difieren, prevalece la versión en inglés, salvo que la ley del lugar donde resides exija otra cosa. [Versión en inglés](/privacy/)
 
-Fecha de entrada en vigor: 9 de diciembre de 2026
+Fecha de entrada en vigor: 13 de diciembre de 2026
 
 Kedge Fit LLC ("nosotros", "nos") crea la app Kedge, un coach de fitness y nutrición con IA para adultos. Esta política explica qué recopilamos, para qué, con quién lo compartimos y qué opciones tienes.
 
@@ -78,7 +78,7 @@ Algunos estados de EE. UU., entre ellos Washington, Nevada y Connecticut, otorga
 
 ## Cuánto tiempo lo conservamos
 
-Conservamos tus datos mientras tu cuenta esté activa. Si eliminas tu cuenta, eliminamos tus datos en un plazo de 30 días, excepto lo que debamos conservar por motivos legales, fiscales o de prevención de fraude. Hay algo que conservamos por motivos de prevención de fraude: si usaste el código de invitación de un amigo o pagaste una suscripción, conservamos un código codificado de un solo sentido generado a partir de tu ID de Iniciar sesión con Apple, junto con la fecha. No tiene nombre, correo ni ningún otro dato asociado, y no se puede volver a convertir en tu Apple ID. Existe solo para que la misma persona no pueda eliminar su cuenta y reclamar otro mes gratis. Las copias de seguridad se borran en un plazo adicional de 35 días. Los fotogramas de las revisiones de técnica se eliminan después de 90 días, a menos que guardes la revisión.
+Conservamos tus datos mientras tu cuenta esté activa. Si eliminas tu cuenta, eliminamos tus datos en un plazo de 30 días, excepto lo que debamos conservar por motivos legales, fiscales o de prevención de fraude. Hay algo que conservamos por motivos de prevención de fraude: cuando eliminas tu cuenta, y si usaste el código de invitación de un amigo o pagaste una suscripción, conservamos un código codificado de un solo sentido generado a partir de tu ID de Iniciar sesión con Apple, junto con la fecha. No tiene nombre, correo ni ningún otro dato asociado, y no se puede volver a convertir en tu Apple ID. Existe solo para que la misma persona no pueda eliminar su cuenta y reclamar otro mes gratis: los códigos de amigos son para personas nuevas en Kedge. Las copias de seguridad se borran en un plazo adicional de 35 días. Los fotogramas de las revisiones de técnica se eliminan después de 90 días, a menos que guardes la revisión.
 
 ## Tus opciones y derechos
 
