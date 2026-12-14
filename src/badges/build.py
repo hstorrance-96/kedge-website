@@ -22,8 +22,12 @@ EMOJI = {
     "graduationcap.fill": "🎓", "plusminus.circle.fill": "🧮", "video.fill": "🎥", "camera.aperture": "🎬", "mic.fill": "🎙️",
     "waveform": "🗣️", "house.fill": "🏠", "car.fill": "🚗", "person.2.fill": "🤝", "person.badge.plus": "🙋",
     "hands.clap.fill": "👏", "eye.fill": "👀", "testtube.2": "🧪",
+    # Badge revamp (Dec 13, 2026)
+    "building.2.fill": "🏗️", "calendar.badge.checkmark": "🗓️", "figure.strengthtraining.traditional": "💪", "film.stack.fill": "🎞️",
+    "fork.knife.circle.fill": "🍽️", "gift.fill": "🎁", "heart.circle.fill": "💙", "person.2.badge.plus": "🧲", "person.3.fill": "👥",
 }
-CSS = """.badge { display: grid; place-items: center; width: 140px; height: 140px; margin: 24px 0 8px; border-radius: 50%;
+CSS = """.badge-art { display: block; width: 160px; height: 160px; margin: 24px 0 8px; }
+.badge { display: grid; place-items: center; width: 140px; height: 140px; margin: 24px 0 8px; border-radius: 50%;
   background: linear-gradient(#6E95FF, #3D6BF5); box-shadow: inset 0 0 0 8px rgba(255,255,255,.22); font-size: 64px; }
 .cta { display: inline-flex; align-items: center; height: 54px; padding: 0 28px; margin-top: 22px; border-radius: 10px; background: var(--blue); color: #fff; font: 700 18px var(--body); text-decoration: none; }
 .cta:hover { background: var(--blue-dark); }
@@ -44,7 +48,7 @@ def page(bid, b):
                   f'<meta property="og:url" content="{url}">\n<meta property="og:title" content="{html.escape(title)}">\n'
                   f'<meta property="og:description" content="{desc}">\n<meta property="og:type"', 1)
     body = f"""<main class="wrap">
-  <div class="badge" aria-hidden="true">{EMOJI.get(b["symbol"], "★")}</div>
+  {art(bid, b)}
   <h1>{name}</h1>
   <p class="lede">{how}</p>
   <p>Earned on Kedge, the strength coach for iPhone and Apple Watch. Your plan changes around missed reps, bad sleep and busy days, with programming, nutrition and form coaching in one app.</p>
@@ -53,6 +57,13 @@ def page(bid, b):
 </main>"""
     return (h + CSS + "</style>\n</head>\n<body>\n" + base[base.index('<header class="top">'):base.index("<main")] + body + "\n"
             + foot + "<script>\n" + SCRIPT + "\n</script>\n</body>\n</html>\n")
+
+def art(bid, b):
+    """The app's own badge art (Dec 13, 2026) when there is one, else the old emoji disc."""
+    if (ROOT / "b" / "art" / f"{bid}.svg").exists():
+        return f'<img class="badge-art" src="/b/art/{bid}.svg" width="160" height="160" alt="">'
+    return f'<div class="badge" aria-hidden="true">{EMOJI.get(b["symbol"], "★")}</div>'
+
 
 for bid, b in catalog.items():
     out = ROOT / "b" / bid
