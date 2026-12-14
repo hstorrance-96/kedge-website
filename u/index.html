@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>A Kedge profile · Kedge</title>
+<meta property="og:title" content="Check out this lifter on Kedge">
+<meta property="og:description" content="Kedge is a strength coach that adapts when life gets in the way.">
+<meta property="og:image" content="https://kedge.fit/og.png">
+<meta property="og:url" content="https://kedge.fit/u/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<style>
+body { margin: 0; padding: 56px 24px; background: #0B0D12; color: #F2F4F8; font: 18px/1.55 "Helvetica Neue", Arial, sans-serif; }
+main { max-width: 520px; margin: 0 auto; }
+.mark { font: 900 28px Arial, sans-serif; letter-spacing: 3px; color: #6E95FF; margin: 0 0 28px; }
+h1 { font-size: 30px; line-height: 1.2; margin: 0 0 12px; }
+.btn { display: flex; align-items: center; justify-content: center; height: 52px; margin-top: 14px; border-radius: 14px; background: #3D6BF5; color: #fff; font: 700 17px Arial, sans-serif; text-decoration: none; }
+.btn.alt { background: transparent; border: 1.5px solid #2C3342; }
+.note { color: #A3AAB8; font-size: 15px; }
+</style>
+</head>
+<body>
+<main>
+  <p class="mark">KEDGE</p>
+  <h1>Check out this lifter on Kedge</h1>
+  <p class="note">Opening Kedge… If nothing happens, you don't have the app yet.</p>
+  <a class="btn" id="open" href="kedge://">Open in Kedge</a>
+  <a class="btn alt" id="store" href="https://apps.apple.com/app/id6843314894">Get Kedge on the App Store</a>
+</main>
+<script>
+{
+  // Shared from the app (beta notes 325, 328): ?id=<member> for a profile, ?id=<post>&u=<member> for a post.
+  const q = new URLSearchParams(location.search);
+  const uuid = /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i;
+  const member = "u" === "u" ? q.get("id") : q.get("u");
+  const deep = member && uuid.test(member) ? "kedge://profile/" + member : "kedge://";
+  document.getElementById("open").href = deep;
+  const store = document.getElementById("store").href;
+  let left = false;
+  document.addEventListener("visibilitychange", () => { if (document.hidden) left = true; });
+  location.href = deep;
+  // Still here after a moment: Kedge isn't installed, so go to the App Store.
+  setTimeout(() => { if (!left && !document.hidden) location.href = store; }, 1600);
+}
+</script>
+</body>
+</html>
