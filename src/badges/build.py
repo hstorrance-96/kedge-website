@@ -22,6 +22,9 @@ EMOJI = {
     "graduationcap.fill": "🎓", "plusminus.circle.fill": "🧮", "video.fill": "🎥", "camera.aperture": "🎬", "mic.fill": "🎙️",
     "waveform": "🗣️", "house.fill": "🏠", "car.fill": "🚗", "person.2.fill": "🤝", "person.badge.plus": "🙋",
     "hands.clap.fill": "👏", "eye.fill": "👀", "testtube.2": "🧪",
+    # Badge revamp (Dec 13, 2026)
+    "building.2.fill": "🏗️", "calendar.badge.checkmark": "🗓️", "figure.strengthtraining.traditional": "💪", "film.stack.fill": "🎞️",
+    "fork.knife.circle.fill": "🍽️", "gift.fill": "🎁", "heart.circle.fill": "💙", "person.2.badge.plus": "🧲", "person.3.fill": "👥",
 }
 CSS = """.badge { display: grid; place-items: center; width: 140px; height: 140px; margin: 24px 0 8px; border-radius: 50%;
   background: linear-gradient(#6E95FF, #3D6BF5); box-shadow: inset 0 0 0 8px rgba(255,255,255,.22); font-size: 64px; }

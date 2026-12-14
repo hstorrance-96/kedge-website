@@ -4,6 +4,11 @@
   "how": "Helped test Kedge before it launched.",
   "symbol": "testtube.2"
  },
+ "blocks-10": {
+  "name": "Built to last",
+  "how": "Finished 10 training blocks.",
+  "symbol": "building.2.fill"
+ },
  "breakfast-30": {
   "name": "Breakfast of champions",
   "how": "Logged breakfast on 30 days.",
@@ -13,6 +18,31 @@
   "name": "Brick by brick",
   "how": "Finished 3 training blocks.",
   "symbol": "square.stack.3d.up.fill"
+ },
+ "bw-bench": {
+  "name": "Bodyweight bench",
+  "how": "Benched your own bodyweight.",
+  "symbol": "figure.strengthtraining.traditional"
+ },
+ "bw-deadlift": {
+  "name": "Double bodyweight deadlift",
+  "how": "Deadlifted twice your bodyweight.",
+  "symbol": "figure.strengthtraining.traditional"
+ },
+ "bw-squat": {
+  "name": "Squat one and a half",
+  "how": "Squatted one and a half times your bodyweight.",
+  "symbol": "figure.strengthtraining.functional"
+ },
+ "camera-100": {
+  "name": "Film room",
+  "how": "Filmed 100 sets for a form review.",
+  "symbol": "film.stack.fill"
+ },
+ "camera-50": {
+  "name": "Film study",
+  "how": "Filmed 50 sets for a form review.",
+  "symbol": "video.fill"
  },
  "camera-ready": {
   "name": "Camera ready",
@@ -25,7 +55,7 @@
   "symbol": "rosette"
  },
  "century-gold": {
-  "name": "Century club, gold",
+  "name": "500 club",
   "how": "Finished 500 workouts.",
   "symbol": "medal.fill"
  },
@@ -33,6 +63,16 @@
   "name": "Cheerleader",
   "how": "Sent 25 cheers.",
   "symbol": "hands.clap.fill"
+ },
+ "cheerleader-100": {
+  "name": "Hype machine",
+  "how": "Sent 100 cheers.",
+  "symbol": "hands.clap.fill"
+ },
+ "cheerleader-500": {
+  "name": "Biggest fan",
+  "how": "Sent 500 cheers.",
+  "symbol": "heart.circle.fill"
  },
  "comeback": {
   "name": "Comeback",
@@ -109,6 +149,11 @@
   "how": "Used a hands-free voice command.",
   "symbol": "mic.fill"
  },
+ "holiday-hustle": {
+  "name": "Holiday hustle",
+  "how": "Trained between December 24 and 26.",
+  "symbol": "gift.fill"
+ },
  "honest-logger": {
   "name": "Honest logger",
   "how": "Logged pizza, dessert or a night out.",
@@ -129,14 +174,34 @@
   "how": "Finished a planned lighter week.",
   "symbol": "wind"
  },
+ "logging-100": {
+  "name": "100-day logging streak",
+  "how": "Logged food 100 days in a row.",
+  "symbol": "calendar.badge.checkmark"
+ },
  "logging-30": {
   "name": "30-day logging streak",
   "how": "Logged food 30 days in a row.",
   "symbol": "calendar"
  },
+ "logging-7": {
+  "name": "7-day logging streak",
+  "how": "Logged food 7 days in a row.",
+  "symbol": "calendar"
+ },
  "meals-100": {
   "name": "100 meals",
   "how": "Logged 100 meals.",
+  "symbol": "fork.knife"
+ },
+ "meals-1000": {
+  "name": "1,000 meals",
+  "how": "Logged 1,000 meals.",
+  "symbol": "fork.knife.circle.fill"
+ },
+ "meals-500": {
+  "name": "500 meals",
+  "how": "Logged 500 meals.",
   "symbol": "fork.knife"
  },
  "mobility": {
@@ -189,6 +254,11 @@
   "how": "Lifted 405 lb on squat, bench or deadlift.",
   "symbol": "scalemass.fill"
  },
+ "plate-5": {
+  "name": "5 plate club",
+  "how": "Lifted 495 lb on squat, bench or deadlift.",
+  "symbol": "scalemass.fill"
+ },
  "plate-math": {
   "name": "Plate math pro",
   "how": "Let Kedge do the plate math in 50 workouts.",
@@ -213,6 +283,16 @@
   "name": "Recruiter",
   "how": "A friend joined with your link.",
   "symbol": "person.badge.plus"
+ },
+ "recruiter-10": {
+  "name": "Head recruiter",
+  "how": "10 friends joined with your link.",
+  "symbol": "person.3.fill"
+ },
+ "recruiter-5": {
+  "name": "Talent scout",
+  "how": "5 friends joined with your link.",
+  "symbol": "person.2.badge.plus"
  },
  "rest-day": {
   "name": "Rest day respecter",
@@ -259,6 +339,11 @@
   "how": "Hit your planned workouts 12 weeks in a row.",
   "symbol": "flame.fill"
  },
+ "streak-26": {
+  "name": "26-week streak",
+  "how": "Hit your planned workouts 26 weeks in a row.",
+  "symbol": "flame.fill"
+ },
  "streak-4": {
   "name": "4-week streak",
   "how": "Hit your planned workouts 4 weeks in a row.",
@@ -279,9 +364,29 @@
   "how": "Logged tacos on a Tuesday.",
   "symbol": "takeoutbag.and.cup.and.straw.fill"
  },
+ "textbook": {
+  "name": "Textbook",
+  "how": "Scored a perfect 100 on a form review.",
+  "symbol": "checkmark.seal.fill"
+ },
  "thousand": {
   "name": "1,000 lb club",
   "how": "Your best squat, bench and deadlift add up to 1,000 lb.",
+  "symbol": "dumbbell.fill"
+ },
+ "total-1200": {
+  "name": "1,200 lb club",
+  "how": "Your best squat, bench and deadlift add up to 1,200 lb.",
+  "symbol": "dumbbell.fill"
+ },
+ "total-500": {
+  "name": "500 lb club",
+  "how": "Your best squat, bench and deadlift add up to 500 lb.",
+  "symbol": "dumbbell.fill"
+ },
+ "total-750": {
+  "name": "750 lb club",
+  "how": "Your best squat, bench and deadlift add up to 750 lb.",
   "symbol": "dumbbell.fill"
  },
  "turkey": {
@@ -290,8 +395,73 @@
   "symbol": "leaf.fill"
  },
  "winter": {
-  "name": "Winter warrior",
+  "name": "January strong",
   "how": "Did every planned workout in January.",
-  "symbol": "snowflake"
+  "symbol": "calendar.badge.checkmark"
+ },
+ "workouts-10": {
+  "name": "10 workouts",
+  "how": "Finished 10 workouts.",
+  "symbol": "figure.strengthtraining.traditional"
+ },
+ "workouts-1000": {
+  "name": "1,000 club",
+  "how": "Finished 1,000 workouts.",
+  "symbol": "medal.fill"
+ },
+ "workouts-250": {
+  "name": "250 workouts",
+  "how": "Finished 250 workouts.",
+  "symbol": "rosette"
+ },
+ "workouts-50": {
+  "name": "50 workouts",
+  "how": "Finished 50 workouts.",
+  "symbol": "figure.strengthtraining.traditional"
+ },
+ "years-10": {
+  "name": "10 years with Kedge",
+  "how": "10 years since your first workout.",
+  "symbol": "birthday.cake.fill"
+ },
+ "years-2": {
+  "name": "2 years with Kedge",
+  "how": "2 years since your first workout.",
+  "symbol": "birthday.cake.fill"
+ },
+ "years-3": {
+  "name": "3 years with Kedge",
+  "how": "3 years since your first workout.",
+  "symbol": "birthday.cake.fill"
+ },
+ "years-4": {
+  "name": "4 years with Kedge",
+  "how": "4 years since your first workout.",
+  "symbol": "birthday.cake.fill"
+ },
+ "years-5": {
+  "name": "5 years with Kedge",
+  "how": "5 years since your first workout.",
+  "symbol": "birthday.cake.fill"
+ },
+ "years-6": {
+  "name": "6 years with Kedge",
+  "how": "6 years since your first workout.",
+  "symbol": "birthday.cake.fill"
+ },
+ "years-7": {
+  "name": "7 years with Kedge",
+  "how": "7 years since your first workout.",
+  "symbol": "birthday.cake.fill"
+ },
+ "years-8": {
+  "name": "8 years with Kedge",
+  "how": "8 years since your first workout.",
+  "symbol": "birthday.cake.fill"
+ },
+ "years-9": {
+  "name": "9 years with Kedge",
+  "how": "9 years since your first workout.",
+  "symbol": "birthday.cake.fill"
  }
 }
