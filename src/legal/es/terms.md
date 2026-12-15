@@ -2,7 +2,7 @@
 
 Esta es una traducción de la versión en inglés, que ofrecemos para tu comodidad. Si las dos versiones difieren, prevalece la versión en inglés, salvo que la ley del lugar donde resides exija otra cosa. [Versión en inglés](/terms/)
 
-Fecha de entrada en vigor: 19 de noviembre de 2026
+Fecha de entrada en vigor: 15 de diciembre de 2026
 
 Estos términos son un acuerdo entre tú y Kedge Fit LLC ("nosotros", "nos") para el uso de la app Kedge. Al crear una cuenta o usar la app, aceptas estos términos. **La Sección 13 contiene un acuerdo de arbitraje vinculante y una renuncia a acciones colectivas.** Por favor, léela.
 
@@ -30,7 +30,7 @@ Aceptas dar respuestas precisas en el cuestionario de salud y avisarle al coach 
 
 - Kedge se ofrece como una suscripción de renovación automática (actualmente US$19.99 al mes o US$149.99 al año, en EE. UU.) después de una prueba gratuita de 7 días. Los precios pueden variar según el país y pueden cambiar; te avisaremos antes de que un cambio de precio te afecte.
 - El pago se cobra a tu Apple ID al confirmar la compra. La suscripción se renueva automáticamente a menos que la canceles al menos 24 horas antes del final del período en curso. Adminístrala o cancélala en los ajustes de tu Apple ID.
-- Si cancelas durante la prueba, no se te cobrará. Si inicias una importación de historial durante la prueba, la suscripción de pago comienza de inmediato.
+- Si cancelas durante la prueba, no se te cobrará. Puedes importar tu historial de entrenamientos durante la prueba.
 - Los reembolsos los gestiona Apple conforme a sus políticas.
 - Se aplican límites de uso, entre ellos una asignación mensual de chat y una cantidad mensual de revisiones de técnica en video. Los miembros que pagan pueden comprar revisiones de técnica adicionales y chat adicional con el coach como compras únicas. No vencen y se usan después de tu asignación mensual.
 - Las recompensas por referidos y las ofertas promocionales están sujetas a los términos que se muestren al ofrecerlas y pueden terminar en cualquier momento.
@@ -47,7 +47,7 @@ No hagas mal uso de la app: nada de actividades ilegales, nada de intentar vulne
 
 ## 9. Servicios de terceros
 
-Las conexiones con Apple Health, Apple Watch, Oura, WHOOP y otros se rigen por los términos propios de esas empresas. No somos responsables de sus servicios ni de sus datos.
+Las conexiones con Apple Health, Apple Watch y Oura (y con dispositivos como WHOOP o Garmin que comparten datos a través de Apple Health) se rigen por los términos propios de esas empresas. No somos responsables de sus servicios ni de sus datos.
 
 ## 10. Cambios y disponibilidad
 
