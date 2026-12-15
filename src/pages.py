@@ -26,7 +26,7 @@ LEGAL = [("privacy", "privacy.md", "Privacy Policy"), ("terms", "terms.md", "Ter
          ("community-rules", "community-rules.md", "Community Rules"), ("support", "support.md", "Support"),
          ("press", "press.md", "Press"), ("about", "about.md", "About Kedge"),
          ("giveaway", "giveaway.md", "Free-Year Giveaway: Official Rules")]
-LANG_TAG = {"es": "es", "pt": "pt-BR", "fr": "fr-CA"}
+LANG_TAG = {"es": "es", "pt": "pt-BR", "fr": "fr-CA", "ja": "ja"}
 LEGAL_LANGS = [
     ("es", "Volver a Kedge", [
         ("privacy", "Política de privacidad", "Cómo Kedge recopila, usa y protege tus datos. Tus datos nunca se venden."),
@@ -37,6 +37,9 @@ LEGAL_LANGS = [
     ("fr", "Retour à Kedge", [
         ("privacy", "Politique de confidentialité", "Comment Kedge recueille, utilise et protège vos renseignements. Vos données ne sont jamais vendues."),
         ("terms", "Conditions d’utilisation", "Les conditions d’utilisation de Kedge, le coach de musculation pour iPhone et Apple Watch.")]),
+    # Hunter, Dec 15: Japanese users get the privacy summary with the notice on transfers to the US (APPI art. 28).
+    ("ja", "Kedgeに戻る", [
+        ("privacy", "プライバシーポリシー", "Kedgeが取得するデータ、利用目的、米国への移転について。データを販売することはありません。")]),
 ]
 GUIDE_CSS = """<style>
 .doc .meta { color: var(--graphite); font-size: 15px; margin: 0 0 32px; }

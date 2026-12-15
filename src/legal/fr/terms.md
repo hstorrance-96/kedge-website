@@ -2,7 +2,7 @@
 
 Ceci est une traduction de la version anglaise, fournie pour votre commodité. En cas de divergence entre les deux versions, la version anglaise prévaut, sauf si la loi de votre lieu de résidence exige qu'il en soit autrement. [Version anglaise](/terms/)
 
-Date d'entrée en vigueur : 19 novembre 2026
+Date d'entrée en vigueur : 15 décembre 2026
 
 Les présentes conditions constituent une entente entre vous et Kedge Fit LLC (« nous ») relativement à l'utilisation de l'application Kedge. En créant un compte ou en utilisant l'application, vous les acceptez. **L'article 13 contient une convention d'arbitrage obligatoire et une renonciation à l'action collective.** Veuillez le lire.
 
@@ -30,7 +30,7 @@ Vous acceptez de donner des réponses exactes au questionnaire de santé et d'in
 
 - Kedge est offert sous forme d'abonnement à renouvellement automatique (actuellement 19,99 $ US par mois ou 149,99 $ US par année, aux États-Unis) après un essai gratuit de 7 jours. Les prix peuvent varier selon le pays et peuvent changer; nous vous donnerons un préavis avant qu'un changement de prix ne vous touche.
 - Le paiement est facturé à votre identifiant Apple à la confirmation de l'achat. L'abonnement se renouvelle automatiquement, sauf si vous l'annulez au moins 24 heures avant la fin de la période en cours. Gérez ou annulez votre abonnement dans les réglages de votre identifiant Apple.
-- Si vous annulez pendant l'essai, aucuns frais ne vous seront facturés. Lancer une importation d'historique pendant l'essai déclenche immédiatement l'abonnement payant.
+- Si vous annulez pendant l'essai, aucuns frais ne vous seront facturés. Vous pouvez importer votre historique d'entraînement pendant l'essai.
 - Les remboursements sont traités par Apple conformément à ses politiques.
 - Des limites d'utilisation s'appliquent, notamment un quota mensuel de clavardage et un nombre mensuel d'analyses de technique par vidéo. Les membres payants peuvent acheter des analyses de technique supplémentaires et du clavardage supplémentaire avec le coach sous forme d'achats ponctuels. Ceux-ci n'expirent pas et sont utilisés après votre quota mensuel.
 - Les récompenses de parrainage et les offres promotionnelles sont assujetties aux conditions indiquées au moment de l'offre et peuvent prendre fin à tout moment.
@@ -47,7 +47,7 @@ N'utilisez pas l'application de façon abusive : aucune activité illégale, auc
 
 ## 9. Services de tiers
 
-Les connexions à Apple Santé (Apple Health), à l'Apple Watch, à Oura, à WHOOP et à d'autres sont régies par les propres conditions de ces sociétés. Nous ne sommes pas responsables de leurs services ni de leurs données.
+Les connexions à Apple Santé (Apple Health), à l'Apple Watch et à Oura (et aux appareils comme WHOOP ou Garmin qui partagent leurs données par Apple Santé) sont régies par les propres conditions de ces sociétés. Nous ne sommes pas responsables de leurs services ni de leurs données.
 
 ## 10. Modifications et disponibilité
 

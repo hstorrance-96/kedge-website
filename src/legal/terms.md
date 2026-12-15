@@ -1,6 +1,6 @@
 # Terms of Service
 
-Effective date: November 19, 2026
+Effective date: December 15, 2026
 
 These terms are an agreement between you and Kedge Fit LLC ("we", "us") for using the Kedge app. By creating an account or using the app, you agree to them. **Section 13 has a binding arbitration agreement and class action waiver.** Please read it.
 
@@ -28,7 +28,7 @@ You agree to give accurate answers in the health check and to tell the coach abo
 
 - Kedge is offered as an auto-renewing subscription (currently $19.99 a month or $149.99 a year, in the US) after a 7-day free trial. Prices may vary by country and may change; we'll give notice before a price change affects you.
 - Payment is charged to your Apple ID at confirmation of purchase. The subscription renews automatically unless you cancel at least 24 hours before the end of the current period. Manage or cancel in your Apple ID settings.
-- If you cancel during the trial, you won't be charged. Starting a history import during the trial starts the paid subscription right away.
+- If you cancel during the trial, you won't be charged. You can import your workout history during the trial.
 - Refunds are handled by Apple under its policies.
 - Usage limits apply, including a monthly chat allowance and a monthly number of video form reviews. Paying members can buy extra form reviews and extra coach chat as one-time purchases. They don't expire and are used after your monthly allowance.
 - Referral rewards and promotional offers are subject to the terms shown when offered and may end at any time.
@@ -45,7 +45,7 @@ Don't misuse the app: no illegal activity, no attempts to break, reverse-enginee
 
 ## 9. Third-party services
 
-Connections to Apple Health, Apple Watch, Oura, WHOOP and others are governed by those companies' own terms. We're not responsible for their services or data.
+Connections to Apple Health, Apple Watch and Oura (and wearables such as WHOOP or Garmin that share data through Apple Health) are governed by those companies' own terms. We're not responsible for their services or data.
 
 ## 10. Changes and availability
 
