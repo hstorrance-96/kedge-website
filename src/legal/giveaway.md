@@ -14,7 +14,7 @@ Legal residents of the 50 United States and the District of Columbia who are 18 
 
 ## 3. When
 
-The giveaway starts when Kedge's giveaway post goes live on Instagram on December 16, 2026, and ends December 31, 2026 at 11:59 PM Eastern Time. Kedge's clock decides the time of entry.
+The giveaway starts when Kedge's giveaway post goes live on Instagram (no earlier than December 16, 2026) and ends December 31, 2026 at 11:59 PM Eastern Time. Kedge's clock decides the time of entry.
 
 ## 4. How to enter
 
