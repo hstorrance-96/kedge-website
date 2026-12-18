@@ -230,6 +230,22 @@ def build(shell, root, fill, support_extra):
         _write(root, f"/{slug}/", page(shell, f"{title} | Kedge", desc, f"/{slug}/", body))
         urls.append((f"{SITE}/{slug}/", None))
 
+    # Founder price page (Hunter, Dec 18): src/founder-price.md -> /founder-price/. The offer ends January 19, 2027.
+    # On launch day, change the button to the App Store offer link and reword the steps. Delete the .md after the offer.
+    src = root / "founder-price.md"
+    if src.exists():
+        body = ('    <a class="back" href="/">← Back to Kedge</a>\n'
+                + markdown.markdown(src.read_text(), extensions=["tables"]).replace("<p>", '<p class="lede">', 1)
+                + '<section class="cta-big"><h2>Be there on day one.</h2><p>Join the waitlist and we\'ll email you the $99.99 link '
+                  'when Kedge launches.</p><a class="btn" href="/#join">Join the waitlist</a><p class="small">7-day free trial, '
+                  'then $99.99 for your first year of Coach Pro, then $149.99 a year until you cancel. Sign up by January 19, 2027. '
+                  'US price.</p></section>')
+        out = page(shell, "Founder price: your first year for $99.99 | Kedge",
+                   "Sign up by January 19, 2027 and your first year of Kedge Coach Pro is $99.99, then $149.99 a year. Open to everyone, after a 7-day free trial.",
+                   "/founder-price/", body, css=GUIDE_CSS + COMPARE_CSS)
+        _write(root, "/founder-price/", out.replace(">Get my free month</a>", ">Join the waitlist</a>", 1))
+        urls.append((f"{SITE}/founder-price/", None))
+
     # Translated Privacy Policy and Terms (Hunter, Dec 6: for Spanish, Brazilian Portuguese and Canadian French sign-ups).
     # src/legal/<lang>/<doc>.md -> /<lang>/privacy/ and /<lang>/terms/. The English pages control (each says so).
     for lang, back, texts in LEGAL_LANGS:
