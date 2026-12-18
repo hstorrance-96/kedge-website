@@ -301,8 +301,10 @@ def build(shell, root, fill, support_extra):
                 f'<li><a href="{html.escape(u, quote=True)}" rel="nofollow noopener">{html.escape(l)}</a></li>'
                 for l, u in meta["sources"]) + "</ul></div>"
         checked = datetime.date.fromisoformat(meta["checked"]).strftime("%B %-d, %Y")
+        # Optional "updated:" in the header shows when the page itself last changed (Hunter, Dec 18).
+        stamp = f'Last updated {datetime.date.fromisoformat(meta["updated"]).strftime("%B %-d, %Y")} · ' if meta.get("updated") else ""
         body = (f'    <a class="back" href="/">← Back to Kedge</a>\n<h1>{html.escape(meta["title"])}</h1>\n'
-                f'<p class="meta">By Kedge · Prices and features checked {checked}</p>\n{body_html}\n'
+                f'<p class="meta">By Kedge · {stamp}Prices and features checked {checked}</p>\n{body_html}\n'
                 f'<section class="cta-big"><h2>{html.escape(meta.get("cta_title", "Your first month is free."))}</h2>'
                 f'{markdown.markdown(paras[-1])}<a class="btn" href="/#join">Get my free month</a>'
                 f'<p class="small">Join the waitlist now. Free first month for waitlist members who subscribe at launch. Then $19.99/mo or $149.99/yr. Cancel anytime.</p></section>\n'
