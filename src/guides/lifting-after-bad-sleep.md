@@ -3,6 +3,8 @@ title: Should you lift after a bad night's sleep?
 description: Slept badly and wondering whether to train? What the research says about sleep and strength, and how to adjust today's workout so you still make progress.
 card: "What the research says, and how to adjust today's session."
 date: 2026-11-30
+updated: 2026-12-18
+checked: 2026-12-18
 related: missed-workout, back-to-lifting-after-a-break, progressive-overload
 sources:
   - Knowles et al. (2018), inadequate sleep and muscle strength, J Sci Med Sport | https://pubmed.ncbi.nlm.nih.gov/29422383/
@@ -14,7 +16,7 @@ Usually yes. Go, but don't try to be a hero. One bad night costs you less than y
 
 A review of sleep and lifting found that one night of no sleep barely moved people's strength. Several nights of short sleep in a row did, and it hit the big lifts like squats and presses harder than smaller ones like curls.
 
-A larger analysis of sleep loss and exercise found performance dropped about 7 to 8% on average. The hit was bigger when people trained later in the day, and when they'd been woken up much earlier than usual.
+A larger analysis of sleep loss and exercise found performance dropped about 7 to 8% on average across every kind of exercise. For strength alone the drop was smaller, about 3%. The hit was bigger when people trained later in the day, and when they'd been woken up much earlier than usual.
 
 So: one rough night with the baby up at 3am, minor. A rough week, real, and you'll feel it first under a heavy bar.
 

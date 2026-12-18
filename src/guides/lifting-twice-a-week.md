@@ -3,6 +3,8 @@ title: Is lifting twice a week enough to build muscle?
 description: Yes, if both days are full-body and the weekly sets add up. What the research says about lifting twice a week, plus a two-day plan with the sets counted.
 card: "What two sessions a week can build, and how to set them up."
 date: 2026-12-14
+updated: 2026-12-18
+checked: 2026-12-18
 related: progressive-overload, missed-workout, home-gym-strength-training
 sources:
   - Schoenfeld et al. (2016), effects of resistance training frequency on measures of muscle hypertrophy, a systematic review and meta-analysis, Sports Medicine | https://pubmed.ncbi.nlm.nih.gov/27102172/

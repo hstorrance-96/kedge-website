@@ -2,34 +2,37 @@
 title: "Kedge vs Ladder: a team program or a plan built around you?"
 description: Kedge vs Ladder compared on how the plan is built, whether it adapts, food logging, form checks and coach chat, and why Kedge fits a busy week better.
 date: 2026-12-01
-checked: 2026-12-01
+checked: 2026-12-18
+updated: 2026-12-18
 status: live
 cta_title: Get a plan that's only yours. Your first month is on us.
 sources:
-  - Ladder on the US App Store (prices, features), checked Dec 1, 2026 | https://apps.apple.com/us/app/-/id1502936453
+  - Ladder on the US App Store (prices, features), checked Dec 18, 2026 | https://apps.apple.com/us/app/-/id1502936453
+  - Ladder help center (Coach Chat is part of Elite) | https://www.joinladder.com/help-center/community-chat
+  - Ladder's own summary of its plans (form checks on higher tiers) | https://www.joinladder.com/llms.txt
   - Kedge pricing and features | https://kedge.fit/
 ---
-On Ladder you join a coach's team and everyone on it follows the same program that week. Kedge writes a program for you alone and rewrites today's workout when your sleep, schedule or other training gets in the way. Kedge costs $10 a month less, and it has a very different idea of who the plan is for.
+On Ladder you join a coach's team and everyone on it follows the same program that week. Kedge writes a program for you alone and rewrites today's workout when your sleep, schedule or other training gets in the way. Kedge costs $10 a month less than Ladder PRO, and it has a very different idea of who the plan is for.
 
 ## Side by side
 
-| | Kedge | Ladder |
+| | Kedge | Ladder PRO |
 |---|---|---|
-| Price | $149.99/yr ($12.50/mo)<small>or $19.99 month to month</small> | $29.99/mo or $179.99/yr (PRO) |
+| Price | $149.99/yr ($12.50/mo)<small>or $19.99 month to month</small> | $29.99/mo or $179.99/yr |
 | Plan built for you alone | <span class="y" role="img" aria-label="Yes">✓</span> | <span class="n" role="img" aria-label="No">✗</span><small>Shared by your team</small> |
 | Adjusts for workouts outside the program | <span class="y" role="img" aria-label="Yes">✓</span> | <span class="n" role="img" aria-label="No">✗</span> |
 | Adjusts for bad sleep | <span class="y" role="img" aria-label="Yes">✓</span> | <span class="n" role="img" aria-label="No">✗</span> |
 | Adjusts when you miss reps | <span class="y" role="img" aria-label="Yes">✓</span> | <span class="n" role="img" aria-label="No">✗</span> |
 | Food logging | <span class="y" role="img" aria-label="Yes">✓</span> | <span class="y" role="img" aria-label="Yes">✓</span> |
-| Form check on your video | <span class="y" role="img" aria-label="Yes">✓</span> | <span class="n" role="img" aria-label="No">✗</span> |
-| Private coach chat | <span class="y" role="img" aria-label="Yes">✓</span> | <span class="n" role="img" aria-label="No">✗</span><small>Team group chat</small> |
+| Form check on your video | <span class="y" role="img" aria-label="Yes">✓</span> | <span class="n" role="img" aria-label="No">✗</span><small>Offered on pricier tiers</small> |
+| Private coach chat | <span class="y" role="img" aria-label="Yes">✓</span> | <span class="n" role="img" aria-label="No">✗</span><small>Team chat; private chat is on ELITE, $44.99/mo</small> |
 | Community of lifters and trainers | <span class="y" role="img" aria-label="Yes">✓</span><small>Follow anyone</small> | <span class="y" role="img" aria-label="Yes">✓</span><small>Your team</small> |
 | Apple Watch | <span class="y" role="img" aria-label="Yes">✓</span> | <span class="y" role="img" aria-label="Yes">✓</span> |
 | Android | Coming 2027 | <span class="n" role="img" aria-label="No">✗</span> |
 
 ## Why a plan built for you wins on a messy week
 
-**A team program can't know your week.** It doesn't know you slept five hours, that the baby was up at 3 AM, or that you rode the Peloton hard last night. Kedge does, through Apple Health. It keeps the squats but drops the top sets on a bad night, moves leg day back after a hard ride, and lowers the next set when you miss reps, with a one-line reason every time.
+**A team program can't know your week.** It doesn't know you slept five hours, that the baby was up at 3 AM, or that you rode the Peloton hard last night. Kedge does, through Apple Health. It keeps the squats but cuts a few sets on a bad night, moves leg day back after a hard ride, and lowers the next set when you miss reps, with a one-line reason every time.
 
 **Feedback on your lifts, not a demo video.** Film a set and Kedge gives you a form score, the one thing to fix first and a cue for the next set.
 
@@ -41,4 +44,4 @@ On Ladder you join a coach's team and everyone on it follows the same program th
 
 If training alongside a group is what keeps you going and your schedule is steady, Ladder's teams are great. If your weeks are unpredictable, Kedge is the one that keeps up.
 
-Kedge launches on the App Store in January 2027. Join the waitlist today and your first month of Coach Pro is free when it does.
+Kedge launches on the App Store in January 2027. Join the waitlist today and your first month of Coach Pro is free when you subscribe at launch.

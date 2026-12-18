@@ -3,6 +3,8 @@ title: Strength training for new dads
 description: New baby and your training fell apart? How new dads can keep lifting: how many days, what to do in short sessions, and how to train on broken sleep.
 card: "Short nights, short sessions. How to keep getting stronger with a baby."
 date: 2026-12-09
+updated: 2026-12-18
+checked: 2026-12-18
 related: lifting-after-bad-sleep, missed-workout, back-to-lifting-after-a-break
 sources:
   - Tian et al. (2020), partnering and parenting transitions in Australian men and women and changes in physical activity, Int J Behav Nutr Phys Act | https://pmc.ncbi.nlm.nih.gov/articles/PMC7346521/

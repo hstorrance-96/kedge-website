@@ -3,6 +3,8 @@ title: "Progressive overload: how to keep getting stronger"
 description: Progressive overload in plain English. Five ways to make training harder over time, how big your weight jumps should be, and what to do when you stall.
 card: "Five ways to make training harder over time, and what to do when you stall."
 date: 2026-11-30
+updated: 2026-12-18
+checked: 2026-12-18
 related: home-gym-strength-training, back-to-lifting-after-a-break, missed-workout
 ---
 Your body gets stronger because you asked it to do something hard. Once that thing gets easy, it stops bothering. Progressive overload is just asking for a little more, on purpose, so it keeps a reason to adapt.
@@ -46,7 +48,7 @@ You will. Before you blow up your whole program, check three things.
 
 **Food.** It's hard to get stronger while eating well under what you burn.
 
-**Recovery.** If every session feels heavy, take a light week at 60 to 70% of your usual weights, then come back.
+**Recovery.** If every session feels heavy, take a lighter week: about half your usual sets, with about 10% off the weight. The [deload guide](/guides/deload-week/) shows how.
 
 If a lift is still stuck after three weeks with all of that sorted, change one thing. Swap the rep range, or use a close variation. Paused bench instead of regular bench is a good one.
 

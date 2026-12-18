@@ -3,6 +3,8 @@ title: "Cardio before or after weights? What to do first"
 description: Cardio before or after weights? What the research says about lifting after a ride or run, how long to wait between them, and how to plan a week of both.
 card: "Ride first or lift first? How to fit strength around cardio."
 date: 2026-12-14
+updated: 2026-12-18
+checked: 2026-12-18
 related: progressive-overload, missed-workout, lifting-after-bad-sleep
 sources:
   - Eddens et al. (2018), the role of intra-session exercise sequence in the interference effect, a systematic review with meta-analysis, Sports Medicine | https://pubmed.ncbi.nlm.nih.gov/28917030/
@@ -21,7 +23,7 @@ So lifting first costs your cardio nothing those studies could measure, and ridi
 
 A hard one does, at least for a while. A 2022 review of 15 studies in trained men found leg strength was moderately lower when tested within 15 minutes of aerobic exercise. Cycling knocked it down more than running did. Muscle power didn't change in a way the review could detect.
 
-Two limits on that. The studies were all in trained men, and most measured the quads, which is exactly what a bike hammers. The review also couldn't pin down whether length or intensity matters more.
+Two limits on that. The studies were all in trained men, and most measured the quads, which is exactly what a bike hammers. Longer and harder sessions looked worse, but the review couldn't show a clear difference between them and shorter or easier ones.
 
 In practice: if you finish a 45-minute climb ride and walk straight to the rack, don't expect the 225 you squatted for 5 last week to be there. The review only measured legs, but I'd bench and row after a ride without a second thought.
 
