@@ -3,6 +3,8 @@ title: "Deload week: when and how to take one"
 description: What a deload week is, how often to take one, and exactly how to cut sets and weight so tiredness clears before your next block. With examples.
 card: "Do less for a week, then get back to it fresh. When to deload and how."
 date: 2026-12-06
+updated: 2026-12-18
+checked: 2026-12-18
 related: progressive-overload, lifting-after-bad-sleep, back-to-lifting-after-a-break
 sources:
   - Bell et al. (2023), integrating deloading into strength and physique sports training programmes, an international Delphi consensus, Sports Medicine - Open | https://pmc.ncbi.nlm.nih.gov/articles/PMC10511399/
@@ -60,4 +62,4 @@ Not as often. If you've been lifting a few months and still add weight most sess
 
 Go back to where you were before it, or one small step below. If you squatted 275 for 4 sets of 5 the week before, start at 275 or 270 and keep adding from there. The first week back often feels better than the last week before. If it doesn't, the issue is probably sleep, food or the plan itself, not the deload. The [progressive overload guide](/guides/progressive-overload/) has the jumps I'd use from there.
 
-Kedge, a strength coach app for iPhone® and Apple Watch®, plans a lighter week every few weeks, with about half the sets, about 10% less weight, the same training days and no sets to failure, and moves it earlier if two of your lifts reset in one workout or you have three low check-ins in a row. iPhone and Apple Watch are trademarks of Apple Inc., registered in the U.S. and other countries.
+Kedge, a strength coach app for iPhone® and Apple Watch®, gives you a lighter week every few weeks, with about half the sets, about 10% less weight, the same training days and no sets to failure. It times that week to the tiredness showing in your training, and starts it early if you have three low check-ins in a row. iPhone and Apple Watch are trademarks of Apple Inc., registered in the U.S. and other countries.

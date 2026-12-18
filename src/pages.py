@@ -178,10 +178,11 @@ def guide_deck(root):
 
 
 def _byline(meta, when):
-    """By Kedge · date, plus "Updated" and "Reviewed by" when the guide's header has them."""
-    parts = [f"By Kedge · {when.strftime('%B %-d, %Y')}"]
-    if meta.get("updated") and meta["updated"] != meta["date"]:
-        parts.append("Updated " + datetime.date.fromisoformat(meta["updated"]).strftime("%B %-d, %Y"))
+    """By Kedge · "Last updated" (Hunter, Dec 18; the publish date when never updated) · when the facts were checked · reviewer."""
+    day = lambda d: datetime.date.fromisoformat(d).strftime("%B %-d, %Y")
+    parts = [f"By Kedge · Last updated {day(meta.get('updated') or meta['date'])}"]
+    if meta.get("checked"):
+        parts.append(f"Facts checked {day(meta['checked'])}")
     if meta.get("reviewed_by"):
         parts.append(f'Reviewed by {html.escape(meta["reviewed_by"])}, '
                      f'{html.escape(meta.get("reviewer_title", "certified personal trainer"))}')

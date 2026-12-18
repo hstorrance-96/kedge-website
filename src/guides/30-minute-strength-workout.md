@@ -3,6 +3,8 @@ title: Is a 30-minute strength workout enough?
 description: Only have half an hour to lift? How to build a 30-minute strength workout around one main lift, what to pair, what to cut, and how often to train.
 card: "Main lift, one pair, done. How to get stronger in half an hour."
 date: 2026-12-06
+updated: 2026-12-18
+checked: 2026-12-18
 related: progressive-overload, missed-workout, home-gym-strength-training
 sources:
   - Iversen et al. (2021), No time to lift? Designing time-efficient training programs for strength and hypertrophy, a narrative review, Sports Medicine | https://pmc.ncbi.nlm.nih.gov/articles/PMC8449772/

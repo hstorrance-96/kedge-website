@@ -3,6 +3,8 @@ title: How to get back into lifting after a break
 description: Back in the gym after weeks off? How much strength you've actually lost, how much weight to take off, and how to rebuild without being wrecked by soreness.
 card: "How much strength you've really lost, and how much weight to take off."
 date: 2026-11-30
+updated: 2026-12-18
+checked: 2026-12-18
 related: missed-workout, progressive-overload, lifting-after-bad-sleep
 sources:
   - McMaster et al. (2013), strength and power retention in trained athletes, Sports Medicine | https://pubmed.ncbi.nlm.nih.gov/23529287/
@@ -31,7 +33,7 @@ Treat these as a starting point. If 165 flies up on the first set, go to 175 on 
 
 Getting hurt isn't the usual problem coming back. Getting so sore you can't sit down on Wednesday and skip the next two sessions is.
 
-So for week one, do about two thirds of your normal sets. If you usually do 4 sets, do 3. Stop every set with two or three good reps left. And stick with the lifts you already know. New exercises are what make you walk funny for days.
+So for week one, do about two thirds to three quarters of your normal sets. If you usually do 4 sets, do 3. Stop every set with two or three good reps left. And stick with the lifts you already know. New exercises are what make you walk funny for days.
 
 By week two or three you can usually go back to full sets.
 

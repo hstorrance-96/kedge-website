@@ -4,6 +4,8 @@ description: Working out during the holidays? How little lifting it takes to kee
 card: "How little it takes to hold your strength through December."
 related: missed-workout, back-to-lifting-after-a-break, home-gym-strength-training
 date: 2026-12-02
+updated: 2026-12-18
+checked: 2026-12-18
 sources:
   - Spiering et al. (2021), the minimal dose of exercise needed to maintain strength and endurance, J Strength Cond Res | https://pubmed.ncbi.nlm.nih.gov/33629972/
   - Ogasawara et al. (2013), muscle growth after 6 months of continuous vs periodic strength training, Eur J Appl Physiol | https://link.springer.com/article/10.1007/s00421-012-2511-9

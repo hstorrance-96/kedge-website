@@ -2,16 +2,17 @@
 title: "Kedge vs Caliber: coaching without the $200 tier"
 description: Kedge vs Caliber compared on price, adapting to your week, food logging, form checks, coach chat and community, and where Kedge includes what Caliber charges $200 a month for.
 date: 2026-12-01
-checked: 2026-12-01
+checked: 2026-12-18
+updated: 2026-12-18
 status: live
 cta_title: Coaching-level features at app price. Your first month is on us.
 sources:
-  - Caliber on the US App Store (prices, features), checked Dec 1, 2026 | https://apps.apple.com/us/app/caliber/id1482405410
+  - Caliber on the US App Store (prices, features), checked Dec 18, 2026 | https://apps.apple.com/us/app/caliber/id1482405410
   - Caliber Premium coaching page | https://pages.caliberstrong.com/caliber-premium
   - Caliber plans and pricing (help center) | https://caliberstrong.freshdesk.com/support/solutions/articles/48001257778-account-management-user-guide
   - Kedge pricing and features | https://kedge.fit/
 ---
-Caliber has a solid free app and some of the best human coaches online. The catch is where the good stuff lives: chatting with a coach and getting your own form reviewed are part of Premium coaching, which starts at $200 a month. Kedge includes coach chat, form checks, food logging and a plan that adapts to your week in one membership, for less than a week of Caliber Premium.
+Caliber has a solid free app and some of the best human coaches online. The catch is where the good stuff lives: chatting with a coach and getting your own form reviewed are part of Premium coaching, which starts at $200 a month. Kedge includes coach chat, form checks, food logging and a plan that adapts to your week in one membership, and a month of it costs less than a week of Caliber Premium.
 
 ## Side by side
 
@@ -30,7 +31,7 @@ Caliber has a solid free app and some of the best human coaches online. The catc
 
 ## What you get without the Premium price
 
-**A plan that reacts on its own.** Slept five hours? Kedge keeps the squats, drops the top sets and tells you why. Hard Peloton ride last night? Leg day moves back. Miss reps and the next set comes down. No waiting for a coach to see it.
+**A plan that reacts on its own.** Slept five hours? Kedge keeps the squats, cuts a few sets and tells you why. Hard Peloton ride last night? Leg day moves back. Miss reps and the next set comes down. No waiting for a coach to see it.
 
 **Form feedback on your own lifts.** Film a set and get a form score, the one thing to fix first, and a cue for the next set, included in your membership.
 
@@ -42,4 +43,4 @@ Caliber has a solid free app and some of the best human coaches online. The catc
 
 If you want a real person who knows you, and $200 or more a month is comfortable, Caliber's Premium coaches are excellent. If you want that level of feedback and a plan that keeps up with your week at an app price, that's Kedge.
 
-Kedge launches on the App Store in January 2027. Join the waitlist today and your first month of Coach Pro is free when it does.
+Kedge launches on the App Store in January 2027. Join the waitlist today and your first month of Coach Pro is free when you subscribe at launch.

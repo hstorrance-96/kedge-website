@@ -2,11 +2,12 @@
 title: "Kedge vs Hevy: a workout log or a coach?"
 description: Kedge vs Hevy compared on programming, adapting to your week, food logging, form checks, coach chat and community, and what you get when the app does the thinking.
 date: 2026-12-01
-checked: 2026-12-01
+checked: 2026-12-18
+updated: 2026-12-18
 status: live
 cta_title: Stop planning your own workouts. Your first month is on us.
 sources:
-  - Hevy on the US App Store (prices, features), checked Dec 1, 2026 | https://apps.apple.com/us/app/hevy-gym-log-workout-tracker/id1458862350
+  - Hevy on the US App Store (prices, features), checked Dec 18, 2026 | https://apps.apple.com/us/app/hevy-gym-log-workout-tracker/id1458862350
   - Hevy on Google Play | https://play.google.com/store/apps/details?id=com.hevy
   - Kedge pricing and features | https://kedge.fit/
 ---
@@ -28,7 +29,7 @@ Hevy is one of the best workout logs out there: fast, cheap, and full of friends
 
 ## What a coach does that a log can't
 
-**It makes the call for you.** Slept five hours? Kedge keeps the squats, drops the top sets and tells you why. Hard Peloton ride last night? Leg day moves back. Miss reps and the next set comes down. With a log, all of that is on you.
+**It makes the call for you.** Slept five hours? Kedge keeps the squats, cuts a few sets and tells you why. Hard Peloton ride last night? Leg day moves back. Miss reps and the next set comes down. With a log, all of that is on you.
 
 **Food and form in the same app.** Snap a photo of lunch or type what you ate. Film a set and get a form score, the one thing to fix first, and a cue for the next set.
 
@@ -40,4 +41,4 @@ Hevy is one of the best workout logs out there: fast, cheap, and full of friends
 
 If you already write your own program and just want the best place to record it, Hevy is great and nearly free. If you'd rather have someone else do the thinking, and adjust it when life happens, that's Kedge.
 
-Kedge launches on the App Store in January 2027. Join the waitlist today and your first month of Coach Pro is free when it does.
+Kedge launches on the App Store in January 2027. Join the waitlist today and your first month of Coach Pro is free when you subscribe at launch.

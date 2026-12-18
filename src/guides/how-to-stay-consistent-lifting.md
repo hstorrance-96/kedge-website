@@ -3,6 +3,8 @@ title: How to stay consistent with lifting when life is busy
 description: Can't stay consistent with lifting? Plan fewer days you can keep, set a rule for missed sessions, and have a short version of every workout ready.
 card: "Fewer days, a rule for misses, and a short version of every workout."
 date: 2026-12-10
+updated: 2026-12-18
+checked: 2026-12-18
 related: missed-workout, lifting-after-bad-sleep, back-to-lifting-after-a-break
 sources:
   - Gjestvang et al. (2020), motives and barriers to initiation and sustained exercise adherence in a fitness club setting, a one-year follow-up study, Scandinavian Journal of Medicine & Science in Sports | https://pmc.ncbi.nlm.nih.gov/articles/PMC7497044/
@@ -32,7 +34,7 @@ If three days goes well for two months, add a fourth then.
 
 Longer than the "21 days" you've heard, and it's different for everyone. In a 2010 study, 96 volunteers each picked one small daily behavior, something to eat, drink or do, tied to the same moment every day, like after breakfast. The researchers tracked how automatic it felt over 12 weeks. Their estimates of how long it took to become close to automatic ran from 18 to 254 days. One detail worth knowing: missing a single day didn't noticeably set the process back.
 
-Those were small daily things, not barbell sessions, so take it as a rough guide. A study closer to home followed 111 new gym members for 12 weeks. Habit got stronger in people who were consistent, kept their routine simple and liked what they were doing, and their surroundings mattered too. Here's what I'd copy from that:
+Those were small daily things, not barbell sessions, so take it as a rough guide. A study closer to home followed 111 new gym members for 12 weeks. Habit got stronger in people who were consistent, kept their routine simple and liked what they were doing, and their surroundings mattered too. It also found that the gym members who built a habit went at least four times a week for six weeks, so on two or three days expect it to take longer. I'd still start with the number you can keep. Here's what I'd copy from that:
 
 - **Same days, same time.** Tuesday and Friday at 6 a.m., or right after daycare drop-off. Not "twice this week, sometime".
 - **Same lifts for at least a month.** Squat, press, pull. If you have to think about what to do when you walk in, it's too complicated.
