@@ -72,12 +72,53 @@
     });
   }
 
+  const STATUS = { open: "Being checked by the agent", needs_you: "Waiting for your call", valid: "Confirmed by you", ok: "Closed: within the rules" };
+
+  // Reports the agent wasn't sure about, or may not read. One card per reported thing, oldest first; the answer goes to
+  // everyone who reported it.
+  function waiting() {
+    const seen = new Map();
+    for (const r of data.reports.filter((x) => x.status === "needs_you")) {
+      const key = r.what + r.targetId, at = seen.get(key);
+      if (at) { at.count++; if (r.at < at.at) at.at = r.at; if (r.reason) at.reasons.push(r.reason); }
+      else seen.set(key, { ...r, count: 1, reasons: r.reason ? [r.reason] : [] });
+    }
+    return [...seen.values()].sort((a, b) => (a.at < b.at ? -1 : 1));
+  }
+  function needsYou() {
+    const rows = waiting(), box = E("section");
+    box.append(E("h2", {}, `Needs your call (${rows.length})`));
+    if (!rows.length) { box.append(E("p", { class: "empty" }, "Nothing is waiting. The agent confirms clear breaks of the rules; anything it isn't sure of shows up here.")); return box; }
+    box.append(E("p", { class: "muted small" }, "Does this break the community rules? Please answer within 24 hours of the report."));
+    for (const r of rows) {
+      const c = E("div", { class: "item", style: "margin-top:10px" }), hours = Math.floor((Date.now() - new Date(r.at)) / 3600000);
+      c.append(E("p", {}, `${r.what[0].toUpperCase() + r.what.slice(1)} · ${r.about || "someone"}`));
+      c.append(E("p", { class: hours >= 16 ? "warnline" : "small muted" }, `${r.count === 1 ? "1 report" : `${r.count} reports`} · ${hours < 1 ? "just now" : `${hours} h ago`}`));
+      if (r.said) c.append(E("p", {}, r.said));
+      if (r.mediaUrl && r.mediaKind === "photo") c.append(E("img", { src: r.mediaUrl, alt: "The reported photo", style: "max-width:260px;border-radius:8px;display:block;margin:6px 0" }));
+      if (r.mediaUrl && r.mediaKind === "video") c.append(E("video", { src: r.mediaUrl, controls: "", playsinline: "", preload: "metadata", style: "max-width:260px;border-radius:8px;display:block;margin:6px 0" }));
+      if (r.what === "person" && r.aboutPhotoUrl) c.append(face(r.aboutPhotoUrl, r.about || "this member"));
+      if (r.reasons.length) c.append(E("p", { class: "small muted" }, `They said: ${r.reasons.join(" / ")}`));
+      if (r.note) c.append(E("p", { class: "small muted" }, `Agent: ${r.note}`));
+      const btns = E("div", { class: "row" });
+      btns.append(
+        act("Breaks the rules", { action: "reportDecide", id: r.id, breaks: "true" }, "", r.what === "person" ? "Give this member a strike and thank whoever reported them?" : "Take it down, give its writer a strike and thank whoever reported it?"),
+        act("Within the rules", { action: "reportDecide", id: r.id, breaks: "false" }, "ghost", "Close it and tell whoever reported it that it's within the rules?"),
+      );
+      c.append(btns);
+      box.append(c);
+    }
+    return box;
+  }
+
   function render() {
     const host = document.getElementById("mod");
     if (!host) return;
     host.replaceChildren();
     if (flash) { host.append(E("p", { class: "okline" }, flash)); flash = ""; }
     host.append(E("p", { class: "muted small" }, "The feed's automatic check hides anything that breaks the rules. First time, the member gets a warning; second time, they lose commenting and posting until you give it back here. Two members reporting the same thing also hides it."));
+
+    host.append(needsYou());
 
     const people = data.people.filter((p) => hit(p.name));
     const pl = list("people", "Members with strikes", people, query() ? "No match." : "Nobody has a strike.");
@@ -104,11 +145,13 @@
     for (const x of comments) hc.append(item("comment", x));
     host.append(hc);
 
-    const reports = data.reports.filter((r) => hit(r.by, r.about, r.reason, r.what));
-    const rl = list("reports", "Reports", reports, query() ? "No match." : "No reports.");
+    const reports = data.reports.filter((r) => hit(r.by, r.about, r.reason, r.what, r.said));
+    const rl = list("reports", "All reports", reports, query() ? "No match." : "No reports.");
     reports.forEach((r, i) => {
       rl.append(card(`report:${r.at}:${i}`, [E("b", {}, r.about || "someone"), E("span", {}, `reported by ${r.by}`), E("span", { class: "spacer" }), E("span", {}, when(r.at))], (c) => {
         c.append(E("p", { class: "small" }, `${r.by} reported ${r.what === "person" ? "" : "a " + r.what + " by "}${r.about || "someone"}` + (r.reason ? ` · "${r.reason}"` : "")));
+        if (r.said) c.append(E("p", {}, r.said));
+        if (STATUS[r.status]) c.append(E("p", { class: "small muted" }, (r.status === "valid" && r.decidedBy === "agent" ? "Confirmed by the agent" : STATUS[r.status]) + (r.note ? `: ${r.note}` : "")));
         // The reported member's profile photo, when they have one, with a way to take it down.
         if (r.aboutPhotoUrl && r.aboutId) {
           const row = E("div", { class: "row" });
@@ -121,7 +164,7 @@
     host.append(rl);
 
     const count = document.getElementById("modcount");
-    const n = data.posts.length + data.comments.length + data.people.filter((p) => !p.canPost).length;
+    const n = waiting().length + data.posts.length + data.comments.length + data.people.filter((p) => !p.canPost).length;
     if (count) count.textContent = n ? String(n) : "";
   }
 
