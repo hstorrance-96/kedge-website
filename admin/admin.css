@@ -313,3 +313,8 @@ details.amb > summary.ambsum b { color: var(--text); font-size: 16px; }
 details.amb[open] > summary.ambsum { margin-bottom: 8px; }
 @media (prefers-reduced-motion: reduce) { details.amblist > summary::before, details.amb > summary::before { transition: none; } }
 .amb-search { margin-top: 16px; }
+
+/* Agents tab (Dec 17) */
+.agents-table { width: 100%; border-collapse: collapse; margin-top: 12px; }
+.agents-table th, .agents-table td { text-align: left; padding: 8px 6px; border-bottom: 1px solid rgba(255,255,255,.08); vertical-align: top; }
+.agents-table .ok { color: #3ecf8e; } .agents-table .bad { color: #f25f5c; }

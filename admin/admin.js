@@ -484,6 +484,8 @@ for (const b of document.querySelectorAll(".pages button")) {
     $("page-mod").hidden = b.dataset.page !== "mod";
     if (b.dataset.page === "amb") window.loadAmbassadors?.();
     if (b.dataset.page === "mod") window.loadModeration?.();
+    $("page-agents").hidden = b.dataset.page !== "agents";
+    if (b.dataset.page === "agents") window.loadAgents?.();
   });
 }
 
