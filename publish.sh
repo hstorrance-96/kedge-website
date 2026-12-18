@@ -23,7 +23,12 @@ git -c push.negotiate=true push -q origin main
 git checkout -q follow-feed
 git pull -q --rebase origin follow-feed
 if ! "${GIT[@]}" merge -q --no-edit main; then
-  echo "merge conflict on follow-feed: fix by hand"; exit 1
+  # sitemap.xml is rebuilt below anyway, so a clash there alone is not a real conflict (Dec 18).
+  if [ "$(git diff --name-only --diff-filter=U)" = "sitemap.xml" ]; then
+    git checkout -q --ours sitemap.xml && git add sitemap.xml && "${GIT[@]}" commit -q --no-edit
+  else
+    echo "merge conflict on follow-feed: fix by hand"; exit 1
+  fi
 fi
 if grep -rlq "^<<<<<<<" --include=*.html --include=*.py --include=*.js --include=*.md .; then
   echo "conflict markers found on follow-feed: fix by hand"; exit 1
