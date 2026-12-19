@@ -9,7 +9,7 @@
     return n;
   };
   const when = (iso) => (iso ? new Date(iso).toLocaleString("en-US", { month: "short", day: "numeric", hour: "numeric", minute: "2-digit" }) : "");
-  let data = { posts: [], comments: [], reports: [], people: [] }, flash = "";
+  let data = { posts: [], comments: [], reports: [], people: [], appeals: [] }, flash = "";
 
   function act(label, body, cls, confirmText) {
     const b = E("button", { type: "button", class: cls || "ghost" }, label);
@@ -120,6 +120,27 @@
 
     host.append(needsYou());
 
+    // Appeals (Dec 19): a member whose posting is off says why it was a mistake. Open ones first.
+    const appeals = (data.appeals || []).filter((a) => hit(a.name, a.said));
+    const open = appeals.filter((a) => a.status === "open");
+    const al = list("appeals", "Appeals", appeals, query() ? "No match." : "No appeals.");
+    if (open.length && !query()) al.open = true;
+    for (const a of appeals) {
+      al.append(card(`appeal:${a.id}`, [E("b", {}, a.name), E("span", { class: a.status === "open" ? "warnline small" : "small muted" }, a.status === "open" ? "waiting on you" : (a.status === "granted" ? "posting given back" : "kept off")), E("span", { class: "spacer" }), E("span", {}, when(a.at))], (c) => {
+        c.append(E("p", {}, a.said));
+        c.append(E("p", { class: "small muted" }, "What they flagged for is under Hidden posts and Hidden comments below."));
+        if (a.status === "open") {
+          const btns = E("div", { class: "row" });
+          btns.append(
+            act("Give posting back", { action: "appealDecide", id: a.id, grant: "true" }, "", `Give ${a.name} posting and commenting back? Their strikes are cleared and they're emailed.`),
+            act("Keep it off", { action: "appealDecide", id: a.id, grant: "false" }, "ghost", `Keep posting off for ${a.name}? They're emailed that you looked.`),
+          );
+          c.append(btns);
+        }
+      }));
+    }
+    host.append(al);
+
     const people = data.people.filter((p) => hit(p.name));
     const pl = list("people", "Members with strikes", people, query() ? "No match." : "Nobody has a strike.");
     for (const p of people) {
@@ -164,7 +185,7 @@
     host.append(rl);
 
     const count = document.getElementById("modcount");
-    const n = waiting().length + data.posts.length + data.comments.length + data.people.filter((p) => !p.canPost).length;
+    const n = (data.appeals || []).filter((a) => a.status === "open").length + waiting().length + data.posts.length + data.comments.length + data.people.filter((p) => !p.canPost).length;
     if (count) count.textContent = n ? String(n) : "";
   }
 
