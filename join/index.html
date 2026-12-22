@@ -52,7 +52,7 @@ ol { margin: 36px 0 0; padding: 24px 0 0 24px; border-top: 1px solid var(--rule)
   <p class="lede">Share your lifts, climb the leaderboard and keep each other showing up.</p>
   <div class="code" id="box" hidden><span><small>Group code</small><b id="code"></b></span><button type="button" id="copy">Copy</button></div>
   <a class="btn" id="get" href="https://apps.apple.com/app/id6843314894">Get Kedge to join</a>
-  <p class="have">Already have Kedge? <a href="kedge://">Open the app</a></p>
+  <p class="have">Already have Kedge? <a id="open" href="kedge://">Open the app</a></p>
   <ol>
     <li>Get Kedge and set up your plan.</li>
     <li>Open <b>Groups</b> and tap <b>Invite code</b>.</li>
@@ -67,6 +67,7 @@ ol { margin: 36px 0 0; padding: 24px 0 0 24px; border-top: 1px solid var(--rule)
     var code = raw.slice(0, 4) + "-" + raw.slice(4), copy = document.getElementById("copy");
     document.getElementById("code").textContent = code;
     document.getElementById("box").hidden = false;
+    document.getElementById("open").href = "kedge://join/" + code;
     document.getElementById("last").textContent = "Enter " + code + " to join.";
     copy.addEventListener("click", function () {
       if (!navigator.clipboard) return;
