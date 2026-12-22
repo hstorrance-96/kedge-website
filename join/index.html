@@ -55,7 +55,7 @@ ol { margin: 36px 0 0; padding: 24px 0 0 24px; border-top: 1px solid var(--rule)
   <p class="have">Already have Kedge? <a id="open" href="kedge://">Open the app</a></p>
   <ol>
     <li>Get Kedge and set up your plan.</li>
-    <li>Open <b>Groups</b> and tap <b>Invite code</b>.</li>
+    <li>Tap your invite link again, or open <b>Groups</b> and tap <b>Invite code</b>.</li>
     <li id="last">Enter the code your friend sent you.</li>
   </ol>
   <p class="fine">7-day free trial, then $19.99 a month or $149.99 a year. Cancel anytime. Needs an iPhone.</p>
@@ -73,6 +73,13 @@ ol { margin: 36px 0 0; padding: 24px 0 0 24px; border-top: 1px solid var(--rule)
       if (!navigator.clipboard) return;
       navigator.clipboard.writeText(code).then(function () { copy.textContent = "Copied"; }).catch(function () {});
     });
+  }
+  // No app: an iPhone with Kedge opens the app instead of this page, so anyone who lands here on one goes straight to
+  // the App Store (Hunter, Dec 22). Once per visit; this page stays behind it with the code.
+  var sent = false;
+  try { sent = sessionStorage.getItem("kedge_store") === "1"; sessionStorage.setItem("kedge_store", "1"); } catch (e) {}
+  if (raw.length === 8 && !sent && /iPhone|iPod/.test(navigator.userAgent)) {
+    setTimeout(function () { location.href = document.getElementById("get").href; }, 600);
   }
   document.getElementById("get").addEventListener("click", function () { if (window.kedgeEvent) window.kedgeEvent("group-invite-tap"); });
 })();
