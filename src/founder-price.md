@@ -1,6 +1,6 @@
 # Your first year of Coach Pro for $99.99
 
-Kedge launches January 1, 2027. Sign up by January 19 and your first year of Coach Pro, the full Kedge membership, is $99.99. After that it's $149.99 a year. The price is open to everyone who signs up in time.
+Kedge is on the App Store. Sign up by January 19 and your first year of Coach Pro, the full Kedge membership, is $99.99. After that it's $149.99 a year. The price is open to everyone who signs up in time.
 
 ## What you pay
 
@@ -21,13 +21,13 @@ Coaching rules are reviewed by a certified personal trainer.
 
 ## How to get it
 
-1. **Join the waitlist now.** It's just your email.
-2. **Open our launch email.** We'll send the offer link when Kedge is on the App Store.
-3. **Start your trial by January 19, 2027.** The link opens the App Store with the offer filled in.
+1. **Tap the button below on your iPhone.** It opens the App Store with the offer filled in.
+2. **Start your trial by January 19, 2027.** You pay nothing for the first 7 days.
+3. **Open Kedge and set up your plan.** Answer a few questions and your program is ready.
 
 ## Questions
 
-**Does this work with the waitlist's free month?** Pick one. The founder price is for the yearly plan. If you'd rather pay monthly, waitlist members get their first month free when they subscribe at launch, then pay $19.99 a month.
+**Does this work with the waitlist's free month?** Pick one. The founder price is for the yearly plan. If you joined the waitlist and would rather pay monthly, use the free-month code in our launch email, then pay $19.99 a month.
 
 **What happens on January 20?** The offer closes to new sign-ups. If you're already in, you keep $99.99 for your full first year.
 

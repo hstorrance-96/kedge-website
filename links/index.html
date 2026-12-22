@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Kedge: links</title>
-<meta name="description" content="Kedge, the strength coach for iPhone: the founder price, the waitlist, Kedge gear, free guides and where to follow along.">
+<meta name="description" content="Kedge, the strength coach for iPhone: the App Store, the founder price, Kedge gear, free guides and where to follow along.">
 <meta name="robots" content="noindex">
 <meta name="theme-color" content="#E6E7E2">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
@@ -14,7 +14,7 @@
 <meta property="og:url" content="https://kedge.fit/links/">
 <meta property="og:title" content="Kedge: find your Kedge">
 <meta property="og:description" content="The strength coach for iPhone. Your first year for $99.99, then $149.99 a year: sign up by January 19.">
-<meta property="og:image" content="https://kedge.fit/og.png?v=7">
+<meta property="og:image" content="https://kedge.fit/og.png?v=8">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -58,10 +58,10 @@ footer a { color: var(--graphite); }
   <h1>Find your Kedge.</h1>
   <p class="lede">The strength coach for iPhone and Apple Watch. Training, form and nutrition in one app.</p>
   <ul class="links">
-    <li><a class="main" data-tag href="https://kedge.fit/founder-price/">Your first year for $99.99<span>Then $149.99 a year. Sign up by January 19</span></a></li>
-    <li><a data-tag href="https://kedge.fit/">Join the waitlist<span>Kedge launches January 1. First month free on the monthly plan</span></a></li>
-    <li><a data-tag href="https://kedge.fit/shop/">Shop Kedge gear<span>Tees, hoodies, hats, bottles and stickers</span></a></li>
-    <li><a data-tag href="https://kedge.fit/guides/">Free lifting guides<span>Short, practical reads on lifting</span></a></li>
+    <li><a class="main" data-tag="app" href="https://kedge.fit/">Get Kedge<span>On the App Store. Your first 7 days are free</span></a></li>
+    <li data-until="2027-01-20"><a data-tag="founder" href="https://kedge.fit/founder-price/">Your first year for $99.99<span>Then $149.99 a year. Sign up by January 19</span></a></li>
+    <li><a data-tag="shop" href="https://kedge.fit/shop/">Shop Kedge gear<span>Tees, hoodies, hats, bottles and stickers</span></a></li>
+    <li><a data-tag="guides" href="https://kedge.fit/guides/">Free lifting guides<span>Short, practical reads on lifting</span></a></li>
   </ul>
   <nav class="social" aria-label="Kedge on social media">
     <a href="https://www.instagram.com/kedgefit/" rel="me noopener" target="_blank" aria-label="Kedge on Instagram" title="Instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17.3" cy="6.7" r="1.3" fill="currentColor"/></svg></a>
@@ -75,18 +75,20 @@ footer a { color: var(--graphite); }
 </main>
 <script>
 // Each bio links here with its own tag, e.g. kedge.fit/links/?utm_source=instagram. The buttons pass that tag on
-// (utm_medium=bio, utm_campaign=links, utm_content=which button) so the founder page, waitlist and shop can each tell
+// (utm_medium=bio, utm_campaign=links, utm_content=which button) so the home page, founder page and shop can each tell
 // Instagram traffic from TikTok traffic. With no tag the source is "links".
 (function () {
   var q = new URLSearchParams(location.search);
   var source = (q.get("utm_source") || "links").replace(/[^a-z0-9._-]/gi, "").slice(0, 40) || "links";
-  var names = ["founder", "waitlist", "shop", "guides"];
-  document.querySelectorAll("a[data-tag]").forEach(function (a, i) {
+  document.querySelectorAll("[data-until]").forEach(function (el) {
+    if (new Date() >= new Date(el.getAttribute("data-until") + "T00:00:00")) el.remove();
+  });
+  document.querySelectorAll("a[data-tag]").forEach(function (a) {
     var u = new URL(a.href);
     u.searchParams.set("utm_source", source);
     u.searchParams.set("utm_medium", "bio");
     u.searchParams.set("utm_campaign", "links");
-    u.searchParams.set("utm_content", names[i] || "link");
+    u.searchParams.set("utm_content", a.getAttribute("data-tag") || "link");
     a.href = u.toString();
   });
 })();

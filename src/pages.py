@@ -231,19 +231,19 @@ def build(shell, root, fill, support_extra):
         urls.append((f"{SITE}/{slug}/", None))
 
     # Founder price page (Hunter, Dec 18): src/founder-price.md -> /founder-price/. The offer ends January 19, 2027.
-    # On launch day, change the button to the App Store offer link and reword the steps. Delete the .md after the offer.
+    # The button is the App Store offer link. Delete the .md (and founder-price/) on January 20.
     src = root / "founder-price.md"
     if src.exists():
         body = ('    <a class="back" href="/">← Back to Kedge</a>\n'
                 + markdown.markdown(src.read_text(), extensions=["tables"]).replace("<p>", '<p class="lede">', 1)
-                + '<section class="cta-big"><h2>Be there on day one.</h2><p>Join the waitlist and we\'ll email you the $99.99 link '
-                  'when Kedge launches.</p><a class="btn" href="/#join">Join the waitlist</a><p class="small">7-day free trial, '
+                + '<section class="cta-big"><h2>Lock in your first year.</h2><p>Tap the button on your iPhone. The App Store opens with '
+                  'the $99.99 offer filled in.</p><a class="btn" href="https://apps.apple.com/redeem?ctx=offercodes&amp;id=6843314894&amp;code=FOUNDER">Get the founder price</a><p class="small">7-day free trial, '
                   'then $99.99 for your first year of Coach Pro, then $149.99 a year until you cancel. Sign up by January 19, 2027. '
                   'US price.</p></section>')
         out = page(shell, "Founder price: your first year for $99.99 | Kedge",
                    "Sign up by January 19, 2027 and your first year of Kedge Coach Pro is $99.99, then $149.99 a year. Open to everyone, after a 7-day free trial.",
                    "/founder-price/", body, css=GUIDE_CSS + COMPARE_CSS)
-        _write(root, "/founder-price/", out.replace(">Get my free month</a>", ">Join the waitlist</a>", 1))
+        _write(root, "/founder-price/", out)
         urls.append((f"{SITE}/founder-price/", None))
 
     # Translated Privacy Policy and Terms (Hunter, Dec 6: for Spanish, Brazilian Portuguese and Canadian French sign-ups).
@@ -284,8 +284,8 @@ def build(shell, root, fill, support_extra):
                 for l, u in meta["sources"]) + "</ul></div>"
         body = (f'    <a class="back" href="/guides/">← All guides</a>\n<h1>{html.escape(meta["title"])}</h1>\n'
                 f'<p class="meta">{_byline(meta, when)}</p>\n{body_html}\n'
-                f'<div class="try">{markdown.markdown(kedge)}<a class="btn" href="/#join">Get my free month</a>'
-                f'<p class="more">Free first month for waitlist members who subscribe at launch. Then $19.99/mo or $149.99/yr. Cancel anytime. New here? <a href="/">See how Kedge plans around your week</a>.</p></div>\n'
+                f'<div class="try">{markdown.markdown(kedge)}<a class="btn" href="https://apps.apple.com/app/id6843314894">Get Kedge on the App Store</a>'
+                f'<p class="more">7-day free trial, then $19.99/mo or $149.99/yr. Cancel anytime. New here? <a href="/">See how Kedge plans around your week</a>.</p></div>\n'
                 f'{_related(slug, meta, all_guides)}\n'
                 f'{src}\n<p class="meta" style="margin-top:32px">General information, not medical advice.</p>')
         ld = {"@context": "https://schema.org", "@graph": [
@@ -322,9 +322,9 @@ def build(shell, root, fill, support_extra):
         stamp = f'Last updated {datetime.date.fromisoformat(meta["updated"]).strftime("%B %-d, %Y")} · ' if meta.get("updated") else ""
         body = (f'    <a class="back" href="/">← Back to Kedge</a>\n<h1>{html.escape(meta["title"])}</h1>\n'
                 f'<p class="meta">By Kedge · {stamp}Prices and features checked {checked}</p>\n{body_html}\n'
-                f'<section class="cta-big"><h2>{html.escape(meta.get("cta_title", "Your first month is free."))}</h2>'
-                f'{markdown.markdown(paras[-1])}<a class="btn" href="/#join">Get my free month</a>'
-                f'<p class="small">Join the waitlist now. Free first month for waitlist members who subscribe at launch. Then $19.99/mo or $149.99/yr. Cancel anytime.</p></section>\n'
+                f'<section class="cta-big"><h2>{html.escape(meta.get("cta_title", "Your first week is free."))}</h2>'
+                f'{markdown.markdown(paras[-1])}<a class="btn" href="https://apps.apple.com/app/id6843314894">Get Kedge on the App Store</a>'
+                f'<p class="small">7-day free trial, then $19.99/mo or $149.99/yr. Cancel anytime.</p></section>\n'
                 f'{src}\n<p class="meta" style="margin-top:32px">Other apps\' names belong to their owners. Kedge isn\'t '
                 f'affiliated with them. Prices change, so check each app\'s own page before you buy.</p>')
         out = page(shell, f'{meta["title"]} | Kedge', meta["description"], path, body, None, "article", GUIDE_CSS + COMPARE_CSS)

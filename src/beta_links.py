@@ -9,7 +9,7 @@ import html, json, pathlib, re
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 SITE = "https://kedge.fit"
-IMAGE = "https://kedge.fit/og.png?v=7"
+IMAGE = "https://kedge.fit/og.png?v=8"
 LINKS = [("ig", "instagram", "en"), ("fb", "facebook", "en"),
          ("ig-es", "instagram", "es"), ("fb-es", "facebook", "es"), ("ig-pt", "instagram", "pt"), ("fb-pt", "facebook", "pt"),
          ("ig-fr", "instagram", "fr"), ("fb-fr", "facebook", "fr"), ("ig-ja", "instagram", "ja"), ("ig-ko", "instagram", "ko")]

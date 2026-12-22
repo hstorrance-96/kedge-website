@@ -5,7 +5,7 @@ date: 2026-12-01
 checked: 2026-12-18
 updated: 2026-12-18
 status: live
-cta_title: Stop planning your own workouts. Your first month is on us.
+cta_title: Stop planning your own workouts. Your first week is on us.
 sources:
   - Hevy on the US App Store (prices, features), checked Dec 18, 2026 | https://apps.apple.com/us/app/hevy-gym-log-workout-tracker/id1458862350
   - Hevy on Google Play | https://play.google.com/store/apps/details?id=com.hevy
@@ -41,4 +41,4 @@ Hevy is one of the best workout logs out there: fast, cheap, and full of friends
 
 If you already write your own program and just want the best place to record it, Hevy is great and nearly free. If you'd rather have someone else do the thinking, and adjust it when life happens, that's Kedge.
 
-Kedge launches on the App Store in January 2027. Join the waitlist today and your first month of Coach Pro is free when you subscribe at launch.
+Kedge is on the App Store. Coach Pro starts with a 7-day free trial.
