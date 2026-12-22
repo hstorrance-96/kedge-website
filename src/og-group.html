@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<!-- Source for og-group.png, the link preview for group invites (kedge.fit/join/). Screenshot at 1200x630 in headless Chrome. Names are made up. -->
+<html><head><meta charset="utf-8">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@900&amp;family=Barlow:wght@500;600;700&amp;display=swap">
+<style>
+* { box-sizing: border-box; margin: 0; }
+body { width: 1200px; height: 630px; overflow: hidden; position: relative; background: #E6E7E2; color: #15171A; font-family: Barlow, sans-serif; }
+.plate { position: absolute; left: 590px; top: -70px; width: 760px; height: 760px; border-radius: 50%; background: #D2262F; border: 27px solid #B71F27; }
+.plate i { position: absolute; inset: 122px; border: 4px solid #B71F27; border-radius: 50%; }
+.logo { position: absolute; left: 64px; top: 44px; width: 230px; }
+h1 { position: absolute; left: 64px; top: 112px; font: 900 102px/1.07 "Big Shoulders Display"; }
+.sub { position: absolute; left: 66px; top: 454px; font-size: 25px; font-weight: 500; color: #4A4E55; white-space: nowrap; }
+.pill { position: absolute; left: 64px; top: 508px; height: 66px; padding: 0 30px; border-radius: 10px; background: #2450E0; color: #fff; font: 700 30px/66px Barlow; }
+.card { position: absolute; left: 676px; top: 82px; width: 440px; border-radius: 28px; background: #0E1116; color: #F2F4F8; padding: 28px 24px 24px; box-shadow: 0 30px 50px -14px rgba(0,0,0,.45); }
+.t { font-size: 28px; font-weight: 700; } .m { font-size: 18px; color: #A3AAB8; margin: 2px 0 16px; font-weight: 500; }
+.r { display: grid; grid-template-columns: 30px 48px 1fr auto; gap: 12px; align-items: center; height: 72px; border-top: 1px solid #252B38; font-size: 23px; font-weight: 600; }
+.r b { font-size: 25px; } .n { color: #A3AAB8; } .a { width: 48px; height: 48px; border-radius: 50%; display: grid; place-items: center; font-size: 19px; font-weight: 700; color: #fff; }
+.you { margin: 0 -24px; padding: 0 24px; height: 92px; background: #1B2747; box-shadow: inset 5px 0 0 #3D6BF5; border: 0; }
+.you .a { border: 3px dashed #8FAEFF; font-size: 28px; color: #8FAEFF; } .you .w { font-size: 26px; font-weight: 700; } .you b { color: #8FAEFF; }
+</style></head><body>
+<div class="plate"><i></i></div>
+<img class="logo" src="../brand/kedge-wordmark-on-light.svg" alt="">
+<h1>Your group<br>saved you<br>a spot.</h1>
+<p class="sub">Post your lifts. Climb the board. Together.</p>
+<div class="pill">Join the group</div>
+<div class="card">
+  <div class="t">Bench leaderboard</div><div class="m">Your group</div>
+  <div class="r"><span class="n">1</span><span class="a" style="background:#D2262F">M</span><span>Marcus</span><b>275 lb</b></div>
+  <div class="r"><span class="n">2</span><span class="a" style="background:#2D8A4B">J</span><span>Jess</span><b>185 lb</b></div>
+  <div class="r"><span class="n">3</span><span class="a" style="background:#7A4FD0">S</span><span>Sam</span><b>165 lb</b></div>
+  <div class="r you"><span class="n">4</span><span class="a">+</span><span class="w">You?</span><b>Join in</b></div>
+</div>
+</body></html>
