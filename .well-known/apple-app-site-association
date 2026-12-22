@@ -1,0 +1,13 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["6RPRK76HNW.fit.kedge.app"],
+        "components": [
+          { "/": "/join/*", "?": { "code": "?*" }, "comment": "Group invites open the Kedge app when it's installed" },
+          { "/": "/join", "?": { "code": "?*" } }
+        ]
+      }
+    ]
+  }
+}
