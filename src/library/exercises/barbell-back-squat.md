@@ -5,6 +5,8 @@ description: "How to barbell back squat step by step: high bar or low bar setup,
 card: "Setup, four cues, the usual mistakes and what to do if you can't squat."
 question: How do you do a barbell back squat?
 date: 2026-12-23
+updated: 2026-12-23
+researched: 2026-12-23
 status: live
 author: Hunter Torrance
 crumb: Barbell back squat
@@ -12,6 +14,8 @@ related: /guides/moment-arms/, /workouts/3-day-full-body/, /tools/one-rep-max/
 sources:
   - Glassbrook et al. (2017), a review of the biomechanical differences between the high-bar and low-bar back squat, J Strength Cond Res | https://pubmed.ncbi.nlm.nih.gov/28570490/
   - Fry et al. (2003), effect of knee position on hip and knee torques during the barbell squat, J Strength Cond Res | https://pubmed.ncbi.nlm.nih.gov/14636100/
+  - Kubo et al. (2019), effects of squat training with different depths on lower limb muscle volumes, Eur J Appl Physiol | https://pubmed.ncbi.nlm.nih.gov/31230110/
+  - American College of Sports Medicine (2026), position stand on resistance training for healthy adults, an overview of 137 systematic reviews, Med Sci Sports Exerc | https://pmc.ncbi.nlm.nih.gov/articles/PMC12965823/
 ---
 Rest the bar on your upper back, brace, sit down between your hips until your hip crease drops to about knee level or lower, then stand up with your chest and hips rising together. Your whole foot stays on the floor the entire time.
 
@@ -19,7 +23,7 @@ Rest the bar on your upper back, brace, sit down between your hips until your hi
 
 | At a glance | |
 |---|---|
-| Works | Quads and glutes most, with hamstrings, lower back and core helping |
+| Works | Quads and glutes most, with inner thighs, hamstrings, lower back and core helping |
 | Equipment | Barbell, plates and a rack with safety bars |
 | Level | Learn it with an empty bar, then add weight |
 
@@ -38,11 +42,15 @@ Rest the bar on your upper back, brace, sit down between your hips until your hi
 
 **Low bar** sits across your rear delts, a couple of inches below the top of your shoulders. You lean forward a bit more, your glutes and lower back do more, and many people can lift more this way.
 
-Neither one is more correct. Start with whichever feels stable, and stick with it for a few weeks before you judge it.
+A [2017 review](https://pubmed.ncbi.nlm.nih.gov/28570490/) of the studies on both found that same split. Neither one is more correct. Start with whichever feels stable, and stick with it for a few weeks before you judge it.
+
+## How deep should you squat?
+
+Aim for your hip crease at about knee level or lower, as deep as you can go with your whole foot down and your back in the same position. In a [10-week study of 17 men](https://pubmed.ncbi.nlm.nih.gov/31230110/), full squats grew the glutes about 7% and half squats about 2%. The inner thighs grew more from full squats too. The quads grew about the same either way, and the hamstrings didn't grow in either group, so do a [Romanian deadlift](/exercises/romanian-deadlift/) for those.
 
 ## Can your knees go past your toes?
 
-Yes. When researchers blocked seven lifters' knees from moving forward, the load on the knees dropped by about a fifth, but the load on the hips rose roughly tenfold. Let your knees travel as far as they need to, as long as your heels stay down. The [moment arms guide](/guides/moment-arms/) explains why.
+Yes. When researchers [blocked seven lifters' knees](https://pubmed.ncbi.nlm.nih.gov/14636100/) from moving forward, the load on the knees dropped by about a fifth, but the load on the hips rose roughly tenfold. Let your knees travel as far as they need to, as long as your heels stay down. The [moment arms guide](/guides/moment-arms/) explains why.
 
 ## Four cues for every rep
 
@@ -70,6 +78,6 @@ Pain that's sharp, lasting or getting worse is a reason to stop and see a doctor
 
 ## Put it in a plan
 
-Squat twice a week for 3 sets of 6 to 10 in the [3-day full-body workout](/workouts/3-day-full-body/). To pick a weight, put a recent hard set in the [one-rep max calculator](/tools/one-rep-max/).
+Squat twice a week for 3 sets of 6 to 10 in the [3-day full-body workout](/workouts/3-day-full-body/). If a bigger max is the goal, work toward heavier sets over time: the 2026 American College of Sports Medicine review found the best strength gains [around 80% of your max or more, for 2 or 3 sets](https://pmc.ncbi.nlm.nih.gov/articles/PMC12965823/). To pick a weight, put a recent hard set in the [one-rep max calculator](/tools/one-rep-max/).
 
 Film one set of squats and Kedge, a strength coach app for iPhone and Apple Watch, gives you a form score, the one thing to fix and a cue for your next set. [See how Kedge adjusts your training](/features/adaptive-workouts/).

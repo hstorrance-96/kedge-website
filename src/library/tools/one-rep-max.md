@@ -5,6 +5,8 @@ description: "Free one-rep max calculator for squat, bench, deadlift and overhea
 card: "Turn one hard set into a max estimate and working weights."
 question: How do I estimate my one-rep max?
 date: 2026-12-23
+updated: 2026-12-23
+researched: 2026-12-23
 status: live
 crumb: One-rep max calculator
 related: /workouts/3-day-full-body/, /guides/progressive-overload/, /guides/moment-arms/
@@ -26,18 +28,18 @@ Lift 100 pounds for 6 reps and the estimate is 100 × (1 + 6 ÷ 30) = 120 pounds
 
 ## How accurate is it?
 
-It's an estimate, and sets of fewer reps usually land closer. The calculator takes 1 to 12 reps for that reason.
+It's an estimate, and sets of fewer reps usually land closer. A [2026 paper that looked back at the older studies](https://arxiv.org/abs/2603.17495) says accuracy slips above about 10 reps. The calculator stops at 12 for that reason.
 
-The lift matters too. A 2024 analysis of 269 studies found that at 80% of their max, people managed about 9 reps on the bench press and about 13 on the leg press. The formula is the same for every lift here, so read the result with this in mind:
+The lift matters too. A [2024 analysis of 269 studies](https://pmc.ncbi.nlm.nih.gov/articles/PMC10933212/) found that at 80% of their max, people managed about 9 reps on the bench press and about 13 on the leg press. The formula is the same for every lift here, so read the result with this in mind:
 
 | Lift | How to read the number |
 |---|---|
 | Bench press | The best studied. Sets of 9 or more can read a little high |
 | Back squat | Legs often grind out extra reps, so high-rep sets can read high |
-| Deadlift | In a study of untrained students, formulas guessed too low |
+| Deadlift | In a 1997 study of 67 untrained students, all seven formulas tested guessed too low |
 | Overhead press | Little research. Use sets of 3 to 6 |
 
-People differ a lot as well, so your own log beats any formula.
+People differ a lot as well. At that same 80%, it's common for two lifters to be a few reps apart, so your own log beats any formula.
 
 Your estimate can also move from week to week with sleep, food and how well you know the lift. Use the trend, not one day's number.
 

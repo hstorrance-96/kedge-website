@@ -6,6 +6,8 @@ author: Hunter Torrance
 crumb: Moment arms
 card: "The one idea that explains most lifting form, without the physics class."
 date: 2026-12-23
+updated: 2026-12-23
+researched: 2026-12-23
 checked: 2026-12-23
 related: /exercises/barbell-back-squat/, progressive-overload, /tools/one-rep-max/
 sources:
@@ -38,7 +40,7 @@ Say there's 225 pounds on the bar and it sits 10 inches in front of your hips. L
 
 ## Why the middle of your foot matters
 
-When you stand with a heavy bar, you balance over the middle of your foot. Mark Rippetoe, who wrote Starting Strength, builds his whole approach to barbell form on this: a heavy bar should start over mid-foot and travel in a straight vertical line above it. Any drift forward or back is effort spent on balance instead of on the lift. The heavier the bar, the less drift you can get away with.
+When you stand with a heavy bar, you balance over the middle of your foot. Mark Rippetoe, who wrote Starting Strength, [builds his whole approach to barbell form on this](https://startingstrength.com/article/the-mechanics-of-barbell-training): a heavy bar should start over mid-foot and travel in a straight vertical line above it. Any drift forward or back is effort spent on balance instead of on the lift. The heavier the bar, the less drift you can get away with.
 
 You can check it yourself. Film a set from the side and picture a line going straight up from your shoelaces. The bar should stay close to it.
 
@@ -48,11 +50,11 @@ In a squat the bar stays over your foot, so your hips end up behind it and your 
 
 <!--MOMENT_SQUAT-->
 
-This is what separates the two common bar positions. With a **low bar** you lean more and your hips go further back. With a **high bar** you stay more upright. A 2017 review found low bar brings in more of the glutes, inner thighs and lower back, and high bar brings in more of the quads.
+This is what separates the two common bar positions. With a **low bar** you lean more and your hips go further back. With a **high bar** you stay more upright. A [2017 review](https://pubmed.ncbi.nlm.nih.gov/28570490/) found low bar brings in more of the glutes, inner thighs and lower back, and high bar brings in more of the quads.
 
 Rippetoe argues low bar is the better choice for getting strong, because it uses more muscle and lets you lift more. Many lifters do squat more that way. That doesn't make high bar wrong. If it's more comfortable or you want bigger quads, use it.
 
-**What about knees past your toes?** One small study put a board in front of lifters' feet so their knees couldn't travel forward. The load on the knees dropped by about a fifth. The load on the hips went up roughly tenfold. The work didn't disappear. It moved. Seven men is a tiny study, but the lesson holds up: let your knees go where they need to go for the bar to stay over your foot.
+**What about knees past your toes?** One [small study](https://pubmed.ncbi.nlm.nih.gov/14636100/) put a board in front of lifters' feet so their knees couldn't travel forward. The load on the knees dropped by about a fifth. The load on the hips went up roughly tenfold. The work didn't disappear. It moved. Seven men is a tiny study, so don't lean on the exact numbers. The practical advice is simple: let your knees go where they need to go for the bar to stay over your foot.
 
 **Cue to use:** keep the bar over your shoelaces.
 
@@ -62,19 +64,19 @@ The deadlift is where moment arms are easiest to feel. Your hips are behind the 
 
 <!--MOMENT_DEADLIFT-->
 
-A bar that starts out over your toes has to be dragged back before it goes up, and that's wasted effort. As the bar rises and your chest comes up, the distance shrinks. That's why the top half usually feels easier than the first few inches.
+A bar that starts out over your toes [swings back before it goes up](https://startingstrength.com/article/pulling-mechanics-hip-position), and that's wasted effort. As the bar rises and your chest comes up, the distance shrinks. That's why the top half usually feels easier than the first few inches.
 
-Does sumo shorten the distance? Partly. Sumo lifters stand with a more upright back, and conventional lifters move the bar 25 to 40% further. But a study of lifters at a national powerlifting meet found no clear difference at the hips. A 2025 study found conventional did load the hips more. Pick the one you can do well.
+Does sumo shorten the distance? Partly. Sumo lifters stand with a more upright back, and conventional lifters move the bar 25 to 40% further. But a [study of lifters at a national powerlifting meet](https://pubmed.ncbi.nlm.nih.gov/10912892/) found no clear difference at the hips. A [2025 study of 30 trained men](https://pmc.ncbi.nlm.nih.gov/articles/PMC12148905/) found conventional did ask more of the muscles that straighten the hips. Pick the one you can do well.
 
 **Cue to use:** bar over mid-foot, about an inch from your shins, and drag it up your legs. The full setup is in [how to deadlift](/exercises/deadlift/).
 
 ## Bench press: why the bar moves in a curve
 
-On the bench there's no foot to balance over. What matters is how far the bar sits from your shoulders. At your chest, that distance is at its longest. As you press up and slightly back toward your face, it shrinks. In a 1989 study of heavy benches, it got shorter the whole way up.
+On the bench there's no foot to balance over. What matters is how far the bar sits from your shoulders. At your chest, that distance is at its longest. As you press up and slightly back toward your face, it shrinks. In a [1989 study of heavy benches](https://pubmed.ncbi.nlm.nih.gov/2779404/), it got shorter the whole way up.
 
 So press up and back, not straight up. And if you always get stuck a few inches off your chest, you're normal. That same study found the sticking point wasn't caused by the leverage getting worse there, so getting stuck isn't proof your form is wrong.
 
-Grip width changes things a little. In 14 trained men, medium and wide grips beat a narrow one by about 5 kilos.
+Grip width changes things a little. In [14 trained men](https://pmc.ncbi.nlm.nih.gov/articles/PMC7862765/), medium and wide grips beat a narrow one by about 5 kilos.
 
 **Cue to use:** touch your lower chest, then press up and back until the bar is over your shoulders. More in [how to bench press](/exercises/bench-press/).
 
