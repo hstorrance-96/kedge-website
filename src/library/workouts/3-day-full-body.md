@@ -9,6 +9,7 @@ status: live
 author: Hunter Torrance
 crumb: 3-day full-body workout
 updated: 2026-12-23
+researched: 2026-12-23
 related: /exercises/barbell-back-squat/, /guides/missed-workout/, /guides/progressive-overload/, /tools/one-rep-max/
 sources:
   - Schoenfeld et al. (2016), effects of resistance training frequency on muscle hypertrophy, a systematic review and meta-analysis, Sports Medicine | https://pubmed.ncbi.nlm.nih.gov/27102172/
@@ -58,9 +59,9 @@ Lift three days a week with a rest day between: squat and bench on day A, deadli
 
 ## Why it's set up this way
 
-- **Each muscle gets trained more than once.** A 2016 review found that training a muscle twice a week built more than training it once, with the same total work. Newer and bigger reviews credit the total weekly sets more than the number of days. The American College of Sports Medicine's 2026 review [found no difference in growth when the weekly work was equal](https://pmc.ncbi.nlm.nih.gov/articles/PMC12965823/). Either way, three full-body days make it easier to fit the sets in.
-- **The big lifts get long rests.** Trained men who rested three minutes gained more strength than men who rested one.
-- **You stop short of failure.** Across 55 studies, strength gains were about the same whether or not people pushed close to failure.
+- **Each muscle gets trained more than once.** A [2016 review](https://pubmed.ncbi.nlm.nih.gov/27102172/) found that training a muscle twice a week built more than training it once, with the same total work. Newer and bigger reviews credit the total weekly sets more than the number of days. The American College of Sports Medicine's 2026 review [found no difference in growth when the weekly work was equal](https://pmc.ncbi.nlm.nih.gov/articles/PMC12965823/). Either way, three full-body days make it easier to fit the sets in.
+- **The big lifts get long rests.** In an [eight-week study](https://pubmed.ncbi.nlm.nih.gov/26605807/), trained men who rested three minutes gained more strength than men who rested one. Other studies are [more mixed](/guides/rest-between-sets/), so take your time on the heavy sets.
+- **You stop short of failure.** Across [55 studies](https://sportrxiv.org/index.php/server/preprint/view/295), strength gains were about the same whether or not people pushed close to failure. Muscle growth did improve closer to it, so push the last set of the small lifts harder.
 
 ## How heavy should you start?
 

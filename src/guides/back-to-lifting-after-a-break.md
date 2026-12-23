@@ -4,7 +4,8 @@ description: Back in the gym after weeks off? How much strength you've actually 
 card: "How much strength you've really lost, and how much weight to take off."
 date: 2026-11-30
 updated: 2026-12-23
-checked: 2026-12-18
+researched: 2026-12-23
+checked: 2026-12-23
 related: missed-workout, progressive-overload, lifting-after-bad-sleep
 sources:
   - McMaster et al. (2013), strength and power retention in trained athletes, Sports Medicine | https://pubmed.ncbi.nlm.nih.gov/23529287/
@@ -15,15 +16,15 @@ After one to four weeks off, start at 80 to 90% of your old weights and do fewer
 
 ## What you've actually lost
 
-A review of trained athletes found strength holds up for about three weeks without training, then starts dropping faster after that. A much bigger analysis, pooling 103 studies, landed in the same place: short breaks barely dent you, long ones cost more.
+A [review of trained athletes](https://pubmed.ncbi.nlm.nih.gov/23529287/) found strength holds up for about three weeks without training, then drops faster after that. Across its studies, where the average break was about seven weeks, people lost about 14.5% of their strength. A bigger [analysis of 103 studies](https://onlinelibrary.wiley.com/doi/10.1111/sms.12047) also found that the longer you stop, the more you lose. In both, it's the long breaks that cost you.
 
-And it comes back quicker than it took to build. In a 2024 study from Finland, people trained for ten weeks, stopped completely for ten weeks, then started again. It took them about five weeks to get back to where they'd been. Strength also held up better than muscle size during the break. They were new lifters, so your numbers will differ, but the direction is good news.
+And it comes back quicker than it took to build. In a [2024 study from Finland](https://pubmed.ncbi.nlm.nih.gov/39364857/), people trained for ten weeks, stopped completely for ten weeks, then started again. It took them about five weeks to get back to where they'd been. Strength also held up better than muscle size during the break. They were new lifters, so your numbers will differ, but the direction is good news.
 
 ## How much to take off
 
-If you've barely lost strength after two weeks, why take weight off at all? Because your muscles aren't used to the work anymore. The lighter weights are there to keep you from getting so sore you skip the next session.
+If you've barely lost strength after two weeks, why take weight off at all? Because your muscles may not be used to the work anymore. The lighter weights are there to keep you from getting so sore you skip the next session.
 
-Rough numbers, based on how long you were out:
+These are my rough numbers, not from a study, based on how long you were out:
 
 - **Under a week:** nothing. Pick up where you left off.
 - **One to two weeks:** about 90%. That 205 bench becomes 185.
@@ -34,9 +35,9 @@ Treat these as a starting point. If 165 flies up on the first set, go to 175 on 
 
 ## Go easy the first week
 
-Getting hurt isn't the usual problem coming back. Getting so sore you can't sit down on Wednesday and skip the next two sessions is.
+The mistake I'd worry about most is doing your full old workout on day one, then being so sore you can't sit down on Wednesday and skip the next two sessions.
 
-So for week one, do about two thirds to three quarters of your normal sets. If you usually do 4 sets, do 3. Stop every set with two or three good reps left. And stick with the lifts you already know. New exercises are what make you walk funny for days.
+So for week one, do about two thirds to three quarters of your normal sets. If you usually do 4 sets, do 3. Stop every set with two or three good reps left. And stick with the lifts you already know. New exercises tend to make you sorer.
 
 By week two or three you can usually go back to full sets.
 

@@ -4,6 +4,7 @@ description: Building a home or garage gym for strength? The equipment that matt
 card: "The equipment that matters, and how to progress with limited weights."
 date: 2026-11-30
 updated: 2026-12-23
+researched: 2026-12-23
 checked: 2026-12-23
 related: progressive-overload, moment-arms, back-to-lifting-after-a-break
 sources:
@@ -29,23 +30,23 @@ You need a barbell, plates, a rack with safeties and a flat bench. That's enough
 
 ## What to skip
 
-Cable machines, leg press, most single-purpose gadgets. Nice to have. Not needed. A bar, some dumbbells and a pull-up bar train everything.
+Cable machines, leg press, most single-purpose gadgets. Nice to have. Not needed. A bar, some dumbbells and a pull-up bar cover every big muscle group.
 
 ## Can you build muscle with light weights?
 
-Yes. Reviews that compared light and heavy training, with every set taken to failure, found muscle growth was about the same. Strength was different: heavier weights built more of it.
+Yes. A [2021 review of 28 studies](https://pmc.ncbi.nlm.nih.gov/articles/PMC8126497/) compared light, medium and heavy weights, with every set taken to failure. Muscle growth was about the same. Strength was different: sets of 15 or fewer built more of it than lighter, longer sets. The heaviest sets, 8 reps or fewer, came out best on average, but the gap over medium weights was too small to be sure of. An [earlier review](https://pubmed.ncbi.nlm.nih.gov/28834797/) found the same split: similar growth, more strength from heavier weights.
 
 | Your goal | What it means for your garage |
 |---|---|
 | Bigger muscles | Dumbbells work, even for 15 to 30 reps, if the last reps are a fight |
-| A bigger squat or bench | You need a bar and enough plates to train at 8 reps or fewer |
+| A bigger squat or bench | You need a bar and enough plates to make sets of 8 or fewer hard |
 
 ## When you run out of weight
 
 It'll happen first with dumbbells. Your set tops out at 50s and goblet squats with a 50 start feeling easy. You don't have to stop getting stronger:
 
 - **Add reps** before weight. The [progressive overload guide](/guides/progressive-overload/) covers how.
-- **Slow the lowering.** Three seconds down makes a light weight harder to finish. It isn't magic: a review found muscle grew about the same with reps anywhere from half a second to 8 seconds long. Use it to make the set hard, and don't go slower than that.
+- **Slow the lowering.** Three seconds down makes a light weight harder to finish. It isn't magic: a [2015 review](https://pubmed.ncbi.nlm.nih.gov/25601394/) found muscle grew about the same with reps anywhere from half a second to 8 seconds long. Use it to make the set hard, and don't go slower than that.
 - **Pause at the bottom.** Two seconds in the hole of a squat is humbling.
 - **Go one side at a time.** Split squats and one-arm rows make the same dumbbell a lot harder.
 
