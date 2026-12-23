@@ -585,11 +585,27 @@ h1, h2, h3 { line-height: 1.02; }
 .calc fieldset span { display: flex; align-items: center; justify-content: center; height: 52px; border: 1px solid #8A8E94; border-radius: 10px; background: #fff; }
 .calc fieldset input:checked + span { background: var(--ink); border-color: var(--ink); color: #fff; }
 .calc fieldset input:focus-visible + span { outline: 3px solid var(--blue); outline-offset: 3px; }
+.calc .lift-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; margin-top: 8px; }
+.calc .lift-grid label { position: relative; display: block; }
+.calc .lift-grid span { text-align: center; line-height: 1.15; min-height: 52px; height: 100%; padding: 6px; }
+.calc .plate-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(64px, 1fr)); gap: 8px; margin-top: 8px; }
+.calc .plate-grid label { position: relative; display: block; }
+.calc .bar-pic { display: flex; align-items: center; gap: 3px; min-height: 124px; margin-top: 14px; padding-left: 28px; overflow-x: auto; background: linear-gradient(#8A8E94, #8A8E94) left center / 100% 10px no-repeat; }
+.calc .bar-pic i { flex: none; display: flex; align-items: center; justify-content: center; width: 34px; border-radius: 6px; background: var(--ink); color: #fff; font: 700 14px/1 var(--body); }
+.doc ul.guide-list { padding-left: 0; }
+.doc .hub-more a { margin-right: 14px; }
+.doc .calc-step { margin: 24px 0 12px; font-weight: 600; font-size: 16px; }
+.doc .calc h3 { margin: 24px 0 8px; font: 700 19px/1.3 var(--body); }
+.doc .calc-tip { margin: 12px 0 0; font-size: 16px; }
+.doc .calc-warm { margin: 0; font-size: 17px; }
+.doc .calc-warm .work { font-weight: 700; }
+.doc .calc-list { list-style: none; margin: 0; padding: 0; }
+.doc .calc-list li { display: flex; justify-content: space-between; gap: 16px; margin: 0; padding: 8px 0; border-bottom: 1px solid #C6C8C1; }
 .doc .calc-error { margin: 0; color: var(--red); font-weight: 600; }
 .doc .calc-max { margin: 8px 0 4px; font-size: 16px; }
 .doc .calc-max strong { display: block; font: 900 64px/1.05 var(--display); color: var(--ink); }
 .doc .calc-note { margin: 10px 0 0; font-size: 15px; color: var(--graphite); }
-@media (max-width: 560px) { .calc { padding: 18px 16px; } .calc-row { gap: 12px; } }
+@media (max-width: 560px) { .calc .lift-grid { grid-template-columns: 1fr 1fr; } .calc { padding: 18px 16px; } .calc-row { gap: 12px; } }
 </style><script defer src="https://cloud.umami.is/script.js" data-website-id="c7f8feaa-1248-434c-9dfb-aab343dc529a"></script>
 <script defer src="/count.js?v=2"></script>
 </head>
@@ -659,7 +675,9 @@ h1, h2, h3 { line-height: 1.02; }
       <a href="/support/">Support</a>
       <a href="/guides/">Guides</a>
       <a href="/features/adaptive-workouts/">How Kedge adjusts</a>
-      <a href="/tools/one-rep-max/">1RM calculator</a>
+      <a href="/workouts/">Workouts</a>
+      <a href="/exercises/">Exercises</a>
+      <a href="/tools/">Calculators</a>
       <a href="/compare/">Compare apps</a>
       <a href="/#faq">FAQ</a>
       <a href="/ambassadors/">Ambassadors</a>

@@ -3,11 +3,13 @@ title: Is a 30-minute strength workout enough?
 description: Only have half an hour to lift? How to build a 30-minute strength workout around one main lift, what to pair, what to cut, and how often to train.
 card: "Main lift, one pair, done. How to get stronger in half an hour."
 date: 2026-12-06
-updated: 2026-12-18
+updated: 2026-12-23
 checked: 2026-12-18
 related: progressive-overload, missed-workout, home-gym-strength-training
 sources:
   - Iversen et al. (2021), No time to lift? Designing time-efficient training programs for strength and hypertrophy, a narrative review, Sports Medicine | https://pmc.ncbi.nlm.nih.gov/articles/PMC8449772/
+  - Schoenfeld et al. (2016), longer rest between sets and strength and size in trained men, J Strength Cond Res | https://pubmed.ncbi.nlm.nih.gov/26605807/
+  - Singer et al. (2024), rest between sets and muscle growth, a systematic review with meta-analysis, Frontiers in Sports and Active Living | https://www.frontiersin.org/articles/10.3389/fspor.2024.1429789/full
 ---
 Yes. Thirty minutes is enough to get stronger if you spend most of it on one big barbell or dumbbell lift, pair two smaller lifts after it, and do that three times a week. Two days works too if you add a set and stay a few minutes longer. What makes a session run to 75 minutes is usually the stuff you can cut: long general warm-ups, five kinds of curls, and scrolling between sets.
 
@@ -22,7 +24,7 @@ That's good news for short sessions. Nobody needs 20 sets a day. You need enough
 One main lift, then one pair. Here's the shape I'd use, with real numbers for someone whose best squat is about 245 for 5:
 
 - **Minutes 0 to 6, warm-up sets.** Empty bar for 8, 135 for 5, 185 for 3, 205 for 1. That's your warm-up. No treadmill first.
-- **Minutes 6 to 18, main lift.** Squat 3 sets of 5 at 225, about three minutes of rest between sets. Rest here is the part people rush, and it's the part that lets set three look like set one.
+- **Minutes 6 to 18, main lift.** Squat 3 sets of 5 at 225, about three minutes of rest between sets. Rest here is the part people rush, and it's the part that lets set three look like set one. In an eight-week study of trained men, resting three minutes built more strength than resting one. The [rest guide](/guides/rest-between-sets/) covers each lift.
 - **Minutes 18 to 28, the pair.** Dumbbell bench press and a chest-supported row, back to back: a set of press, a set of row, rest a minute, repeat for three rounds.
 - **Minutes 28 to 30.** Write down what you did, so next time you know what to add.
 
@@ -41,7 +43,7 @@ Two works too. If you can only reliably make two, do two, and add a fourth set t
 
 ## Should you superset to save time?
 
-For the small lifts, yes. For the main lift, no. The same review found that supersets, drop sets and rest-pause sets roughly cut training time in half, but that they're probably better for building muscle size than for building strength. Heavy squats and deadlifts need full rest to stay heavy. Bench and rows, or presses and pull-ups, work different muscles, so pairing them costs you very little.
+For the small lifts, yes. For the main lift, no. The same review found that supersets, drop sets and rest-pause sets roughly cut training time in half, but that they're probably better for building muscle size than for building strength. Heavy squats and deadlifts need full rest to stay heavy. Bench and rows, or presses and pull-ups, work different muscles, so pairing them costs you very little. For muscle growth, a 2024 review found a small benefit to resting more than a minute and nothing clear past 90 seconds. When you alternate two lifts, each muscle gets about that much rest while the other one works.
 
 What I wouldn't pair: anything that makes your grip or lower back tired before a heavy pull. Rows before deadlifts is a bad trade.
 

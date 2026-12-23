@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>One-Rep Max Calculator (1RM) in Pounds or Kilos | Kedge</title>
-<meta name="description" content="Free one-rep max calculator. Enter a weight and reps in pounds or kilos to estimate your 1RM, and get working weights for sets of 3, 5, 8, 10 and 12.">
+<title>One-Rep Max Calculator: Squat, Bench, Deadlift, Press | Kedge</title>
+<meta name="description" content="Free one-rep max calculator for squat, bench, deadlift and overhead press. Get your estimated max, working weights and warm-up sets in pounds or kilos.">
 <meta name="theme-color" content="#E6E7E2">
 <meta name="apple-itunes-app" content="app-id=6843314894">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
@@ -13,15 +13,15 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Kedge">
 <meta property="og:url" content="https://kedge.fit/tools/one-rep-max/">
-<meta property="og:title" content="One-Rep Max Calculator (1RM) in Pounds or Kilos | Kedge">
-<meta property="og:description" content="Free one-rep max calculator. Enter a weight and reps in pounds or kilos to estimate your 1RM, and get working weights for sets of 3, 5, 8, 10 and 12.">
+<meta property="og:title" content="One-Rep Max Calculator: Squat, Bench, Deadlift, Press | Kedge">
+<meta property="og:description" content="Free one-rep max calculator for squat, bench, deadlift and overhead press. Get your estimated max, working weights and warm-up sets in pounds or kilos.">
 <meta property="og:image" content="https://kedge.fit/og.png?v=8">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="Kedge: Train the day you actually have. A bench press set adjusting from 225 to 205 after missed reps.">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="One-Rep Max Calculator (1RM) in Pounds or Kilos | Kedge">
-<meta name="twitter:description" content="Free one-rep max calculator. Enter a weight and reps in pounds or kilos to estimate your 1RM, and get working weights for sets of 3, 5, 8, 10 and 12.">
+<meta name="twitter:title" content="One-Rep Max Calculator: Squat, Bench, Deadlift, Press | Kedge">
+<meta name="twitter:description" content="Free one-rep max calculator for squat, bench, deadlift and overhead press. Get your estimated max, working weights and warm-up sets in pounds or kilos.">
 <meta name="twitter:image" content="https://kedge.fit/og.png?v=8">
 <!--ROBOTS-->
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -520,7 +520,7 @@ h1, h2, h3 { line-height: 1.02; }
   .hero .store-btn, .hero .signup, .hero .form-note, .hero .optin, .hero .offer, .hero .founder-deal, .hero .fine, .hero .founder { order: 3; }
 }
 </style>
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebApplication","name":"One-rep max calculator","description":"Free one-rep max calculator. Enter a weight and reps in pounds or kilos to estimate your 1RM, and get working weights for sets of 3, 5, 8, 10 and 12.","url":"https://kedge.fit/tools/one-rep-max/","applicationCategory":"HealthApplication","operatingSystem":"Any","isAccessibleForFree":true,"publisher":{"@id":"https://kedge.fit/#org"}},{"@type":"Organization","@id":"https://kedge.fit/#org","name":"Kedge Fit","url":"https://kedge.fit/","logo":"https://kedge.fit/apple-touch-icon.png"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Kedge","item":"https://kedge.fit/"},{"@type":"ListItem","position":2,"name":"One-rep max calculator","item":"https://kedge.fit/tools/one-rep-max/"}]}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebApplication","name":"One-rep max calculator","description":"Free one-rep max calculator for squat, bench, deadlift and overhead press. Get your estimated max, working weights and warm-up sets in pounds or kilos.","url":"https://kedge.fit/tools/one-rep-max/","applicationCategory":"HealthApplication","operatingSystem":"Any","isAccessibleForFree":true,"publisher":{"@id":"https://kedge.fit/#org"}},{"@type":"Organization","@id":"https://kedge.fit/#org","name":"Kedge Fit","url":"https://kedge.fit/","logo":"https://kedge.fit/apple-touch-icon.png"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Kedge","item":"https://kedge.fit/"},{"@type":"ListItem","position":2,"name":"Tools","item":"https://kedge.fit/tools/"},{"@type":"ListItem","position":3,"name":"One-rep max calculator","item":"https://kedge.fit/tools/one-rep-max/"}]}]}</script>
 <style>
 .doc .meta { color: var(--graphite); font-size: 15px; margin: 0 0 32px; }
 .doc .lede { font-size: 21px; }
@@ -585,11 +585,27 @@ h1, h2, h3 { line-height: 1.02; }
 .calc fieldset span { display: flex; align-items: center; justify-content: center; height: 52px; border: 1px solid #8A8E94; border-radius: 10px; background: #fff; }
 .calc fieldset input:checked + span { background: var(--ink); border-color: var(--ink); color: #fff; }
 .calc fieldset input:focus-visible + span { outline: 3px solid var(--blue); outline-offset: 3px; }
+.calc .lift-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; margin-top: 8px; }
+.calc .lift-grid label { position: relative; display: block; }
+.calc .lift-grid span { text-align: center; line-height: 1.15; min-height: 52px; height: 100%; padding: 6px; }
+.calc .plate-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(64px, 1fr)); gap: 8px; margin-top: 8px; }
+.calc .plate-grid label { position: relative; display: block; }
+.calc .bar-pic { display: flex; align-items: center; gap: 3px; min-height: 124px; margin-top: 14px; padding-left: 28px; overflow-x: auto; background: linear-gradient(#8A8E94, #8A8E94) left center / 100% 10px no-repeat; }
+.calc .bar-pic i { flex: none; display: flex; align-items: center; justify-content: center; width: 34px; border-radius: 6px; background: var(--ink); color: #fff; font: 700 14px/1 var(--body); }
+.doc ul.guide-list { padding-left: 0; }
+.doc .hub-more a { margin-right: 14px; }
+.doc .calc-step { margin: 24px 0 12px; font-weight: 600; font-size: 16px; }
+.doc .calc h3 { margin: 24px 0 8px; font: 700 19px/1.3 var(--body); }
+.doc .calc-tip { margin: 12px 0 0; font-size: 16px; }
+.doc .calc-warm { margin: 0; font-size: 17px; }
+.doc .calc-warm .work { font-weight: 700; }
+.doc .calc-list { list-style: none; margin: 0; padding: 0; }
+.doc .calc-list li { display: flex; justify-content: space-between; gap: 16px; margin: 0; padding: 8px 0; border-bottom: 1px solid #C6C8C1; }
 .doc .calc-error { margin: 0; color: var(--red); font-weight: 600; }
 .doc .calc-max { margin: 8px 0 4px; font-size: 16px; }
 .doc .calc-max strong { display: block; font: 900 64px/1.05 var(--display); color: var(--ink); }
 .doc .calc-note { margin: 10px 0 0; font-size: 15px; color: var(--graphite); }
-@media (max-width: 560px) { .calc { padding: 18px 16px; } .calc-row { gap: 12px; } }
+@media (max-width: 560px) { .calc .lift-grid { grid-template-columns: 1fr 1fr; } .calc { padding: 18px 16px; } .calc-row { gap: 12px; } }
 </style><script defer src="https://cloud.umami.is/script.js" data-website-id="c7f8feaa-1248-434c-9dfb-aab343dc529a"></script>
 <script defer src="/count.js?v=2"></script>
 </head>
@@ -605,32 +621,45 @@ h1, h2, h3 { line-height: 1.02; }
 
 <main class="doc">
   <div class="wrap">
-    <nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="/">Kedge</a></li><li aria-current="page">One-rep max calculator</li></ol></nav>
+    <nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="/">Kedge</a></li><li><a href="/tools/">Tools</a></li><li aria-current="page">One-rep max calculator</li></ol></nav>
 <h1>One-rep max calculator</h1>
 <p class="meta">By Kedge · Last updated December 23, 2026</p>
-<p class="lede">Enter a recent hard set to estimate the most you could lift once. You don't have to test a real max to get a useful number.</p>
+<p class="lede">Pick a lift, then enter a recent hard set. You'll get an estimated max, weights for your next workout and the warm-up sets to get there. You don't have to test a real max.</p>
 <form class="calc" id="orm" novalidate>
-  <div class="calc-row">
-    <label for="orm-weight">Weight lifted<input id="orm-weight" type="text" inputmode="decimal" autocomplete="off" value="100" aria-describedby="orm-error"></label>
-    <fieldset><legend>Unit</legend><div class="units">
-      <label><input type="radio" name="orm-unit" value="lb" checked><span>lb</span></label>
-      <label><input type="radio" name="orm-unit" value="kg"><span>kg</span></label>
-    </div></fieldset>
+  <fieldset class="lifts"><legend>1. Pick your lift</legend><div class="lift-grid">
+    <label><input type="radio" name="orm-lift" value="squat"><span>Squat</span></label>
+    <label><input type="radio" name="orm-lift" value="bench"><span>Bench press</span></label>
+    <label><input type="radio" name="orm-lift" value="deadlift"><span>Deadlift</span></label>
+    <label><input type="radio" name="orm-lift" value="press"><span>Overhead press</span></label>
+  </div></fieldset>
+  <div id="orm-entry" hidden>
+    <p class="calc-step">2. Enter a recent hard set of <span id="orm-name">squats</span></p>
+    <div class="calc-row">
+      <label for="orm-weight">Weight lifted<input id="orm-weight" type="text" inputmode="decimal" autocomplete="off" aria-describedby="orm-error"></label>
+      <fieldset><legend>Unit</legend><div class="units">
+        <label><input type="radio" name="orm-unit" value="lb" checked><span>lb</span></label>
+        <label><input type="radio" name="orm-unit" value="kg"><span>kg</span></label>
+      </div></fieldset>
+    </div>
+    <div class="calc-row">
+      <label for="orm-reps">Reps you did<input id="orm-reps" type="text" inputmode="numeric" autocomplete="off" aria-describedby="orm-error"></label>
+      <label for="orm-left">Reps you had left<select id="orm-left"><option value="0">None</option><option>1</option><option>2</option><option>3</option><option>4</option></select></label>
+    </div>
+    <p class="calc-error" id="orm-error" role="alert"></p>
   </div>
-  <div class="calc-row">
-    <label for="orm-reps">Reps you did<input id="orm-reps" type="text" inputmode="numeric" autocomplete="off" value="6" aria-describedby="orm-error"></label>
-    <label for="orm-left">Reps you had left<select id="orm-left"><option value="0">None</option><option>1</option><option>2</option><option>3</option><option>4</option></select></label>
+  <div class="calc-out" id="orm-out" hidden>
+    <p class="calc-max" aria-live="polite"><span id="orm-title">Estimated squat max</span> <strong id="orm-max"></strong> <span id="orm-other"></span></p>
+    <p class="calc-tip" id="orm-tip"></p>
+    <h3>Weights for your next workout</h3>
+    <table><thead><tr><th scope="col">For sets of</th><th scope="col">All out</th><th scope="col">With 2 reps left</th></tr></thead><tbody id="orm-table"></tbody></table>
+    <h3>Warm-up for a set of 5</h3>
+    <ol class="calc-warm" id="orm-warm"></ol>
+    <p class="calc-note">Weights are rounded down to the nearest <span id="orm-step">5 lb</span>.</p>
   </div>
-  <p class="calc-error" id="orm-error" role="alert"></p>
-  <div class="calc-out" id="orm-out">
-    <p class="calc-max" aria-live="polite">Estimated one-rep max <strong id="orm-max">120 lb</strong> <span id="orm-other">about 54.4 kg</span></p>
-    <table><thead><tr><th scope="col">For sets of</th><th scope="col">Most you could lift</th><th scope="col">With 2 reps left</th></tr></thead>
-    <tbody id="orm-table"><tr><td>3</td><td>105 lb</td><td>100 lb</td></tr><tr><td>5</td><td>100 lb</td><td>95 lb</td></tr><tr><td>8</td><td>90 lb</td><td>90 lb</td></tr><tr><td>10</td><td>90 lb</td><td>85 lb</td></tr><tr><td>12</td><td>85 lb</td><td>80 lb</td></tr></tbody></table>
-    <p class="calc-note">Working weights are rounded down to the nearest <span id="orm-step">5 lb</span>.</p>
-  </div>
-  <noscript><p>The numbers above are for 100 lb × 6. Turn on JavaScript to use your own, or use the formula below.</p></noscript>
+  <div class="calc-out" id="orm-all" hidden><h3>Your lifts so far</h3><ul class="calc-list" id="orm-list"></ul><p class="calc-note" id="orm-total"></p></div>
+  <noscript><p>This calculator needs JavaScript. You can use the formula below instead.</p></noscript>
 </form>
-<script defer src="/tools/one-rep-max/calc.js?v=1"></script>
+<script defer src="/tools/one-rep-max/calc.js?v=3"></script>
 
 
 <h2>How it works</h2>
@@ -638,14 +667,42 @@ h1, h2, h3 { line-height: 1.02; }
 <p><strong>Estimated max = weight × (1 + reps ÷ 30)</strong></p>
 <p>Lift 100 pounds for 6 reps and the estimate is 100 × (1 + 6 ÷ 30) = 120 pounds. If you had reps left, they're added to the reps you did, because a set of 6 with 2 left is worth about a set of 8. A single rep with nothing left is your max, so the formula isn't used.</p>
 <h2>How accurate is it?</h2>
-<p>It's an estimate, and sets of fewer reps usually land closer. Past 10 reps, endurance starts to matter as much as strength, so treat the result as a rough guide. The calculator takes 1 to 12 reps for that reason.</p>
+<p>It's an estimate, and sets of fewer reps usually land closer. The calculator takes 1 to 12 reps for that reason.</p>
+<p>The lift matters too. A 2024 analysis of 269 studies found that at 80% of their max, people managed about 9 reps on the bench press and about 13 on the leg press. The formula is the same for every lift here, so read the result with this in mind:</p>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>Lift</th>
+<th>How to read the number</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Bench press</td>
+<td>The best studied. Sets of 9 or more can read a little high</td>
+</tr>
+<tr>
+<td>Back squat</td>
+<td>Legs often grind out extra reps, so high-rep sets can read high</td>
+</tr>
+<tr>
+<td>Deadlift</td>
+<td>In a study of untrained students, formulas guessed too low</td>
+</tr>
+<tr>
+<td>Overhead press</td>
+<td>Little research. Use sets of 3 to 6</td>
+</tr>
+</tbody>
+</table></div>
+<p>People differ a lot as well, so your own log beats any formula.</p>
 <p>Your estimate can also move from week to week with sleep, food and how well you know the lift. Use the trend, not one day's number.</p>
 <h2>What to do with the number</h2>
 <p>Use the working weights as a starting point, and leave a couple of reps in the tank. A good first use is picking weights for the <a href="/workouts/3-day-full-body/">3-day full-body workout</a>. When all your sets reach the top of the rep range, <a href="/guides/progressive-overload/">add a little weight</a>.</p>
 <p>Trying a real one-rep max is optional. If you do, warm up well, use safety bars or a spotter, and stop if your form breaks down.</p>
 <div class="try"><p>Kedge, a strength coach app for iPhone and Apple Watch, works out this estimate from the sets you log and uses it when it picks your weights. <a href="/features/adaptive-workouts/">See how Kedge adjusts your training</a>.</p><a class="btn" href="https://apps.apple.com/app/id6843314894" data-cta="tools-end" data-dest="app-store">Get Kedge on the App Store</a><p class="more">7-day free trial, then $19.99/mo or $149.99/yr. Cancel anytime.</p></div>
-<nav class="related" aria-label="More guides"><h2>Keep reading</h2><ul><li><a href="/workouts/3-day-full-body/">3-day full-body workout: a complete week</a></li><li><a href="/exercises/barbell-back-squat/">How to do a barbell back squat</a></li><li><a href="/guides/progressive-overload/">Progressive overload: how to keep getting stronger</a></li></ul><p><a href="/guides/">All guides</a></p></nav>
-
+<nav class="related" aria-label="More guides"><h2>Keep reading</h2><ul><li><a href="/workouts/3-day-full-body/">3-day full-body workout: a complete week</a></li><li><a href="/guides/progressive-overload/">Progressive overload: how to keep getting stronger</a></li><li><a href="/guides/moment-arms/">Moment arms: why the same weight can feel heavier</a></li></ul><p><a href="/guides/">All guides</a></p></nav>
+<div class="sources"><h2>Sources</h2><ul><li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC10933212/" rel="nofollow noopener">Nuzzo et al. (2024), maximal number of repetitions at percentages of the one repetition maximum, a meta-regression, Sports Medicine</a></li><li><a href="https://arxiv.org/abs/2603.17495" rel="nofollow noopener">A 2026 preprint reviewing one-rep max formulas, including LeSuer et al. (1997) on the bench press, squat and deadlift</a></li></ul></div>
 <p class="meta" style="margin-top:32px">General information, not medical advice.</p>
   </div>
 </main>
@@ -662,7 +719,9 @@ h1, h2, h3 { line-height: 1.02; }
       <a href="/support/">Support</a>
       <a href="/guides/">Guides</a>
       <a href="/features/adaptive-workouts/">How Kedge adjusts</a>
-      <a href="/tools/one-rep-max/">1RM calculator</a>
+      <a href="/workouts/">Workouts</a>
+      <a href="/exercises/">Exercises</a>
+      <a href="/tools/">Calculators</a>
       <a href="/compare/">Compare apps</a>
       <a href="/#faq">FAQ</a>
       <a href="/ambassadors/">Ambassadors</a>

@@ -3,22 +3,25 @@ title: How to get back into lifting after a break
 description: Back in the gym after weeks off? How much strength you've actually lost, how much weight to take off, and how to rebuild without being wrecked by soreness.
 card: "How much strength you've really lost, and how much weight to take off."
 date: 2026-11-30
-updated: 2026-12-18
+updated: 2026-12-23
 checked: 2026-12-18
 related: missed-workout, progressive-overload, lifting-after-bad-sleep
 sources:
   - McMaster et al. (2013), strength and power retention in trained athletes, Sports Medicine | https://pubmed.ncbi.nlm.nih.gov/23529287/
+  - Halonen et al. (2024), does taking a break matter, continuous vs periodic resistance training, Scandinavian Journal of Medicine & Science in Sports | https://pubmed.ncbi.nlm.nih.gov/39364857/
   - Bosquet et al. (2013), effect of training cessation on muscular performance, a meta-analysis of 103 studies | https://onlinelibrary.wiley.com/doi/10.1111/sms.12047
 ---
-You were benching 205 for 5 before the flu, the trip, the new baby, whatever it was. Three weeks later you walk back in and wonder if you're starting over. You're not. You've lost a lot less than it feels like.
+After one to four weeks off, start at 80 to 90% of your old weights and do fewer sets for the first week. You were benching 205 for 5 before the flu, the trip, the new baby, whatever it was. Three weeks later you walk back in and wonder if you're starting over. You're not. You've lost a lot less than it feels like.
 
 ## What you've actually lost
 
 A review of trained athletes found strength holds up for about three weeks without training, then starts dropping faster after that. A much bigger analysis, pooling 103 studies, landed in the same place: short breaks barely dent you, long ones cost more.
 
-And it comes back quicker than it took to build. Your body remembers the movement, and muscle you've built before regrows faster the second time.
+And it comes back quicker than it took to build. In a 2024 study from Finland, people trained for ten weeks, stopped completely for ten weeks, then started again. It took them about five weeks to get back to where they'd been. Strength also held up better than muscle size during the break. They were new lifters, so your numbers will differ, but the direction is good news.
 
 ## How much to take off
+
+If you've barely lost strength after two weeks, why take weight off at all? Because your muscles aren't used to the work anymore. The lighter weights are there to keep you from getting so sore you skip the next session.
 
 Rough numbers, based on how long you were out:
 

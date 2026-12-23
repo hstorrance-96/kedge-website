@@ -8,7 +8,12 @@ date: 2026-12-23
 status: live
 author: Hunter Torrance
 crumb: 3-day full-body workout
+updated: 2026-12-23
 related: /exercises/barbell-back-squat/, /guides/missed-workout/, /guides/progressive-overload/, /tools/one-rep-max/
+sources:
+  - Schoenfeld et al. (2016), effects of resistance training frequency on muscle hypertrophy, a systematic review and meta-analysis, Sports Medicine | https://pubmed.ncbi.nlm.nih.gov/27102172/
+  - Schoenfeld et al. (2016), longer rest between sets and strength and size in trained men, J Strength Cond Res | https://pubmed.ncbi.nlm.nih.gov/26605807/
+  - Robinson et al. (2024), proximity to failure, strength gain and muscle growth, a series of meta-regressions, Sports Medicine | https://sportrxiv.org/index.php/server/preprint/view/295
 ---
 Lift three days a week with a rest day between: squat and bench on day A, deadlift and overhead press on day B, squat and bench again on day C. Each day adds a pull and some smaller work. That covers every big muscle group more than once a week and leaves four days for the rest of your life.
 
@@ -25,18 +30,18 @@ Lift three days a week with a rest day between: squat and bench on day A, deadli
 | Exercise | Sets × reps | Rest |
 |---|---|---|
 | [Barbell back squat](/exercises/barbell-back-squat/) | 3 × 6–10 | 2–3 min |
-| Bench press | 3 × 6–10 | 2–3 min |
-| Barbell row | 3 × 8–12 | 90 sec |
-| Romanian deadlift | 2 × 8–12 | 90 sec |
+| [Bench press](/exercises/bench-press/) | 3 × 6–10 | 2–3 min |
+| [Barbell row](/exercises/barbell-row/) | 3 × 8–12 | 90 sec |
+| [Romanian deadlift](/exercises/romanian-deadlift/) | 2 × 8–12 | 90 sec |
 | Plank | 3 × 30–45 sec | 60 sec |
 
 ## Day B: deadlift and overhead press
 
 | Exercise | Sets × reps | Rest |
 |---|---|---|
-| Deadlift | 3 × 5–8 | 3 min |
-| Overhead press | 3 × 6–10 | 2–3 min |
-| Pull-up | 3 × 6–12 | 90 sec |
+| [Deadlift](/exercises/deadlift/) | 3 × 5–8 | 3 min |
+| [Overhead press](/exercises/overhead-press/) | 3 × 6–10 | 2–3 min |
+| [Pull-up](/exercises/pull-up/) | 3 × 6–12 | 90 sec |
 | Walking lunge | 2 × 8–12 each leg | 90 sec |
 | Dumbbell curl | 3 × 8–12 | 60 sec |
 
@@ -45,10 +50,16 @@ Lift three days a week with a rest day between: squat and bench on day A, deadli
 | Exercise | Sets × reps | Rest |
 |---|---|---|
 | [Barbell back squat](/exercises/barbell-back-squat/) | 3 × 6–10 | 2–3 min |
-| Bench press | 3 × 6–10 | 2–3 min |
-| Pull-up | 3 × 6–12 | 90 sec |
+| [Bench press](/exercises/bench-press/) | 3 × 6–10 | 2–3 min |
+| [Pull-up](/exercises/pull-up/) | 3 × 6–12 | 90 sec |
 | Bulgarian split squat | 2 × 8–12 each leg | 90 sec |
 | Standing calf raise | 3 × 10–15 | 60 sec |
+
+## Why it's set up this way
+
+- **Each muscle gets trained more than once.** A 2016 review found that training a muscle twice a week built more than training it once, with the same total work.
+- **The big lifts get long rests.** Trained men who rested three minutes gained more strength than men who rested one.
+- **You stop short of failure.** Across 55 studies, strength gains were about the same whether or not people pushed close to failure.
 
 ## How heavy should you start?
 

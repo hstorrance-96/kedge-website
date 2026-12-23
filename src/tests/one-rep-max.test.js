@@ -16,3 +16,14 @@ test("bad entries are refused", () => {
   assert.notEqual(c.check(901, 5, 0, "kg"), "");
 });
 test("reads what people type", () => { assert.equal(c.parse(" 62.5 "), 62.5); assert.equal(c.parse("62,5"), 62.5); for (const t of ["", "abc", "1e3", "5 lb"]) assert.ok(Number.isNaN(c.parse(t))); });
+test("warm-up climbs to the working weight", () => {
+  assert.deepEqual(c.warmUp("squat", 225, "lb"), [[45, 8], [135, 5], [180, 3], [200, 1]]);
+  assert.deepEqual(c.warmUp("deadlift", 300, "lb"), [[150, 5], [210, 3], [255, 1]]);
+  assert.deepEqual(c.warmUp("bench", 100, "kg"), [[20, 8], [60, 5], [80, 3], [90, 1]]);
+});
+test("warm-up never goes under the bar, repeats a weight or reaches the working weight", () => {
+  for (const lift of Object.keys(c.LIFTS)) for (const unit of ["lb", "kg"]) for (let w = 0; w <= 700; w += 2.5) {
+    let last = 0;
+    for (const [x] of c.warmUp(lift, w, unit)) { assert.ok(x >= (unit === "kg" ? 20 : 45) && x > last && x < w, `${lift} ${w} ${unit}: ${x}`); last = x; }
+  }
+});

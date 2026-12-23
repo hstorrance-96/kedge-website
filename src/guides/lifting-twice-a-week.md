@@ -3,13 +3,14 @@ title: Is lifting twice a week enough to build muscle?
 description: Yes, if both days are full-body and the weekly sets add up. What the research says about lifting twice a week, plus a two-day plan with the sets counted.
 card: "What two sessions a week can build, and how to set them up."
 date: 2026-12-14
-updated: 2026-12-18
+updated: 2026-12-23
 checked: 2026-12-18
 related: progressive-overload, missed-workout, home-gym-strength-training
 sources:
   - Schoenfeld et al. (2016), effects of resistance training frequency on measures of muscle hypertrophy, a systematic review and meta-analysis, Sports Medicine | https://pubmed.ncbi.nlm.nih.gov/27102172/
   - Grgic et al. (2018), effect of resistance training frequency on gains in muscular strength, a systematic review and meta-analysis, Sports Medicine | https://link.springer.com/10.1007/s40279-018-0872-x
   - Iversen et al. (2021), No time to lift? Designing time-efficient training programs for strength and hypertrophy, a narrative review, Sports Medicine | https://pmc.ncbi.nlm.nih.gov/articles/PMC8449772/
+  - Robinson et al. (2024), proximity to failure, strength gain and muscle growth, a series of meta-regressions, Sports Medicine | https://sportrxiv.org/index.php/server/preprint/view/295
 ---
 Yes. Lifting twice a week is enough to build muscle and get stronger, as long as both sessions train your whole body, the sets are hard, and you keep adding weight or reps over time. The research on training schedules points the same way: how much work you do in a week matters more than how many days you spread it over. Two days isn't the fastest way to progress, but it works, and it's a schedule you can keep with a job and a baby.
 
@@ -29,7 +30,7 @@ So a two-day lifter gives up some volume, not some special effect of being in th
 
 At least 4 hard sets per muscle group per week, and that's a floor to stay above, not a target to stop at. That number comes from a 2021 review on time-efficient strength training, which recommends a minimum of 4 weekly sets per muscle group with weights you could lift about 6 to 15 times. The same review says weekly volume is more important than training frequency.
 
-"Hard" is doing the work in that sentence. A set you end with five reps left doesn't count the same as one you end with one or two left.
+"Hard" is doing the work in that sentence. A 2024 analysis of 55 studies found muscle growth improved as sets were pushed closer to failure, so a set you end with five reps left doesn't count the same as one you end with one or two left. For strength alone, how close you got mattered much less.
 
 ## What should a two-day lifting plan look like?
 
@@ -71,6 +72,6 @@ Don't cram both days into one giant session. Do the day you missed next, then ca
 
 ## When is twice a week not enough?
 
-When you've lifted for years and your main lifts haven't moved in a couple of months despite good sleep and steady effort. At that point you probably need more weekly sets than two sessions can comfortably hold. Add a set to the lifts that are stuck first. If the sessions get so long you start skipping them, that's the sign to find a third day, even a short one.
+When you've lifted for years and your main lifts haven't moved in a couple of months despite good sleep and steady effort. At that point you probably need more weekly sets than two sessions can comfortably hold. Add a set to the lifts that are stuck first. If the sessions get so long you start skipping them, that's the sign to find a third day, even a short one. The [full body or split guide](/guides/full-body-vs-split/) helps you pick what comes next.
 
 Kedge, a strength coach app for iPhone® and Apple Watch®, builds a two-day week on its general fitness plan as two full-body workouts, A and B, each with a lower-body lift, a press and a pull. Short on time, it trims the session to the minutes you have, cutting accessories first and never taking a main lift below two sets, and if you miss a day it asks whether to do it today, move it or skip it. iPhone and Apple Watch are trademarks of Apple Inc., registered in the U.S. and other countries.

@@ -115,11 +115,27 @@ LIBRARY_CSS = """<style>
 .calc fieldset span { display: flex; align-items: center; justify-content: center; height: 52px; border: 1px solid #8A8E94; border-radius: 10px; background: #fff; }
 .calc fieldset input:checked + span { background: var(--ink); border-color: var(--ink); color: #fff; }
 .calc fieldset input:focus-visible + span { outline: 3px solid var(--blue); outline-offset: 3px; }
+.calc .lift-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; margin-top: 8px; }
+.calc .lift-grid label { position: relative; display: block; }
+.calc .lift-grid span { text-align: center; line-height: 1.15; min-height: 52px; height: 100%; padding: 6px; }
+.calc .plate-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(64px, 1fr)); gap: 8px; margin-top: 8px; }
+.calc .plate-grid label { position: relative; display: block; }
+.calc .bar-pic { display: flex; align-items: center; gap: 3px; min-height: 124px; margin-top: 14px; padding-left: 28px; overflow-x: auto; background: linear-gradient(#8A8E94, #8A8E94) left center / 100% 10px no-repeat; }
+.calc .bar-pic i { flex: none; display: flex; align-items: center; justify-content: center; width: 34px; border-radius: 6px; background: var(--ink); color: #fff; font: 700 14px/1 var(--body); }
+.doc ul.guide-list { padding-left: 0; }
+.doc .hub-more a { margin-right: 14px; }
+.doc .calc-step { margin: 24px 0 12px; font-weight: 600; font-size: 16px; }
+.doc .calc h3 { margin: 24px 0 8px; font: 700 19px/1.3 var(--body); }
+.doc .calc-tip { margin: 12px 0 0; font-size: 16px; }
+.doc .calc-warm { margin: 0; font-size: 17px; }
+.doc .calc-warm .work { font-weight: 700; }
+.doc .calc-list { list-style: none; margin: 0; padding: 0; }
+.doc .calc-list li { display: flex; justify-content: space-between; gap: 16px; margin: 0; padding: 8px 0; border-bottom: 1px solid #C6C8C1; }
 .doc .calc-error { margin: 0; color: var(--red); font-weight: 600; }
 .doc .calc-max { margin: 8px 0 4px; font-size: 16px; }
 .doc .calc-max strong { display: block; font: 900 64px/1.05 var(--display); color: var(--ink); }
 .doc .calc-note { margin: 10px 0 0; font-size: 15px; color: var(--graphite); }
-@media (max-width: 560px) { .calc { padding: 18px 16px; } .calc-row { gap: 12px; } }
+@media (max-width: 560px) { .calc .lift-grid { grid-template-columns: 1fr 1fr; } .calc { padding: 18px 16px; } .calc-row { gap: 12px; } }
 </style>"""
 
 # The one button on every inner page: where it goes, what it says and the price line under it, from src/cta.json.
@@ -128,8 +144,30 @@ CTA = json.loads((pathlib.Path(__file__).parent / "cta.json").read_text())
 # Library pages: src/library/<section>/<slug>.md -> /<section>/<slug>/. "status: draft" pages aren't built at all,
 # except with KEDGE_DRAFTS=1 for a local look (then hidden from search and left out of the sitemap).
 SECTIONS = ("workouts", "exercises", "features", "tools")
+# A section with enough pages gets its own list page at /<section>/: name, page title, description, heading, first line.
+HUBS = {
+    "exercises": ("Exercises", "Barbell Exercise Guides: Form, Cues and Mistakes",
+                  "Step-by-step guides to the main lifts: squat, bench press, deadlift, overhead press, rows and pull-ups, with cues, common mistakes and swaps.",
+                  "Exercise guides", "How to do each lift, what usually goes wrong, and what to do instead if you can't do it."),
+    "workouts": ("Workouts", "Free Workout Plans: Full Body, Upper/Lower, Dumbbell",
+                 "Free strength workout plans with every set, rep and rest time. Pick by the days you have: 3-day full body, 4-day upper/lower or dumbbells only.",
+                 "Workout plans", "Complete weeks you can start today. Pick the one that matches the days and equipment you really have."),
+    "tools": ("Tools", "Free Lifting Calculators: One-Rep Max and Plates",
+              "Free lifting calculators: estimate your one-rep max by lift, get working weights and warm-up sets, and see which plates to load on each side.",
+              "Lifting calculators", "Quick answers for the gym floor. Free, no account, and nothing you type is sent anywhere."),
+}
 NEEDED = ("title", "description", "card", "question", "date", "status", "crumb", "related")
-WIDGETS = {"<!--ONE_REP_MAX-->": "one-rep-max.html", "<!--SQUAT_DIAGRAM-->": "squat-diagram.html"}
+WIDGETS = {"<!--ONE_REP_MAX-->": "one-rep-max.html", "<!--SQUAT_DIAGRAM-->": "squat-diagram.html",
+           "<!--MOMENT_BAG-->": "moment-bag.html", "<!--MOMENT_SQUAT-->": "moment-squat.html",
+           "<!--MOMENT_DEADLIFT-->": "moment-deadlift.html", "<!--PLATES-->": "plate-calculator.html"}
+
+
+def _widgets(body_html):
+    for mark, name in WIDGETS.items():
+        if mark in body_html:
+            body_html = body_html.replace(mark, (pathlib.Path(__file__).parent / "widgets" / name).read_text())
+    return body_html
+
 
 UMAMI_ID = "c7f8feaa-1248-434c-9dfb-aab343dc529a"   # same public ID as src/template.html
 
@@ -184,7 +222,8 @@ def crumbs(items):
 def _md(text):
     """Markdown with tables; a table wider than a phone scrolls inside its own box."""
     out = markdown.markdown(text, extensions=["tables"])
-    return out.replace("<table>", '<div class="scroll"><table>').replace("</table>", "</table></div>")
+    body = out.replace("<table>", '<div class="scroll"><table>').replace("</table>", "</table></div>")
+    return re.sub(r">(\d+) (sec|min)</td>", ">\\1\u00a0\\2</td>", body)
 
 
 def library(root, drafts=False):
@@ -271,7 +310,7 @@ def guide_deck(root):
 
 def _author(meta):
     """The author for Google: the person named in the header's `author:` line, or Kedge."""
-    return {"@type": "Person", "name": meta["author"], "url": f"{SITE}/about/"} if meta.get("author") else {"@id": f"{SITE}/#org"}
+    return {"@type": "Person", "@id": f"{SITE}/about/#hunter", "name": meta["author"], "url": f"{SITE}/about/"} if meta.get("author") else {"@id": f"{SITE}/#org"}
 
 
 def _byline(meta, when):
@@ -331,7 +370,13 @@ def build(shell, root, fill, support_extra):
                 "press": "Kedge press kit: key facts, the founder, logos and the press contact for the strength coach for iPhone and Apple Watch.",
                 "giveaway": "Official rules for Kedge's free-year giveaway on Instagram and TikTok: US residents 18+, ends December 31, 2026. No purchase necessary.",
                 "about": "Why Kedge exists: a strength coach for iPhone and Apple Watch, started by a Detroit powerlifter, that plans your lifting around a busy life."}[slug]
-        _write(root, f"/{slug}/", page(shell, f"{title} | Kedge", desc, f"/{slug}/", body))
+        ld = None
+        if slug == "about":
+            ld = {"@context": "https://schema.org", "@graph": [
+                {"@type": "AboutPage", "url": f"{SITE}/about/", "name": title, "mainEntity": {"@id": f"{SITE}/about/#hunter"}},
+                {"@type": "Person", "@id": f"{SITE}/about/#hunter", "name": "Hunter Torrance", "url": f"{SITE}/about/",
+                 "jobTitle": "Founder", "worksFor": {"@id": f"{SITE}/#org"}}, ORG]}
+        _write(root, f"/{slug}/", page(shell, f"{title} | Kedge", desc, f"/{slug}/", body, ld))
         urls.append((f"{SITE}/{slug}/", None))
 
     # Founder price page (Hunter, Dec 18): src/founder-price.md -> /founder-price/. The offer ends January 19, 2027.
@@ -386,7 +431,7 @@ def build(shell, root, fill, support_extra):
         paras = md.strip().split("\n\n")
         # The last paragraph is the Kedge line; it gets its own box with a link to try it.
         main_md, kedge = "\n\n".join(paras[:-1]), paras[-1]
-        body_html = _md(main_md)
+        body_html = _widgets(_md(main_md))
         body_html = body_html.replace("<p>", '<p class="lede">', 1)
         src = ""
         if meta["sources"]:
@@ -461,15 +506,13 @@ def build(shell, root, fill, support_extra):
     for meta, path, md, section in lib:
         paras = md.strip().split("\n\n")
         body_html = _md("\n\n".join(paras[:-1])).replace("<p>", '<p class="lede">', 1)
-        for mark, name in WIDGETS.items():
-            if mark in body_html:
-                body_html = body_html.replace(mark, (root / "widgets" / name).read_text())
+        body_html = _widgets(body_html)
         src = ""
         if meta["sources"]:
             src = '<div class="sources"><h2>Sources</h2><ul>' + "".join(
                 f'<li><a href="{html.escape(u, quote=True)}" rel="nofollow noopener">{html.escape(l)}</a></li>'
                 for l, u in meta["sources"]) + "</ul></div>"
-        trail, trail_ld = crumbs([("Kedge", "/"), (meta["crumb"], path)])
+        trail, trail_ld = crumbs([("Kedge", "/")] + ([(HUBS[section][0], f"/{section}/")] if section in HUBS else []) + [(meta["crumb"], path)])
         body = (f'{trail}<h1>{html.escape(meta["title"])}</h1>\n'
                 f'<p class="meta">{_byline(meta, None)}</p>\n{body_html}\n'
                 f'<div class="try">{markdown.markdown(paras[-1])}{cta_button(section + "-end")}'
@@ -496,6 +539,25 @@ def build(shell, root, fill, support_extra):
         else:
             urls.append((SITE + path, meta.get("updated", meta["date"])))
         _write(root, path, out)
+
+    for section, (name, title, desc, h1, lede) in HUBS.items():
+        live = [(m, p) for m, p, _, sec in lib if sec == section and m["status"] == "live"]
+        if not live:
+            continue
+        trail, trail_ld = crumbs([("Kedge", "/"), (name, f"/{section}/")])
+        lis = "\n".join(f'<li><a href="{p}">{html.escape(m["title"])}</a><p>{html.escape(m["card"])}</p></li>' for m, p in live)
+        more = " ".join(f'<a href="/{o}/">{HUBS[o][0]}</a>' for o in HUBS if o != section)
+        body = (f'{trail}<h1>{h1}</h1>\n<p class="lede">{lede}</p>\n<ul class="guide-list">\n{lis}\n</ul>\n'
+                f'<p class="hub-more">Also on Kedge: {more} <a href="/guides/">Guides</a></p>\n'
+                f'<div class="try"><p>Kedge, a strength coach app for iPhone and Apple Watch, puts all of this into one plan and changes it when your week does. '
+                f'<a href="/features/adaptive-workouts/">See how Kedge adjusts your week</a>.</p>{cta_button(section + "-list")}'
+                f'<p class="more">{html.escape(CTA["fine_print"])}</p></div>')
+        ld = {"@context": "https://schema.org", "@graph": [
+            {"@type": "CollectionPage", "name": h1, "description": desc, "url": f"{SITE}/{section}/", "publisher": {"@id": f"{SITE}/#org"},
+             "mainEntity": {"@type": "ItemList", "itemListElement": [
+                 {"@type": "ListItem", "position": i, "url": SITE + p, "name": m["title"]} for i, (m, p) in enumerate(live, 1)]}}, ORG, trail_ld]}
+        _write(root, f"/{section}/", page(shell, f"{title} | Kedge", desc, f"/{section}/", body, ld, "website", GUIDE_CSS + COMPARE_CSS + LIBRARY_CSS))
+        urls.append((f"{SITE}/{section}/", max(m.get("updated", m["date"]) for m, _ in live)))
 
     guides.sort(key=lambda g: (g[2], g[0]["title"]), reverse=True)
     items = "\n".join(f'<li><a href="{p}">{html.escape(m["title"])}</a><p>{html.escape(m["description"])}</p></li>'

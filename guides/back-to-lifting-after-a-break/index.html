@@ -520,7 +520,7 @@ h1, h2, h3 { line-height: 1.02; }
   .hero .store-btn, .hero .signup, .hero .form-note, .hero .optin, .hero .offer, .hero .founder-deal, .hero .fine, .hero .founder { order: 3; }
 }
 </style>
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Article","headline":"How to get back into lifting after a break","description":"Back in the gym after weeks off? How much strength you've actually lost, how much weight to take off, and how to rebuild without being wrecked by soreness.","datePublished":"2026-11-30","dateModified":"2026-12-18","author":{"@id":"https://kedge.fit/#org"},"publisher":{"@id":"https://kedge.fit/#org"},"mainEntityOfPage":"https://kedge.fit/guides/back-to-lifting-after-a-break/","image":"https://kedge.fit/og.png"},{"@type":"Organization","@id":"https://kedge.fit/#org","name":"Kedge Fit","url":"https://kedge.fit/","logo":"https://kedge.fit/apple-touch-icon.png"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Kedge","item":"https://kedge.fit/"},{"@type":"ListItem","position":2,"name":"Guides","item":"https://kedge.fit/guides/"},{"@type":"ListItem","position":3,"name":"How to get back into lifting after a break","item":"https://kedge.fit/guides/back-to-lifting-after-a-break/"}]}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Article","headline":"How to get back into lifting after a break","description":"Back in the gym after weeks off? How much strength you've actually lost, how much weight to take off, and how to rebuild without being wrecked by soreness.","datePublished":"2026-11-30","dateModified":"2026-12-23","author":{"@id":"https://kedge.fit/#org"},"publisher":{"@id":"https://kedge.fit/#org"},"mainEntityOfPage":"https://kedge.fit/guides/back-to-lifting-after-a-break/","image":"https://kedge.fit/og.png"},{"@type":"Organization","@id":"https://kedge.fit/#org","name":"Kedge Fit","url":"https://kedge.fit/","logo":"https://kedge.fit/apple-touch-icon.png"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Kedge","item":"https://kedge.fit/"},{"@type":"ListItem","position":2,"name":"Guides","item":"https://kedge.fit/guides/"},{"@type":"ListItem","position":3,"name":"How to get back into lifting after a break","item":"https://kedge.fit/guides/back-to-lifting-after-a-break/"}]}]}</script>
 <style>
 .doc .meta { color: var(--graphite); font-size: 15px; margin: 0 0 32px; }
 .doc .lede { font-size: 21px; }
@@ -585,11 +585,27 @@ h1, h2, h3 { line-height: 1.02; }
 .calc fieldset span { display: flex; align-items: center; justify-content: center; height: 52px; border: 1px solid #8A8E94; border-radius: 10px; background: #fff; }
 .calc fieldset input:checked + span { background: var(--ink); border-color: var(--ink); color: #fff; }
 .calc fieldset input:focus-visible + span { outline: 3px solid var(--blue); outline-offset: 3px; }
+.calc .lift-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; margin-top: 8px; }
+.calc .lift-grid label { position: relative; display: block; }
+.calc .lift-grid span { text-align: center; line-height: 1.15; min-height: 52px; height: 100%; padding: 6px; }
+.calc .plate-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(64px, 1fr)); gap: 8px; margin-top: 8px; }
+.calc .plate-grid label { position: relative; display: block; }
+.calc .bar-pic { display: flex; align-items: center; gap: 3px; min-height: 124px; margin-top: 14px; padding-left: 28px; overflow-x: auto; background: linear-gradient(#8A8E94, #8A8E94) left center / 100% 10px no-repeat; }
+.calc .bar-pic i { flex: none; display: flex; align-items: center; justify-content: center; width: 34px; border-radius: 6px; background: var(--ink); color: #fff; font: 700 14px/1 var(--body); }
+.doc ul.guide-list { padding-left: 0; }
+.doc .hub-more a { margin-right: 14px; }
+.doc .calc-step { margin: 24px 0 12px; font-weight: 600; font-size: 16px; }
+.doc .calc h3 { margin: 24px 0 8px; font: 700 19px/1.3 var(--body); }
+.doc .calc-tip { margin: 12px 0 0; font-size: 16px; }
+.doc .calc-warm { margin: 0; font-size: 17px; }
+.doc .calc-warm .work { font-weight: 700; }
+.doc .calc-list { list-style: none; margin: 0; padding: 0; }
+.doc .calc-list li { display: flex; justify-content: space-between; gap: 16px; margin: 0; padding: 8px 0; border-bottom: 1px solid #C6C8C1; }
 .doc .calc-error { margin: 0; color: var(--red); font-weight: 600; }
 .doc .calc-max { margin: 8px 0 4px; font-size: 16px; }
 .doc .calc-max strong { display: block; font: 900 64px/1.05 var(--display); color: var(--ink); }
 .doc .calc-note { margin: 10px 0 0; font-size: 15px; color: var(--graphite); }
-@media (max-width: 560px) { .calc { padding: 18px 16px; } .calc-row { gap: 12px; } }
+@media (max-width: 560px) { .calc .lift-grid { grid-template-columns: 1fr 1fr; } .calc { padding: 18px 16px; } .calc-row { gap: 12px; } }
 </style><script defer src="https://cloud.umami.is/script.js" data-website-id="c7f8feaa-1248-434c-9dfb-aab343dc529a"></script>
 <script defer src="/count.js?v=2"></script>
 </head>
@@ -607,12 +623,13 @@ h1, h2, h3 { line-height: 1.02; }
   <div class="wrap">
     <nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="/">Kedge</a></li><li><a href="/guides/">Guides</a></li><li aria-current="page">How to get back into lifting after a break</li></ol></nav>
 <h1>How to get back into lifting after a break</h1>
-<p class="meta">By Kedge · Last updated December 18, 2026 · Facts checked December 18, 2026</p>
-<p class="lede">You were benching 205 for 5 before the flu, the trip, the new baby, whatever it was. Three weeks later you walk back in and wonder if you're starting over. You're not. You've lost a lot less than it feels like.</p>
+<p class="meta">By Kedge · Last updated December 23, 2026 · Facts checked December 18, 2026</p>
+<p class="lede">After one to four weeks off, start at 80 to 90% of your old weights and do fewer sets for the first week. You were benching 205 for 5 before the flu, the trip, the new baby, whatever it was. Three weeks later you walk back in and wonder if you're starting over. You're not. You've lost a lot less than it feels like.</p>
 <h2>What you've actually lost</h2>
 <p>A review of trained athletes found strength holds up for about three weeks without training, then starts dropping faster after that. A much bigger analysis, pooling 103 studies, landed in the same place: short breaks barely dent you, long ones cost more.</p>
-<p>And it comes back quicker than it took to build. Your body remembers the movement, and muscle you've built before regrows faster the second time.</p>
+<p>And it comes back quicker than it took to build. In a 2024 study from Finland, people trained for ten weeks, stopped completely for ten weeks, then started again. It took them about five weeks to get back to where they'd been. Strength also held up better than muscle size during the break. They were new lifters, so your numbers will differ, but the direction is good news.</p>
 <h2>How much to take off</h2>
+<p>If you've barely lost strength after two weeks, why take weight off at all? Because your muscles aren't used to the work anymore. The lighter weights are there to keep you from getting so sore you skip the next session.</p>
 <p>Rough numbers, based on how long you were out:</p>
 <ul>
 <li><strong>Under a week:</strong> nothing. Pick up where you left off.</li>
@@ -631,7 +648,7 @@ h1, h2, h3 { line-height: 1.02; }
 <p>If the break was for an injury, surgery or an illness that kept you in bed, talk to your doctor or physical therapist before you load that area again. Sharp pain, or pain that gets worse as you train, means stop and get it looked at.</p>
 <div class="try"><p>After a week or more off, Kedge starts your first workout back with lighter weights and builds up from there, so you don't have to do this math yourself.</p><a class="btn" href="https://apps.apple.com/app/id6843314894" data-cta="guide-end" data-dest="app-store">Get Kedge on the App Store</a><p class="more">7-day free trial, then $19.99/mo or $149.99/yr. Cancel anytime. New here? <a href="/">See how Kedge plans around your week</a>.</p></div>
 <nav class="related" aria-label="More guides"><h2>Keep reading</h2><ul><li><a href="/guides/missed-workout/">Should you skip a missed workout or reschedule it?</a></li><li><a href="/guides/progressive-overload/">Progressive overload: how to keep getting stronger</a></li><li><a href="/guides/lifting-after-bad-sleep/">Should you lift after a bad night&#x27;s sleep?</a></li></ul><p><a href="/guides/">All guides</a></p></nav>
-<div class="sources"><h2>Sources</h2><ul><li><a href="https://pubmed.ncbi.nlm.nih.gov/23529287/" rel="nofollow noopener">McMaster et al. (2013), strength and power retention in trained athletes, Sports Medicine</a></li><li><a href="https://onlinelibrary.wiley.com/doi/10.1111/sms.12047" rel="nofollow noopener">Bosquet et al. (2013), effect of training cessation on muscular performance, a meta-analysis of 103 studies</a></li></ul></div>
+<div class="sources"><h2>Sources</h2><ul><li><a href="https://pubmed.ncbi.nlm.nih.gov/23529287/" rel="nofollow noopener">McMaster et al. (2013), strength and power retention in trained athletes, Sports Medicine</a></li><li><a href="https://pubmed.ncbi.nlm.nih.gov/39364857/" rel="nofollow noopener">Halonen et al. (2024), does taking a break matter, continuous vs periodic resistance training, Scandinavian Journal of Medicine &amp; Science in Sports</a></li><li><a href="https://onlinelibrary.wiley.com/doi/10.1111/sms.12047" rel="nofollow noopener">Bosquet et al. (2013), effect of training cessation on muscular performance, a meta-analysis of 103 studies</a></li></ul></div>
 <p class="meta" style="margin-top:32px">General information, not medical advice.</p>
   </div>
 </main>
@@ -648,7 +665,9 @@ h1, h2, h3 { line-height: 1.02; }
       <a href="/support/">Support</a>
       <a href="/guides/">Guides</a>
       <a href="/features/adaptive-workouts/">How Kedge adjusts</a>
-      <a href="/tools/one-rep-max/">1RM calculator</a>
+      <a href="/workouts/">Workouts</a>
+      <a href="/exercises/">Exercises</a>
+      <a href="/tools/">Calculators</a>
       <a href="/compare/">Compare apps</a>
       <a href="/#faq">FAQ</a>
       <a href="/ambassadors/">Ambassadors</a>
