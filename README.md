@@ -20,7 +20,8 @@ file's name is the address: `src/library/exercises/bench-press.md` becomes `kedg
    lists), `question` (the search it answers), `date`, `status`, `crumb` (short name) and `related` (whole paths,
    separated by commas). Optional: `seo_title`, `updated`, `checked`, `author` (a page Hunter puts his name to), `sources`, and `reviewed_by`, only once that
    trainer has read and signed off on the page.
-2. Write the page under the marks. The last paragraph is the Kedge line; it gets the button under it.
+2. Do the research pass in `src/RESEARCH.md` and set `researched:`. Publishing stops without it.
+   Then write the page under the marks. The last paragraph is the Kedge line; it gets the button under it.
 3. Keep `status: draft` while it's unfinished. Drafts are never put on the site.
 4. Look at it: `KEDGE_DRAFTS=1 python3 src/build.py`, then `python3 -m http.server` and open
    `localhost:8000/exercises/bench-press/`. Run `python3 src/build.py` again afterwards to take drafts back out.
