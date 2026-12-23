@@ -82,6 +82,31 @@ for f in ROOT.glob("src/library/*/*.md"):
         bad.append(f"{p}: live but not in the sitemap (rebuild)")
     if not live and (p in paths or (ROOT / p.strip("/") / "index.html").exists()):
         bad.append(f"{p}: a draft is on the site (rebuild without KEDGE_DRAFTS)")
+# The research standard (src/RESEARCH.md; Hunter, Dec 23, 2026)
+NOT_SOURCES = re.compile(r"//(www\.|m\.|old\.|en\.)*(google|bing|wikipedia|reddit|quora|medium|youtube|chatgpt|healthline|verywellfit|menshealth|scribd)\.", re.I)
+for f in [*ROOT.glob("src/guides/*.md"), *ROOT.glob("src/library/*/*.md")]:
+    kind = "guides" if f.parent.name == "guides" else f.parent.name
+    parts = f.read_text().split("---\n", 2)
+    if kind == "features" or len(parts) < 3 or re.search(r"^status:\s*draft", parts[1], re.M):
+        continue
+    page = f"/{kind}/{f.stem}/"
+    day = lambda key: (re.search(rf"^{key}:\s*(\S+)", parts[1], re.M) or [None, ""])[1]
+    links = [u.strip().rstrip("/") for u in re.findall(r"^  - .*\|(.*)$", parts[1], re.M)]
+    changed, faults = max(day("date"), day("updated")), []
+    if not day("researched"):
+        faults.append("no research pass")
+    elif day("researched") < changed:
+        faults.append("changed since its research pass")
+    need = 1 if kind == "tools" else 3
+    if len(links) < need or len(links) != len(re.findall(r"^  - ", parts[1], re.M)):
+        faults.append(f"needs at least {need} source(s), each with a link")
+    if need == 3 and sum(u in parts[2] for u in links) < 2:
+        faults.append("fewer than 2 sources linked in the text")
+    faults += [f"not a real source: {u}" for u in links if NOT_SOURCES.search(u)]
+    if faults and changed > "2026-12-23":
+        bad.append(f"{page}: {'; '.join(faults)} (see src/RESEARCH.md)")
+    elif faults:
+        notes.append(f"{page}: {'; '.join(faults)}")
 missing = (ROOT / "404.html").read_text() if (ROOT / "404.html").exists() else ""
 if "noindex" not in missing:
     bad.append("404.html: missing, or not hidden from search")

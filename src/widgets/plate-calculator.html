@@ -1,0 +1,18 @@
+<form class="calc" id="pc" novalidate>
+  <div class="calc-row">
+    <label for="pc-weight">Total weight<input id="pc-weight" type="text" inputmode="decimal" autocomplete="off" value="185" aria-describedby="pc-error"></label>
+    <fieldset><legend>Unit</legend><div class="units">
+      <label><input type="radio" name="pc-unit" value="lb" checked><span>lb</span></label>
+      <label><input type="radio" name="pc-unit" value="kg"><span>kg</span></label>
+    </div></fieldset>
+  </div>
+  <label for="pc-bar">Bar<select id="pc-bar"><option value="45">45 lb bar</option><option value="35">35 lb bar</option><option value="15">15 lb bar</option></select></label>
+  <fieldset class="lifts" style="margin-top:16px"><legend>Plates you have</legend><div class="plate-grid" id="pc-plates"></div></fieldset>
+  <p class="calc-error" id="pc-error" role="alert"></p>
+  <div class="calc-out" id="pc-out">
+    <p class="calc-max" aria-live="polite">Each side <strong id="pc-side">45 + 25</strong> <span id="pc-note">185 lb in total with the 45 lb bar</span></p>
+    <div class="bar-pic" id="pc-pic" aria-hidden="true"></div>
+  </div>
+  <noscript><p>This calculator needs JavaScript. The chart and the formula below work without it.</p></noscript>
+</form>
+<script defer src="/tools/plate-calculator/plates.js?v=1"></script>

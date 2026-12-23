@@ -66,7 +66,7 @@ A bar that starts out over your toes has to be dragged back before it goes up, a
 
 Does sumo shorten the distance? Partly. Sumo lifters stand with a more upright back, and conventional lifters move the bar 25 to 40% further. But a study of lifters at a national powerlifting meet found no clear difference at the hips. A 2025 study found conventional did load the hips more. Pick the one you can do well.
 
-**Cue to use:** bar over mid-foot, about an inch from your shins, and drag it up your legs.
+**Cue to use:** bar over mid-foot, about an inch from your shins, and drag it up your legs. The full setup is in [how to deadlift](/exercises/deadlift/).
 
 ## Bench press: why the bar moves in a curve
 
@@ -76,7 +76,7 @@ So press up and back, not straight up. And if you always get stuck a few inches 
 
 Grip width changes things a little. In 14 trained men, medium and wide grips beat a narrow one by about 5 kilos.
 
-**Cue to use:** touch your lower chest, then press up and back until the bar is over your shoulders.
+**Cue to use:** touch your lower chest, then press up and back until the bar is over your shoulders. More in [how to bench press](/exercises/bench-press/).
 
 ## Overhead press: get under it
 
@@ -84,7 +84,7 @@ At the top, the bar should be stacked over your shoulders, hips and mid-foot. Th
 
 The hard part is your head. If you push the bar around your face, it swings forward and your shoulders pay for it. Lean back a touch, press the bar close to your nose, then move your head and chest under it as it passes.
 
-**Cue to use:** keep it close to your face, then get under it.
+**Cue to use:** keep it close to your face, then get under it. More in [how to overhead press](/exercises/overhead-press/).
 
 ## When a long moment arm is the point
 

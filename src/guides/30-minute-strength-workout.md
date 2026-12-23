@@ -24,7 +24,7 @@ That's good news for short sessions. Nobody needs 20 sets a day. You need enough
 One main lift, then one pair. Here's the shape I'd use, with real numbers for someone whose best squat is about 245 for 5:
 
 - **Minutes 0 to 6, warm-up sets.** Empty bar for 8, 135 for 5, 185 for 3, 205 for 1. That's your warm-up. No treadmill first.
-- **Minutes 6 to 18, main lift.** Squat 3 sets of 5 at 225, about three minutes of rest between sets. Rest here is the part people rush, and it's the part that lets set three look like set one. In an eight-week study of trained men, resting three minutes built more strength than resting one.
+- **Minutes 6 to 18, main lift.** Squat 3 sets of 5 at 225, about three minutes of rest between sets. Rest here is the part people rush, and it's the part that lets set three look like set one. In an eight-week study of trained men, resting three minutes built more strength than resting one. The [rest guide](/guides/rest-between-sets/) covers each lift.
 - **Minutes 18 to 28, the pair.** Dumbbell bench press and a chest-supported row, back to back: a set of press, a set of row, rest a minute, repeat for three rounds.
 - **Minutes 28 to 30.** Write down what you did, so next time you know what to add.
 

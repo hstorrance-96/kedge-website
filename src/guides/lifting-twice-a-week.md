@@ -11,12 +11,15 @@ sources:
   - Grgic et al. (2018), effect of resistance training frequency on gains in muscular strength, a systematic review and meta-analysis, Sports Medicine | https://link.springer.com/10.1007/s40279-018-0872-x
   - Iversen et al. (2021), No time to lift? Designing time-efficient training programs for strength and hypertrophy, a narrative review, Sports Medicine | https://pmc.ncbi.nlm.nih.gov/articles/PMC8449772/
   - Robinson et al. (2024), proximity to failure, strength gain and muscle growth, a series of meta-regressions, Sports Medicine | https://sportrxiv.org/index.php/server/preprint/view/295
+  - American College of Sports Medicine (2026), position stand on resistance training for healthy adults, an overview of 137 systematic reviews, Med Sci Sports Exerc | https://pmc.ncbi.nlm.nih.gov/articles/PMC12965823/
 ---
 Yes. Lifting twice a week is enough to build muscle and get stronger, as long as both sessions train your whole body, the sets are hard, and you keep adding weight or reps over time. The research on training schedules points the same way: how much work you do in a week matters more than how many days you spread it over. Two days isn't the fastest way to progress, but it works, and it's a schedule you can keep with a job and a baby.
 
 ## Can you build muscle lifting twice a week?
 
 Yes, if each muscle gets worked in both sessions. A 2016 review in Sports Medicine pooled ten studies that compared how often people trained each muscle group. With the total work kept equal, training a muscle twice a week built more muscle than training it once. The authors concluded that the major muscle groups should be trained at least twice a week for the most growth, and said they couldn't tell from the data if three times beats two.
+
+Newer and bigger reviews credit the total weekly sets more than the number of days. The American College of Sports Medicine's 2026 review [found no difference in growth when the weekly work was equal](https://pmc.ncbi.nlm.nih.gov/articles/PMC12965823/), and it still recommends training every major muscle at least twice a week. Two full-body days do exactly that.
 
 That's why the split matters more than the day count. Two full-body sessions hit everything twice. A "chest day" and a "leg day" hit everything once, and that's the setup the review found came up short.
 
@@ -72,6 +75,6 @@ Don't cram both days into one giant session. Do the day you missed next, then ca
 
 ## When is twice a week not enough?
 
-When you've lifted for years and your main lifts haven't moved in a couple of months despite good sleep and steady effort. At that point you probably need more weekly sets than two sessions can comfortably hold. Add a set to the lifts that are stuck first. If the sessions get so long you start skipping them, that's the sign to find a third day, even a short one.
+When you've lifted for years and your main lifts haven't moved in a couple of months despite good sleep and steady effort. At that point you probably need more weekly sets than two sessions can comfortably hold. Add a set to the lifts that are stuck first. If the sessions get so long you start skipping them, that's the sign to find a third day, even a short one. The [full body or split guide](/guides/full-body-vs-split/) helps you pick what comes next.
 
 Kedge, a strength coach app for iPhone® and Apple Watch®, builds a two-day week on its general fitness plan as two full-body workouts, A and B, each with a lower-body lift, a press and a pull. Short on time, it trims the session to the minutes you have, cutting accessories first and never taking a main lift below two sets, and if you miss a day it asks whether to do it today, move it or skip it. iPhone and Apple Watch are trademarks of Apple Inc., registered in the U.S. and other countries.
