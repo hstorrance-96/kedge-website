@@ -29,7 +29,7 @@ Your estimate can also move from week to week with sleep, food and how well you 
 
 ## What to do with the number
 
-Use the working weights as a starting point, and leave a couple of reps in the tank. When all your sets reach the top of the rep range, [add a little weight](/guides/progressive-overload/).
+Use the working weights as a starting point, and leave a couple of reps in the tank. A good first use is picking weights for the [3-day full-body workout](/workouts/3-day-full-body/). When all your sets reach the top of the rep range, [add a little weight](/guides/progressive-overload/).
 
 Trying a real one-rep max is optional. If you do, warm up well, use safety bars or a spotter, and stop if your form breaks down.
 

@@ -18,7 +18,7 @@ file's name is the address: `src/library/exercises/bench-press.md` becomes `kedg
 1. Copy an existing file in the same folder and change the lines between the `---` marks. All of these are needed:
    `title` (the heading on the page), `description` (what Google shows, about 150 characters), `card` (one line for
    lists), `question` (the search it answers), `date`, `status`, `crumb` (short name) and `related` (whole paths,
-   separated by commas). Optional: `seo_title`, `updated`, `checked`, `sources`, and `reviewed_by`, only once that
+   separated by commas). Optional: `seo_title`, `updated`, `checked`, `author` (a page Hunter puts his name to), `sources`, and `reviewed_by`, only once that
    trainer has read and signed off on the page.
 2. Write the page under the marks. The last paragraph is the Kedge line; it gets the button under it.
 3. Keep `status: draft` while it's unfinished. Drafts are never put on the site.

@@ -5,7 +5,8 @@ description: "A complete 3-day full-body workout plan with exercises, sets, reps
 card: "Three workouts, every set and rep, and what to do when a week goes sideways."
 question: What is a good 3-day full-body workout?
 date: 2026-12-23
-status: draft
+status: live
+author: Hunter Torrance
 crumb: 3-day full-body workout
 related: /exercises/barbell-back-squat/, /guides/missed-workout/, /guides/progressive-overload/, /tools/one-rep-max/
 ---

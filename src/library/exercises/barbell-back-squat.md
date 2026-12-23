@@ -5,7 +5,8 @@ description: "How to barbell back squat step by step: high bar or low bar setup,
 card: "Setup, four cues, the usual mistakes and what to do if you can't squat."
 question: How do you do a barbell back squat?
 date: 2026-12-23
-status: draft
+status: live
+author: Hunter Torrance
 crumb: Barbell back squat
 related: /workouts/3-day-full-body/, /tools/one-rep-max/, /guides/progressive-overload/
 ---

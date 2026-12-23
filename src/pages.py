@@ -12,6 +12,7 @@ Called by build.py after it writes index.html. Guides are markdown in src/guides
     crumb: ...            (optional; a short name for the trail at the top, when the heading is long)
     related: slug, slug   (optional; up to three for "Keep reading", newest guides fill the rest; a library page is
                           its whole path, such as /workouts/3-day-full-body/)
+    author: Hunter Torrance  (optional; only on pages Hunter puts his name to, linked to /about/; otherwise "By Kedge")
     reviewed_by: John     (optional; only once that trainer has actually read and signed off on the guide)
     reviewer_title: ...   (optional; default "certified personal trainer")
     sources:              (optional; "label | url" per line)
@@ -268,10 +269,16 @@ def guide_deck(root):
             '<button type="button" class="next">Next guide</button><span class="count" aria-live="polite"></span></div>\n        </div>')
 
 
+def _author(meta):
+    """The author for Google: the person named in the header's `author:` line, or Kedge."""
+    return {"@type": "Person", "name": meta["author"], "url": f"{SITE}/about/"} if meta.get("author") else {"@id": f"{SITE}/#org"}
+
+
 def _byline(meta, when):
     """By Kedge · "Last updated" (Hunter, Dec 18; the publish date when never updated) · when the facts were checked · reviewer."""
     day = lambda d: datetime.date.fromisoformat(d).strftime("%B %-d, %Y")
-    parts = [f"By Kedge · Last updated {day(meta.get('updated') or meta['date'])}"]
+    who = f'<a href="/about/" rel="author">{html.escape(meta["author"])}</a>, founder of Kedge' if meta.get("author") else "Kedge"
+    parts = [f"By {who} · Last updated {day(meta.get('updated') or meta['date'])}"]
     if meta.get("checked"):
         parts.append(f"Facts checked {day(meta['checked'])}")
     if meta.get("reviewed_by"):
@@ -396,7 +403,7 @@ def build(shell, root, fill, support_extra):
         ld = {"@context": "https://schema.org", "@graph": [
             {"@type": "Article", "headline": meta["title"], "description": meta["description"],
              "datePublished": meta["date"], "dateModified": meta.get("updated", meta["date"]),
-             "author": {"@id": f"{SITE}/#org"}, "publisher": {"@id": f"{SITE}/#org"},
+             "author": _author(meta), "publisher": {"@id": f"{SITE}/#org"},
              "mainEntityOfPage": SITE + path, "image": f"{SITE}/og.png",
              **({"reviewedBy": {"@type": "Person", "name": meta["reviewed_by"],
                                 "jobTitle": meta.get("reviewer_title", "Certified personal trainer")}}
@@ -479,7 +486,7 @@ def build(shell, root, fill, support_extra):
                     "publisher": {"@id": f"{SITE}/#org"}, **when}
         else:
             main = {"@type": "Article", "headline": meta["title"], "description": meta["description"], **when,
-                    "author": {"@id": f"{SITE}/#org"}, "publisher": {"@id": f"{SITE}/#org"},
+                    "author": _author(meta), "publisher": {"@id": f"{SITE}/#org"},
                     "mainEntityOfPage": SITE + path, "image": f"{SITE}/og.png"}
         out = page(shell, f'{meta.get("seo_title") or meta["title"]} | Kedge', meta["description"], path, body,
                    {"@context": "https://schema.org", "@graph": [main, ORG, trail_ld]},

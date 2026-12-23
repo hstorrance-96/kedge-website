@@ -13,7 +13,7 @@ Kedge is a strength coach app for iPhone and Apple Watch that rewrites your plan
 
 ## One week, before and after
 
-Say you train three days a week: squat and bench on day A, deadlift and overhead press on day B, squat and bench again on day C. You do day A on Monday, then miss day B on Wednesday. Kedge asks what you want to do.
+Take the [3-day full-body plan](/workouts/3-day-full-body/). You do day A on Monday, then miss day B on Wednesday. Kedge asks what you want to do.
 
 | You pick | What happens |
 |---|---|
