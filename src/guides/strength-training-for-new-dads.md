@@ -1,6 +1,6 @@
 ---
-title: Strength training for new dads
-description: New baby and your training fell apart? How new dads can keep lifting: how many days, what to do in short sessions, and how to train on broken sleep.
+title: "Strength training for new dads: short-session plan"
+description: "New baby and your training fell apart? A plan for new dads: squat, bench, deadlift and press in short sessions, how many days, and lifting on broken sleep."
 card: "Short nights, short sessions. How to keep getting stronger with a baby."
 date: 2026-12-09
 updated: 2026-12-23
