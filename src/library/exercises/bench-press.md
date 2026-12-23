@@ -24,6 +24,8 @@ Pull your shoulder blades back and down, lower the bar to your lower chest with 
 | Equipment | Barbell, bench and a rack with safety arms |
 | Level | Start with the empty bar until it touches the same spot every rep |
 
+<figure class="muscles"><img src="/brand/muscles/bench-press.svg" width="780" height="950" loading="lazy" alt="Muscles worked by the bench press, front and back view: chest, with help from the front of the shoulders and triceps"><figcaption><span class="key main"></span>Does most of the work: chest.<br><span class="key help"></span>Helps: front of the shoulders and triceps.</figcaption></figure>
+
 ## Setup
 
 1. Lie down with your eyes right under the bar.

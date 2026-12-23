@@ -23,6 +23,8 @@ Start with the bar on the front of your shoulders, squeeze your glutes, press st
 | Equipment | Barbell and a rack set at upper-chest height |
 | Level | Expect to press a lot less than you bench. That's normal |
 
+<figure class="muscles"><img src="/brand/muscles/overhead-press.svg" width="780" height="950" loading="lazy" alt="Muscles worked by the overhead press, front and back view: shoulders and triceps, with help from the upper back and abs"><figcaption><span class="key main"></span>Does most of the work: shoulders and triceps.<br><span class="key help"></span>Helps: upper back and abs.</figcaption></figure>
+
 ## Setup
 
 1. Grip the bar just outside your shoulders, wrists stacked over your elbows.

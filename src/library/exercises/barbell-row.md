@@ -23,6 +23,8 @@ Hinge forward with a flat back, let the bar hang, then pull it to your lower rib
 | Equipment | Barbell and plates |
 | Level | You need to hold a flat-back hinge first. If you can't yet, start with a one-arm dumbbell row |
 
+<figure class="muscles"><img src="/brand/muscles/barbell-row.svg" width="780" height="950" loading="lazy" alt="Muscles worked by the barbell row, front and back view: lats and mid back, with help from the rear shoulders, biceps, lower back and grip"><figcaption><span class="key main"></span>Does most of the work: lats and mid back.<br><span class="key help"></span>Helps: rear shoulders, biceps, lower back and grip.</figcaption></figure>
+
 ## Step by step
 
 1. Stand with the bar over mid-foot and grip it just wider than your legs.

@@ -28,6 +28,8 @@ Stand with the bar over the middle of your foot, grip it just outside your legs,
 | Equipment | Barbell and plates. Use 45s or raise the bar so it starts at about mid-shin |
 | Level | Learn it light. Your back position comes first |
 
+<figure class="muscles"><img src="/brand/muscles/deadlift.svg" width="780" height="950" loading="lazy" alt="Muscles worked by the deadlift, front and back view: glutes, hamstrings and lower back, with help from the quads, upper back, lats and grip"><figcaption><span class="key main"></span>Does most of the work: glutes, hamstrings and lower back.<br><span class="key help"></span>Helps: quads, upper back, lats and grip.</figcaption></figure>
+
 ## The five-step setup
 
 1. **Feet.** Hip width apart, bar over the middle of your foot, about an inch from your shins.
