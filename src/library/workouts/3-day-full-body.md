@@ -30,18 +30,18 @@ Lift three days a week with a rest day between: squat and bench on day A, deadli
 | Exercise | Sets × reps | Rest |
 |---|---|---|
 | [Barbell back squat](/exercises/barbell-back-squat/) | 3 × 6–10 | 2–3 min |
-| Bench press | 3 × 6–10 | 2–3 min |
-| Barbell row | 3 × 8–12 | 90 sec |
-| Romanian deadlift | 2 × 8–12 | 90 sec |
+| [Bench press](/exercises/bench-press/) | 3 × 6–10 | 2–3 min |
+| [Barbell row](/exercises/barbell-row/) | 3 × 8–12 | 90 sec |
+| [Romanian deadlift](/exercises/romanian-deadlift/) | 2 × 8–12 | 90 sec |
 | Plank | 3 × 30–45 sec | 60 sec |
 
 ## Day B: deadlift and overhead press
 
 | Exercise | Sets × reps | Rest |
 |---|---|---|
-| Deadlift | 3 × 5–8 | 3 min |
-| Overhead press | 3 × 6–10 | 2–3 min |
-| Pull-up | 3 × 6–12 | 90 sec |
+| [Deadlift](/exercises/deadlift/) | 3 × 5–8 | 3 min |
+| [Overhead press](/exercises/overhead-press/) | 3 × 6–10 | 2–3 min |
+| [Pull-up](/exercises/pull-up/) | 3 × 6–12 | 90 sec |
 | Walking lunge | 2 × 8–12 each leg | 90 sec |
 | Dumbbell curl | 3 × 8–12 | 60 sec |
 
@@ -50,8 +50,8 @@ Lift three days a week with a rest day between: squat and bench on day A, deadli
 | Exercise | Sets × reps | Rest |
 |---|---|---|
 | [Barbell back squat](/exercises/barbell-back-squat/) | 3 × 6–10 | 2–3 min |
-| Bench press | 3 × 6–10 | 2–3 min |
-| Pull-up | 3 × 6–12 | 90 sec |
+| [Bench press](/exercises/bench-press/) | 3 × 6–10 | 2–3 min |
+| [Pull-up](/exercises/pull-up/) | 3 × 6–12 | 90 sec |
 | Bulgarian split squat | 2 × 8–12 each leg | 90 sec |
 | Standing calf raise | 3 × 10–15 | 60 sec |
 

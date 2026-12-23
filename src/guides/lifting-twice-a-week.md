@@ -72,6 +72,6 @@ Don't cram both days into one giant session. Do the day you missed next, then ca
 
 ## When is twice a week not enough?
 
-When you've lifted for years and your main lifts haven't moved in a couple of months despite good sleep and steady effort. At that point you probably need more weekly sets than two sessions can comfortably hold. Add a set to the lifts that are stuck first. If the sessions get so long you start skipping them, that's the sign to find a third day, even a short one.
+When you've lifted for years and your main lifts haven't moved in a couple of months despite good sleep and steady effort. At that point you probably need more weekly sets than two sessions can comfortably hold. Add a set to the lifts that are stuck first. If the sessions get so long you start skipping them, that's the sign to find a third day, even a short one. The [full body or split guide](/guides/full-body-vs-split/) helps you pick what comes next.
 
 Kedge, a strength coach app for iPhone® and Apple Watch®, builds a two-day week on its general fitness plan as two full-body workouts, A and B, each with a lower-body lift, a press and a pull. Short on time, it trims the session to the minutes you have, cutting accessories first and never taking a main lift below two sets, and if you miss a day it asks whether to do it today, move it or skip it. iPhone and Apple Watch are trademarks of Apple Inc., registered in the U.S. and other countries.

@@ -11,7 +11,7 @@ sources:
   - Schoenfeld et al. (2017), strength and hypertrophy adaptations between low- vs. high-load training, a systematic review and meta-analysis, J Strength Cond Res | https://pubmed.ncbi.nlm.nih.gov/28834797/
   - Schoenfeld et al. (2015), effect of repetition duration on muscle hypertrophy, a systematic review and meta-analysis, Sports Medicine | https://pubmed.ncbi.nlm.nih.gov/25601394/
 ---
-You need a barbell, plates, a rack with safeties and a flat bench. That's enough to get properly strong in a one-car garage. If all you have is dumbbells, you can still build plenty of muscle, as long as you push the sets hard. Buy few things, but don't cheap out on the rack.
+You need a barbell, plates, a rack with safeties and a flat bench. That's enough to get properly strong in a one-car garage. If all you have is dumbbells, you can still build plenty of muscle, as long as you push the sets hard, and the [dumbbell-only plan](/workouts/dumbbell-only/) shows how. Buy few things, but don't cheap out on the rack.
 
 ## What you need
 
