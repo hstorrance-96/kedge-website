@@ -24,6 +24,8 @@ Stand holding the bar, soften your knees, then push your hips straight back whil
 | Equipment | Barbell or dumbbells |
 | Level | Easier to learn than a deadlift, because you start standing |
 
+<figure class="muscles"><img src="/brand/muscles/romanian-deadlift.svg" width="780" height="950" loading="lazy" alt="Muscles worked by the Romanian deadlift, front and back view: hamstrings and glutes, with help from the lower back, inner thighs and grip"><figcaption><span class="key main"></span>Does most of the work: hamstrings and glutes.<br><span class="key help"></span>Helps: lower back, inner thighs and grip.</figcaption></figure>
+
 ## Step by step
 
 1. Stand tall with the bar at arm's length, feet hip width.

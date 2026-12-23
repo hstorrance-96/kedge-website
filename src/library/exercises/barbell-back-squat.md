@@ -23,6 +23,8 @@ Rest the bar on your upper back, brace, sit down between your hips until your hi
 | Equipment | Barbell, plates and a rack with safety bars |
 | Level | Learn it with an empty bar, then add weight |
 
+<figure class="muscles"><img src="/brand/muscles/barbell-back-squat.svg" width="780" height="950" loading="lazy" alt="Muscles worked by the squat, front and back view: quads and glutes, with help from the inner thighs, hamstrings and lower back"><figcaption><span class="key main"></span>Does most of the work: quads and glutes.<br><span class="key help"></span>Helps: inner thighs, hamstrings and lower back.</figcaption></figure>
+
 ## Setup
 
 1. Set the bar at about mid-chest height, and the safety bars just below where the bar sits at the bottom of your squat.

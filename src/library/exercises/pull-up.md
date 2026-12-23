@@ -24,6 +24,8 @@ Hang from the bar with straight arms, pull your elbows down toward your ribs unt
 | Equipment | A bar you can hang from |
 | Level | Hard at first for almost everyone. It's your whole body weight |
 
+<figure class="muscles"><img src="/brand/muscles/pull-up.svg" width="780" height="950" loading="lazy" alt="Muscles worked by the pull-up, front and back view: lats, with help from the biceps, mid back, rear shoulders and grip"><figcaption><span class="key main"></span>Does most of the work: lats.<br><span class="key help"></span>Helps: biceps, mid back, rear shoulders and grip.</figcaption></figure>
+
 ## Step by step
 
 1. Grip the bar just wider than your shoulders, palms forward.

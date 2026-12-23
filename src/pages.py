@@ -122,6 +122,11 @@ LIBRARY_CSS = """<style>
 .calc .plate-grid label { position: relative; display: block; }
 .calc .bar-pic { display: flex; align-items: center; gap: 3px; min-height: 124px; margin-top: 14px; padding-left: 28px; overflow-x: auto; background: linear-gradient(#8A8E94, #8A8E94) left center / 100% 10px no-repeat; }
 .calc .bar-pic i { flex: none; display: flex; align-items: center; justify-content: center; width: 34px; border-radius: 6px; background: var(--ink); color: #fff; font: 700 14px/1 var(--body); }
+.doc .muscles { margin: 32px 0; }
+.doc .muscles img { display: block; width: 100%; max-width: 440px; height: auto; margin: 0 auto; }
+.doc .muscles figcaption { margin: 18px auto 0; max-width: 440px; font-size: 15px; line-height: 1.7; color: var(--graphite); }
+.doc .muscles .key { display: inline-block; width: 12px; height: 12px; margin-right: 8px; border-radius: 3px; background: #2450DE; }
+.doc .muscles .key.help { background: #9DB4F5; }
 .doc ul.guide-list { padding-left: 0; }
 .doc .hub-more a { margin-right: 14px; }
 .doc .calc-step { margin: 24px 0 12px; font-weight: 600; font-size: 16px; }
