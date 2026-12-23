@@ -4,23 +4,26 @@ description: New baby and your training fell apart? How new dads can keep liftin
 card: "Short nights, short sessions. How to keep getting stronger with a baby."
 date: 2026-12-09
 updated: 2026-12-23
-checked: 2026-12-18
+researched: 2026-12-23
+checked: 2026-12-23
 related: lifting-after-bad-sleep, moment-arms, missed-workout
 sources:
   - Tian et al. (2020), partnering and parenting transitions in Australian men and women and changes in physical activity, Int J Behav Nutr Phys Act | https://pmc.ncbi.nlm.nih.gov/articles/PMC7346521/
   - Iversen et al. (2021), No time to lift? Designing time-efficient training programs for strength and hypertrophy, a narrative review, Sports Medicine | https://pmc.ncbi.nlm.nih.gov/articles/PMC8449772/
+  - Pot and Keizer (2016), physical activity and sport participation, a systematic review of the impact of fatherhood, Preventive Medicine Reports | https://pmc.ncbi.nlm.nih.gov/articles/PMC4929128/
+  - Craven et al. (2022), effects of acute sleep loss on physical performance, a meta-analysis, Sports Medicine | https://pmc.ncbi.nlm.nih.gov/articles/PMC9584849/
 ---
-Lift two or three times a week, 30 to 45 minutes each, built around a few big lifts, and set the goal for the first months at "keep training" rather than "set records". That's enough to hold your strength and keep adding to it slowly. The dads who stop lifting after a baby usually aren't short on willpower. They're running a plan built for a life they don't have anymore.
+Lift two or three times a week, 30 to 45 minutes each, built around a few big lifts, and set the goal for the first months at "keep training" rather than "set records". That's enough to hold your strength and keep adding to it slowly. If your lifting stopped after the baby, it probably wasn't willpower. It was a plan built for a life you don't have anymore.
 
 ## Why does training fall apart after the baby comes?
 
-Mostly time and sleep, and it's common. An Australian study followed a group of adults in their late twenties and thirties for five years. Men who had their first child in that time reported a bigger drop in leisure-time and vigorous exercise than men who stayed child-free. The researchers called new fathers a group worth paying attention to.
+Mostly time and sleep, and it's common. An [Australian study](https://pmc.ncbi.nlm.nih.gov/articles/PMC7346521/) followed adults from their late twenties and thirties for about five years. Next to men who stayed child-free, men who had their first child saw their hard exercise drop by about 68 more minutes a week. Moderate activity didn't clearly change. A [2016 review](https://pmc.ncbi.nlm.nih.gov/articles/PMC4929128/) points the same way: fathers got less exercise than men without children, most of all when the kids were under six.
 
 So if your four-day split went to zero, you're not unusual. The fix isn't trying harder at the old plan. It's a smaller plan you can actually run.
 
 ## How many days a week should a new dad lift?
 
-Two is a real program. Three is great if you can get it. A 2021 review on time-efficient strength training found that the total hard sets you do in a week matter more than how many days you spread them over, and suggested at least 4 hard sets per muscle group per week as a floor.
+Two is a real program. Three is great if you can get it. A [2021 review on time-efficient strength training](https://pmc.ncbi.nlm.nih.gov/articles/PMC8449772/) found that the total hard sets you do in a week matter more than how many days you spread them over, and suggested at least 4 hard sets per muscle group per week as a floor.
 
 Three full-body sessions clear that. On two-session weeks, add a fourth set of bench press and rows to get there. You don't need a leg day, a chest day and an arm day. You need to squat, hinge, push and pull most weeks.
 
@@ -62,7 +65,7 @@ Pick days and put them on the shared calendar like any other appointment. "I'll 
 
 Keep the session, lower the ceiling. If the plan says 225, do 205 or 215, or keep the weight and stop each set with two or three reps left. No max attempts in the newborn months. If you're foggy or unsteady, skip the heavy squats and deadlifts and do something light, or rest. The [guide on lifting after a bad night](/guides/lifting-after-bad-sleep/) goes through what the research shows about sleep loss and strength.
 
-One bad night costs you little. A run of them adds up, which is exactly why the weights should come down a bit for a while instead of staying where they were before the baby.
+One bad night costs you little: about 3% of your strength on average in a [review of sleep-loss studies](https://pmc.ncbi.nlm.nih.gov/articles/PMC9584849/), and the drop is clearest after a night with no sleep at all. A run of short nights can add up, which is why the weights should come down a bit for a while instead of staying where they were before the baby.
 
 ## What if you miss a week?
 

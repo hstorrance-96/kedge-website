@@ -4,28 +4,30 @@ description: Progressive overload in plain English. Five ways to make training h
 card: "Five ways to make training harder over time, and what to do when you stall."
 date: 2026-11-30
 updated: 2026-12-23
+researched: 2026-12-23
 checked: 2026-12-23
 related: moment-arms, home-gym-strength-training, back-to-lifting-after-a-break
 sources:
   - Plotkin et al. (2022), progressive overload without progressing load, effects of load or repetition progression, PeerJ | https://pmc.ncbi.nlm.nih.gov/articles/PMC9528903/
   - Robinson et al. (2024), proximity to failure, strength gain and muscle growth, a series of meta-regressions, Sports Medicine | https://sportrxiv.org/index.php/server/preprint/view/295
   - Schoenfeld et al. (2016), longer rest between sets and strength and size in trained men, J Strength Cond Res | https://pubmed.ncbi.nlm.nih.gov/26605807/
+  - American College of Sports Medicine (2026), position stand on resistance training for healthy adults, an overview of 137 systematic reviews, Med Sci Sports Exerc | https://pmc.ncbi.nlm.nih.gov/articles/PMC12965823/
 ---
-Progressive overload means asking your body for a little more over time: a bit more weight, or one more rep. Pick a rep range, add reps until you hit the top of it, then add 5 pounds and start again. Your body gets stronger because you asked it to do something hard. Once that gets easy, it stops bothering.
+Progressive overload means asking your body for a little more over time: a bit more weight, or one more rep. Pick a rep range, add reps until you hit the top of it, then add 5 pounds and start again. Your body gets stronger because you asked it to do something hard. Once that gets easy, it has less reason to change.
 
 ## It doesn't have to be more weight
 
-Adding plates every week works for about a month and then it doesn't. Any of these count as progress:
+Adding weight every week works for a while and then it doesn't. Any of these count as progress, though more weight and more sets have the most research behind them. The American College of Sports Medicine's 2026 review ties [strength to heavier weights and growth to more weekly sets](https://pmc.ncbi.nlm.nih.gov/articles/PMC12965823/):
 
 1. **More weight.** 135 for 8 last week, 140 for 8 this week.
 2. **More reps.** Same 135, but 9 reps instead of 8.
 3. **More sets.** Three sets of 8 becomes four.
 4. **Better reps.** Deeper squats, a slower lowering, a pause on your chest.
-5. **Less rest.** Same work in less time. Good for conditioning, not for strength. In an eight-week study, trained men who rested three minutes between sets gained more strength than men who rested one.
+5. **Less rest.** Same work in less time. Good for conditioning, not for strength. In an [eight-week study](https://pubmed.ncbi.nlm.nih.gov/26605807/), trained men who rested three minutes between sets gained more strength than men who rested one. Other studies are [more mixed](/guides/rest-between-sets/).
 
 ## Weight or reps: which is better?
 
-Either one works. In a 2022 study, 43 people with at least a year of leg training were split up. Half added weight and kept the reps the same. Half kept the weight and added reps. After eight weeks both groups had grown about the same amount of muscle. The group adding weight had a small edge in squat strength, about 4 pounds, too small to be sure it was real.
+Either one works. In a [2022 study](https://pmc.ncbi.nlm.nih.gov/articles/PMC9528903/), 43 people with at least a year of leg training were split up. Half added weight and kept the reps the same. Half kept the weight and added reps. After eight weeks both groups had grown about the same amount of muscle. The group adding weight had a small edge in squat strength, about 4 pounds, too small to be sure it was real.
 
 So if the next plate is too big a jump, adding a rep isn't second best. It's progress.
 
@@ -60,7 +62,7 @@ If your gym's smallest plates are 2.5s, a 5-pound jump on overhead press is a bi
 
 ## Leave reps in the tank
 
-Most sets should end with one to three reps you could still do with good form. A 2024 analysis of 55 studies found strength gains were about the same whether people stopped well short of failure or pushed close to it. Muscle growth was different: it improved as sets got closer to failure. The authors had to estimate how close people came, so treat it as a guide.
+Most sets should end with one to three reps you could still do with good form. A [2024 analysis of 55 studies](https://sportrxiv.org/index.php/server/preprint/view/295) found strength gains were about the same whether people stopped well short of failure or pushed close to it. Muscle growth was different: it improved as sets got closer to failure. The authors had to estimate how close people came, so treat it as a guide.
 
 In practice: leave one to three reps on squats, presses and deadlifts. Push the last set of curls or leg extensions as hard as you like.
 
@@ -68,7 +70,7 @@ In practice: leave one to three reps on squats, presses and deadlifts. Push the 
 
 You will. Before you blow up your whole program, check three things.
 
-**Sleep.** A bad week of sleep shows up in your lifts within days.
+**Sleep.** Several short nights in a row [can cost you strength on the big lifts](/guides/lifting-after-bad-sleep/).
 
 **Food.** It's hard to get stronger while eating well under what you burn.
 

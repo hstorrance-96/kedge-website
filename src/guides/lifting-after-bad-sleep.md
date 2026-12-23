@@ -4,13 +4,15 @@ description: Slept badly and wondering whether to train? What the research says 
 card: "What the research says, and how to adjust today's session."
 date: 2026-11-30
 updated: 2026-12-23
-checked: 2026-12-18
+researched: 2026-12-23
+checked: 2026-12-23
 related: missed-workout, back-to-lifting-after-a-break, progressive-overload
 sources:
   - Knowles et al. (2018), inadequate sleep and muscle strength, J Sci Med Sport | https://pubmed.ncbi.nlm.nih.gov/29422383/
   - Craven et al. (2022), effects of acute sleep loss on physical performance, a meta-analysis, Sports Medicine | https://pmc.ncbi.nlm.nih.gov/articles/PMC9584849/
+  - Reilly and Piercy (1994), the effect of partial sleep deprivation on weight-lifting performance, Ergonomics | https://pubmed.ncbi.nlm.nih.gov/8112265/
 ---
-Usually yes. Go, but don't try to be a hero. One bad night costs you less than you think. Four bad nights in a row is a different story.
+Usually yes. Go, but don't try to be a hero. One bad night usually costs a little strength, not a lot. Several in a row is a different story.
 
 | Your night | Today's workout |
 |---|---|
@@ -20,21 +22,24 @@ Usually yes. Go, but don't try to be a hero. One bad night costs you less than y
 
 ## What the research says
 
-A review of sleep and lifting found that one night of no sleep barely moved people's strength. Several nights of short sleep in a row did, and it hit the big lifts like squats and presses harder than smaller ones like curls.
+A [2018 review of sleep and lifting](https://pubmed.ncbi.nlm.nih.gov/29422383/) found that going without sleep had little effect on people's strength. Several nights of short sleep in a row could lower it, and the drop showed up in big lifts that use several joints, not in small ones. One of the clearest examples is a [1994 study](https://pubmed.ncbi.nlm.nih.gov/8112265/) of eight young men who slept 3 hours a night for three nights. Their best bench press, leg press and deadlift dropped. Their best curl didn't.
 
-A larger analysis of sleep loss and exercise found performance dropped about 7 to 8% on average across every kind of exercise. For strength alone the drop was smaller, about 3%. The hit was bigger when people trained later in the day, and when they'd been woken up much earlier than usual.
+A [larger 2022 analysis](https://pmc.ncbi.nlm.nih.gov/articles/PMC9584849/) found performance dropped about 7 to 8% on average across every kind of exercise. For strength alone the drop was smaller, about 3%. That strength drop was clear after a whole night awake. After a night that was only cut short, the average was still lower, but the studies varied too much to be sure. The hit also looked bigger for training later in the day, and for legs more than upper body.
 
-So: one rough night with the baby up at 3am, minor. A rough week, real, and you'll feel it first under a heavy bar.
+The two reviews don't fully agree about a single sleepless night, and most of the people studied were men.
+
+So: one rough night with the baby up at 3am is probably minor. A rough week is real, and I'd expect to feel it first under a heavy bar.
 
 ## How I'd change today's workout
 
-Say today's plan is squats, 3 sets of 5 at 225.
+These cuts are my rules of thumb, not numbers from a study. Say today's plan is squats, 3 sets of 5 at 225.
 
 - **Keep the session, lower the ceiling.** Do 205 or 215 instead, or stay at 225 but stop each set with two or three reps left instead of one.
 - **No max attempts.** Today isn't the day to test anything.
 - **Keep the practice.** Lighter sets with clean form still count as training.
 - **Cut extras if you need to.** Dropping the last set of curls costs you nothing.
-- **Warm up longer than usual.** Ten minutes in, most people feel better than they did walking in.
+- **Train earlier if you can.** The analysis above found morning sessions held up better than later ones.
+- **Warm up longer than usual.** Then decide. You'll know more after your warm-up sets than you did walking in.
 
 ## When to skip it or go easy
 
