@@ -512,7 +512,7 @@ h1, h2, h3 { line-height: 1.02; }
   .hero .signup, .hero .form-note, .hero .optin, .hero .offer, .hero .founder-deal, .hero .fine, .hero .founder { order: 3; }
 }
 </style>
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Article","headline":"Progressive overload: how to keep getting stronger","description":"Progressive overload in plain English. Five ways to make training harder over time, how big your weight jumps should be, and what to do when you stall.","datePublished":"2026-11-30","dateModified":"2026-12-18","author":{"@id":"https://kedge.fit/#org"},"publisher":{"@id":"https://kedge.fit/#org"},"mainEntityOfPage":"https://kedge.fit/guides/progressive-overload/","image":"https://kedge.fit/og.png"},{"@type":"Organization","@id":"https://kedge.fit/#org","name":"Kedge Fit","url":"https://kedge.fit/","logo":"https://kedge.fit/apple-touch-icon.png"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Kedge","item":"https://kedge.fit/"},{"@type":"ListItem","position":2,"name":"Guides","item":"https://kedge.fit/guides/"},{"@type":"ListItem","position":3,"name":"Progressive overload: how to keep getting stronger","item":"https://kedge.fit/guides/progressive-overload/"}]}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Article","headline":"Progressive overload: how to keep getting stronger","description":"Progressive overload in plain English. Five ways to make training harder over time, how big your weight jumps should be, and what to do when you stall.","datePublished":"2026-11-30","dateModified":"2026-12-23","author":{"@id":"https://kedge.fit/#org"},"publisher":{"@id":"https://kedge.fit/#org"},"mainEntityOfPage":"https://kedge.fit/guides/progressive-overload/","image":"https://kedge.fit/og.png"},{"@type":"Organization","@id":"https://kedge.fit/#org","name":"Kedge Fit","url":"https://kedge.fit/","logo":"https://kedge.fit/apple-touch-icon.png"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Kedge","item":"https://kedge.fit/"},{"@type":"ListItem","position":2,"name":"Guides","item":"https://kedge.fit/guides/"},{"@type":"ListItem","position":3,"name":"Progressive overload: how to keep getting stronger","item":"https://kedge.fit/guides/progressive-overload/"}]}]}</script>
 <style>
 .doc .meta { color: var(--graphite); font-size: 15px; margin: 0 0 32px; }
 .doc .lede { font-size: 21px; }
@@ -577,11 +577,21 @@ h1, h2, h3 { line-height: 1.02; }
 .calc fieldset span { display: flex; align-items: center; justify-content: center; height: 52px; border: 1px solid #8A8E94; border-radius: 10px; background: #fff; }
 .calc fieldset input:checked + span { background: var(--ink); border-color: var(--ink); color: #fff; }
 .calc fieldset input:focus-visible + span { outline: 3px solid var(--blue); outline-offset: 3px; }
+.calc .lift-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; margin-top: 8px; }
+.calc .lift-grid label { position: relative; display: block; }
+.calc .lift-grid span { text-align: center; line-height: 1.15; min-height: 52px; height: 100%; padding: 6px; }
+.doc .calc-step { margin: 24px 0 12px; font-weight: 600; font-size: 16px; }
+.doc .calc h3 { margin: 24px 0 8px; font: 700 19px/1.3 var(--body); }
+.doc .calc-tip { margin: 12px 0 0; font-size: 16px; }
+.doc .calc-warm { margin: 0; font-size: 17px; }
+.doc .calc-warm .work { font-weight: 700; }
+.doc .calc-list { list-style: none; margin: 0; padding: 0; }
+.doc .calc-list li { display: flex; justify-content: space-between; gap: 16px; margin: 0; padding: 8px 0; border-bottom: 1px solid #C6C8C1; }
 .doc .calc-error { margin: 0; color: var(--red); font-weight: 600; }
 .doc .calc-max { margin: 8px 0 4px; font-size: 16px; }
 .doc .calc-max strong { display: block; font: 900 64px/1.05 var(--display); color: var(--ink); }
 .doc .calc-note { margin: 10px 0 0; font-size: 15px; color: var(--graphite); }
-@media (max-width: 560px) { .calc { padding: 18px 16px; } .calc-row { gap: 12px; } }
+@media (max-width: 560px) { .calc .lift-grid { grid-template-columns: 1fr 1fr; } .calc { padding: 18px 16px; } .calc-row { gap: 12px; } }
 </style><script defer src="https://cloud.umami.is/script.js" data-website-id="c7f8feaa-1248-434c-9dfb-aab343dc529a"></script>
 <script defer src="/count.js?v=1"></script>
 </head>
@@ -599,8 +609,8 @@ h1, h2, h3 { line-height: 1.02; }
   <div class="wrap">
     <nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="/">Kedge</a></li><li><a href="/guides/">Guides</a></li><li aria-current="page">Progressive overload: how to keep getting stronger</li></ol></nav>
 <h1>Progressive overload: how to keep getting stronger</h1>
-<p class="meta">By Kedge · Last updated December 18, 2026 · Facts checked December 18, 2026</p>
-<p class="lede">Your body gets stronger because you asked it to do something hard. Once that thing gets easy, it stops bothering. Progressive overload is just asking for a little more, on purpose, so it keeps a reason to adapt.</p>
+<p class="meta">By Kedge · Last updated December 23, 2026 · Facts checked December 23, 2026</p>
+<p class="lede">Progressive overload means asking your body for a little more over time: a bit more weight, or one more rep. Pick a rep range, add reps until you hit the top of it, then add 5 pounds and start again. Your body gets stronger because you asked it to do something hard. Once that gets easy, it stops bothering.</p>
 <h2>It doesn't have to be more weight</h2>
 <p>Adding plates every week works for about a month and then it doesn't. Any of these count as progress:</p>
 <ol>
@@ -608,12 +618,62 @@ h1, h2, h3 { line-height: 1.02; }
 <li><strong>More reps.</strong> Same 135, but 9 reps instead of 8.</li>
 <li><strong>More sets.</strong> Three sets of 8 becomes four.</li>
 <li><strong>Better reps.</strong> Deeper squats, a slower lowering, a pause on your chest.</li>
-<li><strong>Less rest.</strong> Same work in less time. Good for conditioning, not really for top-end strength.</li>
+<li><strong>Less rest.</strong> Same work in less time. Good for conditioning, not for strength. In an eight-week study, trained men who rested three minutes between sets gained more strength than men who rested one.</li>
 </ol>
+<h2>Weight or reps: which is better?</h2>
+<p>Either one works. In a 2022 study, 43 people with at least a year of leg training were split up. Half added weight and kept the reps the same. Half kept the weight and added reps. After eight weeks both groups had grown about the same amount of muscle. The group adding weight had a small edge in squat strength, about 4 pounds, too small to be sure it was real.</p>
+<p>So if the next plate is too big a jump, adding a rep isn't second best. It's progress.</p>
 <h2>Double progression, the method I'd start with</h2>
 <p>Pick a rep range, say 6 to 10. Find a weight you can lift for 6 clean reps on every set. The <a href="/tools/one-rep-max/">one-rep max calculator</a> can suggest one from a recent hard set. Say you get 3 sets of 6 on the bench at 155.</p>
 <p>Next session, try for 7s. Then 8s. Some weeks you'll get one set of 9 and two of 8. That's fine. Once you can do all three sets of 10 at 155, go to 160 and drop back to 6s.</p>
-<p>It works on almost every lift, and you never have to guess when to go up. The reps tell you.</p>
+<p>Here's how that might look on the bench:</p>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>Session</th>
+<th>Weight</th>
+<th>Reps</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>155</td>
+<td>6, 6, 6</td>
+</tr>
+<tr>
+<td>2</td>
+<td>155</td>
+<td>7, 7, 6</td>
+</tr>
+<tr>
+<td>3</td>
+<td>155</td>
+<td>8, 8, 7</td>
+</tr>
+<tr>
+<td>4</td>
+<td>155</td>
+<td>9, 8, 8</td>
+</tr>
+<tr>
+<td>5</td>
+<td>155</td>
+<td>10, 9, 9</td>
+</tr>
+<tr>
+<td>6</td>
+<td>155</td>
+<td>10, 10, 10</td>
+</tr>
+<tr>
+<td>7</td>
+<td>160</td>
+<td>7, 6, 6</td>
+</tr>
+</tbody>
+</table></div>
+<p>You added 12 reps before you added a pound. It works on almost every lift, and you never have to guess when to go up. The reps tell you.</p>
 <h2>How big should the jumps be?</h2>
 <p>Smaller than your ego wants.</p>
 <ul>
@@ -622,7 +682,8 @@ h1, h2, h3 { line-height: 1.02; }
 </ul>
 <p>If your gym's smallest plates are 2.5s, a 5-pound jump on overhead press is a big percentage. Add a rep instead, or buy a pair of 1.25s. They're cheap.</p>
 <h2>Leave reps in the tank</h2>
-<p>Most sets should end with one to three reps you could still do with good form. Going to failure every set piles up fatigue faster than it builds strength. Save the all-out set for the last set of the day, or for a test day.</p>
+<p>Most sets should end with one to three reps you could still do with good form. A 2024 analysis of 55 studies found strength gains were about the same whether people stopped well short of failure or pushed close to it. Muscle growth was different: it improved as sets got closer to failure. The authors had to estimate how close people came, so treat it as a guide.</p>
+<p>In practice: leave one to three reps on squats, presses and deadlifts. Push the last set of curls or leg extensions as hard as you like.</p>
 <h2>When you stall</h2>
 <p>You will. Before you blow up your whole program, check three things.</p>
 <p><strong>Sleep.</strong> A bad week of sleep shows up in your lifts within days.</p>
@@ -630,8 +691,8 @@ h1, h2, h3 { line-height: 1.02; }
 <p><strong>Recovery.</strong> If every session feels heavy, take a lighter week: about half your usual sets, with about 10% off the weight. The <a href="/guides/deload-week/">deload guide</a> shows how.</p>
 <p>If a lift is still stuck after three weeks with all of that sorted, change one thing. Swap the rep range, or use a close variation. Paused bench instead of regular bench is a good one.</p>
 <div class="try"><p>Kedge does this set by set: each set adjusts to how the last one went, and your next workout's weights come from what you actually lifted.</p><a class="btn" href="/#join" data-cta="guide-end" data-dest="waitlist">Get my free month</a><p class="more">Free first month for waitlist members who subscribe at launch. Then $19.99/mo or $149.99/yr. Cancel anytime. New here? <a href="/">See how Kedge plans around your week</a>.</p></div>
-<nav class="related" aria-label="More guides"><h2>Keep reading</h2><ul><li><a href="/guides/home-gym-strength-training/">Home gym strength training: what you actually need</a></li><li><a href="/guides/back-to-lifting-after-a-break/">How to get back into lifting after a break</a></li><li><a href="/guides/missed-workout/">Should you skip a missed workout or reschedule it?</a></li></ul><p><a href="/guides/">All guides</a></p></nav>
-
+<nav class="related" aria-label="More guides"><h2>Keep reading</h2><ul><li><a href="/guides/moment-arms/">Moment arms: why the same weight can feel heavier</a></li><li><a href="/guides/home-gym-strength-training/">Home gym strength training: what you actually need</a></li><li><a href="/guides/back-to-lifting-after-a-break/">How to get back into lifting after a break</a></li></ul><p><a href="/guides/">All guides</a></p></nav>
+<div class="sources"><h2>Sources</h2><ul><li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC9528903/" rel="nofollow noopener">Plotkin et al. (2022), progressive overload without progressing load, effects of load or repetition progression, PeerJ</a></li><li><a href="https://sportrxiv.org/index.php/server/preprint/view/295" rel="nofollow noopener">Robinson et al. (2024), proximity to failure, strength gain and muscle growth, a series of meta-regressions, Sports Medicine</a></li><li><a href="https://pubmed.ncbi.nlm.nih.gov/26605807/" rel="nofollow noopener">Schoenfeld et al. (2016), longer rest between sets and strength and size in trained men, J Strength Cond Res</a></li></ul></div>
 <p class="meta" style="margin-top:32px">General information, not medical advice.</p>
   </div>
 </main>

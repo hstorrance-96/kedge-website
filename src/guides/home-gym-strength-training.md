@@ -3,11 +3,15 @@ title: "Home gym strength training: what you actually need"
 description: Building a home or garage gym for strength? The equipment that matters, what to skip, and how to keep progressing when you run out of weight.
 card: "The equipment that matters, and how to progress with limited weights."
 date: 2026-11-30
-updated: 2026-12-18
-checked: 2026-12-18
-related: progressive-overload, back-to-lifting-after-a-break, missed-workout
+updated: 2026-12-23
+checked: 2026-12-23
+related: progressive-overload, moment-arms, back-to-lifting-after-a-break
+sources:
+  - Lopez et al. (2021), training load effects on muscle growth and strength, a systematic review and network meta-analysis, Med Sci Sports Exerc | https://pmc.ncbi.nlm.nih.gov/articles/PMC8126497/
+  - Schoenfeld et al. (2017), strength and hypertrophy adaptations between low- vs. high-load training, a systematic review and meta-analysis, J Strength Cond Res | https://pubmed.ncbi.nlm.nih.gov/28834797/
+  - Schoenfeld et al. (2015), effect of repetition duration on muscle hypertrophy, a systematic review and meta-analysis, Sports Medicine | https://pubmed.ncbi.nlm.nih.gov/25601394/
 ---
-You can get properly strong in a one-car garage. You need way less gear than the gym-equipment ads say, but the few pieces you do need, don't cheap out on.
+You need a barbell, plates, a rack with safeties and a flat bench. That's enough to get properly strong in a one-car garage. If all you have is dumbbells, you can still build plenty of muscle, as long as you push the sets hard. Buy few things, but don't cheap out on the rack.
 
 ## What you need
 
@@ -27,12 +31,21 @@ You can get properly strong in a one-car garage. You need way less gear than the
 
 Cable machines, leg press, most single-purpose gadgets. Nice to have. Not needed. A bar, some dumbbells and a pull-up bar train everything.
 
+## Can you build muscle with light weights?
+
+Yes. Reviews that compared light and heavy training, with every set taken to failure, found muscle growth was about the same. Strength was different: heavier weights built more of it.
+
+| Your goal | What it means for your garage |
+|---|---|
+| Bigger muscles | Dumbbells work, even for 15 to 30 reps, if the last reps are a fight |
+| A bigger squat or bench | You need a bar and enough plates to train at 8 reps or fewer |
+
 ## When you run out of weight
 
 It'll happen first with dumbbells. Your set tops out at 50s and goblet squats with a 50 start feeling easy. You don't have to stop getting stronger:
 
 - **Add reps** before weight. The [progressive overload guide](/guides/progressive-overload/) covers how.
-- **Slow the lowering.** Three or four seconds down makes 50 pounds feel like 65.
+- **Slow the lowering.** Three seconds down makes a light weight harder to finish. It isn't magic: a review found muscle grew about the same with reps anywhere from half a second to 8 seconds long. Use it to make the set hard, and don't go slower than that.
 - **Pause at the bottom.** Two seconds in the hole of a squat is humbling.
 - **Go one side at a time.** Split squats and one-arm rows make the same dumbbell a lot harder.
 

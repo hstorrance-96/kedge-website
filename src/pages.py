@@ -115,11 +115,21 @@ LIBRARY_CSS = """<style>
 .calc fieldset span { display: flex; align-items: center; justify-content: center; height: 52px; border: 1px solid #8A8E94; border-radius: 10px; background: #fff; }
 .calc fieldset input:checked + span { background: var(--ink); border-color: var(--ink); color: #fff; }
 .calc fieldset input:focus-visible + span { outline: 3px solid var(--blue); outline-offset: 3px; }
+.calc .lift-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; margin-top: 8px; }
+.calc .lift-grid label { position: relative; display: block; }
+.calc .lift-grid span { text-align: center; line-height: 1.15; min-height: 52px; height: 100%; padding: 6px; }
+.doc .calc-step { margin: 24px 0 12px; font-weight: 600; font-size: 16px; }
+.doc .calc h3 { margin: 24px 0 8px; font: 700 19px/1.3 var(--body); }
+.doc .calc-tip { margin: 12px 0 0; font-size: 16px; }
+.doc .calc-warm { margin: 0; font-size: 17px; }
+.doc .calc-warm .work { font-weight: 700; }
+.doc .calc-list { list-style: none; margin: 0; padding: 0; }
+.doc .calc-list li { display: flex; justify-content: space-between; gap: 16px; margin: 0; padding: 8px 0; border-bottom: 1px solid #C6C8C1; }
 .doc .calc-error { margin: 0; color: var(--red); font-weight: 600; }
 .doc .calc-max { margin: 8px 0 4px; font-size: 16px; }
 .doc .calc-max strong { display: block; font: 900 64px/1.05 var(--display); color: var(--ink); }
 .doc .calc-note { margin: 10px 0 0; font-size: 15px; color: var(--graphite); }
-@media (max-width: 560px) { .calc { padding: 18px 16px; } .calc-row { gap: 12px; } }
+@media (max-width: 560px) { .calc .lift-grid { grid-template-columns: 1fr 1fr; } .calc { padding: 18px 16px; } .calc-row { gap: 12px; } }
 </style>"""
 
 # The one button on every inner page: where it goes, what it says and the price line under it. On launch day change
@@ -130,7 +140,17 @@ CTA = json.loads((pathlib.Path(__file__).parent / "cta.json").read_text())
 # except with KEDGE_DRAFTS=1 for a local look (then hidden from search and left out of the sitemap).
 SECTIONS = ("workouts", "exercises", "features", "tools")
 NEEDED = ("title", "description", "card", "question", "date", "status", "crumb", "related")
-WIDGETS = {"<!--ONE_REP_MAX-->": "one-rep-max.html", "<!--SQUAT_DIAGRAM-->": "squat-diagram.html"}
+WIDGETS = {"<!--ONE_REP_MAX-->": "one-rep-max.html", "<!--SQUAT_DIAGRAM-->": "squat-diagram.html",
+           "<!--MOMENT_BAG-->": "moment-bag.html", "<!--MOMENT_SQUAT-->": "moment-squat.html",
+           "<!--MOMENT_DEADLIFT-->": "moment-deadlift.html"}
+
+
+def _widgets(body_html):
+    for mark, name in WIDGETS.items():
+        if mark in body_html:
+            body_html = body_html.replace(mark, (pathlib.Path(__file__).parent / "widgets" / name).read_text())
+    return body_html
+
 
 UMAMI_ID = "c7f8feaa-1248-434c-9dfb-aab343dc529a"   # same public ID as src/template.html
 
@@ -329,7 +349,7 @@ def build(shell, root, fill, support_extra):
                 "community-rules": "The rules for posting and commenting on Kedge's follow feed.",
                 "support": "Get help with Kedge: email, phone and mail. We answer within 1–2 business days.",
                 "press": "Kedge press kit: key facts, the founder, logos and the press contact for the strength coach for iPhone and Apple Watch.",
-                "giveaway": "Official rules for Kedge's free-year giveaway on Instagram: US residents 18+, ends December 31, 2026. No purchase necessary.",
+                "giveaway": "Official rules for Kedge's free-year giveaway on Instagram and TikTok: US residents 18+, ends December 31, 2026. No purchase necessary.",
                 "about": "Why Kedge exists: a strength coach for iPhone and Apple Watch, started by a Detroit powerlifter, that plans your lifting around a busy life."}[slug]
         _write(root, f"/{slug}/", page(shell, f"{title} | Kedge", desc, f"/{slug}/", body))
         urls.append((f"{SITE}/{slug}/", None))
@@ -386,7 +406,7 @@ def build(shell, root, fill, support_extra):
         paras = md.strip().split("\n\n")
         # The last paragraph is the Kedge line; it gets its own box with a link to try it.
         main_md, kedge = "\n\n".join(paras[:-1]), paras[-1]
-        body_html = _md(main_md)
+        body_html = _widgets(_md(main_md))
         body_html = body_html.replace("<p>", '<p class="lede">', 1)
         src = ""
         if meta["sources"]:
@@ -461,9 +481,7 @@ def build(shell, root, fill, support_extra):
     for meta, path, md, section in lib:
         paras = md.strip().split("\n\n")
         body_html = _md("\n\n".join(paras[:-1])).replace("<p>", '<p class="lede">', 1)
-        for mark, name in WIDGETS.items():
-            if mark in body_html:
-                body_html = body_html.replace(mark, (root / "widgets" / name).read_text())
+        body_html = _widgets(body_html)
         src = ""
         if meta["sources"]:
             src = '<div class="sources"><h2>Sources</h2><ul>' + "".join(

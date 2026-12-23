@@ -3,7 +3,7 @@ title: Should you lift after a bad night's sleep?
 description: Slept badly and wondering whether to train? What the research says about sleep and strength, and how to adjust today's workout so you still make progress.
 card: "What the research says, and how to adjust today's session."
 date: 2026-11-30
-updated: 2026-12-18
+updated: 2026-12-23
 checked: 2026-12-18
 related: missed-workout, back-to-lifting-after-a-break, progressive-overload
 sources:
@@ -11,6 +11,12 @@ sources:
   - Craven et al. (2022), effects of acute sleep loss on physical performance, a meta-analysis, Sports Medicine | https://pmc.ncbi.nlm.nih.gov/articles/PMC9584849/
 ---
 Usually yes. Go, but don't try to be a hero. One bad night costs you less than you think. Four bad nights in a row is a different story.
+
+| Your night | Today's workout |
+|---|---|
+| One short night | Train as planned, skip the max attempts |
+| Two or three short nights | Take 5 to 10% off, or leave 2 to 3 reps in every set |
+| Almost no sleep, or dizzy | Rest, walk or do something light |
 
 ## What the research says
 

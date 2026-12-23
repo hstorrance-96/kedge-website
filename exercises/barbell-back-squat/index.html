@@ -577,11 +577,21 @@ h1, h2, h3 { line-height: 1.02; }
 .calc fieldset span { display: flex; align-items: center; justify-content: center; height: 52px; border: 1px solid #8A8E94; border-radius: 10px; background: #fff; }
 .calc fieldset input:checked + span { background: var(--ink); border-color: var(--ink); color: #fff; }
 .calc fieldset input:focus-visible + span { outline: 3px solid var(--blue); outline-offset: 3px; }
+.calc .lift-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; margin-top: 8px; }
+.calc .lift-grid label { position: relative; display: block; }
+.calc .lift-grid span { text-align: center; line-height: 1.15; min-height: 52px; height: 100%; padding: 6px; }
+.doc .calc-step { margin: 24px 0 12px; font-weight: 600; font-size: 16px; }
+.doc .calc h3 { margin: 24px 0 8px; font: 700 19px/1.3 var(--body); }
+.doc .calc-tip { margin: 12px 0 0; font-size: 16px; }
+.doc .calc-warm { margin: 0; font-size: 17px; }
+.doc .calc-warm .work { font-weight: 700; }
+.doc .calc-list { list-style: none; margin: 0; padding: 0; }
+.doc .calc-list li { display: flex; justify-content: space-between; gap: 16px; margin: 0; padding: 8px 0; border-bottom: 1px solid #C6C8C1; }
 .doc .calc-error { margin: 0; color: var(--red); font-weight: 600; }
 .doc .calc-max { margin: 8px 0 4px; font-size: 16px; }
 .doc .calc-max strong { display: block; font: 900 64px/1.05 var(--display); color: var(--ink); }
 .doc .calc-note { margin: 10px 0 0; font-size: 15px; color: var(--graphite); }
-@media (max-width: 560px) { .calc { padding: 18px 16px; } .calc-row { gap: 12px; } }
+@media (max-width: 560px) { .calc .lift-grid { grid-template-columns: 1fr 1fr; } .calc { padding: 18px 16px; } .calc-row { gap: 12px; } }
 </style><script defer src="https://cloud.umami.is/script.js" data-website-id="c7f8feaa-1248-434c-9dfb-aab343dc529a"></script>
 <script defer src="/count.js?v=1"></script>
 </head>
@@ -639,9 +649,11 @@ h1, h2, h3 { line-height: 1.02; }
 <li>Put your feet about shoulder width apart, toes turned out a little.</li>
 </ol>
 <h2>High bar or low bar?</h2>
-<p><strong>High bar</strong> sits on top of your traps. You stay more upright, and your knees travel further forward.</p>
-<p><strong>Low bar</strong> sits across your rear delts, a couple of inches below the top of your shoulders. You lean forward a bit more, and many people can lift more this way.</p>
+<p><strong>High bar</strong> sits on top of your traps. You stay more upright, your knees travel further forward and your quads do more of the work.</p>
+<p><strong>Low bar</strong> sits across your rear delts, a couple of inches below the top of your shoulders. You lean forward a bit more, your glutes and lower back do more, and many people can lift more this way.</p>
 <p>Neither one is more correct. Start with whichever feels stable, and stick with it for a few weeks before you judge it.</p>
+<h2>Can your knees go past your toes?</h2>
+<p>Yes. When researchers blocked seven lifters' knees from moving forward, the load on the knees dropped by about a fifth, but the load on the hips rose roughly tenfold. Let your knees travel as far as they need to, as long as your heels stay down. The <a href="/guides/moment-arms/">moment arms guide</a> explains why.</p>
 <h2>Four cues for every rep</h2>
 <ol>
 <li>Take a big breath into your belly and brace before you move.</li>
@@ -686,8 +698,8 @@ h1, h2, h3 { line-height: 1.02; }
 <h2>Put it in a plan</h2>
 <p>Squat twice a week for 3 sets of 6 to 10 in the <a href="/workouts/3-day-full-body/">3-day full-body workout</a>. To pick a weight, put a recent hard set in the <a href="/tools/one-rep-max/">one-rep max calculator</a>.</p>
 <div class="try"><p>Film one set of squats and Kedge, a strength coach app for iPhone and Apple Watch, gives you a form score, the one thing to fix and a cue for your next set. <a href="/features/adaptive-workouts/">See how Kedge adjusts your training</a>.</p><a class="btn" href="/#join" data-cta="exercises-end" data-dest="waitlist">Get my free month</a><p class="more">Free first month for waitlist members who subscribe at launch. Then $19.99/mo or $149.99/yr. Cancel anytime.</p></div>
-<nav class="related" aria-label="More guides"><h2>Keep reading</h2><ul><li><a href="/workouts/3-day-full-body/">3-day full-body workout: a complete week</a></li><li><a href="/tools/one-rep-max/">One-rep max calculator</a></li><li><a href="/guides/progressive-overload/">Progressive overload: how to keep getting stronger</a></li></ul><p><a href="/guides/">All guides</a></p></nav>
-
+<nav class="related" aria-label="More guides"><h2>Keep reading</h2><ul><li><a href="/guides/moment-arms/">Moment arms: why the same weight can feel heavier</a></li><li><a href="/workouts/3-day-full-body/">3-day full-body workout: a complete week</a></li><li><a href="/tools/one-rep-max/">One-rep max calculator</a></li></ul><p><a href="/guides/">All guides</a></p></nav>
+<div class="sources"><h2>Sources</h2><ul><li><a href="https://pubmed.ncbi.nlm.nih.gov/28570490/" rel="nofollow noopener">Glassbrook et al. (2017), a review of the biomechanical differences between the high-bar and low-bar back squat, J Strength Cond Res</a></li><li><a href="https://pubmed.ncbi.nlm.nih.gov/14636100/" rel="nofollow noopener">Fry et al. (2003), effect of knee position on hip and knee torques during the barbell squat, J Strength Cond Res</a></li></ul></div>
 <p class="meta" style="margin-top:32px">General information, not medical advice.</p>
   </div>
 </main>
