@@ -6,11 +6,15 @@ card: "Hips back, bar close, stop at the stretch."
 question: How do you do a Romanian deadlift?
 author: Hunter Torrance
 date: 2026-12-23
+researched: 2026-12-23
 status: live
 crumb: Romanian deadlift
 related: /exercises/deadlift/, /guides/moment-arms/, /workouts/dumbbell-only/
 sources:
   - Lee et al. (2018), an electromyographic and kinetic comparison of conventional and Romanian deadlifts, J Exerc Sci Fit | https://pmc.ncbi.nlm.nih.gov/articles/PMC6323186/
+  - American College of Sports Medicine (2026), position stand on resistance training for healthy adults, an overview of 137 systematic reviews, Med Sci Sports Exerc | https://pmc.ncbi.nlm.nih.gov/articles/PMC12965823/
+  - Martín-Fuentes et al. (2020), electromyographic activity in the deadlift and its variants, a systematic review, PLoS One | https://pmc.ncbi.nlm.nih.gov/articles/PMC7046193/
+  - McHugh (2003), the repeated bout effect, how one session of eccentric exercise protects against the next, Scand J Med Sci Sports | https://pubmed.ncbi.nlm.nih.gov/12641640/
 ---
 Stand holding the bar, soften your knees, then push your hips straight back while the bar slides down your thighs. Stop when your hamstrings feel tight, usually just below your knees, and drive your hips forward to stand. It's a hip movement. Your knees barely bend.
 
@@ -40,7 +44,7 @@ You don't have to reach the floor. How low you go depends on your hamstrings, no
 | Feels like | A hamstring stretch | A whole-body push |
 | Good for | 8 to 12 reps | 3 to 8 reps |
 
-A 2018 study compared the two at the same weight. Hamstring activity was about the same. The regular deadlift worked the quads and glutes more. So if you only do one, deadlift. If your hamstrings are the goal, or you're worn out from heavy pulls, the RDL does that job with less weight.
+[A 2018 study](https://pmc.ncbi.nlm.nih.gov/articles/PMC6323186/) had 21 trained men do both with the same weight. The hamstring muscle they measured worked about equally hard in each. The regular deadlift worked the quads more than twice as hard and the glutes slightly more. A [2020 review](https://pmc.ncbi.nlm.nih.gov/articles/PMC7046193/) adds that the RDL works the hamstrings harder than the lower back muscles, which isn't true of the regular deadlift. So if you only do one, deadlift. If your hamstrings are the goal, or you're worn out from heavy pulls, the RDL does that job without the pull from the floor.
 
 ## Common mistakes and how to fix them
 
@@ -53,7 +57,7 @@ A 2018 study compared the two at the same weight. Hamstring activity was about t
 
 ## Where it fits
 
-Do it after your main lift: 2 or 3 sets of 8 to 12, with two reps left. The next-day soreness is real, so start with one or two sets if it's new to you.
+Do it after your main lift: 2 or 3 sets of 8 to 12, with two reps left. You don't need to go to failure. The 2026 American College of Sports Medicine review [found no consistent benefit from it](https://pmc.ncbi.nlm.nih.gov/articles/PMC12965823/), and a tired back is the first thing to go here. Lowering a weight under a stretch makes you sore when you're not used to it, so start with one or two sets. It gets better fast: [one session protects you from the next](https://pubmed.ncbi.nlm.nih.gov/12641640/).
 
 ## Swaps
 

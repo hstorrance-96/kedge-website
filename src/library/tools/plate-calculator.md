@@ -5,9 +5,12 @@ description: "Free barbell plate calculator. Enter a weight and see which plates
 card: "See which plates go on each side, using only the plates you have."
 question: What plates do I put on each side of the bar?
 date: 2026-12-23
+researched: 2026-12-23
 status: live
 crumb: Plate calculator
 related: /tools/one-rep-max/, /workouts/3-day-full-body/, /guides/progressive-overload/
+sources:
+  - International Weightlifting Federation, equipment | https://iwf.sport/weightlifting_/equipment/
 ---
 Enter the total weight you want to lift and see what goes on each side of the bar. Untick any plates your gym doesn't have.
 
@@ -42,10 +45,12 @@ For 185 pounds: 185 − 45 = 140, and half of that is 70. So 45 + 25 on each sid
 
 | Bar | Usual weight |
 |---|---|
-| Men's Olympic bar | 45 lb or 20 kg |
-| Women's Olympic bar | 35 lb or 15 kg |
+| Men's Olympic bar | 20 kg (44 lb), or 45 lb in many US gyms |
+| Women's Olympic bar | 15 kg (33 lb), or 35 lb in many US gyms |
 | Technique or training bar | About 15 to 25 lb |
 | Smith machine, trap bar, EZ curl bar | It varies. Check the label or weigh it |
+
+Competition bars [weigh 20 kg for men and 15 kg for women](https://iwf.sport/weightlifting_/equipment/). That's 44 and 33 pounds. Many American gym bars are made to 45 and 35 instead, which is why the numbers don't quite match.
 
 ## Loading tips
 

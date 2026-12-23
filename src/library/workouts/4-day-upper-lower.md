@@ -6,12 +6,15 @@ card: "Two upper days, two lower days, every set and rep."
 question: What is a good 4-day upper lower split?
 author: Hunter Torrance
 date: 2026-12-23
+researched: 2026-12-23
 status: live
 crumb: 4-day upper/lower split
 related: /workouts/3-day-full-body/, /guides/full-body-vs-split/, /guides/progressive-overload/
 sources:
-  - Schoenfeld et al. (2016), effects of resistance training frequency on muscle hypertrophy, a systematic review and meta-analysis, Sports Medicine | https://pubmed.ncbi.nlm.nih.gov/27102172/
+  - Ramos-Campo et al. (2024), split versus full-body training for strength and muscle growth, a systematic review with meta-analysis, J Strength Cond Res | https://pubmed.ncbi.nlm.nih.gov/38595233/
   - Schoenfeld et al. (2016), longer rest between sets and strength and size in trained men, J Strength Cond Res | https://pubmed.ncbi.nlm.nih.gov/26605807/
+  - American College of Sports Medicine (2026), position stand on resistance training for healthy adults, an overview of 137 systematic reviews, Med Sci Sports Exerc | https://pmc.ncbi.nlm.nih.gov/articles/PMC12965823/
+  - Pelland et al. (2024), weekly volume and frequency, muscle growth and strength, a series of meta-regressions (preprint), SportRxiv | https://sportrxiv.org/index.php/server/preprint/view/460
 ---
 Train your upper body twice and your lower body twice each week. Each day opens with one heavy lift, so bench, squat, overhead press and deadlift all get a day where they come first. It suits someone who has outgrown three days, or whose full-body sessions have started running past an hour.
 
@@ -65,11 +68,19 @@ Train your upper body twice and your lower body twice each week. Each day opens 
 
 ## Count the sets
 
-Counting each lift for the main muscle it trains: chest gets 7 sets a week, back 12, shoulders 7, quads 11, and hamstrings and glutes 8. If one of those is what you care about most, add a set or two there. Don't add to everything at once.
+Counting each lift for the main muscle it trains: chest gets 7 sets a week, back 12, shoulders 7, quads 11, and hamstrings and glutes 8. For growth, the 2026 American College of Sports Medicine review points to [10 or more sets per muscle a week](https://pmc.ncbi.nlm.nih.gov/articles/PMC12965823/). Back and quads are there. Chest, shoulders, hamstrings and glutes sit a little under, though they also get work from other lifts: your shoulders work in every bench press, and your glutes in every squat.
+
+If you want more for one of them, add one set to two exercises. A [review of 67 studies](https://sportrxiv.org/index.php/server/preprint/view/460) found more sets keep helping, but each extra set helps less than the last. Don't add to everything at once.
 
 ## Why this split works
 
-Every muscle gets trained twice a week. A 2016 review found that builds more muscle than once a week when the total work is the same. Two days also keeps each session short enough to rest properly, and longer rests helped trained men get stronger in an eight-week study.
+**It hits the guideline.** Every muscle gets trained twice a week, which is the minimum the [American College of Sports Medicine](https://pmc.ncbi.nlm.nih.gov/articles/PMC12965823/) recommends.
+
+**The heavy lifts come first.** The same review found strength improves most in lifts done at the start of a workout. Here, all four big lifts get a turn there.
+
+**It leaves time to rest.** In an [eight-week study of trained men](https://pubmed.ncbi.nlm.nih.gov/26605807/), three-minute rests built more strength than one-minute rests. The [rest guide](/guides/rest-between-sets/) has the full picture, which is more mixed than that.
+
+What it isn't is magic. A [review of 14 studies](https://pubmed.ncbi.nlm.nih.gov/38595233/) found splits and full-body plans build about the same strength and muscle when the weekly work matches. Pick four days because four days suit you.
 
 ## How to place the days
 

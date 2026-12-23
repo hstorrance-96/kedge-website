@@ -6,11 +6,14 @@ card: "Get your head out of the way, then get under the bar."
 question: How do you do an overhead press?
 author: Hunter Torrance
 date: 2026-12-23
+researched: 2026-12-23
 status: live
 crumb: Overhead press
 related: /exercises/bench-press/, /guides/moment-arms/, /guides/progressive-overload/
 sources:
   - Rippetoe (2024), The Mechanics of Barbell Training, Starting Strength | https://startingstrength.com/article/the-mechanics-of-barbell-training
+  - Saeterbakken and Fimland (2013), body position and loading modality in shoulder presses, J Strength Cond Res | https://pubmed.ncbi.nlm.nih.gov/23096062/
+  - American College of Sports Medicine (2026), position stand on resistance training for healthy adults, an overview of 137 systematic reviews, Med Sci Sports Exerc | https://pmc.ncbi.nlm.nih.gov/articles/PMC12965823/
 ---
 Start with the bar on the front of your shoulders, squeeze your glutes, press straight up close to your face, then move your head through so you finish with the bar over the middle of your feet. It's the lift where a clean bar path pays off fastest, because there's so little room to waste.
 
@@ -47,6 +50,16 @@ Start with the bar on the front of your shoulders, squeeze your glutes, press st
 ## Why it stalls first
 
 A 5-pound jump on a 200-pound squat is 2.5%. On a 75-pound press it's almost 7%. So add reps before weight, and buy a pair of 1.25-pound plates. Going from 75 to 77.5 is a jump you can actually make. The [progressive overload guide](/guides/progressive-overload/) shows how to climb a rep range first.
+
+## Barbell or dumbbells, standing or seated?
+
+A study of trained men [compared all four](https://pubmed.ncbi.nlm.nih.gov/23096062/). Standing with dumbbells got the most out of the front and side of the shoulders, but it's also the version where you can lift the least. Standing with a barbell worked the triceps about 39% harder than standing with dumbbells. So press a barbell if you want to press more weight, and use dumbbells as your second shoulder lift.
+
+That study measured muscle activity in a single session. It doesn't prove one builds more muscle over months.
+
+## How many sets?
+
+Do 3 or 4 sets of 5 to 8, twice a week if pressing is a priority, and do it early in the workout. The 2026 American College of Sports Medicine review found [strength improved most in the lifts people did first](https://pmc.ncbi.nlm.nih.gov/articles/PMC12965823/).
 
 ## If you can't press overhead
 

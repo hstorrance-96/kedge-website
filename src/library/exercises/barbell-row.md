@@ -6,9 +6,14 @@ card: "Hold your back still and pull to your lower ribs."
 question: How do you do a barbell row?
 author: Hunter Torrance
 date: 2026-12-23
+researched: 2026-12-23
 status: live
 crumb: Barbell row
 related: /exercises/pull-up/, /exercises/bench-press/, /workouts/3-day-full-body/
+sources:
+  - Fenwick, Brown and McGill (2009), comparison of different rowing exercises, J Strength Cond Res | https://pubmed.ncbi.nlm.nih.gov/19197209/
+  - American College of Sports Medicine (2026), position stand on resistance training for healthy adults, an overview of 137 systematic reviews, Med Sci Sports Exerc | https://pmc.ncbi.nlm.nih.gov/articles/PMC12965823/
+  - Pelland et al. (2024), weekly volume and frequency, muscle growth and strength, a series of meta-regressions (preprint), SportRxiv | https://sportrxiv.org/index.php/server/preprint/view/460
 ---
 Hinge forward with a flat back, let the bar hang, then pull it to your lower ribs and lower it under control. Your body shouldn't move. If your chest rises to meet the bar, the weight is too heavy.
 
@@ -37,9 +42,15 @@ Hinge forward with a flat back, let the bar hang, then pull it to your lower rib
 
 ## How to use it
 
-Do 3 sets of 8 to 12 after your main lift. A simple rule: do at least as many sets of rows and pull-ups as you do of presses. It keeps your shoulders balanced and gives you a sturdier base to bench from.
+Do 3 sets of 8 to 12 after your main lift. If a bigger back is the goal, count your weekly sets. The 2026 American College of Sports Medicine review points to [about 10 or more sets per muscle a week](https://pmc.ncbi.nlm.nih.gov/articles/PMC12965823/) for growth. [More sets keep helping after that](https://sportrxiv.org/index.php/server/preprint/view/460), just less each time. Rows, pull-ups and pulldowns all count.
 
-Don't do heavy rows right before heavy deadlifts. They use the same lower back.
+You'll hear that you must row as much as you press to keep your shoulders healthy. It's a sensible habit, but we couldn't find a good trial behind any exact ratio.
+
+## Is it hard on your lower back?
+
+Yes, more than other rows. A lab study compared three kinds and found the bent-over row [put the largest load on the lower spine](https://pubmed.ncbi.nlm.nih.gov/19197209/), while the inverted row worked the lats and upper back hardest with less of it. It was a small study of seven healthy men. Still, it fits what you'll feel: your lower back works the whole time.
+
+So don't do heavy rows right before heavy deadlifts, and if your back is tired, pick a supported row from the list below. You won't lose anything that matters.
 
 ## Swaps
 
