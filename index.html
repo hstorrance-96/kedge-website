@@ -782,9 +782,9 @@ h1, h2, h3 { line-height: 1.02; }
           <a class="gcard" href="/guides/30-minute-strength-workout/"><h4>Is a 30-minute strength workout enough?</h4><p>Main lift, one pair, done. How to get stronger in half an hour.</p><span class="go">Read the guide</span></a>
           <a class="gcard" href="/guides/deload-week/"><h4>Deload week: when and how to take one</h4><p>Do less for a week, then get back to it fresh. When to deload and how.</p><span class="go">Read the guide</span></a>
           <a class="gcard" href="/guides/lifting-through-the-holidays/"><h4>How to lift through the holidays without losing strength</h4><p>How little it takes to hold your strength through December.</p><span class="go">Read the guide</span></a>
+          <a class="gcard" href="/guides/missed-workout/"><h4>Should you skip a missed workout or reschedule it?</h4><p>Don&#x27;t double up. How to pick up the week without losing progress.</p><span class="go">Read the guide</span></a>
           <a class="gcard" href="/guides/lifting-after-bad-sleep/"><h4>Should you lift after a bad night&#x27;s sleep?</h4><p>What the research says, and how to adjust today&#x27;s session.</p><span class="go">Read the guide</span></a>
           <a class="gcard" href="/guides/progressive-overload/"><h4>Progressive overload: how to keep getting stronger</h4><p>Five ways to make training harder over time, and what to do when you stall.</p><span class="go">Read the guide</span></a>
-          <a class="gcard" href="/guides/missed-workout/"><h4>Missed a workout? What to do next</h4><p>Don&#x27;t double up. How to pick up the week without losing progress.</p><span class="go">Read the guide</span></a>
           <a class="gcard" href="/guides/back-to-lifting-after-a-break/"><h4>How to get back into lifting after a break</h4><p>How much strength you&#x27;ve really lost, and how much weight to take off.</p><span class="go">Read the guide</span></a>
           <a class="gcard" href="/guides/home-gym-strength-training/"><h4>Home gym strength training: what you actually need</h4><p>The equipment that matters, and how to progress with limited weights.</p><span class="go">Read the guide</span></a>
           </div>
@@ -830,6 +830,8 @@ h1, h2, h3 { line-height: 1.02; }
       <a href="/about/">Founder</a>
       <a href="/support/">Support</a>
       <a href="/guides/">Guides</a>
+      <a href="/features/adaptive-workouts/">How Kedge adjusts</a>
+      <a href="/tools/one-rep-max/">1RM calculator</a>
       <a href="/compare/">Compare apps</a>
       <a href="/#faq">FAQ</a>
       <a href="/ambassadors/">Ambassadors</a>
@@ -933,7 +935,9 @@ Array.prototype.forEach.call(document.querySelectorAll("form.signup"), function 
     once().then(function (c) {
       remember();
       if (c.status === "exists") { already(); return; }
-      sendConfirmation(v); track("waitlist-signup", { headline: HEADLINE.toUpperCase() });
+      sendConfirmation(v);
+      // Only a signup our server confirmed as new counts; one saved through Brevo alone is counted apart (Dec 23).
+      track(c.status === "new" ? "waitlist-signup" : "waitlist-unconfirmed", { headline: HEADLINE.toUpperCase() });
       note.textContent = "You're in. Check your inbox for your confirmation; your free-month code comes at launch."; note.classList.add("ok"); input.value = ""; shopLink(note);
     });
   });

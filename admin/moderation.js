@@ -66,6 +66,8 @@
       const btns = E("div", { class: "row" });
       btns.append(
         act("Show it again", { action: "modRestore", kind, id: x.id }, "", "Show this to other members again?"),
+        // Dec 22: for a post that was hidden by mistake (lifting videos before Dec 18), the strike goes back too.
+        ...(kind === "post" ? [act("Show it again and take the strike back", { action: "modRestore", kind, id: x.id, strike: "true" }, "", "Show this post again and take back the strike it cost?")] : []),
         act("Delete for good", { action: "modDelete", kind, id: x.id }, "ghost", "Delete this for good? It can't be brought back."),
       );
       c.append(btns);

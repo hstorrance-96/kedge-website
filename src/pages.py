@@ -1,20 +1,25 @@
 """Pages made from the built home page's shell (header, styles, footer): the legal pages at /privacy/, /terms/,
-/health-data/ and /support/, the guides at /guides/<slug>/, the guides list, and sitemap.xml.
+/health-data/ and /support/, the guides at /guides/<slug>/, the guides list, the library pages (workouts, exercises,
+features and tools, from src/library/), the 404 page and sitemap.xml. How to add a page: README.md, "Adding a page".
 Called by build.py after it writes index.html. Guides are markdown in src/guides/ with a small header:
 
     ---
-    title: ...
+    title: ...            (the heading on the page)
+    seo_title: ...        (optional; the title Google shows, when it should differ from the heading)
     description: ...      (what Google shows under the title; about 150 characters)
     date: 2026-11-30
     updated: 2026-12-15   (optional; shows "Updated" and goes in the sitemap)
-    related: slug, slug   (optional; up to three guides for "Keep reading", newest fill the rest)
+    crumb: ...            (optional; a short name for the trail at the top, when the heading is long)
+    related: slug, slug   (optional; up to three for "Keep reading", newest guides fill the rest; a library page is
+                          its whole path, such as /workouts/3-day-full-body/)
+    author: Hunter Torrance  (optional; only on pages Hunter puts his name to, linked to /about/; otherwise "By Kedge")
     reviewed_by: John     (optional; only once that trainer has actually read and signed off on the guide)
     reviewer_title: ...   (optional; default "certified personal trainer")
     sources:              (optional; "label | url" per line)
       - Name (year), what it found | https://...
     ---
 """
-import datetime, html, json, pathlib, re
+import datetime, html, json, os, pathlib, re
 
 import markdown
 
@@ -83,6 +88,50 @@ COMPARE_CSS = """<style>
 </style>"""
 
 
+LIBRARY_CSS = """<style>
+.doc .crumbs { margin: 0 0 28px; font-size: 16px; }
+.doc .crumbs ol { list-style: none; display: flex; flex-wrap: wrap; gap: 4px 0; margin: 0; padding: 0; }
+.doc .crumbs li { color: var(--graphite); }
+.doc .crumbs li + li::before { content: "/"; margin: 0 9px; color: #8A8E94; }
+.doc .crumbs a { font-weight: 600; }
+.doc .scroll { overflow-x: auto; margin: 20px 0 24px; }
+.doc .scroll table { margin: 0; }
+.doc .scroll tbody td:first-child { width: auto; }
+.doc thead:has(th:empty) th { padding-top: 0; }
+.doc ol:not(.crumbs ol) { padding-left: 24px; margin: 0 0 16px; }
+.doc ol:not(.crumbs ol) li { margin-bottom: 6px; }
+.doc .diagram { margin: 28px 0; }
+.doc .diagram svg { display: block; width: 100%; max-width: 440px; height: auto; }
+.doc .diagram figcaption { margin-top: 10px; font-size: 15px; color: var(--graphite); }
+.calc { margin: 28px 0 8px; padding: 24px; background: var(--paper); border: 2px solid var(--ink); border-radius: 14px; }
+.calc [hidden] { display: none; }
+.calc-row { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin-bottom: 16px; }
+.calc label, .calc legend { font-weight: 600; font-size: 16px; padding: 0; }
+.calc fieldset { border: 0; margin: 0; padding: 0; min-width: 0; }
+.calc input[type="text"], .calc select { display: block; width: 100%; height: 52px; margin-top: 6px; padding: 0 14px; border: 1px solid #8A8E94; border-radius: 10px; background: #fff; color: var(--ink); font: 600 20px var(--body); }
+.calc .units { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-top: 6px; }
+.calc .units label { position: relative; display: block; }
+.calc fieldset input { position: absolute; inset: 0; width: 100%; height: 100%; margin: 0; opacity: 0; cursor: pointer; }
+.calc fieldset span { display: flex; align-items: center; justify-content: center; height: 52px; border: 1px solid #8A8E94; border-radius: 10px; background: #fff; }
+.calc fieldset input:checked + span { background: var(--ink); border-color: var(--ink); color: #fff; }
+.calc fieldset input:focus-visible + span { outline: 3px solid var(--blue); outline-offset: 3px; }
+.doc .calc-error { margin: 0; color: var(--red); font-weight: 600; }
+.doc .calc-max { margin: 8px 0 4px; font-size: 16px; }
+.doc .calc-max strong { display: block; font: 900 64px/1.05 var(--display); color: var(--ink); }
+.doc .calc-note { margin: 10px 0 0; font-size: 15px; color: var(--graphite); }
+@media (max-width: 560px) { .calc { padding: 18px 16px; } .calc-row { gap: 12px; } }
+</style>"""
+
+# The one button on every inner page: where it goes, what it says and the price line under it. On launch day change
+# src/cta.json (destination "app-store", the App Store link, the new label and price line) and rebuild.
+CTA = json.loads((pathlib.Path(__file__).parent / "cta.json").read_text())
+
+# Library pages: src/library/<section>/<slug>.md -> /<section>/<slug>/. "status: draft" pages aren't built at all,
+# except with KEDGE_DRAFTS=1 for a local look (then hidden from search and left out of the sitemap).
+SECTIONS = ("workouts", "exercises", "features", "tools")
+NEEDED = ("title", "description", "card", "question", "date", "status", "crumb", "related")
+WIDGETS = {"<!--ONE_REP_MAX-->": "one-rep-max.html", "<!--SQUAT_DIAGRAM-->": "squat-diagram.html"}
+
 UMAMI_ID = "c7f8feaa-1248-434c-9dfb-aab343dc529a"   # same public ID as src/template.html
 
 
@@ -113,7 +162,50 @@ def page(shell, title, desc, path, body, ld=None, kind="website", css=""):
     rest = re.sub(r'<main id="home">.*?</main>', f'<main class="doc">\n  <div class="wrap">\n{body}\n  </div>\n</main>', rest, count=1, flags=re.S)
     rest = re.sub(r"<script>.*?</script>\n?", "", rest, flags=re.S)          # home-page behaviour only
     rest = rest.replace('<a class="mark" href="#">', '<a class="mark" href="/">').replace('href="#join"', 'href="/#join"')
-    return head + "</head>" + rest
+    rest = rest.replace('<a class="join" href="/#join">Get my free month</a>',
+                        f'<a class="join" href="{html.escape(CTA["href"], quote=True)}" data-cta="header" data-dest="{CTA["destination"]}">{html.escape(CTA["label"])}</a>')
+    return head + '<script defer src="/count.js?v=1"></script>\n</head>' + rest
+
+
+def cta_button(placement):
+    return (f'<a class="btn" href="{html.escape(CTA["href"], quote=True)}" data-cta="{placement}" '
+            f'data-dest="{CTA["destination"]}">{html.escape(CTA["label"])}</a>')
+
+
+def crumbs(items):
+    """The visible trail at the top of a page and the same trail for Google. `items`: (name, path), this page last."""
+    lis = "".join(f'<li><a href="{p}">{html.escape(n)}</a></li>' for n, p in items[:-1])
+    nav = f'    <nav class="crumbs" aria-label="Breadcrumb"><ol>{lis}<li aria-current="page">{html.escape(items[-1][0])}</li></ol></nav>\n'
+    ld = {"@type": "BreadcrumbList", "itemListElement": [
+        {"@type": "ListItem", "position": i, "name": n, "item": SITE + p} for i, (n, p) in enumerate(items, 1)]}
+    return nav, ld
+
+
+def _md(text):
+    """Markdown with tables; a table wider than a phone scrolls inside its own box."""
+    out = markdown.markdown(text, extensions=["tables"])
+    return out.replace("<table>", '<div class="scroll"><table>').replace("</table>", "</table></div>")
+
+
+def library(root, drafts=False):
+    """The library pages as (header, path, text, section), checked: a page with something missing stops the build."""
+    out, bad = [], []
+    for section in SECTIONS:
+        for f in sorted((root / "library" / section).glob("*.md")):
+            meta, md = _front(f.read_text())
+            missing = [k for k in NEEDED if not meta.get(k)]
+            if missing:
+                bad.append(f"{f.name}: missing {', '.join(missing)}")
+                continue
+            if not re.fullmatch(r"[a-z0-9]+(-[a-z0-9]+)*", f.stem):
+                bad.append(f"{f.name}: use lower-case words joined by hyphens")
+            if meta["status"] not in ("draft", "live"):
+                bad.append(f"{f.name}: status must be draft or live")
+            if meta["status"] == "live" or drafts:
+                out.append((meta, f"/{section}/{f.stem}/", md, section))
+    if bad:
+        raise SystemExit("Library pages need fixing:\n  " + "\n  ".join(bad))
+    return out
 
 
 def _front(text):
@@ -177,10 +269,16 @@ def guide_deck(root):
             '<button type="button" class="next">Next guide</button><span class="count" aria-live="polite"></span></div>\n        </div>')
 
 
+def _author(meta):
+    """The author for Google: the person named in the header's `author:` line, or Kedge."""
+    return {"@type": "Person", "name": meta["author"], "url": f"{SITE}/about/"} if meta.get("author") else {"@id": f"{SITE}/#org"}
+
+
 def _byline(meta, when):
     """By Kedge · "Last updated" (Hunter, Dec 18; the publish date when never updated) · when the facts were checked · reviewer."""
     day = lambda d: datetime.date.fromisoformat(d).strftime("%B %-d, %Y")
-    parts = [f"By Kedge · Last updated {day(meta.get('updated') or meta['date'])}"]
+    who = f'<a href="/about/" rel="author">{html.escape(meta["author"])}</a>, founder of Kedge' if meta.get("author") else "Kedge"
+    parts = [f"By {who} · Last updated {day(meta.get('updated') or meta['date'])}"]
     if meta.get("checked"):
         parts.append(f"Facts checked {day(meta['checked'])}")
     if meta.get("reviewed_by"):
@@ -189,13 +287,19 @@ def _byline(meta, when):
     return " · ".join(parts)
 
 
-def _related(slug, meta, all_guides, n=3):
-    """Up to three other guides: the ones named in the header's `related:` line first, then the newest."""
-    others = [(m, p) for m, p, _ in all_guides if p != f"/guides/{slug}/"]
-    want = [w.strip() for w in meta.get("related", "").split(",") if w.strip()]
-    picked = [g for w in want for g in others if g[1] == f"/guides/{w}/"]
-    picked += [g for g in others if g not in picked]
-    items = "".join(f'<li><a href="{p}">{html.escape(m["title"])}</a></li>' for m, p in picked[:n])
+def _related(path, meta, all_guides, lib, n=3):
+    """Up to three other pages: the ones named in the header's `related:` line first, then the newest guides."""
+    guides = [(m["title"], p) for m, p, _ in all_guides if p != path]
+    pages = dict((p, n) for n, p in guides + [(m["title"], p) for m, p, _, _ in lib] + [("How Kedge compares", "/compare/")])
+    want = [w if w.startswith("/") else f"/guides/{w}/" for w in (w.strip() for w in meta.get("related", "").split(",")) if w]
+    drafts = {f"/{f.parent.name}/{f.stem}/" for f in (pathlib.Path(__file__).parent / "library").glob("*/*.md")}
+    want = [w for w in want if w in pages or w not in drafts]   # a page still in draft is left out until it's live
+    missing = [w for w in want if w not in pages]
+    if missing:
+        raise SystemExit(f"{path}: related page not found: {', '.join(missing)}")
+    picked = [(pages[w], w) for w in want]
+    picked += [g for g in guides if g not in picked]
+    items = "".join(f'<li><a href="{p}">{html.escape(t)}</a></li>' for t, p in picked[:max(n, len(want))])
     return (f'<nav class="related" aria-label="More guides"><h2>Keep reading</h2><ul>{items}</ul>'
             f'<p><a href="/guides/">All guides</a></p></nav>') if items else ""
 
@@ -267,6 +371,13 @@ def build(shell, root, fill, support_extra):
             urls.append((SITE + path, None))
 
     all_guides = _guides(root)
+    lib = library(root, drafts=os.environ.get("KEDGE_DRAFTS") == "1")
+    for section in SECTIONS:   # a page set back to draft, renamed or deleted leaves the site
+        for old in (root.parent / section).glob("*/index.html"):
+            if f"/{section}/{old.parent.name}/" not in [p for _, p, _, _ in lib]:
+                old.unlink()
+                if not any(old.parent.iterdir()):
+                    old.parent.rmdir()
     guides = []
     for f in sorted((root / "guides").glob("*.md")):
         meta, md = _front(f.read_text())
@@ -275,32 +386,30 @@ def build(shell, root, fill, support_extra):
         paras = md.strip().split("\n\n")
         # The last paragraph is the Kedge line; it gets its own box with a link to try it.
         main_md, kedge = "\n\n".join(paras[:-1]), paras[-1]
-        body_html = markdown.markdown(main_md)
+        body_html = _md(main_md)
         body_html = body_html.replace("<p>", '<p class="lede">', 1)
         src = ""
         if meta["sources"]:
             src = '<div class="sources"><h2>Sources</h2><ul>' + "".join(
                 f'<li><a href="{html.escape(u, quote=True)}" rel="nofollow noopener">{html.escape(l)}</a></li>'
                 for l, u in meta["sources"]) + "</ul></div>"
-        body = (f'    <a class="back" href="/guides/">← All guides</a>\n<h1>{html.escape(meta["title"])}</h1>\n'
+        trail, trail_ld = crumbs([("Kedge", "/"), ("Guides", "/guides/"), (meta.get("crumb") or meta["title"], path)])
+        body = (f'{trail}<h1>{html.escape(meta["title"])}</h1>\n'
                 f'<p class="meta">{_byline(meta, when)}</p>\n{body_html}\n'
-                f'<div class="try">{markdown.markdown(kedge)}<a class="btn" href="/#join">Get my free month</a>'
-                f'<p class="more">Free first month for waitlist members who subscribe at launch. Then $19.99/mo or $149.99/yr. Cancel anytime. New here? <a href="/">See how Kedge plans around your week</a>.</p></div>\n'
-                f'{_related(slug, meta, all_guides)}\n'
+                f'<div class="try">{markdown.markdown(kedge)}{cta_button("guide-end")}'
+                f'<p class="more">{html.escape(CTA["fine_print"])} New here? <a href="/">See how Kedge plans around your week</a>.</p></div>\n'
+                f'{_related(path, meta, all_guides, lib)}\n'
                 f'{src}\n<p class="meta" style="margin-top:32px">General information, not medical advice.</p>')
         ld = {"@context": "https://schema.org", "@graph": [
             {"@type": "Article", "headline": meta["title"], "description": meta["description"],
              "datePublished": meta["date"], "dateModified": meta.get("updated", meta["date"]),
-             "author": {"@id": f"{SITE}/#org"}, "publisher": {"@id": f"{SITE}/#org"},
+             "author": _author(meta), "publisher": {"@id": f"{SITE}/#org"},
              "mainEntityOfPage": SITE + path, "image": f"{SITE}/og.png",
              **({"reviewedBy": {"@type": "Person", "name": meta["reviewed_by"],
                                 "jobTitle": meta.get("reviewer_title", "Certified personal trainer")}}
                 if meta.get("reviewed_by") else {})}, ORG,
-            {"@type": "BreadcrumbList", "itemListElement": [
-                {"@type": "ListItem", "position": 1, "name": "Kedge", "item": f"{SITE}/"},
-                {"@type": "ListItem", "position": 2, "name": "Guides", "item": f"{SITE}/guides/"},
-                {"@type": "ListItem", "position": 3, "name": meta["title"], "item": SITE + path}]}]}
-        _write(root, path, page(shell, f'{meta["title"]} | Kedge', meta["description"], path, body, ld, "article", GUIDE_CSS))
+            trail_ld]}
+        _write(root, path, page(shell, f'{meta.get("seo_title") or meta["title"]} | Kedge', meta["description"], path, body, ld, "article", GUIDE_CSS + COMPARE_CSS + LIBRARY_CSS))
         guides.append((meta, path, when))
         urls.append((SITE + path, meta.get("updated", meta["date"])))
 
@@ -320,14 +429,17 @@ def build(shell, root, fill, support_extra):
         checked = datetime.date.fromisoformat(meta["checked"]).strftime("%B %-d, %Y")
         # Optional "updated:" in the header shows when the page itself last changed (Hunter, Dec 18).
         stamp = f'Last updated {datetime.date.fromisoformat(meta["updated"]).strftime("%B %-d, %Y")} · ' if meta.get("updated") else ""
-        body = (f'    <a class="back" href="/">← Back to Kedge</a>\n<h1>{html.escape(meta["title"])}</h1>\n'
+        rival = meta.get("competitor") or f.stem.split("-vs-")[-1].replace("-", " ").title()
+        trail, trail_ld = crumbs([("Kedge", "/"), ("Compare apps", "/compare/"), (f"Kedge vs {rival}", path)])
+        body = (f'{trail}<h1>{html.escape(meta["title"])}</h1>\n'
                 f'<p class="meta">By Kedge · {stamp}Prices and features checked {checked}</p>\n{body_html}\n'
                 f'<section class="cta-big"><h2>{html.escape(meta.get("cta_title", "Your first month is free."))}</h2>'
-                f'{markdown.markdown(paras[-1])}<a class="btn" href="/#join">Get my free month</a>'
-                f'<p class="small">Join the waitlist now. Free first month for waitlist members who subscribe at launch. Then $19.99/mo or $149.99/yr. Cancel anytime.</p></section>\n'
+                f'{markdown.markdown(paras[-1])}{cta_button("compare-end")}'
+                f'<p class="small">{"Join the waitlist now. " if CTA["destination"] == "waitlist" else ""}{html.escape(CTA["fine_print"])}</p></section>\n'
                 f'{src}\n<p class="meta" style="margin-top:32px">Other apps\' names belong to their owners. Kedge isn\'t '
                 f'affiliated with them. Prices change, so check each app\'s own page before you buy.</p>')
-        out = page(shell, f'{meta["title"]} | Kedge', meta["description"], path, body, None, "article", GUIDE_CSS + COMPARE_CSS)
+        out = page(shell, f'{meta["title"]} | Kedge', meta["description"], path, body,
+                   {"@context": "https://schema.org", **trail_ld}, "article", GUIDE_CSS + COMPARE_CSS + LIBRARY_CSS)
         if not live:
             out = out.replace("</title>", '</title>\n<meta name="robots" content="noindex, nofollow">', 1)
         _write(root, path, out)
@@ -346,23 +458,74 @@ def build(shell, root, fill, support_extra):
                                         "/compare/", body, css=GUIDE_CSS))
         urls.append((f"{SITE}/compare/", None))
 
+    for meta, path, md, section in lib:
+        paras = md.strip().split("\n\n")
+        body_html = _md("\n\n".join(paras[:-1])).replace("<p>", '<p class="lede">', 1)
+        for mark, name in WIDGETS.items():
+            if mark in body_html:
+                body_html = body_html.replace(mark, (root / "widgets" / name).read_text())
+        src = ""
+        if meta["sources"]:
+            src = '<div class="sources"><h2>Sources</h2><ul>' + "".join(
+                f'<li><a href="{html.escape(u, quote=True)}" rel="nofollow noopener">{html.escape(l)}</a></li>'
+                for l, u in meta["sources"]) + "</ul></div>"
+        trail, trail_ld = crumbs([("Kedge", "/"), (meta["crumb"], path)])
+        body = (f'{trail}<h1>{html.escape(meta["title"])}</h1>\n'
+                f'<p class="meta">{_byline(meta, None)}</p>\n{body_html}\n'
+                f'<div class="try">{markdown.markdown(paras[-1])}{cta_button(section + "-end")}'
+                f'<p class="more">{html.escape(CTA["fine_print"])}</p></div>\n'
+                f'{_related(path, meta, all_guides, lib)}\n{src}\n'
+                f'<p class="meta" style="margin-top:32px">General information, not medical advice.</p>')
+        when = {"datePublished": meta["date"], "dateModified": meta.get("updated", meta["date"])}
+        if section == "tools":
+            main = {"@type": "WebApplication", "name": meta["title"], "description": meta["description"], "url": SITE + path,
+                    "applicationCategory": "HealthApplication", "operatingSystem": "Any", "isAccessibleForFree": True,
+                    "publisher": {"@id": f"{SITE}/#org"}}
+        elif section == "features":
+            main = {"@type": "WebPage", "name": meta["title"], "description": meta["description"], "url": SITE + path,
+                    "publisher": {"@id": f"{SITE}/#org"}, **when}
+        else:
+            main = {"@type": "Article", "headline": meta["title"], "description": meta["description"], **when,
+                    "author": _author(meta), "publisher": {"@id": f"{SITE}/#org"},
+                    "mainEntityOfPage": SITE + path, "image": f"{SITE}/og.png"}
+        out = page(shell, f'{meta.get("seo_title") or meta["title"]} | Kedge', meta["description"], path, body,
+                   {"@context": "https://schema.org", "@graph": [main, ORG, trail_ld]},
+                   "website" if section in ("tools", "features") else "article", GUIDE_CSS + COMPARE_CSS + LIBRARY_CSS)
+        if meta["status"] != "live":
+            out = out.replace("</title>", '</title>\n<meta name="robots" content="noindex, nofollow">', 1)
+        else:
+            urls.append((SITE + path, meta.get("updated", meta["date"])))
+        _write(root, path, out)
+
     guides.sort(key=lambda g: (g[2], g[0]["title"]), reverse=True)
     items = "\n".join(f'<li><a href="{p}">{html.escape(m["title"])}</a><p>{html.escape(m["description"])}</p></li>'
                       for m, p, _ in guides)
     body = ('    <a class="back" href="/">← Back to Kedge</a>\n<h1>Guides</h1>\n'
             '<p class="lede">Plain answers to the questions that come up when you lift around real life.</p>\n'
             f'<ul class="guide-list">\n{items}\n</ul>')
+    extra = "\n".join(f'<li><a href="{p}">{html.escape(m["title"])}</a><p>{html.escape(m["card"])}</p></li>'
+                      for m, p, _, _ in lib if m["status"] == "live")
+    if extra:
+        body += f'\n<h2>Workouts, exercises and tools</h2>\n<ul class="guide-list">\n{extra}\n</ul>'
     _write(root, "/guides/", page(shell, "Strength training guides | Kedge",
                                   "Practical strength training guides: missed workouts, coming back after a break, "
                                   "progressive overload, training on bad sleep and home gyms.", "/guides/", body, css=GUIDE_CSS))
     urls.insert(1, (f"{SITE}/guides/", None))
     urls.append((f"{SITE}/ambassadors/", None))
 
-    today = datetime.date.today().isoformat()
+    # A wrong address gets this page (GitHub Pages serves 404.html with a real 404 status).
+    body = ('<h1>That page isn\'t here.</h1>\n<p class="lede">The link may be old, or the address has a typo.</p>\n'
+            '<ul>\n<li><a href="/">Kedge home</a></li>\n<li><a href="/guides/">Strength training guides</a></li>\n'
+            '<li><a href="/compare/">How Kedge compares</a></li>\n<li><a href="/support/">Support</a></li>\n</ul>')
+    out = page(shell, "Page not found | Kedge", "This page doesn't exist. Find Kedge's guides, app comparisons and support.", "/404.html", body)
+    out = re.sub(r'<link rel="canonical"[^>]*>\n', "", out, count=1)
+    (root.parent / "404.html").write_text(out.replace("</title>", '</title>\n<meta name="robots" content="noindex">', 1))
+
     sm = ['<?xml version="1.0" encoding="UTF-8"?>', '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
     for u, mod in urls:
-        sm.append(f"  <url><loc>{u}</loc><lastmod>{mod or today}</lastmod></url>")
+        # A date only where a page has a real one: Google ignores dates it finds to be wrong.
+        sm.append(f"  <url><loc>{u}</loc>" + (f"<lastmod>{mod}</lastmod>" if mod else "") + "</url>")
     sm.append("</urlset>")
     (root.parent / "sitemap.xml").write_text("\n".join(sm) + "\n")
     n_legal = sum((root / "legal" / f).exists() for _, f, _ in LEGAL)
-    print(f"built {n_legal} legal pages, {len(guides)} guides, the guides list and sitemap.xml ({len(urls)} links)")
+    print(f"built {n_legal} legal pages, {len(guides)} guides, {len(lib)} library pages, the guides list and sitemap.xml ({len(urls)} links)")

@@ -1,0 +1,96 @@
+"""Checks the built site before it goes out:  python3 src/check.py     (publish.sh runs it and stops on a problem)
+Plain Python, no installs. Looks at the files on disk, not the live site."""
+import collections, html, json, pathlib, re, sys
+
+ROOT = pathlib.Path(__file__).parent.parent
+SITE = "https://kedge.fit"
+bad, notes = [], []
+
+
+def read(path):
+    f = ROOT / path.strip("/")
+    f = f / "index.html" if f.is_dir() else f
+    return f.read_text() if f.is_file() else None
+
+
+def exists(path):
+    f = ROOT / path.strip("/")
+    return f.is_file() or (f / "index.html").is_file()
+
+
+def one(pattern, text):
+    m = re.search(pattern, text, re.S | re.I)
+    return html.unescape(m[1]).strip() if m else ""
+
+
+urls = re.findall(r"<loc>(.*?)</loc>", (ROOT / "sitemap.xml").read_text())
+paths = [u.replace(SITE, "", 1) for u in urls]
+for p, n in collections.Counter(paths).items():
+    if n > 1:
+        bad.append(f"{p}: in the sitemap {n} times")
+seen, linked = {"title": {}, "description": {}}, collections.Counter()
+for p in paths:
+    t = read(p)
+    if t is None:
+        bad.append(f"{p}: in the sitemap but there is no page")
+        continue
+    body = re.sub(r"<(script|style|svg)\b.*?</\1>", " ", t.split("<body", 1)[-1], flags=re.S)
+    title, desc = one(r"<title>(.*?)</title>", t), one(r'<meta name="description" content="([^"]*)"', t)
+    if one(r'<link rel="canonical" href="([^"]*)"', t) != SITE + p:
+        bad.append(f"{p}: its canonical address isn't itself")
+    if "noindex" in one(r'<meta name="robots" content="([^"]*)"', t):
+        bad.append(f"{p}: hidden from search (noindex) but in the sitemap")
+    if len(re.findall(r"<h1\b", body)) != 1:
+        bad.append(f"{p}: needs exactly one main heading (h1)")
+    for kind, text in (("title", title), ("description", desc)):
+        if not text:
+            bad.append(f"{p}: no {kind}")
+        elif text in seen[kind]:
+            bad.append(f"{p}: same {kind} as {seen[kind][text]}")
+        seen[kind][text] = p
+    if len(desc) > 165:
+        notes.append(f"{p}: description is {len(desc)} characters; Google usually cuts it near 155")
+    for image in re.findall(r"<img\b[^>]*>", body):
+        if "alt=" not in image:
+            bad.append(f"{p}: an image has no alt text")
+    for ld in re.findall(r'<script type="application/ld\+json">(.*?)</script>', t, re.S):
+        try:
+            data = json.loads(ld)
+        except ValueError:
+            bad.append(f"{p}: broken structured data")
+            continue
+        for item in data.get("@graph", [data]):
+            if item.get("@type") == "BreadcrumbList":
+                trail = [html.unescape(re.sub(r"<[^>]+>", "", x)) for x in re.findall(r"<li[^>]*>(.*?)</li>", one(r'<nav class="crumbs"[^>]*>(.*?)</nav>', t) or "", re.S)]
+                if trail != [x["name"] for x in item["itemListElement"]]:
+                    bad.append(f"{p}: the breadcrumb on the page doesn't match the one for Google")
+    for link in set(re.findall(r'href="(/[^"]*)"', t)):
+        target = re.split(r"[?#]", link)[0]
+        if target != p:
+            linked[target] += 1
+        if not exists(target):
+            bad.append(f"{p}: broken link to {link}")
+        elif not target.endswith("/") and "." not in target.rsplit("/", 1)[-1]:
+            bad.append(f"{p}: link to {link} is missing its last slash")
+for p in paths:
+    if p != "/" and not linked[p]:
+        notes.append(f"{p}: no other listed page links to it")
+for f in ROOT.glob("src/library/*/*.md"):
+    p = f"/{f.parent.name}/{f.stem}/"
+    live = re.search(r"^status:\s*live\s*$", f.read_text(), re.M)
+    if live and p not in paths:
+        bad.append(f"{p}: live but not in the sitemap (rebuild)")
+    if not live and (p in paths or (ROOT / p.strip("/") / "index.html").exists()):
+        bad.append(f"{p}: a draft is on the site (rebuild without KEDGE_DRAFTS)")
+missing = (ROOT / "404.html").read_text() if (ROOT / "404.html").exists() else ""
+if "noindex" not in missing:
+    bad.append("404.html: missing, or not hidden from search")
+if f"Sitemap: {SITE}/sitemap.xml" not in (ROOT / "robots.txt").read_text():
+    bad.append("robots.txt: doesn't point to the sitemap")
+
+for n in notes:
+    print("note:", n)
+for b in bad:
+    print("PROBLEM:", b)
+print(f"checked {len(paths)} pages: {len(bad)} problems, {len(notes)} notes")
+sys.exit(1 if bad else 0)

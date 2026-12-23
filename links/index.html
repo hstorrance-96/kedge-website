@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Kedge: links</title>
-<meta name="description" content="Kedge, the strength coach for iPhone: join the beta, shop Kedge gear, read the free guides and follow along.">
+<meta name="description" content="Kedge, the strength coach for iPhone: the founder price, the waitlist, Kedge gear, free guides and where to follow along.">
 <meta name="robots" content="noindex">
 <meta name="theme-color" content="#E6E7E2">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
@@ -13,7 +13,7 @@
 <meta property="og:site_name" content="Kedge">
 <meta property="og:url" content="https://kedge.fit/links/">
 <meta property="og:title" content="Kedge: find your Kedge">
-<meta property="og:description" content="The strength coach for iPhone. Join the beta, shop Kedge gear and follow along.">
+<meta property="og:description" content="The strength coach for iPhone. Your first year for $99.99, then $149.99 a year: sign up by January 19.">
 <meta property="og:image" content="https://kedge.fit/og.png?v=7">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -58,8 +58,8 @@ footer a { color: var(--graphite); }
   <h1>Find your Kedge.</h1>
   <p class="lede">The strength coach for iPhone and Apple Watch. Training, form and nutrition in one app.</p>
   <ul class="links">
-    <li><a class="main" data-tag href="https://kedge.fit/beta/">Join the beta<span>Help test Kedge before it launches</span></a></li>
-    <li><a data-tag href="https://kedge.fit/">Get your first month free<span>Join the waitlist for the January launch</span></a></li>
+    <li><a class="main" data-tag href="https://kedge.fit/founder-price/">Your first year for $99.99<span>Then $149.99 a year. Sign up by January 19</span></a></li>
+    <li><a data-tag href="https://kedge.fit/">Join the waitlist<span>Kedge launches January 1. First month free on the monthly plan</span></a></li>
     <li><a data-tag href="https://kedge.fit/shop/">Shop Kedge gear<span>Tees, hoodies, hats, bottles and stickers</span></a></li>
     <li><a data-tag href="https://kedge.fit/guides/">Free lifting guides<span>Short, practical reads on lifting</span></a></li>
   </ul>
@@ -75,12 +75,12 @@ footer a { color: var(--graphite); }
 </main>
 <script>
 // Each bio links here with its own tag, e.g. kedge.fit/links/?utm_source=instagram. The buttons pass that tag on
-// (utm_medium=bio, utm_campaign=links, utm_content=which button) so the beta page, waitlist and shop can each tell
+// (utm_medium=bio, utm_campaign=links, utm_content=which button) so the founder page, waitlist and shop can each tell
 // Instagram traffic from TikTok traffic. With no tag the source is "links".
 (function () {
   var q = new URLSearchParams(location.search);
   var source = (q.get("utm_source") || "links").replace(/[^a-z0-9._-]/gi, "").slice(0, 40) || "links";
-  var names = ["beta", "waitlist", "shop", "guides"];
+  var names = ["founder", "waitlist", "shop", "guides"];
   document.querySelectorAll("a[data-tag]").forEach(function (a, i) {
     var u = new URL(a.href);
     u.searchParams.set("utm_source", source);
