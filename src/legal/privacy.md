@@ -1,6 +1,6 @@
 # Privacy Policy
 
-Effective date: December 15, 2026
+Effective date: December 23, 2026
 
 Kedge Fit LLC ("we", "us") makes the Kedge app, an AI fitness and nutrition coach for adults. This policy explains what we collect, why, who we share it with, and the choices you have.
 
@@ -64,7 +64,7 @@ We may also disclose data if required by law, to protect someone's safety, or as
 
 ## Giveaways
 
-If you enter a Kedge giveaway (for example by following @kedgefit and liking a post on Instagram), we use your Instagram username only to check you're eligible, pick and message the winner, and announce the winner's username as the giveaway's official rules say. We collect nothing else from entrants and keep entrants' usernames only until the giveaway is settled. Instagram handles your account under its own privacy policy.
+If you enter a Kedge giveaway (for example by following @kedgefit and liking a post on Instagram, or commenting on a TikTok video), we use your Instagram or TikTok username only to check you're eligible, pick and message the winner, and announce the winner's username as the giveaway's official rules say. We collect nothing else from entrants and keep entrants' usernames only until the giveaway is settled. Instagram and TikTok handle your account under their own privacy policies.
 
 ## Refund requests to Apple
 
