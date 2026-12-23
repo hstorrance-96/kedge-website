@@ -3,9 +3,9 @@ title: Strength training for new dads
 description: New baby and your training fell apart? How new dads can keep lifting: how many days, what to do in short sessions, and how to train on broken sleep.
 card: "Short nights, short sessions. How to keep getting stronger with a baby."
 date: 2026-12-09
-updated: 2026-12-18
+updated: 2026-12-23
 checked: 2026-12-18
-related: lifting-after-bad-sleep, missed-workout, back-to-lifting-after-a-break
+related: lifting-after-bad-sleep, moment-arms, missed-workout
 sources:
   - Tian et al. (2020), partnering and parenting transitions in Australian men and women and changes in physical activity, Int J Behav Nutr Phys Act | https://pmc.ncbi.nlm.nih.gov/articles/PMC7346521/
   - Iversen et al. (2021), No time to lift? Designing time-efficient training programs for strength and hypertrophy, a narrative review, Sports Medicine | https://pmc.ncbi.nlm.nih.gov/articles/PMC8449772/
@@ -34,6 +34,18 @@ Full body, every time, with the main lift first. Two sessions you alternate:
 That's 35 to 45 minutes with real rest between the heavy sets. If you have 25, do the first two lifts and leave. Accessories are the first thing to go, every time.
 
 Say you were squatting 245 for 5 before the baby and you've had three weeks off. Start around 195, about 80% of what you were lifting, and build back a few pounds a session.
+
+## How should new dads deadlift?
+
+Once a week, for fewer sets than you're used to. Deadlifts are easy to do badly when you're tired: the bar drifts away from you and your hips and back take the extra load. The [moment arms guide](/guides/moment-arms/) shows why.
+
+| Your night | What to pull |
+|---|---|
+| Slept fine | 3 sets of 5 at your planned weight |
+| Up two or three times | 2 sets of 5 at about 90% |
+| Barely slept | Romanian deadlifts with light dumbbells, or skip it |
+
+So if the plan says 275, a broken night means about 245 for two sets. Those cuts are my rule of thumb, not from a study. Stop the set when the bar leaves your shins, not when you can't lift it. And the same rule works for the car seat: keep it close to you.
 
 ## When do you find time to train with a newborn?
 

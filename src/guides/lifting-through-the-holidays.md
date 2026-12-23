@@ -4,10 +4,11 @@ description: Working out during the holidays? How little lifting it takes to kee
 card: "How little it takes to hold your strength through December."
 related: missed-workout, back-to-lifting-after-a-break, home-gym-strength-training
 date: 2026-12-02
-updated: 2026-12-18
+updated: 2026-12-23
 checked: 2026-12-18
 sources:
   - Spiering et al. (2021), the minimal dose of exercise needed to maintain strength and endurance, J Strength Cond Res | https://pubmed.ncbi.nlm.nih.gov/33629972/
+  - Halonen et al. (2024), does taking a break matter, continuous vs periodic resistance training, Scandinavian Journal of Medicine & Science in Sports | https://pubmed.ncbi.nlm.nih.gov/39364857/
   - Ogasawara et al. (2013), muscle growth after 6 months of continuous vs periodic strength training, Eur J Appl Physiol | https://link.springer.com/article/10.1007/s00421-012-2511-9
 ---
 Plan to hold, not to build. Between mid-December and New Year's, most people working out during the holidays lose a few sessions to travel, parties and gyms on holiday hours, and that's fine. Keeping your strength takes far less training than building it, so one or two short, heavy sessions a week will get you to January about where you left November.
@@ -36,7 +37,7 @@ If you normally train four days a week, two of these a week is plenty for a coup
 
 Yes. If the honest choice is a week fully off or a week of rushed sessions you dread, take the week.
 
-A 2013 study had young men bench press three days a week. One group trained for 24 weeks straight. The other trained for six weeks, took three weeks off, and repeated that three times. By the end, both groups had gained about the same muscle and strength on the bench. It was 14 people who were new to lifting, doing one exercise, so don't read it as a reason to take every third week off. It does tell you a planned week away won't undo your year.
+A 2013 study had young men bench press three days a week. One group trained for 24 weeks straight. The other trained for six weeks, took three weeks off, and repeated that three times. By the end, both groups had gained about the same muscle and strength on the bench. It was 14 people who were new to lifting, doing one exercise, so don't read it as a reason to take every third week off. A 2024 study found the same thing with a ten-week break: people who stopped and restarted ended up level with people who never stopped. A planned week away won't undo your year.
 
 The part to get right is the first session back. Don't walk in on January 2nd and load what you lifted on December 18th. Take some weight off and build back over a week or two. The [guide on getting back into lifting after a break](/guides/back-to-lifting-after-a-break/) has the numbers.
 

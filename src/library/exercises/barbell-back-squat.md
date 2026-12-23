@@ -8,7 +8,10 @@ date: 2026-12-23
 status: live
 author: Hunter Torrance
 crumb: Barbell back squat
-related: /workouts/3-day-full-body/, /tools/one-rep-max/, /guides/progressive-overload/
+related: /guides/moment-arms/, /workouts/3-day-full-body/, /tools/one-rep-max/
+sources:
+  - Glassbrook et al. (2017), a review of the biomechanical differences between the high-bar and low-bar back squat, J Strength Cond Res | https://pubmed.ncbi.nlm.nih.gov/28570490/
+  - Fry et al. (2003), effect of knee position on hip and knee torques during the barbell squat, J Strength Cond Res | https://pubmed.ncbi.nlm.nih.gov/14636100/
 ---
 Rest the bar on your upper back, brace, sit down between your hips until your hip crease drops to about knee level or lower, then stand up with your chest and hips rising together. Your whole foot stays on the floor the entire time.
 
@@ -29,11 +32,15 @@ Rest the bar on your upper back, brace, sit down between your hips until your hi
 
 ## High bar or low bar?
 
-**High bar** sits on top of your traps. You stay more upright, and your knees travel further forward.
+**High bar** sits on top of your traps. You stay more upright, your knees travel further forward and your quads do more of the work.
 
-**Low bar** sits across your rear delts, a couple of inches below the top of your shoulders. You lean forward a bit more, and many people can lift more this way.
+**Low bar** sits across your rear delts, a couple of inches below the top of your shoulders. You lean forward a bit more, your glutes and lower back do more, and many people can lift more this way.
 
 Neither one is more correct. Start with whichever feels stable, and stick with it for a few weeks before you judge it.
+
+## Can your knees go past your toes?
+
+Yes. When researchers blocked seven lifters' knees from moving forward, the load on the knees dropped by about a fifth, but the load on the hips rose roughly tenfold. Let your knees travel as far as they need to, as long as your heels stay down. The [moment arms guide](/guides/moment-arms/) explains why.
 
 ## Four cues for every rep
 

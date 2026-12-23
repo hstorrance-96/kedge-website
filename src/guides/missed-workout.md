@@ -9,10 +9,15 @@ date: 2026-11-30
 updated: 2026-12-23
 checked: 2026-12-18
 related: /workouts/3-day-full-body/, back-to-lifting-after-a-break, lifting-after-bad-sleep
+sources:
+  - Halonen et al. (2024), does taking a break matter, continuous vs periodic resistance training, Scandinavian Journal of Medicine & Science in Sports | https://pubmed.ncbi.nlm.nih.gov/39364857/
+  - Grgic et al. (2018), effect of resistance training frequency on gains in muscular strength, a systematic review and meta-analysis, Sports Medicine | https://link.springer.com/article/10.1007/s40279-018-0872-x
 ---
 Reschedule it if you have a free day this week that still leaves a rest day before your next hard session. If you don't, carry on with the next workout in order. Either way, don't do two workouts in one day.
 
-One missed session costs you very little. What costs you is the fix people reach for next.
+One missed session costs you very little. In a 2024 study, one group lifted for 20 weeks straight and another took a full ten weeks off in the middle. By the end, both had gained about the same strength and muscle. They were new to lifting, so don't plan a ten-week holiday around it. But if ten weeks didn't ruin their progress, your Wednesday won't.
+
+What costs you is the fix people reach for next.
 
 ## Skip it or reschedule it?
 
@@ -42,6 +47,8 @@ You still get all three workouts, with a rest day between them. You give up part
 | **B** | Rest | Rest | **C** | Rest | **A** |
 
 You do two workouts this week instead of three, and nothing gets dropped for good. The weekday labels move, which bothers some people. Your muscles don't know it's Monday.
+
+A 2018 review of 22 studies backs this up: when the total work was the same, how many days a week people trained made no significant difference to strength. The work counts more than the calendar.
 
 ## Don't stack two workouts
 
