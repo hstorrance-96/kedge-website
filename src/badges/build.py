@@ -53,7 +53,7 @@ def page(bid, b):
   <p class="lede">{how}</p>
   <p>Earned on Kedge, the strength coach for iPhone and Apple Watch. Your plan changes around missed reps, bad sleep and busy days, with programming, nutrition and form coaching in one app.</p>
   <p id="gift" hidden><b>You were invited by a member: your first month is free.</b></p>
-  <a id="cta" class="cta" href="/">Get Kedge</a>
+  <a id="cta" class="cta" href="https://apps.apple.com/app/id6843314894">Get Kedge on the App Store</a>
 </main>"""
     return (h + CSS + "</style>\n</head>\n<body>\n" + base[base.index('<header class="top">'):base.index("<main")] + body + "\n"
             + foot + "<script>\n" + SCRIPT + "\n</script>\n</body>\n</html>\n")

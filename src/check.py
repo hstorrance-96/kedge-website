@@ -107,6 +107,18 @@ for f in [*ROOT.glob("src/guides/*.md"), *ROOT.glob("src/library/*/*.md")]:
         bad.append(f"{page}: {'; '.join(faults)} (see src/RESEARCH.md)")
     elif faults:
         notes.append(f"{page}: {'; '.join(faults)}")
+# After launch (cta.json points at the App Store) nothing may ask people to join the waitlist or the beta, or say Kedge
+# is still coming (Hunter, Dec 23). Pages about data we hold (privacy) and the FAQ for waitlist members are fine.
+if json.loads((ROOT / "src/cta.json").read_text())["destination"] == "app-store":
+    OLD = re.compile(r"(get|claim|reserve) (my|your|a) free (first )?month|join the (waitlist|beta)|kedge launches (january|when|on january)"
+                     r"|when does kedge launch|when kedge launches|<form class=\"signup\"|href=\"/?#join\"|launching (in|on) january", re.I)
+    for f in ROOT.rglob("*.html"):
+        rel = f.relative_to(ROOT).as_posix()
+        if rel.startswith(("src/", "admin/", ".git", "node_modules/")):
+            continue
+        body = re.sub(r"<style.*?</style>", "", f.read_text(errors="ignore"), flags=re.S)
+        for hit in sorted({m.group(0).lower() for m in OLD.finditer(body)}):
+            bad.append(f"/{rel}: still says \"{hit}\" after launch")
 missing = (ROOT / "404.html").read_text() if (ROOT / "404.html").exists() else ""
 if "noindex" not in missing:
     bad.append("404.html: missing, or not hidden from search")

@@ -58,7 +58,7 @@ footer a { color: var(--graphite); }
   <h1>Find your Kedge.</h1>
   <p class="lede">The strength coach for iPhone and Apple Watch. Training, form and nutrition in one app.</p>
   <ul class="links">
-    <li><a class="main" data-tag="app" href="https://kedge.fit/">Get Kedge<span>On the App Store. Your first 7 days are free</span></a></li>
+    <li><a class="main" data-store href="https://apps.apple.com/app/id6843314894">Get Kedge<span>On the App Store. Your first 7 days are free</span></a></li>
     <li data-until="2027-01-20"><a data-tag="founder" href="https://kedge.fit/founder-price/">Your first year for $99.99<span>Then $149.99 a year. Sign up by January 19</span></a></li>
     <li><a data-tag="shop" href="https://kedge.fit/shop/">Shop Kedge gear<span>Tees, hoodies, hats, bottles and stickers</span></a></li>
     <li><a data-tag="guides" href="https://kedge.fit/guides/">Free lifting guides<span>Short, practical reads on lifting</span></a></li>
@@ -82,6 +82,9 @@ footer a { color: var(--graphite); }
   var source = (q.get("utm_source") || "links").replace(/[^a-z0-9._-]/gi, "").slice(0, 40) || "links";
   document.querySelectorAll("[data-until]").forEach(function (el) {
     if (new Date() >= new Date(el.getAttribute("data-until") + "T00:00:00")) el.remove();
+  });
+  document.querySelectorAll("a[data-store]").forEach(function (a) {
+    a.addEventListener("click", function () { if (window.kedgeEvent) window.kedgeEvent("app-store-tap"); });
   });
   document.querySelectorAll("a[data-tag]").forEach(function (a) {
     var u = new URL(a.href);
