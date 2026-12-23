@@ -37,4 +37,4 @@ One session, carry on like nothing happened. A full week or more is different. C
 
 If your plan only works when every week goes perfectly, it doesn't work. Three sessions you actually do beat five you plan and hit two of.
 
-When you miss a workout, Kedge asks whether to do it today, move it, or skip it and fit the main lifts into your next two sessions, then rebuilds the week around your answer.
+When you miss a workout, Kedge asks whether to do it today, move it, or skip it and fit the main lifts into your next two sessions, then rebuilds the week around your answer. [See how Kedge adjusts your week](/features/adaptive-workouts/).

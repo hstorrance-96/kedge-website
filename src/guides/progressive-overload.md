@@ -21,7 +21,7 @@ Adding plates every week works for about a month and then it doesn't. Any of the
 
 ## Double progression, the method I'd start with
 
-Pick a rep range, say 6 to 10. Find a weight you can lift for 6 clean reps on every set. Say you get 3 sets of 6 on the bench at 155.
+Pick a rep range, say 6 to 10. Find a weight you can lift for 6 clean reps on every set. The [one-rep max calculator](/tools/one-rep-max/) can suggest one from a recent hard set. Say you get 3 sets of 6 on the bench at 155.
 
 Next session, try for 7s. Then 8s. Some weeks you'll get one set of 9 and two of 8. That's fine. Once you can do all three sets of 10 at 155, go to 160 and drop back to 6s.
 

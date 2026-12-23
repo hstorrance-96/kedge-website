@@ -13,6 +13,7 @@ build() {
   python3 src/badges/build.py >/dev/null
   python3 src/beta_links.py >/dev/null
   rm -rf src/__pycache__
+  python3 src/check.py   # stops here, before anything is pushed, if a page is broken
 }
 [ "$(git branch --show-current)" = main ] || { echo "run this on main"; exit 1; }
 git pull -q --rebase origin main

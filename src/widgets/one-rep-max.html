@@ -1,0 +1,22 @@
+<form class="calc" id="orm" novalidate>
+  <div class="calc-row">
+    <label for="orm-weight">Weight lifted<input id="orm-weight" type="text" inputmode="decimal" autocomplete="off" value="100" aria-describedby="orm-error"></label>
+    <fieldset><legend>Unit</legend><div class="units">
+      <label><input type="radio" name="orm-unit" value="lb" checked><span>lb</span></label>
+      <label><input type="radio" name="orm-unit" value="kg"><span>kg</span></label>
+    </div></fieldset>
+  </div>
+  <div class="calc-row">
+    <label for="orm-reps">Reps you did<input id="orm-reps" type="text" inputmode="numeric" autocomplete="off" value="6" aria-describedby="orm-error"></label>
+    <label for="orm-left">Reps you had left<select id="orm-left"><option value="0">None</option><option>1</option><option>2</option><option>3</option><option>4</option></select></label>
+  </div>
+  <p class="calc-error" id="orm-error" role="alert"></p>
+  <div class="calc-out" id="orm-out">
+    <p class="calc-max" aria-live="polite">Estimated one-rep max <strong id="orm-max">120 lb</strong> <span id="orm-other">about 54.4 kg</span></p>
+    <table><thead><tr><th scope="col">For sets of</th><th scope="col">Most you could lift</th><th scope="col">With 2 reps left</th></tr></thead>
+    <tbody id="orm-table"><tr><td>3</td><td>105 lb</td><td>100 lb</td></tr><tr><td>5</td><td>100 lb</td><td>95 lb</td></tr><tr><td>8</td><td>90 lb</td><td>90 lb</td></tr><tr><td>10</td><td>90 lb</td><td>85 lb</td></tr><tr><td>12</td><td>85 lb</td><td>80 lb</td></tr></tbody></table>
+    <p class="calc-note">Working weights are rounded down to the nearest <span id="orm-step">5 lb</span>.</p>
+  </div>
+  <noscript><p>The numbers above are for 100 lb × 6. Turn on JavaScript to use your own, or use the formula below.</p></noscript>
+</form>
+<script defer src="/tools/one-rep-max/calc.js?v=1"></script>

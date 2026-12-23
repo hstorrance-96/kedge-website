@@ -812,6 +812,8 @@ h1, h2, h3 { line-height: 1.02; }
       <a href="/about/">Founder</a>
       <a href="/support/">Support</a>
       <a href="/guides/">Guides</a>
+      <a href="/features/adaptive-workouts/">How Kedge adjusts</a>
+      <a href="/tools/one-rep-max/">1RM calculator</a>
       <a href="/compare/">Compare apps</a>
       <a href="/#faq">FAQ</a>
       <a href="/ambassadors/">Ambassadors</a>
@@ -915,7 +917,9 @@ Array.prototype.forEach.call(document.querySelectorAll("form.signup"), function 
     once().then(function (c) {
       remember();
       if (c.status === "exists") { already(); return; }
-      sendConfirmation(v); track("waitlist-signup", { headline: HEADLINE.toUpperCase() });
+      sendConfirmation(v);
+      // Only a signup our server confirmed as new counts; one saved through Brevo alone is counted apart (Dec 23).
+      track(c.status === "new" ? "waitlist-signup" : "waitlist-unconfirmed", { headline: HEADLINE.toUpperCase() });
       note.textContent = "You're in. Check your inbox for your confirmation; your free-month code comes at launch."; note.classList.add("ok"); input.value = ""; shopLink(note);
     });
   });

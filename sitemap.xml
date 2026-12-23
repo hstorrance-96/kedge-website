@@ -1,22 +1,22 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://kedge.fit/</loc><lastmod>2026-12-19</lastmod></url>
-  <url><loc>https://kedge.fit/guides/</loc><lastmod>2026-12-19</lastmod></url>
-  <url><loc>https://kedge.fit/privacy/</loc><lastmod>2026-12-19</lastmod></url>
-  <url><loc>https://kedge.fit/terms/</loc><lastmod>2026-12-19</lastmod></url>
-  <url><loc>https://kedge.fit/health-data/</loc><lastmod>2026-12-19</lastmod></url>
-  <url><loc>https://kedge.fit/support/</loc><lastmod>2026-12-19</lastmod></url>
-  <url><loc>https://kedge.fit/press/</loc><lastmod>2026-12-19</lastmod></url>
-  <url><loc>https://kedge.fit/about/</loc><lastmod>2026-12-19</lastmod></url>
-  <url><loc>https://kedge.fit/giveaway/</loc><lastmod>2026-12-19</lastmod></url>
-  <url><loc>https://kedge.fit/founder-price/</loc><lastmod>2026-12-19</lastmod></url>
-  <url><loc>https://kedge.fit/es/privacy/</loc><lastmod>2026-12-19</lastmod></url>
-  <url><loc>https://kedge.fit/es/terms/</loc><lastmod>2026-12-19</lastmod></url>
-  <url><loc>https://kedge.fit/pt/privacy/</loc><lastmod>2026-12-19</lastmod></url>
-  <url><loc>https://kedge.fit/pt/terms/</loc><lastmod>2026-12-19</lastmod></url>
-  <url><loc>https://kedge.fit/fr/privacy/</loc><lastmod>2026-12-19</lastmod></url>
-  <url><loc>https://kedge.fit/fr/terms/</loc><lastmod>2026-12-19</lastmod></url>
-  <url><loc>https://kedge.fit/ja/privacy/</loc><lastmod>2026-12-19</lastmod></url>
+  <url><loc>https://kedge.fit/</loc></url>
+  <url><loc>https://kedge.fit/guides/</loc></url>
+  <url><loc>https://kedge.fit/privacy/</loc></url>
+  <url><loc>https://kedge.fit/terms/</loc></url>
+  <url><loc>https://kedge.fit/health-data/</loc></url>
+  <url><loc>https://kedge.fit/support/</loc></url>
+  <url><loc>https://kedge.fit/press/</loc></url>
+  <url><loc>https://kedge.fit/about/</loc></url>
+  <url><loc>https://kedge.fit/giveaway/</loc></url>
+  <url><loc>https://kedge.fit/founder-price/</loc></url>
+  <url><loc>https://kedge.fit/es/privacy/</loc></url>
+  <url><loc>https://kedge.fit/es/terms/</loc></url>
+  <url><loc>https://kedge.fit/pt/privacy/</loc></url>
+  <url><loc>https://kedge.fit/pt/terms/</loc></url>
+  <url><loc>https://kedge.fit/fr/privacy/</loc></url>
+  <url><loc>https://kedge.fit/fr/terms/</loc></url>
+  <url><loc>https://kedge.fit/ja/privacy/</loc></url>
   <url><loc>https://kedge.fit/guides/30-minute-strength-workout/</loc><lastmod>2026-12-18</lastmod></url>
   <url><loc>https://kedge.fit/guides/back-to-lifting-after-a-break/</loc><lastmod>2026-12-18</lastmod></url>
   <url><loc>https://kedge.fit/guides/deload-week/</loc><lastmod>2026-12-18</lastmod></url>
@@ -35,6 +35,8 @@
   <url><loc>https://kedge.fit/compare/kedge-vs-future/</loc><lastmod>2026-12-18</lastmod></url>
   <url><loc>https://kedge.fit/compare/kedge-vs-hevy/</loc><lastmod>2026-12-18</lastmod></url>
   <url><loc>https://kedge.fit/compare/kedge-vs-ladder/</loc><lastmod>2026-12-18</lastmod></url>
-  <url><loc>https://kedge.fit/compare/</loc><lastmod>2026-12-19</lastmod></url>
-  <url><loc>https://kedge.fit/ambassadors/</loc><lastmod>2026-12-19</lastmod></url>
+  <url><loc>https://kedge.fit/compare/</loc></url>
+  <url><loc>https://kedge.fit/features/adaptive-workouts/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://kedge.fit/tools/one-rep-max/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://kedge.fit/ambassadors/</loc></url>
 </urlset>
