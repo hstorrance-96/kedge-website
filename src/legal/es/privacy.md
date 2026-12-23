@@ -2,7 +2,7 @@
 
 Esta es una traducción de la versión en inglés, que ofrecemos para tu comodidad. Si las dos versiones difieren, prevalece la versión en inglés, salvo que la ley del lugar donde resides exija otra cosa. [Versión en inglés](/privacy/)
 
-Fecha de entrada en vigor: 15 de diciembre de 2026
+Fecha de entrada en vigor: 23 de diciembre de 2026
 
 Kedge Fit LLC ("nosotros", "nos") crea la app Kedge, un coach de fitness y nutrición con IA para adultos. Esta política explica qué recopilamos, para qué, con quién lo compartimos y qué opciones tienes.
 
@@ -66,7 +66,7 @@ También podemos divulgar datos si la ley lo exige, para proteger la seguridad d
 
 ## Sorteos
 
-Si participas en un sorteo de Kedge (por ejemplo, siguiendo a @kedgefit y dando me gusta a una publicación en Instagram), usamos tu nombre de usuario de Instagram solo para comprobar que cumples los requisitos, elegir y escribir al ganador y anunciar el nombre de usuario del ganador como indican las bases oficiales del sorteo. No recopilamos nada más de los participantes y guardamos sus nombres de usuario solo hasta que el sorteo se resuelve. Instagram gestiona tu cuenta según su propia política de privacidad.
+Si participas en un sorteo de Kedge (por ejemplo, siguiendo a @kedgefit y dando me gusta a una publicación en Instagram, o comentando un video en TikTok), usamos tu nombre de usuario de Instagram o TikTok solo para comprobar que cumples los requisitos, elegir y escribir al ganador y anunciar el nombre de usuario del ganador como indican las bases oficiales del sorteo. No recopilamos nada más de los participantes y guardamos sus nombres de usuario solo hasta que el sorteo se resuelve. Instagram y TikTok gestionan tu cuenta según sus propias políticas de privacidad.
 
 ## Solicitudes de reembolso a Apple
 
