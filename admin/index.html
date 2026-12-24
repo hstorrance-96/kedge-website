@@ -5,10 +5,10 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
 <meta name="referrer" content="no-referrer">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: https:; media-src https://jkaszobhblvpupaayyoy.supabase.co; connect-src https://jkaszobhblvpupaayyoy.supabase.co; frame-src 'self'; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: https:; media-src blob: https://jkaszobhblvpupaayyoy.supabase.co; connect-src 'self' https://jkaszobhblvpupaayyoy.supabase.co https://raw.githubusercontent.com; frame-src 'self'; base-uri 'none'; form-action 'none'">
 <title>Kedge admin</title>
 <link rel="icon" href="/favicon.svg">
-<link rel="stylesheet" href="admin.css?v=20261205t">
+<link rel="stylesheet" href="admin.css?v=20261223p">
 </head>
 <body>
 <header class="top">
@@ -32,6 +32,7 @@
 <main id="app" hidden>
   <nav class="pages" role="tablist" aria-label="Dashboard pages">
     <button role="tab" data-page="dash" aria-selected="true">Dashboard</button>
+    <button role="tab" data-page="posts" aria-selected="false">Posts <span id="postcount" class="count"></span></button>
     <button role="tab" data-page="cal" aria-selected="false">Calendar <span id="calcount" class="count"></span></button>
     <button role="tab" data-page="traffic" aria-selected="false">Traffic</button>
     <button role="tab" data-page="deadlines" aria-selected="false">Deadlines <span id="deadlinecount" class="count"></span></button>
@@ -40,6 +41,18 @@
     <button role="tab" data-page="mod" aria-selected="false">Moderation <span id="modcount" class="count"></span></button>
     <button role="tab" data-page="agents" aria-selected="false">Agents</button>
   </nav>
+
+  <div id="page-posts" hidden>
+  <section>
+    <div class="row"><h2 style="margin:0">Posts</h2><span class="spacer"></span><button type="button" class="ghost small-btn" id="posts-refresh">Reload</button></div>
+    <p class="muted small">Everything ready to go out. Leave the date blank and it goes on the next day that has nothing on that channel.</p>
+    <div class="chips" id="posts-views" role="group" aria-label="Show"></div>
+    <div class="chips" id="posts-channels" role="group" aria-label="Channel" hidden></div>
+    <p id="posts-msg" class="msg" role="status"></p>
+    <div id="posts-feed"></div>
+  </section>
+  <div id="posts-bar" class="p-bar" hidden><b id="posts-picked"></b><input id="posts-date" type="date" aria-label="Date for all of them (blank for the best open days)"><button type="button" id="posts-go">Schedule</button><button type="button" class="ghost" id="posts-none">Clear</button></div>
+  </div>
 
   <div id="page-traffic" hidden>
   <section>
@@ -262,11 +275,12 @@
   </article>
 </template>
 
+<script src="posts.js?v=20261223p"></script>
 <script src="traffic.js?v=20261205t"></script>
 <script src="agents.js?v=20261217a"></script>
 <script src="school.js?v=20261205t"></script>
 <script src="ambassadors.js?v=20261205t"></script>
 <script src="moderation.js?v=20261219a"></script>
-<script src="admin.js?v=20261218a"></script>
+<script src="admin.js?v=20261223p"></script>
 </body>
 </html>
