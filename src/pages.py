@@ -118,6 +118,10 @@ LIBRARY_CSS = """<style>
 .calc .lift-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; margin-top: 8px; }
 .calc .lift-grid label { position: relative; display: block; }
 .calc .lift-grid span { text-align: center; line-height: 1.15; min-height: 52px; height: 100%; padding: 6px; }
+.calc .wu-sets { margin: 4px 0 10px; }
+.calc .wu-sets td { font-size: 16px; font-variant-numeric: tabular-nums; }
+.calc .wu-sets td:nth-child(2) { font-weight: 700; white-space: nowrap; }
+.calc .wu-sets tbody tr:last-child td { font-weight: 700; }
 .calc .plate-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(64px, 1fr)); gap: 8px; margin-top: 8px; }
 .calc .plate-grid label { position: relative; display: block; }
 .calc .bar-pic { display: flex; align-items: center; gap: 3px; min-height: 124px; margin-top: 14px; padding-left: 28px; overflow-x: auto; background: linear-gradient(#8A8E94, #8A8E94) left center / 100% 10px no-repeat; }
@@ -158,14 +162,15 @@ HUBS = {
     "workouts": ("Workouts", "Free Workout Plans: Full Body, Upper/Lower, Dumbbell",
                  "Free strength workout plans with every set, rep and rest time. Pick by the days you have: 3-day full body, 4-day upper/lower or dumbbells only.",
                  "Workout plans", "Complete weeks you can start today. Pick the one that matches the days and equipment you really have."),
-    "tools": ("Tools", "Free Lifting Calculators: One-Rep Max and Plates",
+    "tools": ("Tools", "Free Lifting Calculators: One-Rep Max, Warm-Up, Plates",
               "Free lifting calculators: estimate your one-rep max by lift, get working weights and warm-up sets, and see which plates to load on each side.",
               "Lifting calculators", "Quick answers for the gym floor. Free, no account, and nothing you type is sent anywhere."),
 }
 NEEDED = ("title", "description", "card", "question", "date", "status", "crumb", "related")
 WIDGETS = {"<!--ONE_REP_MAX-->": "one-rep-max.html", "<!--SQUAT_DIAGRAM-->": "squat-diagram.html",
            "<!--MOMENT_BAG-->": "moment-bag.html", "<!--MOMENT_SQUAT-->": "moment-squat.html",
-           "<!--MOMENT_DEADLIFT-->": "moment-deadlift.html", "<!--PLATES-->": "plate-calculator.html"}
+           "<!--MOMENT_DEADLIFT-->": "moment-deadlift.html", "<!--PLATES-->": "plate-calculator.html",
+           "<!--WARMUP-->": "warm-up-calculator.html"}
 
 
 def _widgets(body_html):
