@@ -492,13 +492,8 @@ def build(shell, root, fill, support_extra):
         rival = meta.get("competitor") or f.stem.split("-vs-")[-1].replace("-", " ").title()
         trail, trail_ld = crumbs([("Kedge", "/"), ("Compare apps", "/compare/"), (f"Kedge vs {rival}", path)])
         body = (f'{trail}<h1>{html.escape(meta["title"])}</h1>\n'
-<<<<<<< HEAD
-                f'<p class="meta">By Kedge · {stamp}Prices and features checked {checked}</p>\n{body_html}\n'
-                f'<section class="cta-big"><h2>{html.escape(meta.get("cta_title", "Your first week is free."))}</h2>'
-=======
                 f'<p class="meta">{_byline(meta)}</p>\n{body_html}\n'
-                f'<section class="cta-big"><h2>{html.escape(meta.get("cta_title", "Your first month is free."))}</h2>'
->>>>>>> main
+                f'<section class="cta-big"><h2>{html.escape(meta.get("cta_title", "Your first week is free."))}</h2>'
                 f'{markdown.markdown(paras[-1])}{cta_button("compare-end")}'
                 f'<p class="small">{html.escape(CTA["fine_print"])}</p></section>\n'
                 f'{src}\n<p class="meta" style="margin-top:32px">Other apps\' names belong to their owners. Kedge isn\'t '
