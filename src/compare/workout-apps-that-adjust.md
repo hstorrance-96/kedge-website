@@ -66,7 +66,7 @@ You don't have to trust the marketing, ours included. During a free trial or on 
 1. **Do one normal workout** and write down the weights it gives you for the next one.
 2. **Report a bad night,** or sleep badly on your own schedule. Did the workout change? Did it say why?
 3. **Skip a day without touching the app.** The next morning, look for a pile-up.
-4. **Cut a session to 25 minutes.** The main lift should survive and the extras should go.
+4. **Cut a session to 30 minutes.** The main lift should survive and the extras should go.
 5. **Miss your reps on purpose** on one safe exercise, like a machine press. The next set or session should come down.
 
 Keep the one whose changes you'd have made yourself.

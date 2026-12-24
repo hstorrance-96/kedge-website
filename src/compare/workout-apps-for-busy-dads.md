@@ -32,7 +32,7 @@ The best workout app for a busy dad is the one that still works on the week ever
 | Boostcamp | Pick a shorter program | Not listed | Free; Pro $59.99/yr |
 | Caliber | Build a short workout yourself | Not listed | Free; Plus up to $72/yr |
 | Busy Dad Training | Every session is 20 minutes | Not listed | $99.99/yr |
-| Kedge | Trims to your minutes and keeps the main lifts | Asks what to do with what you missed | $149.99/yr |
+| Kedge | Shortest setting is 30 minutes, main lifts kept | Asks what to do with what you missed | $149.99/yr |
 
 "Not listed" means we didn't find it on the app's own pages. Busy Dad Training is burpees, not weights. It's on the list because some seasons of life don't have a gym in them.
 
