@@ -66,7 +66,7 @@ That was one piece of software counting reps, not judging form, so don't read it
 
 ## Test the tool before you trust it
 
-This takes ten minutes with an empty bar, and hardly anyone does it.
+This takes about ten minutes with an empty bar.
 
 1. **Film five squats to full depth,** hip crease below the top of your knee.
 2. **Film five that stop clearly high.** Same spot, same light.
@@ -78,7 +78,9 @@ It's worth doing with ours too.
 ## When you need a person instead
 
 - **Something hurts.** Sharp pain, numbness, or pain that keeps coming back is for a doctor or physical therapist, not a camera.
-- **You've never squatted.** An hour with a good coach saves you months.
+- **You've never squatted.** Pay a good coach for an hour first. It's money well spent.
 - **You've fixed the same thing three times.** A coach can see whether it's your stance, your ankles or just too much weight.
 
 Not sure what you're looking for? Start with [how to do a barbell back squat](/exercises/barbell-back-squat/), then film a set and look for one thing at a time.
+
+Kedge Coach Pro starts with a 7-day free trial, and it includes one form check. Film your next hard set and see if you agree with it.

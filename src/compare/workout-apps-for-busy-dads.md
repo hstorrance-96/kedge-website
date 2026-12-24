@@ -25,14 +25,14 @@ The best workout app for a busy dad is the one that still works on the week ever
 
 ## The short list
 
-| App | Good for | When you only have 25 minutes | When you miss a week | Price |
-|---|---|---|---|---|
-| RIRLift | Lifting for free | Plans run about 25 to 30 minutes | Picks up where you were | Free; Pro costs extra |
-| Fitbod | Home one day, gym the next | Builds a session to the time you set | Nothing to catch up on | $95.99/yr |
-| Boostcamp | Running a known program | Pick a shorter program | Not listed | Free; Pro $59.99/yr |
-| Caliber | A free log, or a paid coach | Build a short workout yourself | Not listed | Free; Plus up to $72/yr |
-| Busy Dad Training | No gym, no equipment | Every session is 20 minutes | Not listed | $99.99/yr |
-| Kedge | Weeks that never go to plan | Trims to your minutes and keeps the main lifts | Asks what to do with what you missed | $149.99/yr |
+| App | With only 25 minutes | After a missed week | Price |
+|---|---|---|---|
+| RIRLift | Plans run about 25 to 30 minutes | Picks up where you were | Free; Pro costs extra |
+| Fitbod | Builds a session to the time you set | Nothing to catch up on | $95.99/yr |
+| Boostcamp | Pick a shorter program | Not listed | Free; Pro $59.99/yr |
+| Caliber | Build a short workout yourself | Not listed | Free; Plus up to $72/yr |
+| Busy Dad Training | Every session is 20 minutes | Not listed | $99.99/yr |
+| Kedge | Trims to your minutes and keeps the main lifts | Asks what to do with what you missed | $149.99/yr |
 
 "Not listed" means we didn't find it on the app's own pages. Busy Dad Training is burpees, not weights. It's on the list because some seasons of life don't have a gym in them.
 
@@ -71,3 +71,5 @@ Next time, swap in deadlifts, then overhead press with pulldowns. The times are 
 - **Broken sleep, moved meetings, and you still want your squat to go up:** Kedge. It's new, it's only on iPhone, and there's no free version past the trial.
 
 New baby in the house? Read [strength training for new dads](/guides/strength-training-for-new-dads/) before you pick anything. The plan matters more than the app.
+
+Kedge Coach Pro starts with a 7-day free trial. Start it on a normal, messy week, not a calm one.

@@ -26,13 +26,13 @@ sources:
 ---
 It's 5:40 in the morning, you got four hours, and the plan says heavy squats. Most apps show you the same workout either way. A few don't. Kedge, which we make, JuggernautAI, ego and BodBot all say they change training for poor sleep. Fitbod and RIRLift handle missed days well but don't say they use your sleep.
 
-"Adjusts" can mean four very different things, though, so here's what each one does.
+"Adjusts" can mean very different things, though, so here's what each one does.
 
 ## What happens in each app
 
 | App | After a bad night | After a missed workout | Price |
 |---|---|---|---|
-| Kedge | Makes today lighter, using a morning check-in and your sleep from Apple Health if you share it | Asks: do it today, move it, or fit the main lifts into your next sessions | $149.99/yr |
+| Kedge | Makes today lighter, from a morning check-in and Apple Health sleep if you share it | Asks: do it today, move it, or fit the main lifts into your next sessions | $149.99/yr |
 | JuggernautAI | Asks about sleep before each session, then adjusts that day | Its site doesn't say | $34.99/mo |
 | ego | Offers a session with one set fewer on exercises of three or more sets | Keeps it on the week's list until you do it | $49.99/yr |
 | BodBot | Says the plan adapts to your sleep | Updates the plan by itself | $59.99/yr |
@@ -71,6 +71,8 @@ You don't have to trust the marketing, ours included. During a free trial or on 
 
 Keep the one whose changes you'd have made yourself.
 
+If bad sleep goes on for weeks, no app is the fix. Talk to a doctor.
+
 ## Which one should you pick?
 
 - **You compete in powerlifting:** JuggernautAI. It's built around the three lifts and checks how ready you are before every session.
@@ -79,4 +81,4 @@ Keep the one whose changes you'd have made yourself.
 - **You miss days but sleep fine:** RIRLift, and it's free to start.
 - **Sleep, missed days, missed reps and short days all happen to you, sometimes in the same week:** Kedge. It's new and only on iPhone, so it doesn't have the track record the older apps do. Here's [how it adjusts](/features/adaptive-workouts/).
 
-If bad sleep goes on for weeks, no app is the fix. Talk to a doctor.
+Kedge Coach Pro starts with a 7-day free trial, which is long enough to run the one-week test above.
