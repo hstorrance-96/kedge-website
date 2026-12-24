@@ -475,6 +475,8 @@ $("refresh").addEventListener("click", load);
 for (const b of document.querySelectorAll(".pages button")) {
   b.addEventListener("click", () => {
     for (const x of document.querySelectorAll(".pages button")) x.setAttribute("aria-selected", String(x === b));
+    $("page-posts").hidden = b.dataset.page !== "posts";
+    if (b.dataset.page === "posts") window.loadPosts?.();
     $("page-cal").hidden = b.dataset.page !== "cal";
     if (b.dataset.page === "cal") loadCalendar();
     $("page-deadlines").hidden = b.dataset.page !== "deadlines";
