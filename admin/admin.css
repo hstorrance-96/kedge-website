@@ -344,6 +344,8 @@ details.amb[open] > summary.ambsum { margin-bottom: 8px; }
 .p-page { display: grid; gap: 2px; background: var(--panel2); border: 1px solid var(--line); border-radius: 12px; padding: 10px 14px; text-decoration: none; color: var(--text); } .p-page:hover { border-color: var(--volt); }
 .p-guide { max-height: 260px; overflow: hidden; } .p-guide.open { max-height: none; } .p-guide h4 { margin: 14px 0 4px; font-size: 16px; } .p-guide p { margin: 0 0 10px; white-space: pre-wrap; overflow-wrap: anywhere; }
 .p-card > .more { justify-self: start; } .p-actions { display: grid; gap: 10px; } .p-actions button { min-height: 44px; }
+.p-ch { white-space: nowrap; } .p-ch.test { color: #FFC76B; } .p-ch.test + .p-ch { margin-left: 0; }
+.p-test { display: flex; gap: 12px; align-items: center; min-height: 44px; cursor: pointer; } .p-test input { width: 22px; height: 22px; flex: none; accent-color: var(--volt); } .p-test span { display: grid; line-height: 1.35; }
 .p-when { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; } .p-when label { display: grid; gap: 4px; font-size: 13px; color: var(--muted); min-width: 0; } .p-when input, #posts-date { color-scheme: dark; min-width: 0; font-size: 16px; }
 .p-back { display: grid; gap: 8px; } .p-back[hidden] { display: none; } .p-back textarea { font-size: 16px; }
 .p-pages { display: grid; gap: 8px; margin-top: 8px; } .p-pages h3 { margin: 10px 0 2px; }
