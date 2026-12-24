@@ -40,7 +40,7 @@ Say you were squatting 245 for 5 before the baby and you've had three weeks off.
 
 ## How should new dads deadlift?
 
-Once a week, for fewer sets than you're used to. Deadlifts are easy to do badly when you're tired: the bar drifts away from you and your hips and back take the extra load. The [moment arms guide](/guides/moment-arms/) shows why.
+Once a week, for fewer sets than you're used to. Deadlifts are easy to do badly when you're tired: the bar drifts away from you and your hips and back take the extra load. The [moment arms guide](/guides/moment-arms/) shows why. For a 4-week plan and what to do after a rough night, see [deadlifting on little sleep](/guides/deadlift-on-little-sleep/).
 
 | Your night | What to pull |
 |---|---|
