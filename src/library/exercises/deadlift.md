@@ -6,7 +6,8 @@ card: "The five-step setup, the usual mistakes, and conventional or sumo."
 question: How do you deadlift with good form?
 author: Hunter Torrance
 date: 2026-12-23
-researched: 2026-12-23
+updated: 2026-12-24
+researched: 2026-12-24
 status: live
 crumb: Deadlift
 related: /guides/moment-arms/, /exercises/romanian-deadlift/, /workouts/3-day-full-body/
@@ -17,6 +18,10 @@ sources:
   - American College of Sports Medicine (2026), position stand on resistance training for healthy adults, an overview of 137 systematic reviews, Med Sci Sports Exerc | https://pmc.ncbi.nlm.nih.gov/articles/PMC12965823/
   - Kapicioglu et al. (2021), the role of deadlifts in distal biceps tendon ruptures, Orthopaedic Journal of Sports Medicine | https://pmc.ncbi.nlm.nih.gov/articles/PMC8237209/
   - Swinton et al. (2011), a biomechanical analysis of straight and hexagonal barbell deadlifts, J Strength Cond Res | https://pubmed.ncbi.nlm.nih.gov/21659894/
+  - Hackett and Chow (2013), the Valsalva maneuver, its effect on intra-abdominal pressure and safety issues during resistance exercise, J Strength Cond Res | https://pubmed.ncbi.nlm.nih.gov/23222073/
+  - Paluch et al. (2023), resistance exercise training in people with and without cardiovascular disease, American Heart Association scientific statement, Circulation | https://pmc.ncbi.nlm.nih.gov/articles/PMC11209834/
+  - Brooke-Wavell et al. (2022), UK consensus statement on physical activity and exercise for osteoporosis, Br J Sports Med | https://pmc.ncbi.nlm.nih.gov/articles/PMC9304091/
+  - Royal Free London NHS Foundation Trust, cauda equina syndrome, patient information leaflet | https://www.royalfree.nhs.uk/patients-and-visitors/patient-information-leaflets/cauda-equina-syndrome
 ---
 Stand with the bar over the middle of your foot, grip it just outside your legs, flatten your back, and push the floor away while the bar drags up your shins and thighs. Finish standing tall. Most bad deadlifts go wrong before the bar moves, so the setup is worth more than anything you do mid-pull.
 
@@ -58,6 +63,8 @@ Conventional has your feet under your hips. Sumo has a wide stance with your han
 
 Probably less than you've been told, but it's still worth fixing. A [2020 review of lifting studies](https://pubmed.ncbi.nlm.nih.gov/31775556/) didn't find that a more rounded back raises your risk of back pain. But the authors rated that evidence low quality, and it isn't about people pulling heavy barbells. So treat a flat back as good technique: it holds the bar in a strong position and makes every rep the same. Don't panic over one ugly rep. Put it down, take a little weight off and go again.
 
+One exception: if you have osteoporosis, keeping your back flat matters a lot more. A [UK expert group](https://pmc.ncbi.nlm.nih.gov/articles/PMC9304091/) encourages strength training, but says to avoid bending your spine a lot under load. If you've had a spine fracture, have a physical therapist set you up first.
+
 ## How often and how heavy?
 
 Start with once a week: 3 sets of 5 to 8, stopping with a rep or two left. If strength is the goal, work toward heavier sets over time. The 2026 American College of Sports Medicine review found the best strength gains [with weights around 80% of your max or more, for 2 or 3 sets](https://pmc.ncbi.nlm.nih.gov/articles/PMC12965823/), and it found no strength benefit from grinding to failure. Do deadlifts early in your workout, too. Lifts done first improved most.
@@ -66,14 +73,20 @@ Add 5 to 10 pounds when all your sets hit the top of the range.
 
 ## What if your grip gives out first?
 
-Use chalk, then straps on your heaviest sets. Many lifters turn one palm forward instead, called a mixed grip. It holds well, but know the trade-off: in a study of biceps tendon tears caught on video, [all 24 tears in mixed-grip deadlifts were in the palm-forward arm](https://pmc.ncbi.nlm.nih.gov/articles/PMC8237209/). That tells you which arm gets hurt, not how often it happens. If you do use it, keep that arm straight and never try to curl the bar.
+Keep both palms facing you and use chalk, then straps on your heaviest sets. Hook grip, with your thumb trapped under your fingers, works too. Many lifters turn one palm forward instead, called a mixed grip. It holds well, but know the trade-off: in a study of biceps tendon tears caught on video, [all 24 tears in mixed-grip deadlifts were in the palm-forward arm](https://pmc.ncbi.nlm.nih.gov/articles/PMC8237209/). That tells you which arm gets hurt, not how often it happens. A straight arm didn't protect them, either: the elbow was straight in all 24. If you do use a mixed grip, save it for your heaviest singles and never try to curl the bar. If you feel a pop or sudden sharp pain at the front of your elbow, stop and see a doctor promptly.
 
 ## If you can't deadlift
 
 - **You can't keep your back flat from the floor:** raise the bar on blocks or plates, or do [Romanian deadlifts](/exercises/romanian-deadlift/).
 - **You only have dumbbells:** dumbbell Romanian deadlifts.
-- **The straight bar bothers your back:** use a trap bar. In 19 powerlifters it [put less load on the lower back and more on the knees](https://pubmed.ncbi.nlm.nih.gov/21659894/) than a straight bar.
+- **The straight bar bothers your back:** use a trap bar. In 19 powerlifters it [put less load on the lower back and more on the knees](https://pubmed.ncbi.nlm.nih.gov/21659894/) than a straight bar. On average they could also lift about 20 kilos more with it.
 
-Pain that's sharp, lasting or getting worse is a reason to stop and see a doctor or physical therapist.
+## When to check with a doctor
+
+- **Before you start:** ask first if you're pregnant, had surgery recently, or have a heart condition, high blood pressure, a hernia or osteoporosis. The American Heart Association [tells patients to see a doctor before starting too](https://pmc.ncbi.nlm.nih.gov/articles/PMC11209834/).
+- **Why blood pressure matters:** a short breath hold is hard to avoid on heavy reps, and it [pushes your blood pressure up while you lift](https://pubmed.ncbi.nlm.nih.gov/23222073/). That review couldn't confirm it's harmful, but let your doctor make that call if yours already runs high.
+- **Stop and get it looked at:** pain that's sharp, lasting or getting worse needs a doctor or physical therapist.
+- **Go to the emergency room:** back or leg pain with numbness between your legs or around your bottom, or new trouble peeing or controlling your bowels, [needs care right away](https://www.royalfree.nhs.uk/patients-and-visitors/patient-information-leaflets/cauda-equina-syndrome).
+- **Call 911 or your local emergency number:** chest pain or fainting.
 
 Film one set and Kedge, a strength coach app for iPhone and Apple Watch, gives you a form score, the one thing to fix and a cue for your next set. [See how Kedge adjusts your training](/features/adaptive-workouts/).
