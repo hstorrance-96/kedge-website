@@ -293,7 +293,7 @@ def _live_compares(root):
     out = []
     for f in sorted((root / "compare").glob("*.md")) if (root / "compare").exists() else []:
         meta, _ = _front(f.read_text())
-        if meta.get("status") == "live":
+        if meta.get("status") == "live" and not meta.get("roundup"):
             out.append((meta.get("competitor") or f.stem.split("-vs-")[-1].replace("-", " ").title(), f"/compare/{f.stem}/", meta["description"]))
     return out
 
@@ -490,7 +490,7 @@ def build(shell, root, fill, support_extra):
                 f'<li><a href="{html.escape(u, quote=True)}" rel="nofollow noopener">{html.escape(l)}</a></li>'
                 for l, u in meta["sources"]) + "</ul></div>"
         rival = meta.get("competitor") or f.stem.split("-vs-")[-1].replace("-", " ").title()
-        trail, trail_ld = crumbs([("Kedge", "/"), ("Compare apps", "/compare/"), (f"Kedge vs {rival}", path)])
+        trail, trail_ld = crumbs([("Kedge", "/"), ("Compare apps", "/compare/"), (meta["crumb"] if meta.get("roundup") else f"Kedge vs {rival}", path)])
         body = (f'{trail}<h1>{html.escape(meta["title"])}</h1>\n'
                 f'<p class="meta">{_byline(meta)}</p>\n{body_html}\n'
                 f'<section class="cta-big"><h2>{html.escape(meta.get("cta_title", "Your first week is free."))}</h2>'
@@ -508,13 +508,17 @@ def build(shell, root, fill, support_extra):
 
     live = _live_compares(root)
     if live:
+        rounds = ""   # roundups ("roundup: yes") list several apps, so they sit above the one-to-one pages
+        for f in sorted((root / "compare").glob("*.md")):
+            meta, _ = _front(f.read_text())
+            if meta.get("roundup") and meta.get("status") == "live":
+                rounds += f'<li><a href="/compare/{f.stem}/">{html.escape(meta["title"])}</a><p>{html.escape(meta["description"])}</p></li>\n'
         items = "\n".join(f'<li><a href="{p}">Kedge vs {html.escape(n)}</a><p>{html.escape(d)}</p></li>' for n, p, d in live)
         body = ('    <a class="back" href="/">← Back to Kedge</a>\n<h1>How Kedge compares</h1>\n'
                 '<p class="lede">Side by side with the apps people ask us about, with every claim sourced and dated.</p>\n'
-                f'<ul class="guide-list">\n{items}\n</ul>')
+                f'<ul class="guide-list">\n{rounds}{items}\n</ul>')
         _write(root, "/compare/", page(shell, "Kedge vs other workout apps | Kedge",
-                                        "How Kedge compares with " + ", ".join(n for n, _, _ in live) +
-                                        ": programming, adapting to your week, food logging, form checks and coach chat.",
+                                        "Kedge side by side with other strength training apps on price, planning, food logging, form checks and coach chat. Every claim sourced and dated.",
                                         "/compare/", body, css=GUIDE_CSS))
         urls.append((f"{SITE}/compare/", None))
 
