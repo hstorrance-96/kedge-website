@@ -12,6 +12,7 @@ related: /tools/meet-attempts/, warm-up-before-lifting, /exercises/bench-press/
 sources:
   - OpenPowerlifting bulk results, version of Dec 19, 2026 (public domain) | https://openpowerlifting.gitlab.io/opl-csv/bulk-csv.html
   - Darragh et al. (2025), predicting a successful attempt in raw powerlifting, 93,333 lifters, J Strength Cond Res | https://doras.dcu.ie/31743/1/Darraghetal_2025_PredictingPowerliftingSuccess.pdf
+  - Renner et al. (2026), attempt success and long-term performance in 6,524 powerlifters, BMC Sports Sci Med Rehabil | https://pmc.ncbi.nlm.nih.gov/articles/PMC13418126/
   - International Powerlifting Federation, Technical Rules Book, effective March 1, 2026 | https://www.irishpowerliftingfederation.com/wp-content/uploads/2026/03/2026-IPF-Technical-Rulebook-effective-01-March-2026-v3.pdf
 ---
 Open around 91% of what you expect to lift that day, take about 96% second, and save about 101% for your third. On bench, make the last jump smaller than you want to. We counted 486,000 meet entries, and the bench third is the attempt lifters get wrong most: it's missed about half the time.
@@ -27,6 +28,8 @@ The [meet attempt picker](/tools/meet-attempts/) does the math for you in kilos.
 | Deadlift | 95% | 89% | 61% |
 
 Among lifters who took all nine attempts, 16% made all nine and 70% made seven or more. So missing one or two is normal. Missing your opener isn't.
+
+A missed third doesn't say much about your future either. A [2026 study of 6,524 lifters](https://pmc.ncbi.nlm.nih.gov/articles/PMC13418126/) with at least ten meets each found that how many attempts they made had almost nothing to do with how strong they ended up. It mostly showed how well that day went.
 
 These come from the [public OpenPowerlifting results](https://openpowerlifting.gitlab.io/opl-csv/bulk-csv.html). We used full meets from January 2021 to mid-December 2026, adults only, with no knee wraps or supportive suits. That's 197,896 lifters. A [2025 study](https://doras.dcu.ie/31743/1/Darraghetal_2025_PredictingPowerliftingSuccess.pdf) of 93,333 lifters used the same source and saw the same drop from second to third.
 

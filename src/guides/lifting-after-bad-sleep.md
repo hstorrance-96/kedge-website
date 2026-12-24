@@ -3,9 +3,9 @@ title: Should you lift after a bad night's sleep?
 description: Slept badly and wondering whether to train? What the research says about sleep and strength, and how to adjust today's workout so you still make progress.
 card: "What the research says, and how to adjust today's session."
 date: 2026-11-30
-updated: 2026-12-23
-researched: 2026-12-23
-checked: 2026-12-23
+updated: 2026-12-24
+researched: 2026-12-24
+checked: 2026-12-24
 related: missed-workout, back-to-lifting-after-a-break, progressive-overload
 sources:
   - Knowles et al. (2018), inadequate sleep and muscle strength, J Sci Med Sport | https://pubmed.ncbi.nlm.nih.gov/29422383/
@@ -24,7 +24,9 @@ Usually yes. Go, but don't try to be a hero. One bad night usually costs a littl
 
 A [2018 review of sleep and lifting](https://pubmed.ncbi.nlm.nih.gov/29422383/) found that going without sleep had little effect on people's strength. Several nights of short sleep in a row could lower it, and the drop showed up in big lifts that use several joints, not in small ones. One of the clearest examples is a [1994 study](https://pubmed.ncbi.nlm.nih.gov/8112265/) of eight young men who slept 3 hours a night for three nights. Their best bench press, leg press and deadlift dropped. Their best curl didn't.
 
-A [larger 2022 analysis](https://pmc.ncbi.nlm.nih.gov/articles/PMC9584849/) found performance dropped about 7 to 8% on average across every kind of exercise. For strength alone the drop was smaller, about 3%. That strength drop was clear after a whole night awake. After a night that was only cut short, the average was still lower, but the studies varied too much to be sure. The hit also looked bigger for training later in the day, and for legs more than upper body.
+A [larger 2022 analysis](https://pmc.ncbi.nlm.nih.gov/articles/PMC9584849/) found performance dropped about 7 to 8% on average across every kind of exercise. For strength alone the drop was smaller, about 3%. That strength drop was clear after a whole night awake. After a night that was only cut short, the average was still lower, but the studies varied too much to be sure. The hit also looked bigger for training later in the day, and for legs more than upper body. For strength it was about 2% in the morning and 5% later on.
+
+Long sets may suffer more than heavy, short ones. Sets done for as many reps as possible dropped about 10%, but that came from only five small studies of men, so treat it as a hint.
 
 The two reviews don't fully agree about a single sleepless night, and most of the people studied were men.
 
