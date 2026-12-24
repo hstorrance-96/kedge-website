@@ -44,7 +44,7 @@ Rest a minute or two between sets. Weeks 1 and 2 take about 20 to 30 minutes.
 
 Yes, when you're new. A [2024 review of small-dose training](https://pmc.ncbi.nlm.nih.gov/articles/PMC10933173/) suggests beginners can start with a single weekly workout of at least one set per exercise, 6 to 15 reps, for their first 8 to 12 weeks. A [second 2024 review](https://pubmed.ncbi.nlm.nih.gov/38509414/) found that even one-set workouts and once-a-week lifting make people stronger.
 
-This plan does more than that on purpose. The American College of Sports Medicine's 2026 review [suggests training each big muscle group at least twice a week](https://pmc.ncbi.nlm.nih.gov/articles/PMC12965823/), and two days gives you twice the practice.
+This plan does more than that on purpose. The American College of Sports Medicine's 2026 review [suggests lifting at least twice a week and working all the big muscle groups](https://pmc.ncbi.nlm.nih.gov/articles/PMC12965823/), and two days gives you twice the practice.
 
 ## How heavy should you go?
 

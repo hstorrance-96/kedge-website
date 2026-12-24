@@ -24,7 +24,7 @@ Change all of them to yours. They're only there so the planner isn't empty.
 
 - **Last run 19% slower:** 24 pro men in an official race [went from 16.13 to 13.58 km an hour](https://doi.org/10.1123/ijspp.2026-0098) between run 1 and run 8. That's about 3:43 per km down to 4:25. If you don't run much, try 30%. That one is our guess, not a study.
 - **Stations:** they add up to 32:50. The median was [32.8 minutes](https://pmc.ncbi.nlm.nih.gov/articles/PMC11994925/) for 11 recreational racers in a practice race. The times for the two sleds and the carry are close to theirs. The rest are examples.
-- **Transitions:** six minutes is an example. Elite racers averaged [4:10 for men and 4:34 for women](https://pmc.ncbi.nlm.nih.gov/articles/PMC13409289/) in the 2024/25 season.
+- **Transitions:** six minutes is an example. The 100 fastest pro results averaged [4:10 for men and 4:34 for women](https://pmc.ncbi.nlm.nih.gov/articles/PMC13409289/) in the 2024/25 season.
 
 The planner slows you down by the same amount each run. Real races are bumpier, and course layouts differ, so give yourself a few minutes either way.
 

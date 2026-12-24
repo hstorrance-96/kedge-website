@@ -12,7 +12,7 @@ crumb: Dumbbell-only plan
 related: /guides/home-gym-strength-training/, /workouts/3-day-full-body/, /exercises/romanian-deadlift/
 sources:
   - Lopez et al. (2021), training load effects on muscle growth and strength, a systematic review and network meta-analysis, Med Sci Sports Exerc | https://pmc.ncbi.nlm.nih.gov/articles/PMC8126497/
-  - Robinson et al. (2024), proximity to failure, strength gain and muscle growth, a series of meta-regressions, Sports Medicine | https://sportrxiv.org/index.php/server/preprint/view/295
+  - Robinson et al. (2024), proximity to failure, strength gain and muscle growth, a series of meta-regressions, Sports Medicine | https://pubmed.ncbi.nlm.nih.gov/38970765/
   - American College of Sports Medicine (2026), position stand on resistance training for healthy adults, an overview of 137 systematic reviews, Med Sci Sports Exerc | https://pmc.ncbi.nlm.nih.gov/articles/PMC12965823/
   - Schoenfeld et al. (2015), repetition duration and muscle hypertrophy, a systematic review and meta-analysis, Sports Medicine | https://pubmed.ncbi.nlm.nih.gov/25601394/
   - Haugen et al. (2023), free-weight versus machine-based strength training, a systematic review and meta-analysis, BMC Sports Sci Med Rehabil | https://pmc.ncbi.nlm.nih.gov/articles/PMC10426227/
@@ -51,7 +51,7 @@ Alternate two full-body dumbbell workouts, three days a week. You can build plen
 
 Hard. A [review of studies comparing light and heavy weights](https://pmc.ncbi.nlm.nih.gov/articles/PMC8126497/) found similar muscle growth when every set was pushed to the limit, while heavier weights built more strength. So with dumbbells, effort matters more than the number on the side.
 
-You don't have to reach failure, though. A [2024 analysis](https://sportrxiv.org/index.php/server/preprint/view/295) found muscle growth improves as sets get closer to it, while strength doesn't change much. One or two reps left is a good place to stop. If you finish a set and could have done five more, it was a warm-up.
+You don't have to reach failure, though. A [2024 analysis](https://pubmed.ncbi.nlm.nih.gov/38970765/) found muscle growth improves as sets get closer to it, while strength doesn't change much. One or two reps left is a good place to stop. If you finish a set and could have done five more, it was a warm-up.
 
 ## Is this enough work?
 

@@ -12,7 +12,7 @@ sources:
   - Ladder's own summary of its plans (form checks on higher tiers) | https://www.joinladder.com/llms.txt
   - Kedge pricing and features | https://kedge.fit/
 ---
-On Ladder you join a coach's team and everyone on it follows the same program that week. Kedge writes a program for you alone and rewrites today's workout when your sleep, schedule or other training gets in the way. Kedge costs $10 a month less than Ladder PRO, and it has a very different idea of who the plan is for.
+On Ladder you join a coach's team and everyone on it follows the same program that week. Kedge writes a program for you alone and rewrites today's workout when your sleep, schedule or other training gets in the way. Kedge costs less than Ladder PRO, by $10 a month if you pay monthly or $30 a year if you pay yearly, and it has a very different idea of who the plan is for.
 
 ## Side by side
 
@@ -25,7 +25,7 @@ On Ladder you join a coach's team and everyone on it follows the same program th
 | Adjusts when you miss reps | <span class="y" role="img" aria-label="Yes">✓</span> | <span class="n" role="img" aria-label="No">✗</span> |
 | Food logging | <span class="y" role="img" aria-label="Yes">✓</span> | <span class="y" role="img" aria-label="Yes">✓</span> |
 | Form check on your video | <span class="y" role="img" aria-label="Yes">✓</span> | <span class="n" role="img" aria-label="No">✗</span><small>Offered on pricier tiers</small> |
-| Private coach chat | <span class="y" role="img" aria-label="Yes">✓</span> | <span class="n" role="img" aria-label="No">✗</span><small>Team chat; private chat is on ELITE, $44.99/mo</small> |
+| Private coach chat | <span class="y" role="img" aria-label="Yes">✓</span><small>AI coach</small> | <span class="n" role="img" aria-label="No">✗</span><small>Team chat; private chat is on ELITE, $44.99/mo</small> |
 | Community of lifters and trainers | <span class="y" role="img" aria-label="Yes">✓</span><small>Follow anyone</small> | <span class="y" role="img" aria-label="Yes">✓</span><small>Your team</small> |
 | Apple Watch | <span class="y" role="img" aria-label="Yes">✓</span> | <span class="y" role="img" aria-label="Yes">✓</span> |
 | Android | Coming 2027 | <span class="n" role="img" aria-label="No">✗</span> |

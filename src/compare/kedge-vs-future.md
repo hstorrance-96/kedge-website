@@ -27,7 +27,7 @@ Future used to be a personal training app. Since the end of November 2026 it's a
 | Adjusts the next set when you miss reps | <span class="y" role="img" aria-label="Yes">✓</span> | Not listed |
 | Food logging | <span class="y" role="img" aria-label="Yes">✓</span> | <span class="y" role="img" aria-label="Yes">✓</span> |
 | Form check on your video | <span class="y" role="img" aria-label="Yes">✓</span><small>Score, one fix and a cue</small> | <small>Your coach can check your form</small> |
-| In-app coach chat | <span class="y" role="img" aria-label="Yes">✓</span> | <span class="y" role="img" aria-label="Yes">✓</span> |
+| In-app coach chat | <span class="y" role="img" aria-label="Yes">✓</span><small>AI coach</small> | <span class="y" role="img" aria-label="Yes">✓</span> |
 | Community of lifters and trainers | <span class="y" role="img" aria-label="Yes">✓</span> | Not listed |
 | Apple Watch | <span class="y" role="img" aria-label="Yes">✓</span> | <span class="y" role="img" aria-label="Yes">✓</span> |
 | Android | Coming 2027 | <span class="y" role="img" aria-label="Yes">✓</span> |
