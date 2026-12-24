@@ -5,7 +5,8 @@ description: "Free barbell plate calculator. Enter a weight and see which plates
 card: "See which plates go on each side, using only the plates you have."
 question: What plates do I put on each side of the bar?
 date: 2026-12-23
-researched: 2026-12-23
+updated: 2026-12-24
+researched: 2026-12-24
 status: live
 crumb: Plate calculator
 related: /tools/one-rep-max/, /workouts/3-day-full-body/, /guides/progressive-overload/
@@ -56,7 +57,7 @@ Competition bars [weigh 20 kg for men and 15 kg for women](https://iwf.sport/wei
 
 - Put the biggest plates on first, tight against the collar.
 - Load and unload one plate per side at a time once you're past 135, so the bar doesn't tip out of the rack.
-- Use collars on squats and overhead presses.
+- Use collars on every barbell lift.
 - For deadlifts under 135, use light full-size plates or raise the bar, so it starts at the right height.
 - Small plates matter. A pair of 1.25s lets you go up 2.5 pounds at a time.
 

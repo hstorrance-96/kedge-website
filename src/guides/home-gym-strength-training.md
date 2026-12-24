@@ -3,9 +3,9 @@ title: "Home gym strength training: what you actually need"
 description: Building a home or garage gym for strength? The equipment that matters, what to skip, and how to keep progressing when you run out of weight.
 card: "The equipment that matters, and how to progress with limited weights."
 date: 2026-11-30
-updated: 2026-12-23
-researched: 2026-12-23
-checked: 2026-12-23
+updated: 2026-12-24
+researched: 2026-12-24
+checked: 2026-12-24
 related: progressive-overload, moment-arms, back-to-lifting-after-a-break
 sources:
   - Lopez et al. (2021), training load effects on muscle growth and strength, a systematic review and network meta-analysis, Med Sci Sports Exerc | https://pmc.ncbi.nlm.nih.gov/articles/PMC8126497/
@@ -53,8 +53,8 @@ It'll happen first with dumbbells. Your set tops out at 50s and goblet squats wi
 ## Training alone, safely
 
 - Set the safeties just below the bottom of every rep, every time.
-- Bench inside the rack with the safeties set, or use dumbbells.
-- Skip the collars when you bench alone, so you can tip the plates off one side if you get stuck.
+- Bench inside the rack with the safeties set, or use dumbbells. Never bench heavy alone without one or the other. The [bench press page](/exercises/bench-press/) shows how to test the height.
+- Don't count on leaving the collars off and tipping the plates as your backup.
 - Leave a rep or two in the tank on your heavy sets.
 
 Kedge plans around what you own: tell it your bar, plates and heaviest dumbbells, and your program only uses that equipment, with weights rounded to what you can actually load.

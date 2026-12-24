@@ -5,8 +5,8 @@ description: "How to barbell back squat step by step: high bar or low bar setup,
 card: "Setup, four cues, the usual mistakes and what to do if you can't squat."
 question: How do you do a barbell back squat?
 date: 2026-12-23
-updated: 2026-12-23
-researched: 2026-12-23
+updated: 2026-12-24
+researched: 2026-12-24
 status: live
 author: Hunter Torrance
 crumb: Barbell back squat
@@ -16,6 +16,11 @@ sources:
   - Fry et al. (2003), effect of knee position on hip and knee torques during the barbell squat, J Strength Cond Res | https://pubmed.ncbi.nlm.nih.gov/14636100/
   - Kubo et al. (2019), effects of squat training with different depths on lower limb muscle volumes, Eur J Appl Physiol | https://pubmed.ncbi.nlm.nih.gov/31230110/
   - American College of Sports Medicine (2026), position stand on resistance training for healthy adults, an overview of 137 systematic reviews, Med Sci Sports Exerc | https://pmc.ncbi.nlm.nih.gov/articles/PMC12965823/
+  - Rojas-Jaramillo et al. (2024), deep squats and knee health, a scoping review | https://pmc.ncbi.nlm.nih.gov/articles/PMC11618833/
+  - Hackett and Chow (2013), the Valsalva maneuver, its effect on intra-abdominal pressure and safety issues during resistance exercise, J Strength Cond Res | https://pubmed.ncbi.nlm.nih.gov/23222073/
+  - Paluch et al. (2023), resistance exercise training in people with and without cardiovascular disease, American Heart Association scientific statement, Circulation | https://pmc.ncbi.nlm.nih.gov/articles/PMC11209834/
+  - Brooke-Wavell et al. (2022), UK consensus statement on physical activity and exercise for osteoporosis, Br J Sports Med | https://pmc.ncbi.nlm.nih.gov/articles/PMC9304091/
+  - Royal Free London NHS Foundation Trust, cauda equina syndrome, patient information leaflet | https://www.royalfree.nhs.uk/patients-and-visitors/patient-information-leaflets/cauda-equina-syndrome
 ---
 Rest the bar on your upper back, brace, sit down between your hips until your hip crease drops to about knee level or lower, then stand up with your chest and hips rising together. Your whole foot stays on the floor the entire time.
 
@@ -40,17 +45,21 @@ Rest the bar on your upper back, brace, sit down between your hips until your hi
 
 **High bar** sits on top of your traps. You stay more upright, your knees travel further forward and your quads do more of the work.
 
-**Low bar** sits across your rear delts, a couple of inches below the top of your shoulders. You lean forward a bit more, your glutes and lower back do more, and many people can lift more this way.
+**Low bar** sits across your rear delts, a couple of inches below the top of your shoulders. You lean forward a bit more, your glutes and lower back do more, and many lifters find they can lift more this way.
 
 A [2017 review](https://pubmed.ncbi.nlm.nih.gov/28570490/) of the studies on both found that same split. Neither one is more correct. Start with whichever feels stable, and stick with it for a few weeks before you judge it.
 
 ## How deep should you squat?
 
-Aim for your hip crease at about knee level or lower, as deep as you can go with your whole foot down and your back in the same position. In a [10-week study of 17 men](https://pubmed.ncbi.nlm.nih.gov/31230110/), full squats grew the glutes about 7% and half squats about 2%. The inner thighs grew more from full squats too. The quads grew about the same either way, and the hamstrings didn't grow in either group, so do a [Romanian deadlift](/exercises/romanian-deadlift/) for those.
+Aim for your hip crease at about knee level or lower, as deep as you can go with your whole foot down and your back in the same position. In a [10-week study of 17 men](https://pubmed.ncbi.nlm.nih.gov/31230110/), full squats grew the glutes about 7% and half squats about 2%. The inner thighs grew more from full squats too. The quads grew about the same either way, just under 5%. The hamstrings and the rectus femoris, the quad muscle that also crosses your hip, didn't grow in either group. Do a [Romanian deadlift](/exercises/romanian-deadlift/) for your hamstrings.
+
+You also get strong at the depth you train. The full squat group added about 32% to their full squat max, and the half squat group added about 11%.
+
+Is deep bad for your knees? Probably not, if they're healthy. In a [2024 review of 15 papers](https://pmc.ncbi.nlm.nih.gov/articles/PMC11618833/), 13 judged deep squats safe with good technique and sensible weights. It didn't cover people who already have a knee injury, so if that's you, ask a physical therapist how deep to go.
 
 ## Can your knees go past your toes?
 
-Yes. When researchers [blocked seven lifters' knees](https://pubmed.ncbi.nlm.nih.gov/14636100/) from moving forward, the load on the knees dropped by about a fifth, but the load on the hips rose roughly tenfold. Let your knees travel as far as they need to, as long as your heels stay down. The [moment arms guide](/guides/moment-arms/) explains why.
+Yes. When researchers [blocked seven lifters' knees](https://pubmed.ncbi.nlm.nih.gov/14636100/) from moving forward, the turning force on the knees dropped about 22%, but the turning force on the hips went up many times over. That was a small study with only body weight on the bar, so trust the direction more than the exact size. Let your knees travel as far as they need to, as long as your heels stay down. The [moment arms guide](/guides/moment-arms/) explains why.
 
 ## Four cues for every rep
 
@@ -58,6 +67,10 @@ Yes. When researchers [blocked seven lifters' knees](https://pubmed.ncbi.nlm.nih
 2. Sit down between your hips, with your knees following your toes.
 3. Keep your whole foot planted, heel included.
 4. Drive up with your chest and hips rising together.
+
+## If you get stuck
+
+Don't fight it with a rounded back. Keep your chest up, sit down until the bar rests on the safety bars, then duck out from under it. Practice it once with an empty bar so it isn't new when you need it.
 
 ## Common mistakes and how to fix them
 
@@ -74,7 +87,14 @@ Yes. When researchers [blocked seven lifters' knees](https://pubmed.ncbi.nlm.nih
 - **The bar bothers your shoulders:** leg press or a front squat.
 - **You're new to squatting:** bodyweight squats first, then goblet squats.
 
-Pain that's sharp, lasting or getting worse is a reason to stop and see a doctor or physical therapist.
+## When to check with a doctor
+
+- **Before you start:** ask first if you're pregnant, had surgery recently, or have a heart condition, high blood pressure, a hernia or osteoporosis. The American Heart Association [tells patients to see a doctor before starting too](https://pmc.ncbi.nlm.nih.gov/articles/PMC11209834/).
+- **Why blood pressure matters:** a short breath hold is hard to avoid on heavy reps, and it [pushes your blood pressure up while you lift](https://pubmed.ncbi.nlm.nih.gov/23222073/). That review couldn't confirm it's harmful, but let your doctor make that call if yours already runs high.
+- **Osteoporosis:** strength training is still encouraged, but a [UK expert group](https://pmc.ncbi.nlm.nih.gov/articles/PMC9304091/) says to avoid bending your spine a lot under load. If you've had a spine fracture, have a physical therapist set you up first.
+- **Stop and get it looked at:** pain that's sharp, lasting or getting worse needs a doctor or physical therapist.
+- **Go to the emergency room:** back or leg pain with numbness between your legs or around your bottom, or new trouble peeing or controlling your bowels, [needs care right away](https://www.royalfree.nhs.uk/patients-and-visitors/patient-information-leaflets/cauda-equina-syndrome).
+- **Call 911 or your local emergency number:** chest pain or fainting.
 
 ## Put it in a plan
 
