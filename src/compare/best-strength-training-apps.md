@@ -70,6 +70,8 @@ Kedge writes one program for you, then changes it. Miss reps and the next set co
 
 The catches: it's new, so it doesn't have the years of reviews the others do. It has no free version past the trial, and it needs an iPhone.
 
+Looking for something narrower? See [apps that adjust for bad sleep and missed workouts](/compare/workout-apps-that-adjust/), [apps that check your squat from a video](/compare/squat-form-check-apps/) and [apps for busy dads who lift](/compare/workout-apps-for-busy-dads/).
+
 ## How to choose in one week
 
 1. Decide who writes the plan: you, a known program, an app or a person. That rules out most of the list.
