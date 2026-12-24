@@ -1,0 +1,29 @@
+<form class="calc" id="sr" novalidate>
+  <div class="calc-row">
+    <fieldset><legend>Compare with</legend><div class="units">
+      <label><input type="radio" name="sr-sex" value="M" checked><span>Men</span></label>
+      <label><input type="radio" name="sr-sex" value="F"><span>Women</span></label>
+    </div></fieldset>
+    <fieldset><legend>Unit</legend><div class="units">
+      <label><input type="radio" name="sr-unit" value="lb" checked><span>lb</span></label>
+      <label><input type="radio" name="sr-unit" value="kg"><span>kg</span></label>
+    </div></fieldset>
+  </div>
+  <div class="calc-row">
+    <label for="sr-age">Age<select id="sr-age"><option value="18">18 to 23</option><option value="24" selected>24 to 39</option><option value="40">40 to 49</option><option value="50">50 to 59</option><option value="60">60 and up</option></select></label>
+    <label for="sr-weight">Body weight<input id="sr-weight" type="text" inputmode="decimal" autocomplete="off" value="200" aria-describedby="sr-error"></label>
+  </div>
+  <div class="ma-in">
+    <label for="sr-squat">Squat<input id="sr-squat" type="text" inputmode="decimal" autocomplete="off" value="405" aria-describedby="sr-error"></label>
+    <label for="sr-bench">Bench<input id="sr-bench" type="text" inputmode="decimal" autocomplete="off" value="275" aria-describedby="sr-error"></label>
+    <label for="sr-deadlift">Deadlift<input id="sr-deadlift" type="text" inputmode="decimal" autocomplete="off" value="495" aria-describedby="sr-error"></label>
+  </div>
+  <p class="calc-error" id="sr-error" role="alert"></p>
+  <div class="calc-out" id="sr-out" aria-live="polite">
+    <table class="wu-sets"><thead><tr><th>Lift</th><th>Stronger than</th><th>Middle lifter</th></tr></thead><tbody id="sr-rows"></tbody></table>
+    <p id="sr-note"></p>
+  </div>
+  <noscript><p>This calculator needs JavaScript. The table below works without it.</p></noscript>
+</form>
+<script defer src="/tools/strength-rank/ranks.js?v=1"></script>
+<script defer src="/tools/strength-rank/rank.js?v=1"></script>

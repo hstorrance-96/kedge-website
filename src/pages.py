@@ -175,7 +175,8 @@ WIDGETS = {"<!--ONE_REP_MAX-->": "one-rep-max.html", "<!--SQUAT_DIAGRAM-->": "sq
            "<!--MOMENT_BAG-->": "moment-bag.html", "<!--MOMENT_SQUAT-->": "moment-squat.html",
            "<!--MOMENT_DEADLIFT-->": "moment-deadlift.html", "<!--PLATES-->": "plate-calculator.html",
            "<!--WARMUP-->": "warm-up-calculator.html",
-           "<!--ATTEMPTS-->": "meet-attempts.html"}
+           "<!--ATTEMPTS-->": "meet-attempts.html",
+           "<!--RANK-->": "strength-rank.html"}
 
 
 def _widgets(body_html):
