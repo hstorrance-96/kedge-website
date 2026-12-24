@@ -122,6 +122,10 @@ LIBRARY_CSS = """<style>
 .calc .wu-sets td { font-size: 16px; font-variant-numeric: tabular-nums; }
 .calc .wu-sets td:nth-child(2) { font-weight: 700; white-space: nowrap; }
 .calc .wu-sets tbody tr:last-child td { font-weight: 700; }
+.calc .ma-in { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; margin-top: 16px; }
+.calc .ma-in input { width: 100%; box-sizing: border-box; }
+.calc .ma-sets td { font-weight: 700; }
+.calc .ma-sets td small { display: block; font-weight: 400; white-space: nowrap; }
 .calc .plate-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(64px, 1fr)); gap: 8px; margin-top: 8px; }
 .calc .plate-grid label { position: relative; display: block; }
 .calc .bar-pic { display: flex; align-items: center; gap: 3px; min-height: 124px; margin-top: 14px; padding-left: 28px; overflow-x: auto; background: linear-gradient(#8A8E94, #8A8E94) left center / 100% 10px no-repeat; }
@@ -169,7 +173,8 @@ NEEDED = ("title", "description", "card", "question", "date", "status", "crumb",
 WIDGETS = {"<!--ONE_REP_MAX-->": "one-rep-max.html", "<!--SQUAT_DIAGRAM-->": "squat-diagram.html",
            "<!--MOMENT_BAG-->": "moment-bag.html", "<!--MOMENT_SQUAT-->": "moment-squat.html",
            "<!--MOMENT_DEADLIFT-->": "moment-deadlift.html", "<!--PLATES-->": "plate-calculator.html",
-           "<!--WARMUP-->": "warm-up-calculator.html"}
+           "<!--WARMUP-->": "warm-up-calculator.html",
+           "<!--ATTEMPTS-->": "meet-attempts.html"}
 
 
 def _widgets(body_html):
