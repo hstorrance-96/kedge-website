@@ -1,0 +1,18 @@
+<form class="calc" id="wu" novalidate>
+  <div class="calc-row">
+    <label for="wu-weight"><span id="wu-label">Today's weight, bar included</span><input id="wu-weight" type="text" inputmode="decimal" autocomplete="off" value="185" aria-describedby="wu-error"></label>
+    <fieldset><legend>Unit</legend><div class="units">
+      <label><input type="radio" name="wu-unit" value="lb" checked><span>lb</span></label>
+      <label><input type="radio" name="wu-unit" value="kg"><span>kg</span></label>
+    </div></fieldset>
+  </div>
+  <label for="wu-gear">Lifting with<select id="wu-gear"><option value="45">Barbell, 45 lb bar</option><option value="35">Barbell, 35 lb bar</option><option value="15">Barbell, 15 lb bar</option><option value="0">Dumbbells</option></select></label>
+  <p class="calc-error" id="wu-error" role="alert"></p>
+  <div class="calc-out" id="wu-out" aria-live="polite">
+    <table class="wu-sets"><thead><tr><th>Set</th><th>Do this</th><th id="wu-side">Each side</th></tr></thead>
+    <tbody id="wu-rows"><tr><td>1</td><td>45 lb × 8</td><td>Empty bar</td></tr><tr><td>2</td><td>140 lb × 3</td><td>45 + 2.5</td></tr><tr><td>Work</td><td>185 lb</td><td>45 + 25</td></tr></tbody></table>
+    <p id="wu-note">Rest a minute or two after the last warm-up, then start.</p>
+  </div>
+  <noscript><p>This calculator needs JavaScript. The chart below works without it.</p></noscript>
+</form>
+<script defer src="/tools/warm-up-calculator/warmup.js?v=1"></script>

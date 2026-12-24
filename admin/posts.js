@@ -24,7 +24,7 @@
     return `${d}, ${h % 12 || 12}:${String(m).padStart(2, "0")} ${h > 11 ? "PM" : "AM"}`;
   };
   const say = (text, bad) => { const m = $("posts-msg"); m.textContent = text; m.classList.toggle("fine", !bad); };
-  const shown = () => (feed?.items ?? []).filter((i) => i.state === view && (channel === "all" || i.channel === channel));
+  const shown = () => (feed?.items ?? []).filter((i) => i.state === view && (channel === "all" || (channel === "test" ? i.test : i.channel === channel)));
 
   async function load(quiet) {
     if (!quiet) $("posts-feed").replaceChildren(E("p", { class: "muted small" }, "Loading…"));
@@ -149,7 +149,7 @@
     const c = E("article", { class: "p-card" + (busy ? " busy" : ""), "aria-label": `${NAME[i.channel] || i.channel} post` });
     const head = E("header", {}, E("img", { class: "p-face", src: "/favicon.svg", alt: "" }),
       E("div", { class: "p-who" }, E("b", {}, HANDLE[i.channel] || "Kedge"), E("span", { class: "muted small" }, i.state === "scheduled" ? nice(i.day, i.time) : i.day ? `Planned for ${nice(i.day, "")}` : "No date yet")),
-      E("span", { class: "p-ch " + i.channel }, NAME[i.channel] || i.channel));
+      ...(i.test ? [E("span", { class: "p-ch test" }, "Test reel")] : []), E("span", { class: "p-ch " + i.channel }, NAME[i.channel] || i.channel));
     if (i.state === "ready") {
       const box = E("input", { type: "checkbox", "aria-label": "Select this post" });
       box.checked = picked.has(i.key); box.disabled = busy;
@@ -178,6 +178,11 @@
     const note = E("form", { class: "p-back", hidden: "" }), words = E("textarea", { rows: "3", maxlength: "4000", placeholder: "What should change?", "aria-label": "What should change?" });
     note.append(words, E("div", { class: "row" }, E("button", { type: "submit" }, "Send back"), button("Close", "ghost", () => { note.hidden = true; })));
     note.addEventListener("submit", (e) => { e.preventDefault(); if (words.value.trim()) order("revise", [i], { note: words.value }); else words.focus(); });
+    if (i.test !== undefined && (i.state === "ready" || i.state === "hand")) {  // Instagram videos: a test reel, or a normal one he posts
+      const on = E("input", { type: "checkbox" }); on.checked = i.test;
+      on.addEventListener("change", () => order(on.checked ? "test" : "normal", [i]));
+      wrap.append(E("label", { class: "p-test" }, on, E("span", {}, E("b", {}, "Test reel"), E("span", { class: "muted small" }, i.test ? "Only people who don't follow you see it. Kedge posts it." : "Off: a normal reel for everyone, posted by you."))));
+    }
     const back = button("Give feedback", "ghost", () => { note.hidden = !note.hidden; if (!note.hidden) words.focus(); });
     if (i.state === "ready" && i.channel === "guide") {
       row.append(button("Approve guide", "", () => order("approve", [i])), back);
@@ -185,8 +190,8 @@
     } else if (i.state === "ready") {
       const day = E("input", { type: "date", min: today(), "aria-label": "Date (leave blank for the best open day)" }), time = E("input", { type: "time", "aria-label": "Time (leave blank for the usual time)" });
       const go = button("Schedule on best day", "", () => order("approve", [i], { date: day.value, time: time.value }));
-      const label = () => { go.textContent = !day.value ? "Schedule on best day" : day.value === today() && !time.value ? "Post today" : `Schedule ${nice(day.value, "")}`; };
-      day.addEventListener("input", label);
+      const label = () => { go.textContent = !day.value ? (i.test && i.day >= today() ? `Schedule ${nice(i.day, i.time)}` : "Schedule on best day") : day.value === today() && !time.value ? "Post today" : `Schedule ${nice(day.value, "")}`; };
+      day.addEventListener("input", label); label();
       wrap.append(E("div", { class: "p-when" }, E("label", {}, "Date", day), E("label", {}, "Time", time)));
       row.append(go, back, button("Don't use", "ghost", () => order("skip", [i])));
     } else if (i.state === "hand") {
@@ -242,9 +247,10 @@
     $("postcount").textContent = count("ready") || "";
     chips($("posts-views"), VIEWS.map(([k, l]) => [k, k === "pages" ? l : `${l} ${feed.items.filter((i) => i.state === k).length}`]), view, (k) => { view = k; picked.clear(); say(""); draw(); if (k === "pages") loadPages(); });
     const have = [...new Set(feed.items.filter((i) => i.state === view).map((i) => i.channel))];
-    if (channel !== "all" && !have.includes(channel)) channel = "all";
-    $("posts-channels").hidden = have.length < 2 || view === "pages";
-    chips($("posts-channels"), [["all", "All"], ...have.map((c) => [c, NAME[c] || c])], channel, (k) => { channel = k; draw(); });
+    const tests = feed.items.filter((i) => i.state === view && i.test).length;
+    if (channel !== "all" && !(channel === "test" ? tests : have.includes(channel))) channel = "all";
+    $("posts-channels").hidden = (have.length < 2 && !tests) || view === "pages";
+    chips($("posts-channels"), [["all", "All"], ...have.map((c) => [c, NAME[c] || c]), ...(tests ? [["test", `Test reels ${tests}`]] : [])], channel, (k) => { channel = k; draw(); });
     const host = $("posts-feed");
     watcher?.disconnect();
     watcher = "IntersectionObserver" in window ? new IntersectionObserver((es) => { for (const e of es) if (e.isIntersecting) { watcher.unobserve(e.target); e.target.fill(); } }, { rootMargin: "800px 0px" }) : null;

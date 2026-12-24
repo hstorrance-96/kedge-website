@@ -8,7 +8,7 @@ card: "A five-minute routine, warm-up sets worked out for you, and what to skip.
 date: 2026-12-24
 researched: 2026-12-24
 checked: 2026-12-24
-related: 30-minute-strength-workout, lifting-when-sore, /tools/plate-calculator/
+related: 30-minute-strength-workout, lifting-when-sore, /tools/warm-up-calculator/
 sources:
   - Ribeiro et al. (2021), the effect of warm-up in resistance training and strength performance, a systematic review, Motricidade | https://revistas.rcaap.pt/motricidade/article/view/21143
   - Ribeiro et al. (2020), the role of specific warm-up during bench press and squat exercises, Int J Environ Res Public Health | https://pubmed.ncbi.nlm.nih.gov/32971729/
@@ -36,9 +36,9 @@ These use a 45-pound bar.
 | 135 | Bar × 8 | 100 × 3 | |
 | 185 | Bar × 8 | 140 × 3 | |
 | 225 | Bar × 8 | 135 × 5 | 190 × 2 |
-| 315 | Bar × 8 | 190 × 5 | 265 × 2 |
+| 315 | Bar × 8 | 190 × 5 | 270 × 2 |
 
-The pattern is simple. Under 225, do the bar and then about 75% of your working weight. At 225 or more, do about 60% and then 85%. Notice the reps drop as the weight goes up. Warm-up sets should wake you up, not tire you out.
+For any other weight, use the [warm-up set calculator](/tools/warm-up-calculator/). The pattern is simple. Under 225, do the bar and then about 75% of your working weight. At 225 or more, do about 60% and then 85%. Notice the reps drop as the weight goes up. Warm-up sets should wake you up, not tire you out.
 
 For deadlifts, use light plates or blocks so the bar starts at its normal height. The [plate calculator](/tools/plate-calculator/) shows what to load.
 
