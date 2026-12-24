@@ -1,0 +1,41 @@
+<form class="calc" id="hx" novalidate>
+  <fieldset><legend>What do you want to know?</legend><div class="units">
+    <label><input type="radio" name="hx-mode" value="pace" checked><span>My finish</span></label>
+    <label><input type="radio" name="hx-mode" value="goal"><span>My pace</span></label>
+  </div></fieldset>
+  <fieldset style="margin-top:16px"><legend>Run pace is per</legend><div class="units">
+    <label><input type="radio" name="hx-unit" value="km" checked><span>km</span></label>
+    <label><input type="radio" name="hx-unit" value="mi"><span>mile</span></label>
+  </div></fieldset>
+  <div class="calc-row" style="margin-top:16px">
+    <div id="hx-pace-box"><label for="hx-pace">First run pace<input id="hx-pace" type="text" inputmode="text" autocomplete="off" value="6:00" aria-describedby="hx-error"></label></div>
+    <div id="hx-goal-box" hidden><label for="hx-goal">Goal finish<input id="hx-goal" type="text" inputmode="text" autocomplete="off" value="1:30:00" aria-describedby="hx-error"></label></div>
+    <label for="hx-fade">Last run slower by<select id="hx-fade"><option value="0">0%</option><option value="0.1">10%</option><option value="0.19" selected>19%</option><option value="0.3">30%</option></select></label>
+  </div>
+  <p class="calc-step">Station times (minutes:seconds)</p>
+  <div class="calc-row">
+    <label for="hx-ski">SkiErg<input id="hx-ski" type="text" inputmode="text" autocomplete="off" value="4:50" aria-describedby="hx-error"></label>
+    <label for="hx-push">Sled push<input id="hx-push" type="text" inputmode="text" autocomplete="off" value="2:10" aria-describedby="hx-error"></label>
+  </div>
+  <div class="calc-row">
+    <label for="hx-pull">Sled pull<input id="hx-pull" type="text" inputmode="text" autocomplete="off" value="2:35" aria-describedby="hx-error"></label>
+    <label for="hx-burpee">Burpee jumps<input id="hx-burpee" type="text" inputmode="text" autocomplete="off" value="5:00" aria-describedby="hx-error"></label>
+  </div>
+  <div class="calc-row">
+    <label for="hx-row">Row<input id="hx-row" type="text" inputmode="text" autocomplete="off" value="5:00" aria-describedby="hx-error"></label>
+    <label for="hx-carry">Farmers carry<input id="hx-carry" type="text" inputmode="text" autocomplete="off" value="2:40" aria-describedby="hx-error"></label>
+  </div>
+  <div class="calc-row">
+    <label for="hx-lunge">Lunges<input id="hx-lunge" type="text" inputmode="text" autocomplete="off" value="4:50" aria-describedby="hx-error"></label>
+    <label for="hx-wall">Wall balls<input id="hx-wall" type="text" inputmode="text" autocomplete="off" value="5:45" aria-describedby="hx-error"></label>
+  </div>
+  <div class="calc-row"><label for="hx-between">All transitions<input id="hx-between" type="text" inputmode="text" autocomplete="off" value="6:00" aria-describedby="hx-error"></label></div>
+  <p class="calc-error" id="hx-error" role="alert"></p>
+  <div class="calc-out" id="hx-out" aria-live="polite">
+    <p class="calc-step" id="hx-big" style="font-size:26px"></p>
+    <table class="wu-sets"><thead><tr><th>Run</th><th>Station</th><th>Clock</th></tr></thead><tbody id="hx-rows"></tbody></table>
+    <p id="hx-note"></p>
+  </div>
+  <noscript><p>This planner needs JavaScript. The table below works without it.</p></noscript>
+</form>
+<script defer src="/tools/hyrox-planner/planner.js?v=1"></script>

@@ -13,7 +13,7 @@ related: /exercises/pull-up/, /exercises/bench-press/, /workouts/3-day-full-body
 sources:
   - Fenwick, Brown and McGill (2009), comparison of different rowing exercises, J Strength Cond Res | https://pubmed.ncbi.nlm.nih.gov/19197209/
   - American College of Sports Medicine (2026), position stand on resistance training for healthy adults, an overview of 137 systematic reviews, Med Sci Sports Exerc | https://pmc.ncbi.nlm.nih.gov/articles/PMC12965823/
-  - Pelland et al. (2024), weekly volume and frequency, muscle growth and strength, a series of meta-regressions (preprint), SportRxiv | https://sportrxiv.org/index.php/server/preprint/view/460
+  - Pelland et al. (2026), weekly volume and frequency, muscle growth and strength, 67 studies, Sports Medicine | https://pubmed.ncbi.nlm.nih.gov/41343037/
 ---
 Hinge forward with a flat back, let the bar hang, then pull it to your lower ribs and lower it under control. Your body shouldn't move. If your chest rises to meet the bar, the weight is too heavy.
 
@@ -44,7 +44,7 @@ Hinge forward with a flat back, let the bar hang, then pull it to your lower rib
 
 ## How to use it
 
-Do 3 sets of 8 to 12 after your main lift. If a bigger back is the goal, count your weekly sets. The 2026 American College of Sports Medicine review points to [about 10 or more sets per muscle a week](https://pmc.ncbi.nlm.nih.gov/articles/PMC12965823/) for growth. [More sets keep helping after that](https://sportrxiv.org/index.php/server/preprint/view/460), just less each time. Rows, pull-ups and pulldowns all count.
+Do 3 sets of 8 to 12 after your main lift. If a bigger back is the goal, count your weekly sets. The 2026 American College of Sports Medicine review points to [about 10 or more sets per muscle a week](https://pmc.ncbi.nlm.nih.gov/articles/PMC12965823/) for growth. [More sets keep helping after that](https://pubmed.ncbi.nlm.nih.gov/41343037/), just less each time. Rows, pull-ups and pulldowns all count.
 
 You'll hear that you must row as much as you press to keep your shoulders healthy. It's a sensible habit, but we couldn't find a good trial behind any exact ratio.
 

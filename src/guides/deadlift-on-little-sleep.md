@@ -32,7 +32,9 @@ Those cuts are my rules of thumb. No study has tested them.
 
 A run of short nights can. In a [1994 study](https://pubmed.ncbi.nlm.nih.gov/8112265/), eight young men slept three hours a night for three nights. Their best deadlift dropped, and so did their bench press and leg press. Their best curl didn't. A [2018 review](https://pubmed.ncbi.nlm.nih.gov/29422383/) found the same split: several short nights hit lifts that use a lot of joints more than small ones.
 
-One bad night matters less. Across the studies in a [2022 analysis](https://pmc.ncbi.nlm.nih.gov/articles/PMC9584849/), sleep loss cost about 3% of strength on average, or about 8 pounds on a 275 deadlift. That drop was clear after a whole night awake. After a night that was only cut short, results varied too much to be sure. Mornings looked better than later in the day, so if you can choose, pull early.
+One bad night matters less. Across the studies in a [2022 analysis](https://pmc.ncbi.nlm.nih.gov/articles/PMC9584849/), sleep loss cost about 3% of strength on average, or about 8 pounds on a 275 deadlift. That drop was clear after a whole night awake. After a night that was only cut short, results varied too much to be sure. Mornings looked better than later in the day: about a 2% drop against 5%. So if you can choose, pull early.
+
+Long sets may take a bigger hit. In the same analysis, sets done for as many reps as possible dropped about 10%, though that came from only five small studies of men. It's one more reason to keep the reps low on a bad day.
 
 Most of the people in these studies were young men in a lab, not parents six weeks into broken sleep. Use the numbers as a rough guide and trust how the bar feels.
 
@@ -51,7 +53,7 @@ If a bad night lands on deadlift day, use the first table for that day and pick 
 
 ## Is once a week enough?
 
-To hold on to your strength, yes. A [2021 review](https://pubmed.ncbi.nlm.nih.gov/33629972/) found younger adults kept their strength for up to 32 weeks on one session a week, as long as the weights stayed heavy. To build it, more helps: the 2026 American College of Sports Medicine review [suggests training each big muscle group at least twice a week](https://pmc.ncbi.nlm.nih.gov/articles/PMC12965823/). Your squats and rows cover a lot of that second day.
+To hold on to your strength, yes. A [2021 review](https://pubmed.ncbi.nlm.nih.gov/33629972/) found younger adults kept their strength for up to 32 weeks on one session a week, as long as the weights stayed heavy. To build it, more helps: the 2026 American College of Sports Medicine review [suggests lifting at least twice a week and working all the big muscle groups](https://pmc.ncbi.nlm.nih.gov/articles/PMC12965823/). Your squats and rows cover a lot of that second day.
 
 The same review found people gain more strength on lifts they do at the start of a workout. So if the baby monitor might end your session early, deadlift before anything else.
 

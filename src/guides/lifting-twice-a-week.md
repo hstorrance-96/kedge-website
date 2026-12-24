@@ -11,9 +11,9 @@ sources:
   - Schoenfeld et al. (2016), effects of resistance training frequency on measures of muscle hypertrophy, a systematic review and meta-analysis, Sports Medicine | https://pubmed.ncbi.nlm.nih.gov/27102172/
   - Grgic et al. (2018), effect of resistance training frequency on gains in muscular strength, a systematic review and meta-analysis, Sports Medicine | https://link.springer.com/10.1007/s40279-018-0872-x
   - Iversen et al. (2021), No time to lift? Designing time-efficient training programs for strength and hypertrophy, a narrative review, Sports Medicine | https://pmc.ncbi.nlm.nih.gov/articles/PMC8449772/
-  - Robinson et al. (2024), proximity to failure, strength gain and muscle growth, a series of meta-regressions, Sports Medicine | https://sportrxiv.org/index.php/server/preprint/view/295
+  - Robinson et al. (2024), proximity to failure, strength gain and muscle growth, a series of meta-regressions, Sports Medicine | https://pubmed.ncbi.nlm.nih.gov/38970765/
   - American College of Sports Medicine (2026), position stand on resistance training for healthy adults, an overview of 137 systematic reviews, Med Sci Sports Exerc | https://pmc.ncbi.nlm.nih.gov/articles/PMC12965823/
-  - Pelland et al. (2024), weekly volume and frequency, muscle growth and strength, a series of meta-regressions (preprint), SportRxiv | https://sportrxiv.org/index.php/server/preprint/view/460
+  - Pelland et al. (2026), weekly volume and frequency, muscle growth and strength, 67 studies, Sports Medicine | https://pubmed.ncbi.nlm.nih.gov/41343037/
 ---
 Yes. Lifting twice a week is enough to build muscle and get stronger, as long as both sessions train your whole body, the sets are hard, and you keep adding weight or reps over time. The research on training schedules points the same way: how much work you do in a week matters more than how many days you spread it over. Two days isn't the fastest way to progress, but it works, and it's a schedule you can keep with a job and a baby.
 
@@ -21,13 +21,13 @@ Yes. Lifting twice a week is enough to build muscle and get stronger, as long as
 
 Yes, if each muscle gets worked in both sessions. A [2016 review in Sports Medicine](https://pubmed.ncbi.nlm.nih.gov/27102172/) pooled ten studies that compared how often people trained each muscle group. With the total work kept equal, training a muscle twice a week built more muscle than training it once. The authors concluded that the major muscle groups should be trained at least twice a week for the most growth, and said they couldn't tell from the data if three times beats two.
 
-Newer and bigger reviews credit the total weekly sets more than the number of days. The American College of Sports Medicine's 2026 review [found no difference in growth when the weekly work was equal](https://pmc.ncbi.nlm.nih.gov/articles/PMC12965823/), and it still recommends training every major muscle at least twice a week. Two full-body days do exactly that.
+Newer and bigger reviews credit the total weekly sets more than the number of days. The American College of Sports Medicine's 2026 review [found no difference in growth when the weekly work was equal](https://pmc.ncbi.nlm.nih.gov/articles/PMC12965823/), and it still recommends lifting at least twice a week and working all the major muscles. Two full-body days do exactly that.
 
 That's why the split matters more than the day count. Two full-body sessions hit everything twice. A "chest day" and a "leg day" hit everything once, so you'd have to fit a whole week of sets for each muscle into one day. That's hard to do well.
 
 ## Can you get stronger on two days a week?
 
-Yes, though people who train more days tend to gain a bit more, mostly because they do more total work. A [2018 review of 22 studies](https://link.springer.com/10.1007/s40279-018-0872-x) found strength gains went up as training days went up, from one day a week through four or more. But in the studies where both groups did the same total work, the number of days made no significant difference. The authors' read: the extra days help mainly because they let you fit in more sets. A newer [analysis of 67 studies](https://sportrxiv.org/index.php/server/preprint/view/460) (we read the preprint) did find a small strength benefit from training a lift more often, so the question isn't fully closed.
+Yes, though people who train more days tend to gain a bit more, mostly because they do more total work. A [2018 review of 22 studies](https://link.springer.com/10.1007/s40279-018-0872-x) found strength gains went up as training days went up, from one day a week through four or more. But in the studies where both groups did the same total work, the number of days made no significant difference. The authors' read: the extra days help mainly because they let you fit in more sets. A newer [analysis of 67 studies](https://pubmed.ncbi.nlm.nih.gov/41343037/) (we read the preprint) did find a small strength benefit from training a lift more often, so the question isn't fully closed.
 
 So a two-day lifter gives up some volume, not some special effect of being in the gym more often. You can get part of that back by making the two sessions a little longer.
 
@@ -35,7 +35,7 @@ So a two-day lifter gives up some volume, not some special effect of being in th
 
 At least 4 hard sets per muscle group per week, and that's a floor to stay above, not a target to stop at. That number comes from a [2021 review on time-efficient strength training](https://pmc.ncbi.nlm.nih.gov/articles/PMC8449772/), which recommends a minimum of 4 weekly sets per muscle group with weights you could lift about 6 to 15 times. The same review says weekly volume is more important than training frequency. For the most growth, the 2026 position stand points higher, to [about 10 or more sets per muscle a week](https://pmc.ncbi.nlm.nih.gov/articles/PMC12965823/).
 
-"Hard" is doing the work in that sentence. A [2024 analysis of 55 studies](https://sportrxiv.org/index.php/server/preprint/view/295) found muscle growth improved as sets were pushed closer to failure, so a set you end with five reps left probably doesn't count the same as one you end with one or two left. For strength alone, how close you got mattered much less.
+"Hard" is doing the work in that sentence. A [2024 analysis of 55 studies](https://pubmed.ncbi.nlm.nih.gov/38970765/) found muscle growth improved as sets were pushed closer to failure, so a set you end with five reps left probably doesn't count the same as one you end with one or two left. For strength alone, how close you got mattered much less.
 
 ## What should a two-day lifting plan look like?
 

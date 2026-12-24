@@ -12,7 +12,7 @@ sources:
   - Caliber plans and pricing (help center) | https://caliberstrong.freshdesk.com/support/solutions/articles/48001257778-account-management-user-guide
   - Kedge pricing and features | https://kedge.fit/
 ---
-Caliber has a solid free app and some of the best human coaches online. The catch is where the good stuff lives: chatting with a coach and getting your own form reviewed are part of Premium coaching, which starts at $200 a month. Kedge includes coach chat, form checks, food logging and a plan that adapts to your week in one membership, and a month of it costs less than a week of Caliber Premium.
+Caliber has a solid free app and some of the best human coaches online. The catch is where the good stuff lives: chatting with a coach and getting your own form reviewed are part of Premium coaching, which starts at $200 a month. Kedge's coach is AI, not a person, but you get coach chat, form checks, food logging and a plan that adapts to your week in one membership, and a month of it costs less than a week of Caliber Premium.
 
 ## Side by side
 
@@ -24,7 +24,7 @@ Caliber has a solid free app and some of the best human coaches online. The catc
 | Adjusts for bad sleep | <span class="y" role="img" aria-label="Yes">✓</span> | <span class="n" role="img" aria-label="No">✗</span> | <small>Your coach can</small> |
 | Food logging | <span class="y" role="img" aria-label="Yes">✓</span> | <span class="n" role="img" aria-label="No">✗</span><small>Syncs from other apps</small> | <span class="n" role="img" aria-label="No">✗</span><small>Syncs from other apps</small> |
 | Form check on your video | <span class="y" role="img" aria-label="Yes">✓</span> | <span class="n" role="img" aria-label="No">✗</span> | <span class="y" role="img" aria-label="Yes">✓</span> |
-| In-app coach chat | <span class="y" role="img" aria-label="Yes">✓</span> | <span class="n" role="img" aria-label="No">✗</span> | <span class="y" role="img" aria-label="Yes">✓</span> |
+| In-app coach chat | <span class="y" role="img" aria-label="Yes">✓</span><small>AI coach</small> | <span class="n" role="img" aria-label="No">✗</span> | <span class="y" role="img" aria-label="Yes">✓</span> |
 | 1-on-1 human coach | <span class="n" role="img" aria-label="No">✗</span> | <span class="n" role="img" aria-label="No">✗</span> | <span class="y" role="img" aria-label="Yes">✓</span> |
 | Community of lifters and trainers | <span class="y" role="img" aria-label="Yes">✓</span> | <span class="y" role="img" aria-label="Yes">✓</span> | <span class="y" role="img" aria-label="Yes">✓</span> |
 | Android | Coming 2027 | <span class="y" role="img" aria-label="Yes">✓</span> | <span class="y" role="img" aria-label="Yes">✓</span> |
