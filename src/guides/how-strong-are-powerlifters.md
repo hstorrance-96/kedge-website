@@ -14,7 +14,7 @@ sources:
   - van den Hoek et al. (2024), normative data from 809,986 powerlifting entries, J Sci Med Sport | https://pubmed.ncbi.nlm.nih.gov/39060209/
   - International Powerlifting Federation, Technical Rules Book, effective March 1, 2026 | https://www.irishpowerliftingfederation.com/wp-content/uploads/2026/03/2026-IPF-Technical-Rulebook-effective-01-March-2026-v3.pdf
 ---
-The middle man at a powerlifting meet squats 441 lb, benches 287 and deadlifts 507, at a body weight of 196. The middle woman squats 254, benches 138 and deadlifts 303, at 150. That's from 205,285 lifters who competed between January 2021 and December 2026.
+The median man at a powerlifting meet squats 441 lb, benches 287 and deadlifts 507, at a body weight of 196. The median woman squats 254, benches 138 and deadlifts 303, at 150. Median means half lift more and half lift less. That's from 205,285 lifters who competed between January 2021 and December 2026.
 
 Most people who lift will never enter a meet, so don't read these as gym averages. To see where your own lifts land, use the [Where do I rank? calculator](/tools/strength-rank/).
 
@@ -50,9 +50,9 @@ If you're a woman with a plate on each side of the bench, you're ahead of nearly
 
 ## What do people your size lift?
 
-Ages 24 to 39. Body weight is on the left, and everything is in pounds. "Middle" means half lifted more and half lifted less.
+Ages 24 to 39. Body weight is on the left, and everything is in pounds. Every number is the median.
 
-| Men | Middle squat | Middle bench | Middle deadlift |
+| Men | Median squat | Median bench | Median deadlift |
 |---|---|---|---|
 | 140 | 369 | 243 | 441 |
 | 160 | 402 | 265 | 474 |
@@ -61,7 +61,7 @@ Ages 24 to 39. Body weight is on the left, and everything is in pounds. "Middle"
 | 220 | 485 | 320 | 551 |
 | 240 | 507 | 342 | 568 |
 
-| Women | Middle squat | Middle bench | Middle deadlift |
+| Women | Median squat | Median bench | Median deadlift |
 |---|---|---|---|
 | 120 | 231 | 127 | 287 |
 | 140 | 254 | 138 | 309 |
@@ -79,11 +79,11 @@ And here's what it takes to be in the top 10%:
 | Woman, 140 lb | 331 | 187 | 380 |
 | Woman, 180 lb | 370 | 204 | 413 |
 
-**Extra body weight helps less and less.** Going from 160 to 180 lb comes with 28 more pounds on a man's middle squat. Going from 220 to 240 comes with 22. For women, the middle bench is the same at 160, 180 and 200 lb.
+**Extra body weight helps less and less.** Going from 160 to 180 lb comes with 28 more pounds on a man's median squat. Going from 220 to 240 comes with 22. For women, the median bench is the same at 160, 180 and 200 lb.
 
 ## How much does age change it?
 
-Less than you'd guess, for a long time. Middle lifts in pounds, all body weights:
+Less than you'd guess, for a long time. Median lifts in pounds, all body weights:
 
 | Men | Squat | Bench | Deadlift |
 |---|---|---|---|
@@ -101,7 +101,7 @@ Less than you'd guess, for a long time. Middle lifts in pounds, all body weights
 | 50 to 59 | 209 | 125 | 274 |
 | 60 and up | 165 | 101 | 240 |
 
-Men in their 40s squat 7% less than men aged 24 to 39, and bench 4% less. The squat drops the most with age. Past 60, the middle man squats 36% less than the 24 to 39 group, against 28 to 29% less on the other two.
+Men in their 40s squat 7% less than men aged 24 to 39, and bench 4% less. The squat drops the most with age. Past 60, the median man squats 36% less than the 24 to 39 group, against 28 to 29% less on the other two.
 
 These are different people at each age, not the same people getting older. Someone who starts at 55 and someone who's lifted for 30 years are in the same row. So this can't tell you how fast you'll slow down.
 
@@ -111,12 +111,12 @@ A [2024 study](https://pubmed.ncbi.nlm.nih.gov/39060209/) of 809,986 entries fro
 
 For 88% of men and 92% of women, it's the deadlift.
 
-| Compared with your squat | Middle man | Middle woman |
+| Compared with your squat | Median man | Median woman |
 |---|---|---|
 | Bench press | 65% | 55% |
 | Deadlift | 114% | 119% |
 
-If you squat 300 lb, the middle man would bench about 195 and pull about 345. Being off by a bit is normal, because arm and leg length change what suits you. If you're way off on one lift, that's worth a look at your form or how often you train it.
+If you squat 300 lb, the median man would bench about 195 and pull about 345. Being off by a bit is normal, because arm and leg length change what suits you. If you're way off on one lift, that's worth a look at your form or how often you train it.
 
 ## How we counted
 

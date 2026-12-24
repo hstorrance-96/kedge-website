@@ -25,9 +25,9 @@ These are 205,285 adults from [public meet results](https://openpowerlifting.git
 
 **They're not the average gym member.** They trained for these three lifts and signed up to be judged on them. Being stronger than 30% of this group is a good day's work. We don't have a fair count of everyone who lifts, so we don't pretend to rank you against them.
 
-## What the middle lifter lifts
+## Median lifts by body weight
 
-Ages 24 to 39, best lifts in pounds:
+Ages 24 to 39, in pounds. Median means half lifted more and half lifted less.
 
 | Body weight | Squat | Bench | Deadlift |
 |---|---|---|---|
