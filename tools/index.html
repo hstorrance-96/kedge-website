@@ -512,7 +512,7 @@ h1, h2, h3 { line-height: 1.02; }
   .hero .signup, .hero .form-note, .hero .optin, .hero .offer, .hero .founder-deal, .hero .fine, .hero .founder { order: 3; }
 }
 </style>
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"CollectionPage","name":"Lifting calculators","description":"Free lifting calculators: estimate your one-rep max by lift, get working weights and warm-up sets, and see which plates to load on each side.","url":"https://kedge.fit/tools/","publisher":{"@id":"https://kedge.fit/#org"},"mainEntity":{"@type":"ItemList","itemListElement":[{"@type":"ListItem","position":1,"url":"https://kedge.fit/tools/one-rep-max/","name":"One-rep max calculator"},{"@type":"ListItem","position":2,"url":"https://kedge.fit/tools/plate-calculator/","name":"Barbell plate calculator"},{"@type":"ListItem","position":3,"url":"https://kedge.fit/tools/warm-up-calculator/","name":"Warm-up set calculator"}]}},{"@type":"Organization","@id":"https://kedge.fit/#org","name":"Kedge Fit","url":"https://kedge.fit/","logo":"https://kedge.fit/apple-touch-icon.png"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Kedge","item":"https://kedge.fit/"},{"@type":"ListItem","position":2,"name":"Tools","item":"https://kedge.fit/tools/"}]}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"CollectionPage","name":"Lifting calculators","description":"Free lifting calculators: estimate your one-rep max by lift, get working weights and warm-up sets, and see which plates to load on each side.","url":"https://kedge.fit/tools/","publisher":{"@id":"https://kedge.fit/#org"},"mainEntity":{"@type":"ItemList","itemListElement":[{"@type":"ListItem","position":1,"url":"https://kedge.fit/tools/meet-attempts/","name":"Powerlifting meet attempt picker"},{"@type":"ListItem","position":2,"url":"https://kedge.fit/tools/one-rep-max/","name":"One-rep max calculator"},{"@type":"ListItem","position":3,"url":"https://kedge.fit/tools/plate-calculator/","name":"Barbell plate calculator"},{"@type":"ListItem","position":4,"url":"https://kedge.fit/tools/warm-up-calculator/","name":"Warm-up set calculator"}]}},{"@type":"Organization","@id":"https://kedge.fit/#org","name":"Kedge Fit","url":"https://kedge.fit/","logo":"https://kedge.fit/apple-touch-icon.png"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Kedge","item":"https://kedge.fit/"},{"@type":"ListItem","position":2,"name":"Tools","item":"https://kedge.fit/tools/"}]}]}</script>
 <style>
 .doc .meta { color: var(--graphite); font-size: 15px; margin: 0 0 32px; }
 .doc .lede { font-size: 21px; }
@@ -584,6 +584,10 @@ h1, h2, h3 { line-height: 1.02; }
 .calc .wu-sets td { font-size: 16px; font-variant-numeric: tabular-nums; }
 .calc .wu-sets td:nth-child(2) { font-weight: 700; white-space: nowrap; }
 .calc .wu-sets tbody tr:last-child td { font-weight: 700; }
+.calc .ma-in { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; margin-top: 16px; }
+.calc .ma-in input { width: 100%; box-sizing: border-box; }
+.calc .ma-sets td { font-weight: 700; }
+.calc .ma-sets td small { display: block; font-weight: 400; white-space: nowrap; }
 .calc .plate-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(64px, 1fr)); gap: 8px; margin-top: 8px; }
 .calc .plate-grid label { position: relative; display: block; }
 .calc .bar-pic { display: flex; align-items: center; gap: 3px; min-height: 124px; margin-top: 14px; padding-left: 28px; overflow-x: auto; background: linear-gradient(#8A8E94, #8A8E94) left center / 100% 10px no-repeat; }
@@ -626,6 +630,7 @@ h1, h2, h3 { line-height: 1.02; }
 <h1>Lifting calculators</h1>
 <p class="lede">Quick answers for the gym floor. Free, no account, and nothing you type is sent anywhere.</p>
 <ul class="guide-list">
+<li><a href="/tools/meet-attempts/">Powerlifting meet attempt picker</a><p>Get your opener, second and third for each lift, and what they total.</p></li>
 <li><a href="/tools/one-rep-max/">One-rep max calculator</a><p>Turn one hard set into a max estimate and working weights.</p></li>
 <li><a href="/tools/plate-calculator/">Barbell plate calculator</a><p>See which plates go on each side, using only the plates you have.</p></li>
 <li><a href="/tools/warm-up-calculator/">Warm-up set calculator</a><p>Enter today&#x27;s weight and get your warm-up sets and the plates to load.</p></li>

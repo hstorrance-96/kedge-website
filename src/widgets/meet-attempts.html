@@ -1,0 +1,18 @@
+<form class="calc" id="ma" novalidate>
+  <fieldset><legend>Unit you'll type in</legend><div class="units">
+    <label><input type="radio" name="ma-unit" value="lb" checked><span>lb</span></label>
+    <label><input type="radio" name="ma-unit" value="kg"><span>kg</span></label>
+  </div></fieldset>
+  <div class="ma-in">
+    <label for="ma-squat">Squat<input id="ma-squat" type="text" inputmode="decimal" autocomplete="off" value="405" aria-describedby="ma-error"></label>
+    <label for="ma-bench">Bench<input id="ma-bench" type="text" inputmode="decimal" autocomplete="off" value="275" aria-describedby="ma-error"></label>
+    <label for="ma-deadlift">Deadlift<input id="ma-deadlift" type="text" inputmode="decimal" autocomplete="off" value="495" aria-describedby="ma-error"></label>
+  </div>
+  <p class="calc-error" id="ma-error" role="alert"></p>
+  <div class="calc-out" id="ma-out" aria-live="polite">
+    <table class="wu-sets ma-sets"><thead><tr><th>Lift</th><th>Opener</th><th>Second</th><th>Third</th></tr></thead><tbody id="ma-rows"></tbody></table>
+    <p id="ma-note">Big numbers are kilos, with pounds underneath.</p>
+  </div>
+  <noscript><p>This calculator needs JavaScript. The percentages below work without it.</p></noscript>
+</form>
+<script defer src="/tools/meet-attempts/attempts.js?v=1"></script>
