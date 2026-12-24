@@ -328,17 +328,20 @@ def _author(meta):
     return {"@type": "Person", "@id": f"{SITE}/about/#hunter", "name": meta["author"], "url": f"{SITE}/about/"} if meta.get("author") else {"@id": f"{SITE}/#org"}
 
 
-def _byline(meta, when):
-    """By Kedge · "Last updated" (Hunter, Dec 18; the publish date when never updated) · when the facts were checked · reviewer."""
-    day = lambda d: datetime.date.fromisoformat(d).strftime("%B %-d, %Y")
-    who = f'<a href="/about/" rel="author">{html.escape(meta["author"])}</a>, founder of Kedge' if meta.get("author") else "Kedge"
-    parts = [f"By {who} · Last updated {day(meta.get('updated') or meta['date'])}"]
-    if meta.get("checked"):
-        parts.append(f"Facts checked {day(meta['checked'])}")
+def _latest(meta):
+    """The day a page last changed: the latest of when it came out, was updated or had its facts checked."""
+    return max(meta[k] for k in ("date", "updated", "checked") if meta.get(k))
+
+
+def _byline(meta, when=None):
+    """The author's name, and under it the date (Hunter, Dec 24: no job title, and no separate "facts checked" date,
+    because checking a page is updating it)."""
+    who = f'<a href="/about/" rel="author">{html.escape(meta["author"])}</a>' if meta.get("author") else "Kedge"
+    lines = [f"By {who}", f'Last updated {datetime.date.fromisoformat(_latest(meta)).strftime("%B %-d, %Y")}']
     if meta.get("reviewed_by"):
-        parts.append(f'Reviewed by {html.escape(meta["reviewed_by"])}, '
+        lines.append(f'Reviewed by {html.escape(meta["reviewed_by"])}, '
                      f'{html.escape(meta.get("reviewer_title", "certified personal trainer"))}')
-    return " · ".join(parts)
+    return "<br>".join(lines)
 
 
 def _related(path, meta, all_guides, lib, n=3):
@@ -462,7 +465,7 @@ def build(shell, root, fill, support_extra):
                 f'{src}\n<p class="meta" style="margin-top:32px">General information, not medical advice.</p>')
         ld = {"@context": "https://schema.org", "@graph": [
             {"@type": "Article", "headline": meta["title"], "description": meta["description"],
-             "datePublished": meta["date"], "dateModified": meta.get("updated", meta["date"]),
+             "datePublished": meta["date"], "dateModified": _latest(meta),
              "author": _author(meta), "publisher": {"@id": f"{SITE}/#org"},
              "mainEntityOfPage": SITE + path, "image": f"{SITE}/og.png",
              **({"reviewedBy": {"@type": "Person", "name": meta["reviewed_by"],
@@ -471,7 +474,7 @@ def build(shell, root, fill, support_extra):
             trail_ld]}
         _write(root, path, page(shell, f'{meta.get("seo_title") or meta["title"]} | Kedge', meta["description"], path, body, ld, "article", GUIDE_CSS + COMPARE_CSS + LIBRARY_CSS))
         guides.append((meta, path, when))
-        urls.append((SITE + path, meta.get("updated", meta["date"])))
+        urls.append((SITE + path, _latest(meta)))
 
     # Comparison pages: src/compare/<slug>.md -> /compare/<slug>/. "status: draft" pages are built for Hunter to
     # review but hidden from search (noindex), left out of the sitemap and not linked from anywhere. Changing the
@@ -486,14 +489,16 @@ def build(shell, root, fill, support_extra):
             src = '<div class="sources"><h2>Where these facts come from</h2><ul>' + "".join(
                 f'<li><a href="{html.escape(u, quote=True)}" rel="nofollow noopener">{html.escape(l)}</a></li>'
                 for l, u in meta["sources"]) + "</ul></div>"
-        checked = datetime.date.fromisoformat(meta["checked"]).strftime("%B %-d, %Y")
-        # Optional "updated:" in the header shows when the page itself last changed (Hunter, Dec 18).
-        stamp = f'Last updated {datetime.date.fromisoformat(meta["updated"]).strftime("%B %-d, %Y")} · ' if meta.get("updated") else ""
         rival = meta.get("competitor") or f.stem.split("-vs-")[-1].replace("-", " ").title()
         trail, trail_ld = crumbs([("Kedge", "/"), ("Compare apps", "/compare/"), (f"Kedge vs {rival}", path)])
         body = (f'{trail}<h1>{html.escape(meta["title"])}</h1>\n'
+<<<<<<< HEAD
                 f'<p class="meta">By Kedge · {stamp}Prices and features checked {checked}</p>\n{body_html}\n'
                 f'<section class="cta-big"><h2>{html.escape(meta.get("cta_title", "Your first week is free."))}</h2>'
+=======
+                f'<p class="meta">{_byline(meta)}</p>\n{body_html}\n'
+                f'<section class="cta-big"><h2>{html.escape(meta.get("cta_title", "Your first month is free."))}</h2>'
+>>>>>>> main
                 f'{markdown.markdown(paras[-1])}{cta_button("compare-end")}'
                 f'<p class="small">{html.escape(CTA["fine_print"])}</p></section>\n'
                 f'{src}\n<p class="meta" style="margin-top:32px">Other apps\' names belong to their owners. Kedge isn\'t '
@@ -534,7 +539,7 @@ def build(shell, root, fill, support_extra):
                 f'<p class="more">{html.escape(CTA["fine_print"])}</p></div>\n'
                 f'{_related(path, meta, all_guides, lib)}\n{src}\n'
                 f'<p class="meta" style="margin-top:32px">General information, not medical advice.</p>')
-        when = {"datePublished": meta["date"], "dateModified": meta.get("updated", meta["date"])}
+        when = {"datePublished": meta["date"], "dateModified": _latest(meta)}
         if section == "tools":
             main = {"@type": "WebApplication", "name": meta["title"], "description": meta["description"], "url": SITE + path,
                     "applicationCategory": "HealthApplication", "operatingSystem": "Any", "isAccessibleForFree": True,
@@ -552,7 +557,7 @@ def build(shell, root, fill, support_extra):
         if meta["status"] != "live":
             out = out.replace("</title>", '</title>\n<meta name="robots" content="noindex, nofollow">', 1)
         else:
-            urls.append((SITE + path, meta.get("updated", meta["date"])))
+            urls.append((SITE + path, _latest(meta)))
         _write(root, path, out)
 
     for section, (name, title, desc, h1, lede) in HUBS.items():
