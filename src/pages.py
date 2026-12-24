@@ -171,7 +171,7 @@ HUBS = {
               "Lifting calculators", "Quick answers for the gym floor. Free, no account, and nothing you type is sent anywhere."),
 }
 NEEDED = ("title", "description", "card", "question", "date", "status", "crumb", "related")
-WIDGETS = {"<!--ONE_REP_MAX-->": "one-rep-max.html", "<!--SQUAT_DIAGRAM-->": "squat-diagram.html",
+WIDGETS = {"<!--ONE_REP_MAX-->": "one-rep-max.html", "<!--INJURY_RATES-->": "injury-rates.html", "<!--SQUAT_DIAGRAM-->": "squat-diagram.html",
            "<!--MOMENT_BAG-->": "moment-bag.html", "<!--MOMENT_SQUAT-->": "moment-squat.html",
            "<!--MOMENT_DEADLIFT-->": "moment-deadlift.html", "<!--PLATES-->": "plate-calculator.html",
            "<!--WARMUP-->": "warm-up-calculator.html",
