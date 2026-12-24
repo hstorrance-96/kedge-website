@@ -18,7 +18,27 @@
     if (m < 48 * 60) return Math.round(m / 60) + " h ago";
     return Math.round(m / 1440) + " days ago";
   }
+  // Movement of the month (Hunter, Dec 23): in or out, and the ratings by month.
+  async function loadMovements() {
+    const host = document.getElementById("movements");
+    if (!host) return;
+    let out;
+    try { out = await call({ action: "movements" }); } catch (e) { host.replaceChildren(E("p", { class: "msg" }, "Couldn't load: " + e.message)); return; }
+    const table = E("table", { class: "agents-table" });
+    const head = E("tr");
+    for (const h of ["Month", "Got it", "Love it", "It was fine", "Not for me", "Swapped out"]) head.append(E("th", {}, h));
+    table.append(head);
+    for (const m of out.months) {
+      const tr = E("tr"), name = E("td");
+      name.append(E("div", {}, m.title), E("div", { class: "muted small" }, m.month + (m.ready ? "" : " · not ready yet")));
+      tr.append(name);
+      for (const n of [m.given, m.love, m.fine, m.notForMe, m.swappedOut]) tr.append(E("td", {}, String(n)));
+      table.append(tr);
+    }
+    host.replaceChildren(E("p", {}, `${out.optedIn} in, out of ${out.asked} asked.`), table);
+  }
   async function loadAgents() {
+    loadMovements();
     const host = document.getElementById("agents");
     host.replaceChildren(E("p", { class: "muted small" }, "Loading…"));
     let out;
