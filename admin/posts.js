@@ -181,7 +181,7 @@
     if (i.test !== undefined && (i.state === "ready" || i.state === "hand")) {  // Instagram videos: a test reel, or a normal one he posts
       const on = E("input", { type: "checkbox" }); on.checked = i.test;
       on.addEventListener("change", () => order(on.checked ? "test" : "normal", [i]));
-      wrap.append(E("label", { class: "p-test" }, on, E("span", {}, E("b", {}, "Test reel"), E("span", { class: "muted small" }, i.test ? "Only people who don't follow you see it. Kedge posts it." : "Off: a normal reel for everyone, posted by you."))));
+      wrap.append(E("label", { class: "p-test" }, on, E("span", {}, E("b", {}, "Test reel"), E("span", { class: "muted small" }, i.test ? "Only people who don't follow you see it. Kedge posts it and adds a song from Instagram." : "Off: a normal reel for everyone, posted by you."))));
     }
     const back = button("Give feedback", "ghost", () => { note.hidden = !note.hidden; if (!note.hidden) words.focus(); });
     if (i.state === "ready" && i.channel === "guide") {
