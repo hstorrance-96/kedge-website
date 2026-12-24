@@ -63,7 +63,7 @@ Here's how often thirds were made after a good second, by the size of the last j
 
 **Squat and deadlift forgive them.** Anywhere from about 3 to 7.5% did about as well.
 
-**Tiny jumps aren't safer.** That looks odd until you think about who takes them: people whose second was a grind. The small jump didn't cause the miss. Lifters pick jumps by how the last one felt, so read this table as what happened, not as a promise.
+**Tiny jumps aren't safer.** My read is that they're mostly taken by people whose second was a grind, so the small jump didn't cause the miss. Lifters pick jumps by how the last one felt. Read this table as what happened, not as a promise.
 
 The 2025 study points the same way. It found men's bench success dropped once jumps passed about 10 kg, and that women did best with small bench jumps, especially on the third.
 
@@ -76,7 +76,7 @@ You've got one left. You can repeat the weight or go up. Almost nobody goes down
 | Same weight again | 52% | 35% | 34% |
 | More weight | 63% | 48% | 46% |
 
-Going up looks better, but don't copy it blindly. People who go up after a miss often missed on a call, like depth or moving early, and had the strength. So ask why you missed:
+Going up looks better, but don't copy it blindly. The results don't say why a lift failed. My guess is that many of the people who went up had missed on a call, like depth or moving early, and had the strength. So ask why you missed:
 
 - **A rule or a mistake:** fix it, and take the same weight or a small jump.
 - **Not strong enough today:** repeat it only if it was close. If it wasn't, a bigger number won't help.
