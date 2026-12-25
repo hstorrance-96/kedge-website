@@ -1,17 +1,26 @@
 ---
 title: "Strength training for new dads: short-session plan"
+seo_title: "Strength Training for New Dads: Squat, Bench, Deadlift"
 description: "New baby and your training fell apart? A plan for new dads: squat, bench, deadlift and press in short sessions, how many days, and lifting on broken sleep."
+author: Hunter Torrance
+crumb: New dads
 card: "Short nights, short sessions. How to keep getting stronger with a baby."
 date: 2026-12-09
-updated: 2026-12-23
-researched: 2026-12-23
-checked: 2026-12-23
-related: lifting-after-bad-sleep, moment-arms, missed-workout
+updated: 2026-12-24
+researched: 2026-12-24
+checked: 2026-12-24
+related: deadlift-on-little-sleep, new-dad-back-pain, nap-time-workouts
 sources:
   - Tian et al. (2020), partnering and parenting transitions in Australian men and women and changes in physical activity, Int J Behav Nutr Phys Act | https://pmc.ncbi.nlm.nih.gov/articles/PMC7346521/
   - Iversen et al. (2021), No time to lift? Designing time-efficient training programs for strength and hypertrophy, a narrative review, Sports Medicine | https://pmc.ncbi.nlm.nih.gov/articles/PMC8449772/
   - Pot and Keizer (2016), physical activity and sport participation, a systematic review of the impact of fatherhood, Preventive Medicine Reports | https://pmc.ncbi.nlm.nih.gov/articles/PMC4929128/
   - Craven et al. (2022), effects of acute sleep loss on physical performance, a meta-analysis, Sports Medicine | https://pmc.ncbi.nlm.nih.gov/articles/PMC9584849/
+  - Androulakis-Korakakis et al. (2021), the minimum effective training dose for 1RM strength in powerlifters, Front Sports Act Living | https://pubmed.ncbi.nlm.nih.gov/34527944/
+  - Richter et al. (2019), long-term effects of childbirth on the sleep of mothers and fathers, Sleep | https://pubmed.ncbi.nlm.nih.gov/30649536/
+  - Sleep patterns in mothers and fathers at 6 months postpartum, a population-based study (2022) | https://pmc.ncbi.nlm.nih.gov/articles/PMC9403158/
+  - Lo et al. (2021), changes in fathers' body mass index, sleep and diet from before birth to 12 months after, Ann Behav Med | https://pubmed.ncbi.nlm.nih.gov/33674862/
+  - Gettler et al. (2011), longitudinal evidence that fatherhood decreases testosterone, PNAS | https://pubmed.ncbi.nlm.nih.gov/21911391/
+  - Cameron et al. (2016), prevalence of depression in fathers during pregnancy and after birth, a meta-analysis, J Affect Disord | https://pubmed.ncbi.nlm.nih.gov/27475890/
 ---
 Lift two or three times a week, 30 to 45 minutes each, built around a few big lifts, and set the goal for the first months at "keep training" rather than "set records". That's enough to hold your strength and keep adding to it slowly. If your lifting stopped after the baby, it probably wasn't willpower. It was a plan built for a life you don't have anymore.
 
@@ -34,7 +43,7 @@ Full body, every time, with the main lift first. Two sessions you alternate:
 - **Session A:** squat 3 sets of 5, bench press 3 sets of 5, dumbbell row 2 or 3 sets of 10.
 - **Session B:** deadlift or Romanian deadlift 3 sets of 5, overhead press 3 sets of 5, pull-ups or pulldowns 2 or 3 sets.
 
-That's 35 to 45 minutes with real rest between the heavy sets. If you have 25, do the first two lifts and leave. Accessories are the first thing to go, every time.
+That's 35 to 45 minutes with real rest between the heavy sets. If you have 25, do the first two lifts and leave. If all you get is a nap, use the [nap-time workouts](/guides/nap-time-workouts/). Accessories are the first thing to go, every time.
 
 Say you were squatting 245 for 5 before the baby and you've had three weeks off. Start around 195, about 80% of what you were lifting, and build back a few pounds a session.
 
@@ -49,6 +58,24 @@ Once a week, for fewer sets than you're used to. Deadlifts are easy to do badly 
 | Barely slept | Romanian deadlifts with light dumbbells, or skip it |
 
 So if the plan says 275, a broken night means about 245 for two sets. Those cuts are my rule of thumb, not from a study. Stop the set when the bar leaves your shins, not when you can't lift it. And the same rule works for the car seat: keep it close to you.
+
+## How should new dads bench, squat and press?
+
+The same way as before, with a little less weight and more care on the days you're worn out.
+
+| Lift | On a normal week | After a rough night |
+|---|---|---|
+| Bench press | 3 sets of 5 | 2 sets at about 90%, or dumbbells |
+| Squat | 3 sets of 5 | 2 sets at about 90%, or goblet squats |
+| Overhead press | 3 sets of 5 | 2 sets, stop when you start leaning back |
+| Romanian deadlift | 3 sets of 5 to 8 | 2 sets, lighter |
+
+- **[Bench press](/exercises/bench-press/):** you may be lifting in a garage at 9 p.m. with nobody around. Set safety arms or use dumbbells. Never bench heavy alone without one or the other.
+- **[Squat](/exercises/barbell-back-squat/):** set the safety bars every time. If you feel foggy, hold one dumbbell at your chest and squat that instead.
+- **[Overhead press](/exercises/overhead-press/):** this one goes up slowest, so add 2.5 pounds at a time, or just a rep.
+- **[Romanian deadlift](/exercises/romanian-deadlift/):** the best swap when you don't trust your back that day.
+
+How little can you get away with? Less than you'd think. A [2021 set of studies on powerlifters](https://pubmed.ncbi.nlm.nih.gov/34527944/) concluded they could expect to gain strength on about 3 to 6 hard sets of 1 to 5 reps a week for each lift. Those were trained lifters using heavy weights for 6 to 12 weeks, so it isn't a forever plan. But Session A and Session B get you to that floor.
 
 ## When do you find time to train with a newborn?
 
@@ -67,6 +94,17 @@ Keep the session, lower the ceiling. If the plan says 225, do 205 or 215, or kee
 
 One bad night costs you little: about 3% of your strength on average in a [review of sleep-loss studies](https://pmc.ncbi.nlm.nih.gov/articles/PMC9584849/), and the drop is clearest after a night with no sleep at all. A run of short nights can add up, which is why the weights should come down a bit for a while instead of staying where they were before the baby.
 
+## Does having a baby make you weaker?
+
+Not by itself, as far as anyone has shown. Here's what the studies on dads do say:
+
+- **Sleep drops, but maybe less than it feels like.** In a [German survey](https://pubmed.ncbi.nlm.nih.gov/30649536/) that included 2,118 fathers, men slept about 13 minutes less in the first three months. Mothers lost about an hour, so if you're tired, she's probably worse off.
+- **It's broken up.** In a [small study of dads at six months](https://pmc.ncbi.nlm.nih.gov/articles/PMC9403158/), they got six hours in a row on fewer than 6 nights out of 10.
+- **Weight creeps up a little.** In [169 American dads](https://pubmed.ncbi.nlm.nih.gov/33674862/), the average gain by five or six months was tiny, roughly a pound and a half for a man who's 5'10".
+- **Testosterone can dip.** In a [study in the Philippines](https://pubmed.ncbi.nlm.nih.gov/21911391/), young men who became fathers saw their morning level fall by about a quarter, more than men who stayed single. The study didn't measure strength, so don't read it as "dads can't gain". If you feel run down for months, ask your doctor instead of guessing.
+
+So the bigger threat to your strength is the workouts you stop doing.
+
 ## What if you miss a week?
 
 Pick back up where you left off, or a little lighter. Don't try to make up sessions by doubling up. A missed week with a baby is just a week, and it's going to happen more than once. What to do after a single missed session is in [missed a workout? what to do next](/guides/missed-workout/).
@@ -76,6 +114,10 @@ Pick back up where you left off, or a little lighter. Don't try to make up sessi
 Yes, slower. Use smaller jumps: 5 pounds on squats and deadlifts, 2.5 on presses, or add a rep before you add weight. Some weeks you'll hold steady and that counts. Lifting the same weights in March that you lifted in October, after six months of broken sleep, is a good result. Gaining on top of that is a bonus.
 
 The thing I'd avoid is all-or-nothing thinking. "I can't do my full program, so I'll start again when things calm down" is how a three-month gap turns into two years. Twenty minutes of squats and presses keeps the habit going until you have more time.
+
+## If it's more than tired
+
+About [8 in 100 dads](https://pubmed.ncbi.nlm.nih.gov/27475890/) go through depression during the pregnancy or the first year. If you feel flat, angry or hopeless most days, a workout isn't the fix to wait on. Talk to your doctor. Postpartum Support International also runs [free help for dads](https://www.postpartum.net/get-help/help-for-dads/): call or text 1-800-944-4773 and a trained volunteer will get back to you. If you might hurt yourself or someone else, call or text 988 in the US, or your local emergency number, right away.
 
 ## A sample week
 

@@ -70,6 +70,6 @@ Next time, swap in deadlifts, then overhead press with pulldowns. The times are 
 - **You need someone to answer to:** Caliber, with a paid coach. It's the most expensive way to use anything on this list, and for some dads it's worth it.
 - **Broken sleep, moved meetings, and you still want your squat to go up:** Kedge. It's new, it's only on iPhone, and there's no free version past the trial.
 
-New baby in the house? Read [strength training for new dads](/guides/strength-training-for-new-dads/) before you pick anything. The plan matters more than the app.
+New baby in the house? Read [strength training for new dads](/guides/strength-training-for-new-dads/) before you pick anything, and the [nap-time workouts](/guides/nap-time-workouts/) if you only get 20 minutes. The plan matters more than the app.
 
 Kedge Coach Pro starts with a 7-day free trial. Start it on a normal, messy week, not a calm one.
