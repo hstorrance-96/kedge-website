@@ -35,17 +35,18 @@ h1, h2, h3 { font-family: var(--display); font-weight: 900; line-height: 1.02; m
 [hidden] { display: none !important; }
 html:not(.win) .if-win, html.win .if-live, html.regular .if-founder, html:not(.regular) .if-regular { display: none !important; }
 
-.top { position: sticky; top: 0; z-index: 20; background: var(--concrete); border-bottom: 1px solid transparent; transition: border-color .2s; } .top.stuck { border-color: var(--rule); }
+/* The bar is clear so the plate shows behind it (Hunter, Dec 24); once you scroll it frosts, so the logo stays readable over text. */
+.top { position: sticky; top: 0; z-index: 20; transition: background .25s; } .top.stuck { background: rgba(230, 231, 226, .72); -webkit-backdrop-filter: blur(14px); backdrop-filter: blur(14px); }
 .top .wrap { display: flex; align-items: center; justify-content: space-between; height: 68px; gap: 14px; }
 .top .mark svg { width: 138px !important; height: 27px !important; }
-.btn { display: inline-flex; align-items: center; justify-content: center; min-height: 54px; padding: 0 26px; border: 0; border-radius: 12px; background: var(--blue); color: #fff; font: 700 18px var(--body); text-decoration: none; cursor: pointer; } .btn:hover { background: var(--blue-dark); color: #fff; }
+.btn { display: inline-flex; align-items: center; justify-content: center; min-height: 54px; padding: 0 22px; border: 0; border-radius: 12px; background: var(--blue); color: #fff; font: 700 18px var(--body); text-decoration: none; cursor: pointer; } .btn:hover { background: var(--blue-dark); color: #fff; }
 .top .btn { min-height: 44px; padding: 0 17px; font-size: 16px; background: var(--ink); } .top .btn:hover { background: var(--blue); }
 
-.hero { overflow: clip; padding: 26px 0 0; }
+.hero { overflow: clip; margin-top: -68px; padding: 94px 0 0; }
 .hero .wrap { display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, .85fr); gap: 40px; align-items: center; }
-.hero h1 { font-size: clamp(50px, 7.4vw, 104px); line-height: .96; max-width: 7em; }
-.lede { margin-top: 18px; font-size: 20px; line-height: 1.45; color: var(--graphite); max-width: 27em; }
-.enter { margin-top: 24px; max-width: 540px; }
+.hero h1 { font-size: clamp(50px, 7vw, 97px); line-height: .96; max-width: 7em; }
+.lede { margin-top: 18px; font-size: 20px; line-height: 1.45; color: var(--graphite); max-width: 23em; }
+.enter { margin-top: 24px; max-width: 476px; }
 .enter form { display: flex; gap: 8px; }
 .enter label.v { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
 .enter input[type=email] { flex: 1 1 0; min-width: 0; height: 56px; border: 2px solid var(--ink); border-radius: 12px; background: var(--paper); padding: 0 16px; font: 500 18px var(--body); color: var(--ink); }
@@ -59,8 +60,8 @@ html:not(.win) .if-win, html.win .if-live, html.regular .if-founder, html:not(.r
 .shot { position: relative; width: min(330px, 80vw); aspect-ratio: 756 / 1370; margin: 0 auto; z-index: 1; }
 .shot img { position: absolute; inset: 0; width: 100%; height: 100%; }
 .stage { position: relative; } .hero .shot { width: min(360px, 82vw); margin-top: 26px; margin-bottom: -96px; }
-.hero .wrap > div:first-child { position: relative; z-index: 2; }
-.plate { position: absolute; left: 50%; top: 46%; width: min(620px, 150vw); aspect-ratio: 1; transform: translate(calc(-50% + var(--x, 0px)), -50%); }
+.hero .wrap > div:first-child { position: relative; z-index: 2; padding-bottom: 26px; }
+.plate { position: absolute; left: 50%; top: 43%; width: min(620px, 150vw); aspect-ratio: 1; transform: translate(calc(-62% + var(--x, 0px)), -50%); }
 .plate svg { display: block; width: 100%; height: 100%; transform: rotate(var(--r, -18deg)); }
 
 .sets { background: var(--ink); color: #F1F2EE; padding: 92px 0; position: relative; z-index: 2; }
@@ -115,7 +116,7 @@ footer .social svg { width: 20px; height: 20px; }
 footer { padding: 40px 0 60px; }
 
 @media (max-width: 860px) {
-  .hero { padding-top: 10px; } .hero .wrap, .feat .wrap { grid-template-columns: minmax(0, 1fr); gap: 0; }
+  .hero { padding-top: 78px; } .hero .wrap, .feat .wrap { grid-template-columns: minmax(0, 1fr); gap: 0; }
   .hero h1 { font-size: clamp(46px, 13.6vw, 66px); } .lede { font-size: 18px; margin-top: 12px; } .enter { margin-top: 18px; }
   .hero .shot { margin-top: 58px; } .plate { top: 64%; width: 124vw; }
   .sets { padding: 72px 0; } .reel { grid-template-columns: repeat(4, 62%); overflow-x: auto; scroll-snap-type: x mandatory; margin-inline: -24px; padding-inline: 24px; scroll-padding-inline: 24px; scrollbar-width: none; } .reel li { scroll-snap-align: start; }
