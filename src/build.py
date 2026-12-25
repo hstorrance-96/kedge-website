@@ -74,5 +74,9 @@ if MAIN:
     home = faq_data(fill((ROOT / "template-new.html").read_text()))
     if pages.CTA["destination"] == "app-store":
         home = home.replace("var LIVE = /*LIVE*/false;", "var LIVE = true;")
+        for a, b in (("Kedge comes to the App Store on January 1, 2027.", "Kedge is on the App Store."), ("When can I get Kedge, and is it", "Where can I get Kedge, and is it"),
+                     (" On iPhone January 1, 2027.", " On iPhone.")):
+            assert a in home, a
+            home = home.replace(a, b)
     (ROOT.parent / OUT).write_text(home)
     print("home page: new-home.html, app store " + ("live" if "var LIVE = true;" in home else "not live yet"))

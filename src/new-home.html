@@ -317,7 +317,9 @@ function track(name, data) {
 }
 (function () { var u = document.createElement("script"); u.defer = true; u.src = "https://cloud.umami.is/script.js"; u.setAttribute("data-website-id", "c7f8feaa-1248-434c-9dfb-aab343dc529a"); document.head.appendChild(u); })();
 // Invite links (kedge.fit/?ref=CODE): the friend's or ambassador's code is saved with the signup.
-var INVITE = (function () { var m = location.search.match(/[?&]ref=([A-Za-z0-9]{4,12})(?:&|$)/), c = m ? m[1].toUpperCase() : null; try { if (c) localStorage.setItem("kedge_ref", c); else c = localStorage.getItem("kedge_ref"); } catch (e) {} return c; })();
+var INVITE = (function () { var m = location.search.match(/[?&]ref=([A-Za-z0-9_]{3,20})(?:&|$)/), c = m ? m[1].toUpperCase() : null; try { if (c) localStorage.setItem("kedge_ref", c); else c = localStorage.getItem("kedge_ref"); } catch (e) {} return c; })();
+// Once Kedge is in the App Store, someone who came from a friend's link sees the code to type in.
+if (INVITE && !document.documentElement.classList.contains("win")) document.querySelectorAll(".live-cta").forEach(function (d) { var p = document.createElement("p"), b = document.createElement("b"); b.textContent = INVITE; p.append("A friend invited you. Enter their code ", b, " when you set up Kedge and your first month is free when you subscribe."); d.insertBefore(p, d.querySelector(".fine")); });
 var SAID = {
   giveaway: { "new": "You're entered. Check your inbox for a confirmation. Good luck!", exists: "You're already entered with that email. Good luck!" },
   launch: { "new": "You're on the list. We'll email you when Kedge is in the App Store.", exists: "You're already on the list. We'll email you when Kedge is in the App Store." },
@@ -351,7 +353,7 @@ document.querySelectorAll(".enter form").forEach(function (f) {
       .then(function () { b.disabled = false; });
   });
 });
-document.addEventListener("click", function (e) { var a = e.target.closest && e.target.closest("a[data-store]"); if (a) track("app-cta-click", { placement: "home" }); });
+document.addEventListener("click", function (e) { var a = e.target.closest && e.target.closest("a[data-store]"); if (a) track("app-store-tap", { headline: document.getElementById("headline").textContent }); });
 // Old links like kedge.fit/#privacy (the app, emails) still work.
 (function () { function go() { var h = location.hash.slice(1); if (["privacy", "terms", "health-data", "support"].indexOf(h) > -1) location.replace("/" + h + "/"); } addEventListener("hashchange", go); go(); })();
 </script>
