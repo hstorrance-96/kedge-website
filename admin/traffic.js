@@ -10,7 +10,7 @@
   };
   const host = (id) => document.getElementById(id);
   const RANGES = [[1, "Today"], [7, "7 days"], [30, "30 days"], [90, "90 days"]];
-  const EVENT = { "waitlist-signup": "Waitlist sign-ups", "beta-signup": "Beta sign-ups", "ambassador-apply": "Ambassador applications",
+  const EVENT = { "waitlist-signup": "Home page sign-ups", "beta-signup": "Beta sign-ups", "ambassador-apply": "Ambassador applications",
     "waitlist-unconfirmed": "Sign-ups our server didn't confirm", "waitlist-cta-click": "Taps on a waitlist button", "app-cta-click": "Taps on an App Store button",
     "tool-started": "Calculator started", "tool-completed": "Calculator result shown" };
   const time = (s) => (!s ? "–" : s < 60 ? s + " sec" : Math.floor(s / 60) + " min " + String(s % 60).padStart(2, "0") + " sec");
@@ -67,7 +67,7 @@
     msg.textContent = "";
     const t = out.totals || {};
     kpis.append(tile(num(t.visitors), "Visitors"), tile(num(t.visits), "Visits"), tile(num(t.pageviews), "Page views"), tile(num(t.returning), "Came back another day"),
-      tile(num(t.waitlist), "Waitlist sign-ups"), tile(num(t.beta), "Beta sign-ups"), tile((t.rate || 0) + "%", "Visitors who signed up"));
+      tile(num(t.waitlist), "Home page sign-ups"), tile(num(t.beta), "Beta sign-ups"), tile((t.rate || 0) + "%", "Visitors who signed up"));
 
     pages.append(table(["Page", "Views", "Visits that started here", "Average time", "Sign-ups it led to"], (out.pages || []).map((p) => {
       const td = E("td"), b = E("button", { type: "button", class: "ghost small-btn" }, pageName(p.path));
