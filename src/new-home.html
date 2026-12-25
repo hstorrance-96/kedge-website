@@ -122,8 +122,10 @@ h2 { font-size: clamp(42px, 5.6vw, 76px); }
 .plan p { margin-top: 10px; font-size: 17px; } .plan.y p { color: #D2D5DA; } .plan .was { font-size: 15px; color: #B9BDC4; }
 .plan .btn { margin-top: auto; } .plan .gap { flex: 1; min-height: 22px; }
 
-.who { padding: 100px 0 0; } .who .wrap { display: grid; grid-template-columns: 220px 1fr; gap: 40px; align-items: center; max-width: 900px; }
-.who img { width: 100%; height: auto; border-radius: 20px; display: block; } .who h2 { font-size: clamp(34px, 4vw, 52px); } .who p { margin-top: 14px; font-size: 19px; color: var(--graphite); }
+.film { position: relative; aspect-ratio: 9 / 16; border-radius: 20px; overflow: hidden; background: #22252a; box-shadow: 0 18px 40px rgba(21,23,26,.22); } .film button { position: absolute; inset: 0; width: 100%; padding: 0; border: 0; background: none; cursor: pointer; } .film button:focus-visible { outline-offset: -5px; } .who .film img, .film video { width: 100%; height: 100%; border-radius: 0; object-fit: cover; display: block; }
+.film .go { position: absolute; left: 50%; top: 50%; width: 84px; height: 84px; margin: -42px 0 0 -42px; border-radius: 50%; background: var(--blue); border: 5px solid #fff; box-shadow: 0 8px 24px rgba(0,0,0,.4); transition: transform .2s; } .film .go::after { content: ""; position: absolute; left: 28px; top: 21px; border-left: 25px solid #fff; border-block: 16px solid transparent; } .film button:hover .go { transform: scale(1.08); }
+.who { padding: 100px 0 0; scroll-margin-top: 10px; } .who .wrap { display: grid; grid-template-columns: 300px 1fr; gap: 52px; align-items: center; max-width: 960px; }
+.who img { width: 100%; height: auto; border-radius: 20px; display: block; } .who h2 { font-size: clamp(34px, 4vw, 52px); } .who p { margin-top: 14px; font-size: 19px; color: var(--graphite); } .who p.ai { font-size: 14px; }
 
 .faq { padding: 100px 0; } .faq .wrap { max-width: 860px; } .faq h2 { margin-bottom: 30px; }
 .qa { border-top: 1px solid var(--rule); } .qa:last-of-type { border-bottom: 1px solid var(--rule); }
@@ -145,7 +147,7 @@ footer { padding: 40px 0 60px; }
   /* Phones: show the half of the screen the words are about, so the page isn't so long. */
   .feat .shot { margin-top: 26px; aspect-ratio: 756 / 900; overflow: clip; overflow-clip-margin: 14px; -webkit-mask-image: linear-gradient(transparent, #000 16%, #000 90%, transparent); mask-image: linear-gradient(transparent, #000 16%, #000 90%, transparent); } .feat .shot img { height: auto; inset: auto 0 auto 0; top: var(--cut, -44%); }
   .form-ad .phone-slot + script + .feat .shot { display: none; }
-  .price, .faq { padding: 58px 0; } .plans { grid-template-columns: 1fr; } .plan { padding: 24px 22px; } .who { padding-top: 58px; } .who .wrap { grid-template-columns: 1fr; gap: 22px; } .who img { width: 100%; max-width: 340px; aspect-ratio: 1; object-fit: cover; object-position: 50% 0; } .last { padding: 60px 0; }
+  .price, .faq { padding: 58px 0; } .plans { grid-template-columns: 1fr; } .plan { padding: 24px 22px; } .who { padding-top: 58px; } .who .wrap { grid-template-columns: 1fr; gap: 22px; } .film { width: 100%; max-width: 320px; margin-inline: auto; } .last { padding: 60px 0; }
 }
 @media (max-width: 480px) { .enter form { flex-direction: column; } .enter input[type=email] { flex: none; width: 100%; } .enter .btn { width: 100%; } .plan .btn { width: 100%; } }
 @media (prefers-reduced-motion: no-preference) {
@@ -246,9 +248,9 @@ footer { padding: 40px 0 60px; }
   <p class="fine">US prices. Start your trial by January 19, 2027 for the founder price. Needs an iPhone. Apple Watch is optional.</p>
 </div></section>
 
-<section class="who"><div class="wrap">
-  <img src="/brand/hunter-torrance-squat-crop.jpg" alt="Hunter Torrance, who built Kedge, squatting at a powerlifting meet" width="473" height="560" loading="lazy">
-  <div><h2>Built by a lifter who’s also a dad.</h2><p>Hunter Torrance is a Detroit powerlifter who got tired of programs that ignored real life. Kedge's coaching rules are reviewed by a certified personal trainer. <a href="/about/">Read the story</a></p></div>
+<section class="who" id="hunter"><div class="wrap">
+  <div class="film" id="film"><button type="button" aria-label="Play the video: This is Hunter, 37 seconds, with sound"><img src="/brand/video/this-is-hunter.jpg" alt="Cartoon of Hunter with his real face. Before kids: screaming under a squat. After kids: buried in bills, laundry, work and a house." width="720" height="1280" loading="lazy"><span class="go" aria-hidden="true"></span></button></div>
+  <div><h2>Built by a lifter who’s also a dad.</h2><p>Hunter Torrance is a Detroit powerlifter who got tired of programs that ignored real life. Kedge's coaching rules are reviewed by a certified personal trainer. <a href="/about/">Read the story</a></p><p class="ai">The video’s narrator is an AI voice.</p></div>
 </div></section>
 
 <section class="faq" id="faq"><div class="wrap">
@@ -310,6 +312,13 @@ if (formAd) { document.documentElement.classList.add("form-ad"); document.getEle
 // the old free-month waitlist. The page only says it worked when the server says so.
 var SIGNUP = "https://jkaszobhblvpupaayyoy.supabase.co/functions/v1/waitlist";
 var SOON = document.documentElement.classList.contains("soon");
+// This is Hunter: loads only when pressed. Giveaway ending until the drawing closes, App Store ending after launch; in between it stops before the last card.
+document.querySelector("#film button").addEventListener("click", function () {
+  var v = document.createElement("video"), box = document.getElementById("film");
+  v.src = "/brand/video/this-is-hunter-" + (document.documentElement.classList.contains("win") ? "giveaway" : "launch") + ".mp4"; v.poster = "/brand/video/this-is-hunter.jpg"; v.controls = true; v.playsInline = true; v.setAttribute("aria-label", "This is Hunter");
+  if (SOON) v.addEventListener("timeupdate", function () { if (v.currentTime > 33.1) v.pause(); });
+  box.replaceChildren(v); v.focus(); var p = v.play(); if (p) p.catch(function () {}); track("this-is-hunter-play");
+});
 if (SOON) document.querySelectorAll("[data-soon]").forEach(function (e) { e.textContent = e.dataset.soon; });
 function track(name, data) {
   try { if (window.umami) window.umami.track(name, data || {}); } catch (e) {}
