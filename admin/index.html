@@ -34,6 +34,7 @@
     <button role="tab" data-page="dash" aria-selected="true">Dashboard</button>
     <button role="tab" data-page="posts" aria-selected="false">Posts <span id="postcount" class="count"></span></button>
     <button role="tab" data-page="cal" aria-selected="false">Calendar <span id="calcount" class="count"></span></button>
+    <button role="tab" data-page="give" aria-selected="false">Giveaway</button>
     <button role="tab" data-page="traffic" aria-selected="false">Traffic</button>
     <button role="tab" data-page="deadlines" aria-selected="false">Deadlines <span id="deadlinecount" class="count"></span></button>
     <button role="tab" data-page="school" aria-selected="false">Coach school <span id="schoolcount" class="count"></span></button>
@@ -41,6 +42,29 @@
     <button role="tab" data-page="mod" aria-selected="false">Moderation <span id="modcount" class="count"></span></button>
     <button role="tab" data-page="agents" aria-selected="false">Agents</button>
   </nav>
+
+  <div id="page-give" hidden>
+  <section>
+    <div class="row"><h2 style="margin:0">Giveaway</h2><span class="spacer"></span><button type="button" class="ghost small-btn" id="give-refresh">Reload</button></div>
+    <p id="give-msg" class="msg" role="status"></p>
+    <div class="cards" id="give-kpis"></div>
+  </section>
+  <div id="give-once"></div>
+  <section>
+    <h2>Drawings</h2>
+    <p class="muted small">Draw them in this order. One prize per person: if someone wins twice, pass over the later one. Every step here waits for your tap.</p>
+    <div class="items" id="give-draws"></div>
+    <div id="give-check" style="margin-top:10px"></div>
+  </section>
+  <section><h2>Launch email</h2><div id="give-launch"></div></section>
+  <div id="give-preview"></div>
+  <section>
+    <h2>Sign-ups on kedge.fit</h2>
+    <input id="give-q" type="search" placeholder="Search by email" autocomplete="off" aria-label="Search sign-ups" style="margin-bottom:10px">
+    <div class="tabs" id="give-tabs"></div>
+    <div id="give-list"></div>
+  </section>
+  </div>
 
   <div id="page-posts" hidden>
   <section>
@@ -281,11 +305,12 @@
 </template>
 
 <script src="posts.js?v=20261224b"></script>
-<script src="traffic.js?v=20261205t"></script>
+<script src="giveaway.js?v=20261225a"></script>
+<script src="traffic.js?v=20261225a"></script>
 <script src="agents.js?v=20261223a"></script>
 <script src="school.js?v=20261205t"></script>
 <script src="ambassadors.js?v=20261205t"></script>
 <script src="moderation.js?v=20261219a"></script>
-<script src="admin.js?v=20261223p"></script>
+<script src="admin.js?v=20261225a"></script>
 </body>
 </html>
