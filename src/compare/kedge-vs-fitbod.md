@@ -5,7 +5,7 @@ date: 2026-12-01
 checked: 2026-12-18
 updated: 2026-12-18
 status: live
-cta_title: Train the week you actually have. Your first month is on us.
+cta_title: Train the week you actually have.
 sources:
   - Fitbod on the US App Store (prices, features), checked Dec 18, 2026 | https://apps.apple.com/us/app/fitbod-gym-fitness-planner/id1041517543
   - MyFitnessPal on the US App Store (Premium prices, AI coach), checked Dec 18, 2026 | https://apps.apple.com/us/app/myfitnesspal-calorie-counter/id341232718
@@ -54,4 +54,4 @@ That's $14.67 a month for two apps to keep in sync, and still no form check on y
 
 If you're on Android today, or you only want a workout list and track nothing else, Fitbod does that well. If you're on iPhone and your weeks rarely go to plan, Kedge is built for you.
 
-Kedge launches on the App Store in January 2027. Join the waitlist today and your first month of Coach Pro is free when you subscribe at launch.
+Kedge launches on the App Store in January 2027. Leave your email by December 31 and you're entered to win a free year. Everyone who enters gets the $99.99 founder price link.

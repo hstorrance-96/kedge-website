@@ -21,13 +21,13 @@ Coaching rules are reviewed by a certified personal trainer.
 
 ## How to get it
 
-1. **Join the waitlist now.** It's just your email.
+1. **Leave your email on our home page.** It's all we need. By December 31, it also enters you to win a free year.
 2. **Open our launch email.** We'll send the offer link when Kedge is on the App Store.
 3. **Start your trial by January 19, 2027.** The link opens the App Store with the offer filled in.
 
 ## Questions
 
-**Does this work with the waitlist's free month?** Pick one. The founder price is for the yearly plan. If you'd rather pay monthly, waitlist members get their first month free when they subscribe at launch, then pay $19.99 a month.
+**I joined the waitlist for a free first month. Can I use both?** Pick one. The founder price is for the yearly plan. If you'd rather pay monthly, people who joined the free-month waitlist get their first month free when they subscribe at launch, then pay $19.99 a month.
 
 **What happens on January 20?** The offer closes to new sign-ups. If you're already in, you keep $99.99 for your full first year.
 

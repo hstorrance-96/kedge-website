@@ -5,7 +5,7 @@ date: 2026-12-01
 checked: 2026-12-18
 updated: 2026-12-18
 status: live
-cta_title: Strength coaching without the $179 bill. Your first month is on us.
+cta_title: Strength coaching without the $179 bill.
 sources:
   - Future's announcement of Future Health Coach, Nov 30, 2026 (what changed, prices, what's included) | https://www.future.co/blog/future-pro-fitness-app-becomes-future-health-coach
   - Future's plans and prices on future.co, checked Dec 18, 2026 | https://www.future.co/
@@ -46,4 +46,4 @@ Future used to be a personal training app. Since the end of November 2026 it's a
 
 Yes, if you want a real person holding you accountable, or you want blood work and body scans built into your plan, and the price is easy for you. Kedge doesn't do lab tests and doesn't replace a person. If what you need is a lifting plan that keeps up with your real week, Kedge gives you that for far less.
 
-Kedge launches on the App Store in January 2027. Join the waitlist today and your first month of Coach Pro is free when you subscribe at launch.
+Kedge launches on the App Store in January 2027. Leave your email by December 31 and you're entered to win a free year. Everyone who enters gets the $99.99 founder price link.

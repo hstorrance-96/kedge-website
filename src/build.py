@@ -58,11 +58,14 @@ out = out.replace("<!--COMPARE_LINKS-->", pages.compare_links(ROOT))
 # The FAQ's structured data, made from the FAQ itself so the two never disagree.
 def _text(h):
     return re.sub(r"\s+", " ", html_mod.unescape(re.sub(r"<[^>]+>", "", h))).strip()
-qas = re.findall(r'<details class="qa"><summary>(.*?)</summary><div class="a">(.*?)</div></details>', out, re.S)
-if qas:
+def faq_data(out):
+    qas = re.findall(r'<details class="qa"><summary>(.*?)</summary><div class="a">(.*?)</div></details>', out, re.S)
+    if not qas:
+        return out
     ld = {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [
         {"@type": "Question", "name": _text(q), "acceptedAnswer": {"@type": "Answer", "text": _text(a)}} for q, a in qas]}
-    out = out.replace("<!--FAQLD-->", '<script type="application/ld+json">' + json.dumps(ld, ensure_ascii=False, separators=(",", ":")) + "</script>", 1)
+    return out.replace("<!--FAQLD-->", '<script type="application/ld+json">' + json.dumps(ld, ensure_ascii=False, separators=(",", ":")) + "</script>", 1)
+out = faq_data(out)
 left = sorted(set(re.findall(r"\[(?:[A-Z][A-Z ,]*|\d\d)\]|\{\{\w+\}\}|\(\[PROVIDER\]\)", out)) - {"[HEADLINE]"})
 (ROOT.parent / OUT).parent.mkdir(parents=True, exist_ok=True)
 (ROOT.parent / OUT).write_text(out)
@@ -70,3 +73,14 @@ print(f"built {OUT}; leftover placeholders:", left)
 
 if MAIN:
     pages.build(out, ROOT, fill, SUPPORT_BTN)
+    # The home page itself (Hunter, Dec 24): new-home.html. template.html above is now only the shell for the other pages.
+    import make_new  # noqa: F401  (writes template-new.html)
+    home = faq_data(fill((ROOT / "template-new.html").read_text()))
+    if pages.CTA["destination"] == "app-store":
+        home = home.replace("var LIVE = /*LIVE*/false;", "var LIVE = true;")
+        for a, b in (("Kedge comes to the App Store on January 1, 2027.", "Kedge is on the App Store."), ("When can I get Kedge, and is it", "Where can I get Kedge, and is it"),
+                     (" On iPhone January 1, 2027.", " On iPhone.")):
+            assert a in home, a
+            home = home.replace(a, b)
+    (ROOT.parent / OUT).write_text(home)
+    print("home page: new-home.html, app store " + ("live" if "var LIVE = true;" in home else "not live yet"))

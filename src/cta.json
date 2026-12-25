@@ -1,6 +1,7 @@
 {
-  "destination": "waitlist",
-  "href": "/#join",
-  "label": "Get my free month",
-  "fine_print": "Free first month for waitlist members who subscribe at launch. Then $19.99/mo or $149.99/yr. Cancel anytime."
+  "destination": "giveaway",
+  "href": "/#enter",
+  "label": "Enter to win a free year",
+  "header_label": "Win a free year",
+  "fine_print": "Launching January 1. Everyone who enters gets the $99.99 founder price link. Then $149.99/yr or $19.99/mo. US residents 18+. Ends December 31."
 }

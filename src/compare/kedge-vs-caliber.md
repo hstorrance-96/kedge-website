@@ -5,7 +5,7 @@ date: 2026-12-01
 checked: 2026-12-18
 updated: 2026-12-18
 status: live
-cta_title: Coaching-level features at app price. Your first month is on us.
+cta_title: Coaching-level features at app price.
 sources:
   - Caliber on the US App Store (prices, features), checked Dec 18, 2026 | https://apps.apple.com/us/app/caliber/id1482405410
   - Caliber Premium coaching page | https://pages.caliberstrong.com/caliber-premium
@@ -43,4 +43,4 @@ Caliber has a solid free app and some of the best human coaches online. The catc
 
 If you want a real person who knows you, and $200 or more a month is comfortable, Caliber's Premium coaches are excellent. If you want that level of feedback and a plan that keeps up with your week at an app price, that's Kedge.
 
-Kedge launches on the App Store in January 2027. Join the waitlist today and your first month of Coach Pro is free when you subscribe at launch.
+Kedge launches on the App Store in January 2027. Leave your email by December 31 and you're entered to win a free year. Everyone who enters gets the $99.99 founder price link.
