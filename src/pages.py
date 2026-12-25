@@ -217,8 +217,9 @@ def page(shell, title, desc, path, body, ld=None, kind="website", css=""):
     rest = re.sub(r'<main id="home">.*?</main>', f'<main class="doc">\n  <div class="wrap">\n{body}\n  </div>\n</main>', rest, count=1, flags=re.S)
     rest = re.sub(r"<script>.*?</script>\n?", "", rest, flags=re.S)          # home-page behaviour only
     rest = rest.replace('<a class="mark" href="#">', '<a class="mark" href="/">').replace('href="#join"', 'href="/#join"')
-    rest = rest.replace('<a class="join" href="/#join">Get my free month</a>',
-                        f'<a class="join" href="{html.escape(CTA["href"], quote=True)}" data-cta="header" data-dest="{CTA["destination"]}">{html.escape(CTA["label"])}</a>')
+    rest = re.sub(r'<a class="join" [^>]*>[^<]*</a>', lambda m: (
+        f'<a class="join" href="{html.escape(CTA["href"], quote=True)}" data-cta="header" data-dest="{CTA["destination"]}">'
+        f'{html.escape(CTA["header_label"])}</a>'), rest, count=1)
     return head + '<script defer src="/count.js?v=1"></script>\n</head>' + rest
 
 
@@ -405,14 +406,14 @@ def build(shell, root, fill, support_extra):
     if src.exists():
         body = ('    <a class="back" href="/">← Back to Kedge</a>\n'
                 + markdown.markdown(src.read_text(), extensions=["tables"]).replace("<p>", '<p class="lede">', 1)
-                + '<section class="cta-big"><h2>Be there on day one.</h2><p>Join the waitlist and we\'ll email you the $99.99 link '
-                  'when Kedge launches.</p><a class="btn" href="/#join">Join the waitlist</a><p class="small">7-day free trial, '
+                + '<section class="cta-big"><h2>Be there on day one.</h2><p>Leave your email on our home page and we\'ll send you the $99.99 link '
+                  'when Kedge launches.</p><a class="btn" href="/#enter">Get the $99.99 link</a><p class="small">7-day free trial, '
                   'then $99.99 for your first year of Coach Pro, then $149.99 a year until you cancel. Sign up by January 19, 2027. '
                   'US price.</p></section>')
         out = page(shell, "Founder price: your first year for $99.99 | Kedge",
                    "Sign up by January 19, 2027 and your first year of Kedge Coach Pro is $99.99, then $149.99 a year. Open to everyone, after a 7-day free trial.",
                    "/founder-price/", body, css=GUIDE_CSS + COMPARE_CSS)
-        _write(root, "/founder-price/", out.replace(">Get my free month</a>", ">Join the waitlist</a>", 1))
+        _write(root, "/founder-price/", out)
         urls.append((f"{SITE}/founder-price/", None))
 
     # Translated Privacy Policy and Terms (Hunter, Dec 6: for Spanish, Brazilian Portuguese and Canadian French sign-ups).
@@ -495,9 +496,9 @@ def build(shell, root, fill, support_extra):
         trail, trail_ld = crumbs([("Kedge", "/"), ("Compare apps", "/compare/"), (meta["crumb"] if meta.get("roundup") else f"Kedge vs {rival}", path)])
         body = (f'{trail}<h1>{html.escape(meta["title"])}</h1>\n'
                 f'<p class="meta">{_byline(meta)}</p>\n{body_html}\n'
-                f'<section class="cta-big"><h2>{html.escape(meta.get("cta_title", "Your first month is free."))}</h2>'
+                f'<section class="cta-big"><h2>{html.escape(meta.get("cta_title", "Win a free year of Kedge."))}</h2>'
                 f'{markdown.markdown(paras[-1])}{cta_button("compare-end")}'
-                f'<p class="small">{"Join the waitlist now. " if CTA["destination"] == "waitlist" else ""}{html.escape(CTA["fine_print"])}</p></section>\n'
+                f'<p class="small">{html.escape(CTA["fine_print"])}</p></section>\n'
                 f'{src}\n<p class="meta" style="margin-top:32px">Other apps\' names belong to their owners. Kedge isn\'t '
                 f'affiliated with them. Prices change, so check each app\'s own page before you buy.</p>')
         out = page(shell, f'{meta["title"]} | Kedge', meta["description"], path, body,

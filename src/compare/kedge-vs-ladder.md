@@ -5,7 +5,7 @@ date: 2026-12-01
 checked: 2026-12-18
 updated: 2026-12-18
 status: live
-cta_title: Get a plan that's only yours. Your first month is on us.
+cta_title: Get a plan that's only yours.
 sources:
   - Ladder on the US App Store (prices, features), checked Dec 18, 2026 | https://apps.apple.com/us/app/-/id1502936453
   - Ladder help center (Coach Chat is part of Elite) | https://www.joinladder.com/help-center/community-chat
@@ -44,4 +44,4 @@ On Ladder you join a coach's team and everyone on it follows the same program th
 
 If training alongside a group is what keeps you going and your schedule is steady, Ladder's teams are great. If your weeks are unpredictable, Kedge is the one that keeps up.
 
-Kedge launches on the App Store in January 2027. Join the waitlist today and your first month of Coach Pro is free when you subscribe at launch.
+Kedge launches on the App Store in January 2027. Leave your email by December 31 and you're entered to win a free year. Everyone who enters gets the $99.99 founder price link.

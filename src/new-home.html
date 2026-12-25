@@ -5,21 +5,42 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Kedge: Strength Training Coach App for iPhone and Apple Watch</title>
 <meta name="description" content="Kedge is a strength coach, form check and food log in one iPhone app. Miss reps, run short on time or leave town, and your plan adjusts on the spot.">
-<meta name="robots" content="noindex">
 <meta name="theme-color" content="#E6E7E2">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="canonical" href="https://kedge.fit/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Kedge">
+<meta property="og:url" content="https://kedge.fit/">
+<meta property="og:title" content="Kedge: The coach that changes your next set">
+<meta property="og:description" content="Miss reps, sleep badly or run short on time, and Kedge adjusts your workout. On iPhone January 1, 2027.">
+<meta property="og:image" content="https://kedge.fit/og.png?v=7">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Kedge: Train the day you actually have. A bench press set adjusting from 225 to 205 after missed reps.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Kedge: The coach that changes your next set">
+<meta name="twitter:description" content="Miss reps, sleep badly or run short on time, and Kedge adjusts your workout. On iPhone January 1, 2027.">
+<meta name="twitter:image" content="https://kedge.fit/og.png?v=7">
+<!--ORGLD-->
 <link rel="canonical" href="https://kedge.fit/">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700;800;900&amp;family=Barlow:wght@400;500;600;700&amp;display=swap">
 <link rel="preload" as="image" href="/brand/app/mocks/adjusts-phone.webp">
 <script>
-// The page changes itself on two dates (Eastern time): the giveaway form comes off at midnight January 1, when Kedge
-// launches, and the founder price comes off after January 19. ?day=2027-01-05 previews a date.
+// What the page shows changes by itself (Eastern time):
+//   win      until December 31 ends: the free-year giveaway form
+//   win soon after that, until Kedge is really in the App Store: the same forms collect launch emails instead
+//   founder  Kedge is in the App Store and the $99.99 price is on, through January 19
+//   regular  after January 19
+// LIVE turns true when src/cta.json points at the App Store (the launch-site branch, published by the launch workflow
+// once Apple lists the app), so no button ever leads to a store page that isn't there. Look ahead with ?day=2027-01-05&live=1.
+var LIVE = /*LIVE*/false;
 (function () {
-  var m = location.search.match(/[?&]day=(\d{4}-\d\d-\d\d)/), now = m ? new Date(m[1] + "T12:00:00-05:00") : new Date();
-  document.documentElement.className = now < new Date("2027-01-01T00:00:00-05:00") ? "win" : now < new Date("2027-01-20T00:00:00-05:00") ? "founder" : "regular";
+  var q = location.search, m = q.match(/[?&]day=(\d{4}-\d\d-\d\d)/), now = m ? new Date(m[1] + "T12:00:00-05:00") : new Date();
+  var over = now >= new Date("2027-01-01T00:00:00-05:00"), live = LIVE || /[?&]live=1(&|$)/.test(q);
+  document.documentElement.className = !over ? "win" : !live ? "win soon" : now < new Date("2027-01-20T00:00:00-05:00") ? "founder" : "regular";
 })();
 </script>
 <style>
@@ -33,7 +54,7 @@ a { color: var(--blue); text-underline-offset: 3px; } a:hover { color: var(--blu
 h1, h2, h3 { font-family: var(--display); font-weight: 900; line-height: 1.02; margin: 0; text-wrap: balance; } p { margin: 0; }
 .wrap { width: 100%; max-width: 1120px; margin: 0 auto; padding: 0 24px; }
 [hidden] { display: none !important; }
-html:not(.win) .if-win, html.win .if-live, html.regular .if-founder, html:not(.regular) .if-regular { display: none !important; }
+html:not(.win) .if-win, html.win .if-live, html.regular .if-founder, html.soon .if-draw, html:not(.regular) .if-regular { display: none !important; }
 
 /* The bar is clear so the plate shows behind it (Hunter, Dec 24); once you scroll it frosts, so the logo stays readable over text. */
 .top { position: sticky; top: 0; z-index: 20; transition: background .25s; } .top.stuck { background: rgba(230, 231, 226, .72); -webkit-backdrop-filter: blur(14px); backdrop-filter: blur(14px); }
@@ -137,24 +158,24 @@ footer { padding: 40px 0 60px; }
 <body>
 <header class="top" id="top"><div class="wrap">
   <a class="mark" href="/"><!--LOGO--></a>
-  <a class="btn if-win" href="#enter">Win a free year</a>
+  <a class="btn if-win" href="#enter" data-soon="Email me">Win a free year</a>
   <a class="btn if-live" data-store href="https://apps.apple.com/app/id6843314894">Get Kedge</a>
 </div></header>
 <main>
-<section class="hero" id="enter"><div class="wrap">
+<section class="hero" id="enter"><span id="join" aria-hidden="true"></span><div class="wrap">
   <div>
     <h1 id="headline">The coach that changes your next set.</h1>
-    <p class="lede"><span id="lede">Miss reps, sleep badly or run short on time, and Kedge adjusts your workout.</span> <b class="if-win">On iPhone January 1.</b><b class="if-live">On iPhone now.</b></p>
+    <p class="lede"><span id="lede">Miss reps, sleep badly or run short on time, and Kedge adjusts your workout.</span> <b class="if-win" data-soon="Coming to iPhone any day now.">On iPhone January 1.</b><b class="if-live">On iPhone now.</b></p>
     <div class="enter if-win">
       <form novalidate data-spot="top">
         <label class="v" for="e1">Email address</label>
         <input id="e1" name="email" type="email" autocomplete="email" placeholder="you@example.com" required>
         <span class="hp" aria-hidden="true"><input name="_gotcha" type="text" tabindex="-1" autocomplete="off" aria-label="Leave this empty"></span>
-        <button class="btn" type="submit">Enter to win a free year</button>
+        <button class="btn" type="submit" data-soon="Email me at launch">Enter to win a free year</button>
       </form>
       <p class="note" role="status" aria-live="polite"></p>
-      <p class="sure">Everyone who enters gets the $99.99 founder price link at launch.</p>
-      <p class="fine">Enter by December 31, 11:59 PM ET. Winner drawn January 1. US residents 18+. No purchase necessary. <a href="/new/rules/">Official rules</a> · <a href="/privacy/">Privacy</a></p>
+      <p class="sure" data-soon="You'll get the $99.99 founder price link when Kedge is in the App Store.">Everyone who enters gets the $99.99 founder price link at launch.</p>
+      <p class="fine if-draw">Enter by December 31, 11:59 PM ET. Winner drawn January 1. US residents 18+. No purchase necessary. <a href="/giveaway/">Official rules</a> · <a href="/privacy/">Privacy</a></p>
       <label class="tick"><input type="checkbox" name="newsletter"> <span>Also send me training tips and offers.</span></label>
     </div>
     <div class="live-cta if-live">
@@ -184,9 +205,9 @@ footer { padding: 40px 0 60px; }
     <li><video muted loop playsinline preload="none" poster="/brand/clips/bench-385.jpg?v=2" data-src="/brand/clips/bench-385.mp4?v=2" aria-label="A 385 pound bench press for 10 with a form score of 60"></video><p>385 lb bench × 10<span>Form score 60. Fix: press both arms up together.</span></p></li>
     <li><video muted loop playsinline preload="none" poster="/brand/clips/deadlift-550.jpg" data-src="/brand/clips/deadlift-550.mp4" aria-label="A 550 pound deadlift at a powerlifting meet with a form score of 89"></video><p>550 lb meet deadlift<span>Form score 89. Three white lights.</span></p></li>
   </ul>
-  <div class="mid if-win"><h3>Want yours scored?</h3><div class="enter"><form novalidate data-spot="clips"><label class="v" for="e3">Email address</label><input id="e3" name="email" type="email" autocomplete="email" placeholder="you@example.com" required><span class="hp" aria-hidden="true"><input name="_gotcha" type="text" tabindex="-1" autocomplete="off" aria-label="Leave this empty"></span><button class="btn" type="submit">Enter to win a free year</button></form><p class="note" role="status" aria-live="polite"></p>
-    <p class="sure">Everyone who enters gets the $99.99 founder price link at launch.</p>
-    <p class="fine">Enter by December 31, 11:59 PM ET. US residents 18+. No purchase necessary. <a href="/new/rules/">Official rules</a></p></div></div>
+  <div class="mid if-win"><h3>Want yours scored?</h3><div class="enter"><form novalidate data-spot="clips"><label class="v" for="e3">Email address</label><input id="e3" name="email" type="email" autocomplete="email" placeholder="you@example.com" required><span class="hp" aria-hidden="true"><input name="_gotcha" type="text" tabindex="-1" autocomplete="off" aria-label="Leave this empty"></span><button class="btn" type="submit" data-soon="Email me at launch">Enter to win a free year</button></form><p class="note" role="status" aria-live="polite"></p>
+    <p class="sure" data-soon="You'll get the $99.99 founder price link when Kedge is in the App Store.">Everyone who enters gets the $99.99 founder price link at launch.</p>
+    <p class="fine if-draw">Enter by December 31, 11:59 PM ET. US residents 18+. No purchase necessary. <a href="/giveaway/">Official rules</a></p></div></div>
   <div class="mid if-live"><h3>Want yours scored?</h3><a class="btn" data-store href="https://apps.apple.com/app/id6843314894">Get Kedge on the App Store</a></div>
 </div></section>
 <!-- BETA QUOTES GO HERE: two or three, in the testers' own words, each with their OK to use it. Don't write any for them. -->
@@ -220,7 +241,7 @@ footer { padding: 40px 0 60px; }
       <div class="if-founder"><div class="amt"><s aria-label="$149.99 from January 20">$149.99</s><span>$99.99</span><small>your first year</small></div><p class="was">$149.99 is the yearly price from January 20.</p><p>About $8.33 a month. Renews at $149.99 a year. Cancel anytime.</p></div>
       <div class="if-regular"><div class="amt"><span>$149.99</span><small>a year</small></div><p>About $12.50 a month. Cancel anytime.</p></div>
       <div class="gap"></div><a class="btn if-win" href="#enter">Get the $99.99 link</a><a class="btn if-live if-founder" href="/founder-price/">Get the founder price</a><a class="btn if-regular" data-store href="https://apps.apple.com/app/id6843314894">Start your free trial</a></div>
-    <div class="plan"><h3>Monthly</h3><div class="amt"><span>$19.99</span><small>a month</small></div><p>Cancel anytime.</p><div class="gap"></div><a class="btn if-live" data-store href="https://apps.apple.com/app/id6843314894">Start your free trial</a><p class="if-win"><b>Opens January 1</b> on the App Store.</p></div>
+    <div class="plan"><h3>Monthly</h3><div class="amt"><span>$19.99</span><small>a month</small></div><p>Cancel anytime.</p><div class="gap"></div><a class="btn if-live" data-store href="https://apps.apple.com/app/id6843314894">Start your free trial</a><p class="if-win"><span data-soon="Coming to the App Store any day now."><b>Opens January 1</b> on the App Store.</span></p></div>
   </div>
   <p class="fine">US prices. Start your trial by January 19, 2027 for the founder price. Needs an iPhone. Apple Watch is optional.</p>
 </div></section>
@@ -232,7 +253,7 @@ footer { padding: 40px 0 60px; }
 
 <section class="faq" id="faq"><div class="wrap">
   <h2>Questions.</h2>
-  <details class="qa if-win"><summary>How does the giveaway work?</summary><div class="a"><p>Enter your email by December 31, 2026 at 11:59 PM Eastern. We draw one website winner at random on January 1 and email them a free year of Kedge. You don't have to buy anything, and it's open to US residents 18 and older. There are separate drawings on Instagram and TikTok, and you can enter all three. The <a href="/new/rules/">official rules</a> have the details.</p></div></details>
+  <details class="qa if-win if-draw"><summary>How does the giveaway work?</summary><div class="a"><p>Enter your email by December 31, 2026 at 11:59 PM Eastern. We draw one website winner at random on January 1 and email them a free year of Kedge. You don't have to buy anything, and it's open to US residents 18 and older. There are separate drawings on Instagram and TikTok, and you can enter all three. The <a href="/giveaway/">official rules</a> have the details.</p></div></details>
   <details class="qa"><summary>How much does Kedge cost?</summary><div class="a"><p>Kedge is $19.99 a month or $149.99 a year, and both start with a 7-day free trial. Start by January 19, 2027 and your first year is $99.99, then $149.99 a year. Cancel anytime.</p></div></details>
   <details class="qa"><summary>When can I get Kedge, and is it on Android?</summary><div class="a"><p>Kedge comes to the App Store on January 1, 2027. It needs an iPhone. There's no Android version yet.</p></div></details>
   <details class="qa"><summary>How does the form check work?</summary><div class="a"><p>Film one set with your iPhone. Your video stays on your phone; only a few still frames and movement data are sent for review. You get a form score, the main thing to fix and a cue for your next set.</p></div></details>
@@ -245,9 +266,9 @@ footer { padding: 40px 0 60px; }
 </div></section>
 
 <section class="last"><div class="wrap">
-  <div class="if-win"><h2>Win a free year of Kedge.</h2><p class="s">It takes one email address. We draw the winner January 1.</p>
-    <div class="enter"><form novalidate data-spot="bottom"><label class="v" for="e2">Email address</label><input id="e2" name="email" type="email" autocomplete="email" placeholder="you@example.com" required><span class="hp" aria-hidden="true"><input name="_gotcha" type="text" tabindex="-1" autocomplete="off" aria-label="Leave this empty"></span><button class="btn" type="submit">Enter to win a free year</button></form><p class="note" role="status" aria-live="polite"></p>
-    <p class="fine">Enter by December 31, 11:59 PM ET. US residents 18+. No purchase necessary. Everyone who enters gets the $99.99 founder price link at launch. <a href="/new/rules/">Official rules</a></p></div></div>
+  <div class="if-win"><h2 data-soon="Be first in.">Win a free year of Kedge.</h2><p class="s" data-soon="Leave your email and we'll tell you the moment Kedge is in the App Store.">It takes one email address. We draw the winner January 1.</p>
+    <div class="enter"><form novalidate data-spot="bottom"><label class="v" for="e2">Email address</label><input id="e2" name="email" type="email" autocomplete="email" placeholder="you@example.com" required><span class="hp" aria-hidden="true"><input name="_gotcha" type="text" tabindex="-1" autocomplete="off" aria-label="Leave this empty"></span><button class="btn" type="submit" data-soon="Email me at launch">Enter to win a free year</button></form><p class="note" role="status" aria-live="polite"></p>
+    <p class="fine if-draw">Enter by December 31, 11:59 PM ET. US residents 18+. No purchase necessary. Everyone who enters gets the $99.99 founder price link at launch. <a href="/giveaway/">Official rules</a></p></div></div>
   <div class="if-live"><h2>Your next set starts here.</h2><p class="s">Try everything free for 7 days.</p><p class="live"><a class="btn" data-store href="https://apps.apple.com/app/id6843314894">Get Kedge on the App Store</a></p>
     <div class="later"><h3>Not ready, or on Android?</h3><p class="s">Leave your email for training tips, offers and Kedge news.</p><div class="enter"><form novalidate data-spot="later"><label class="v" for="e4">Email address</label><input id="e4" name="email" type="email" autocomplete="email" placeholder="you@example.com" required><span class="hp" aria-hidden="true"><input name="_gotcha" type="text" tabindex="-1" autocomplete="off" aria-label="Leave this empty"></span><button class="btn" type="submit">Keep me posted</button></form><p class="note" role="status" aria-live="polite"></p><p class="fine">Unsubscribe any time. <a href="/privacy/">Privacy</a></p></div></div></div>
 </div></section>
@@ -285,16 +306,54 @@ if (formAd) { document.documentElement.classList.add("form-ad"); document.getEle
   if (formAd) go(1);
   if ("IntersectionObserver" in window) new IntersectionObserver(function (es) { seen = es[0].isIntersecting; run(); }, { threshold: .1 }).observe(car); else run();
 })();
-// When this goes live: save each entry with its spot (top, clips, bottom, later) and the h version, so signups can be
-// compared by place and headline. The visit counter skips /new and starts counting once the page is the home page.
-// PREVIEW: entries aren't sent anywhere until Hunter approves the switch and the server records giveaway entries.
+// Forms. Each address is saved by our own server (site_signups), which also sends the confirmation email. Nothing here goes to
+// the old free-month waitlist. The page only says it worked when the server says so.
+var SIGNUP = "https://jkaszobhblvpupaayyoy.supabase.co/functions/v1/waitlist";
+var SOON = document.documentElement.classList.contains("soon");
+if (SOON) document.querySelectorAll("[data-soon]").forEach(function (e) { e.textContent = e.dataset.soon; });
+function track(name, data) {
+  try { if (window.umami) window.umami.track(name, data || {}); } catch (e) {}
+  try { if (window.kedgeEvent) window.kedgeEvent(name); } catch (e) {}
+}
+(function () { var u = document.createElement("script"); u.defer = true; u.src = "https://cloud.umami.is/script.js"; u.setAttribute("data-website-id", "c7f8feaa-1248-434c-9dfb-aab343dc529a"); document.head.appendChild(u); })();
+// Invite links (kedge.fit/?ref=CODE): the friend's or ambassador's code is saved with the signup.
+var INVITE = (function () { var m = location.search.match(/[?&]ref=([A-Za-z0-9]{4,12})(?:&|$)/), c = m ? m[1].toUpperCase() : null; try { if (c) localStorage.setItem("kedge_ref", c); else c = localStorage.getItem("kedge_ref"); } catch (e) {} return c; })();
+var SAID = {
+  giveaway: { "new": "You're entered. Check your inbox for a confirmation. Good luck!", exists: "You're already entered with that email. Good luck!" },
+  launch: { "new": "You're on the list. We'll email you when Kedge is in the App Store.", exists: "You're already on the list. We'll email you when Kedge is in the App Store." },
+  news: { "new": "You're signed up. Check your inbox for a confirmation.", exists: "You're already signed up." }
+};
 document.querySelectorAll(".enter form").forEach(function (f) {
   f.addEventListener("submit", function (e) {
-    e.preventDefault(); var i = f.querySelector("input[type=email]"), n = f.parentNode.querySelector(".note"), v = i.value.trim(); n.className = "note";
-    if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v)) { n.textContent = "Enter an email address like you@example.com."; n.classList.add("err"); i.focus(); return; }
-    n.textContent = "This is a preview page. Entries aren't open here yet."; n.classList.add("ok");
+    e.preventDefault();
+    var i = f.querySelector("input[type=email]"), n = f.parentNode.querySelector(".note"), b = f.querySelector("button"), t = f.parentNode.querySelector(".tick input"), v = i.value.trim();
+    var kind = f.dataset.spot === "later" ? "news" : SOON ? "launch" : "giveaway";
+    function say(text, ok) { n.className = "note " + (ok ? "ok" : "err"); n.textContent = text; }
+    if (b.disabled) return;
+    if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v)) { say("Enter an email address like you@example.com.", false); i.focus(); return; }
+    // Bots fill the hidden field. Tell them it worked so they don't retry.
+    if (f.querySelector("input[name=_gotcha]").value) { say(SAID[kind]["new"], true); return; }
+    var body = { email: v, kind: kind, spot: f.dataset.spot, headline: document.getElementById("headline").textContent, newsletter: !!(t && t.checked) };
+    if (INVITE) body.ref = INVITE;
+    b.disabled = true; n.className = "note"; n.textContent = "Sending…";
+    fetch(SIGNUP, { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(body) })
+      .then(function (r) { return r.json().catch(function () { return {}; }).then(function (d) { return { code: r.status, d: d }; }); })
+      .then(function (r) {
+        if (r.d.status === "new" || r.d.status === "exists") {
+          say(SAID[kind][r.d.status], true); i.value = "";
+          if (r.d.status === "new") { track("waitlist-signup", { kind: kind, spot: f.dataset.spot, headline: body.headline }); }
+        } else if (r.d.status === "closed") say("The giveaway has closed. Reload the page to get the launch email instead.", false);
+        else if (r.code === 400) say("That email address didn't work. Check it and try again.", false);
+        else if (r.code === 429) say(r.d.error || "Too many tries. Wait an hour and try again.", false);
+        else throw new Error("server");
+      })
+      .catch(function () { say("That didn't go through. Try again, or email info@kedge.fit.", false); })
+      .then(function () { b.disabled = false; });
   });
 });
+document.addEventListener("click", function (e) { var a = e.target.closest && e.target.closest("a[data-store]"); if (a) track("app-cta-click", { placement: "home" }); });
+// Old links like kedge.fit/#privacy (the app, emails) still work.
+(function () { function go() { var h = location.hash.slice(1); if (["privacy", "terms", "health-data", "support"].indexOf(h) > -1) location.replace("/" + h + "/"); } addEventListener("hashchange", go); go(); })();
 </script>
 </body>
 </html>

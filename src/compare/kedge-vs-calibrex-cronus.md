@@ -5,7 +5,7 @@ date: 2026-12-18
 checked: 2026-12-18
 updated: 2026-12-18
 status: live
-cta_title: Nothing to wear. Your first month is on us.
+cta_title: Nothing to wear.
 sources:
   - Calibrex Cronus product page (prices, shipping, battery, Android), checked Dec 18, 2026 | https://calibrex.com/products/calibrex
   - Calibrex membership page (coach, plan, chat), checked Dec 18, 2026 | https://calibrex.com/pages/membership
@@ -61,4 +61,4 @@ Cronus is a sensor you clip to your wrist, your clothes or the bar. It counts yo
 
 Yes, if you want every rep counted without filming, and a voice correcting you in the middle of a set. Kedge reviews a set after you finish it, and only the sets you film. Cronus also works with Android today. If you'd rather not buy, charge and carry another device, and you want food and form video in the same app, Kedge is built for you.
 
-Kedge launches on the App Store in January 2027. Join the waitlist today and your first month of Coach Pro is free when you subscribe at launch.
+Kedge launches on the App Store in January 2027. Leave your email by December 31 and you're entered to win a free year. Everyone who enters gets the $99.99 founder price link.
