@@ -64,7 +64,9 @@ We may also disclose data if required by law, to protect someone's safety, or as
 
 ## Giveaways
 
-If you enter a Kedge giveaway (for example by following @kedgefit and liking a post on Instagram, or commenting on a TikTok video), we use your Instagram or TikTok username only to check you're eligible, pick and message the winner, and announce the winner's username as the giveaway's official rules say. We collect nothing else from entrants and keep entrants' usernames only until the giveaway is settled. Instagram and TikTok handle your account under their own privacy policies.
+If you enter a Kedge giveaway (for example by following @kedgefit and liking a post on Instagram, or commenting on a TikTok video), we use your Instagram or TikTok username only to check you're eligible, pick and message the winner, and announce the winner's username as the giveaway's official rules say. We collect nothing else from Instagram and TikTok entrants and keep their usernames only until the giveaway is settled. Instagram and TikTok handle your account under their own privacy policies.
+
+**Signing up on kedge.fit.** If you leave your email address on kedge.fit (to enter the website giveaway, to get the launch email, or for tips and offers), we keep the address, the date, which form and headline you used, a friend's invite code if you came from one, and whether you asked for tips and offers. We use it to run the giveaway, confirm your sign-up, and send the emails that form describes. Marketing emails go only to people who asked for them, and you can stop them at any time. We keep the address until you ask us to delete it at info@kedge.fit, or until we no longer need it for those emails. Brevo sends the emails for us.
 
 ## Refund requests to Apple
 

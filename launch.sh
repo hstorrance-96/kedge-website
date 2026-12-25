@@ -30,6 +30,7 @@ python3 src/beta_links.py >/dev/null
 rm -rf src/__pycache__
 grep -q '"destination": "app-store"' src/cta.json || { echo "the shared button isn't the App Store one"; exit 1; }
 grep -q "apps.apple.com/app/id6843314894" index.html || { echo "the home page has no App Store link"; exit 1; }
+grep -q "var LIVE = true;" index.html || { echo "the home page isn't switched to the App Store version"; exit 1; }
 python3 src/check.py
 "${G[@]}" add -A
 "${G[@]}" diff --cached --quiet || "${G[@]}" commit -qm "Rebuild pages for launch"
