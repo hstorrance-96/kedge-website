@@ -75,6 +75,6 @@ Back pain that's sharp, runs down your leg or gets worse is a reason to stop and
 
 ## Lift the car seat the same way
 
-A loaded car seat is an awkward deadlift you do ten times a day. Stand close, bend your knees, brace, and keep it against you instead of out at arm's length. The farther a weight is from you, [the harder your back works](/guides/moment-arms/). Switch arms, too.
+A loaded car seat is an awkward deadlift you do ten times a day. Stand close, bend your knees, brace, and keep it against you instead of out at arm's length. The farther a weight is from you, [the harder your back works](/guides/moment-arms/). Switch arms, too. More on that in [how to lift your baby without hurting your back](/guides/new-dad-back-pain/).
 
 Kedge, a strength coach app for iPhone and Apple Watch, does the first table for you. It asks how you slept, sets how hard today should be, and changes the weights before you touch the bar.
