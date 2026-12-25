@@ -55,6 +55,10 @@ html:not(.win) .if-win, html.win .if-live, html.regular .if-founder, html:not(.r
 .note { margin-top: 10px; font-weight: 600; font-size: 16px; } .note:empty { display: none; } .note.ok { color: #1F6D39; } .note.err { color: #B01D25; }
 .tick { display: flex; gap: 10px; margin-top: 14px; font-size: 15px; line-height: 1.4; cursor: pointer; } .tick input { flex: none; width: 20px; height: 20px; margin: 0; accent-color: var(--blue); }
 .fine { margin-top: 10px; font-size: 14.5px; line-height: 1.45; color: var(--graphite); } .fine a { color: inherit; }
+.lede b { color: var(--ink); font-weight: 700; white-space: nowrap; } .sure { margin-top: 12px; font-weight: 700; font-size: 16.5px; line-height: 1.4; }
+.mid { margin-top: 48px; } .mid h3 { font-size: clamp(34px, 4vw, 48px); } .mid .enter { margin-top: 18px; } .mid .btn { white-space: nowrap; } .mid.if-live .btn { margin-top: 18px; } .sets .fine { color: #B9BDC4; } .sets .note.ok { color: #7FD79B; } .sets .note.err { color: #FF9A9F; } .sets input[type=email] { border-color: #fff; background: #fff; }
+.later { margin-top: 56px; } .later h3 { font-size: clamp(30px, 3.6vw, 42px); }
+.phone-slot { position: relative; overflow: clip; }
 .hero .live-cta { margin-top: 26px; } .hero .live-cta p { margin-top: 14px; font-weight: 600; }
 
 .shot { position: relative; width: min(330px, 80vw); aspect-ratio: 756 / 1370; margin: 0 auto; z-index: 1; }
@@ -73,7 +77,7 @@ html:not(.win) .if-win, html.win .if-live, html.regular .if-founder, html:not(.r
 .sets { background: var(--ink); color: #F1F2EE; padding: 92px 0; position: relative; z-index: 2; }
 .sets p.s { margin-top: 14px; color: #B9BDC4; font-size: 20px; max-width: 30em; }
 h2 { font-size: clamp(42px, 5.6vw, 76px); }
-.reel { list-style: none; margin: 34px 0 0; padding: 0; display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; }
+.reel { list-style: none; margin: 34px 0 0; padding: 0; display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; max-width: 900px; }
 .reel video { display: block; width: 100%; aspect-ratio: 9 / 16; border-radius: 16px; background: #22252a; object-fit: cover; }
 .reel p { margin-top: 10px; font-weight: 600; font-size: 16px; } .reel p span { display: block; font-weight: 400; color: #B9BDC4; font-size: 15px; }
 
@@ -124,10 +128,13 @@ footer { padding: 40px 0 60px; }
 @media (max-width: 860px) {
   .hero { padding-top: 78px; } .hero .wrap, .feat .wrap { grid-template-columns: minmax(0, 1fr); gap: 0; }
   .hero h1 { font-size: clamp(46px, 13.6vw, 66px); } .lede { font-size: 18px; margin-top: 12px; } .enter { margin-top: 18px; }
-  .car { margin-top: 44px; } .plate { top: 50%; width: 124vw; }
-  .sets { padding: 72px 0; } .reel { grid-template-columns: repeat(4, 62%); overflow-x: auto; scroll-snap-type: x mandatory; margin-inline: -24px; padding-inline: 24px; scroll-padding-inline: 24px; scrollbar-width: none; } .reel li { scroll-snap-align: start; }
-  .feat { padding: 76px 0; } .feat:nth-of-type(even) .copy { order: 0; } .feat .shot { margin-top: 34px; }
-  .price, .faq { padding: 76px 0; } .plans { grid-template-columns: 1fr; } .plan { padding: 24px 22px; } .who { padding-top: 76px; } .who .wrap { grid-template-columns: 1fr; gap: 22px; } .who img { width: 132px; } .last { padding: 76px 0; }
+  .phone-slot .stage { padding: 56px 0 10px; } .car { margin-top: 0; } .plate { top: 50%; width: 124vw; }
+  .sets { padding: 52px 0 56px; } .sets p.s { font-size: 18px; } .mid { margin-top: 36px; } .reel { grid-template-columns: repeat(3, 62%); overflow-x: auto; scroll-snap-type: x mandatory; margin-inline: -24px; padding-inline: 24px; scroll-padding-inline: 24px; scrollbar-width: none; } .reel li { scroll-snap-align: start; }
+  .feat { padding: 56px 0; } .feat:nth-of-type(even) .copy { order: 0; } .feat .copy > p { font-size: 18px; margin-top: 12px; }
+  /* Phones: show the half of the screen the words are about, so the page isn't so long. */
+  .feat .shot { margin-top: 26px; aspect-ratio: 756 / 900; overflow: clip; overflow-clip-margin: 14px; -webkit-mask-image: linear-gradient(transparent, #000 16%, #000 90%, transparent); mask-image: linear-gradient(transparent, #000 16%, #000 90%, transparent); } .feat .shot img { height: auto; inset: auto 0 auto 0; top: var(--cut, -44%); }
+  .form-ad .phone-slot + script + .feat .shot { display: none; }
+  .price, .faq { padding: 58px 0; } .plans { grid-template-columns: 1fr; } .plan { padding: 24px 22px; } .who { padding-top: 58px; } .who .wrap { grid-template-columns: 1fr; gap: 22px; } .who img { width: 100%; max-width: 340px; aspect-ratio: 1; object-fit: cover; object-position: 50% 0; } .last { padding: 60px 0; }
 }
 @media (max-width: 480px) { .enter form { flex-direction: column; } .enter input[type=email] { flex: none; width: 100%; } .enter .btn { width: 100%; } .plan .btn { width: 100%; } }
 @media (prefers-reduced-motion: no-preference) {
@@ -135,7 +142,7 @@ footer { padding: 40px 0 60px; }
 }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
 </style>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How much does Kedge cost?","acceptedAnswer":{"@type":"Answer","text":"Kedge is $19.99 a month or $149.99 a year, and both start with a 7-day free trial. Start by January 19, 2027 and your first year is $99.99, then $149.99 a year. Cancel anytime."}},{"@type":"Question","name":"When can I get Kedge, and is it on Android?","acceptedAnswer":{"@type":"Answer","text":"Kedge comes to the App Store on January 1, 2027. It needs an iPhone. There's no Android version yet."}},{"@type":"Question","name":"How does the form check work?","acceptedAnswer":{"@type":"Answer","text":"Film one set with your iPhone. Your video stays on your phone; only a few still frames and movement data are sent for review. You get a form score, the main thing to fix and a cue for your next set."}},{"@type":"Question","name":"Do I need an Apple Watch?","acceptedAnswer":{"@type":"Answer","text":"No. You only need an iPhone. If you wear an Apple Watch, you can log sets from it, and Kedge can use your sleep and heart rate to decide how hard to push each day."}},{"@type":"Question","name":"Can I use Kedge in a home gym?","acceptedAnswer":{"@type":"Answer","text":"Yes. Tell Kedge what you have, and the program only uses that equipment and rounds weights to what you can load."}},{"@type":"Question","name":"What if something hurts?","acceptedAnswer":{"@type":"Answer","text":"Tap \"Something hurt?\" on any set and Kedge works around the area. Kedge isn't medical care. For pain that's sharp, lasting or getting worse, see a doctor or physical therapist."}},{"@type":"Question","name":"Is Kedge an AI personal trainer?","acceptedAnswer":{"@type":"Answer","text":"Kedge uses AI for the coach chat, meal estimates and form reviews. It works under coaching rules reviewed by a certified personal trainer. Estimates and reviews can be wrong, so you can check and change them."}},{"@type":"Question","name":"What happens to my data?","acceptedAnswer":{"@type":"Answer","text":"Your data is never sold. Health data is used only to coach you. You can delete your account from the app at any time. The Privacy Policy has the details."}}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How much does Kedge cost?","acceptedAnswer":{"@type":"Answer","text":"Kedge is $19.99 a month or $149.99 a year, and both start with a 7-day free trial. Start by January 19, 2027 and your first year is $99.99, then $149.99 a year. Cancel anytime."}},{"@type":"Question","name":"When can I get Kedge, and is it on Android?","acceptedAnswer":{"@type":"Answer","text":"Kedge comes to the App Store on January 1, 2027. It needs an iPhone. There's no Android version yet."}},{"@type":"Question","name":"How does the form check work?","acceptedAnswer":{"@type":"Answer","text":"Film one set with your iPhone. Your video stays on your phone; only a few still frames and movement data are sent for review. You get a form score, the main thing to fix and a cue for your next set."}},{"@type":"Question","name":"Do I need an Apple Watch?","acceptedAnswer":{"@type":"Answer","text":"No. You only need an iPhone. If you wear an Apple Watch, you can log sets from it, and Kedge can use your sleep and heart rate to decide how hard to push each day."}},{"@type":"Question","name":"Can I use Kedge in a home gym?","acceptedAnswer":{"@type":"Answer","text":"Yes. Tell Kedge what you have, and the program only uses that equipment and rounds weights to what you can load."}},{"@type":"Question","name":"Can Kedge get me ready for a powerlifting meet?","acceptedAnswer":{"@type":"Answer","text":"Yes. Add your meet and Kedge counts down the days, then suggests an opener, second and third attempt for each lift from your recent training."}},{"@type":"Question","name":"What if something hurts?","acceptedAnswer":{"@type":"Answer","text":"Tap \"Something hurt?\" on any set and Kedge works around the area. Kedge isn't medical care. For pain that's sharp, lasting or getting worse, see a doctor or physical therapist."}},{"@type":"Question","name":"Is Kedge an AI personal trainer?","acceptedAnswer":{"@type":"Answer","text":"Kedge uses AI for the coach chat, meal estimates and form reviews. It works under coaching rules reviewed by a certified personal trainer. Estimates and reviews can be wrong, so you can check and change them."}},{"@type":"Question","name":"What happens to my data?","acceptedAnswer":{"@type":"Answer","text":"Your data is never sold. Health data is used only to coach you. You can delete your account from the app at any time. The Privacy Policy has the details."}}]}</script>
 </head>
 <body>
 <header class="top" id="top"><div class="wrap">
@@ -147,7 +154,7 @@ footer { padding: 40px 0 60px; }
 <section class="hero" id="enter"><div class="wrap">
   <div>
     <h1 id="headline">The coach that changes your next set.</h1>
-    <p class="lede">Your strength coach, form check and food log in one iPhone app.</p>
+    <p class="lede"><span id="lede">Miss reps, sleep badly or run short on time, and Kedge adjusts your workout.</span> <b class="if-win">On iPhone January 1.</b><b class="if-live">On iPhone now.</b></p>
     <div class="enter if-win">
       <form novalidate data-spot="top">
         <label class="v" for="e1">Email address</label>
@@ -156,9 +163,9 @@ footer { padding: 40px 0 60px; }
         <button class="btn" type="submit">Enter to win a free year</button>
       </form>
       <p class="note" role="status" aria-live="polite"></p>
-      <p class="fine">Enter by December 31, 11:59 PM ET. Winner drawn January 1. US residents 18+. No purchase necessary. <a href="/giveaway/">Official rules</a></p>
+      <p class="sure">Everyone who enters gets the $99.99 founder price link at launch.</p>
+      <p class="fine">Enter by December 31, 11:59 PM ET. Winner drawn January 1. US residents 18+. No purchase necessary. <a href="/new/rules/">Official rules</a> · <a href="/privacy/">Privacy</a></p>
       <label class="tick"><input type="checkbox" name="newsletter"> <span>Also send me training tips and offers.</span></label>
-      <p class="fine">You'll also get our launch email with the $99.99 founder price. <a href="/privacy/">Privacy</a></p>
     </div>
     <div class="live-cta if-live">
       <a class="btn" data-store href="https://apps.apple.com/app/id6843314894">Get Kedge on the App Store</a>
@@ -192,7 +199,7 @@ footer { padding: 40px 0 60px; }
         <div class="shot in"><img src="/brand/app/mocks/adjusts-phone.webp" width="756" height="1370" alt="Kedge between sets: set 2 dropped from 160 to 140 pounds after 8 of 12 reps"><img class="pop" src="/brand/app/mocks/adjusts-pop.webp" width="756" height="1370" alt=""></div>
         <div class="shot" aria-hidden="true"><img data-src="/brand/app/mocks/form-phone.webp" width="756" height="1370" alt="Kedge form review: a score of 60 and one cue, press both arms up together"><img class="pop" data-src="/brand/app/mocks/form-pop.webp" width="756" height="1370" alt=""></div>
         <div class="shot" aria-hidden="true"><img data-src="/brand/app/mocks/coach-phone.webp" width="756" height="1370" alt="Kedge coach chat: barbell lifts swapped for hotel gym ones from January 10 to 15"><img class="pop" data-src="/brand/app/mocks/coach-pop.webp" width="756" height="1370" alt=""></div>
-        <div class="shot" aria-hidden="true"><img data-src="/brand/app/mocks/photo-phone.webp" width="756" height="1370" alt="Kedge meal review: a photo of bananas logged as one banana, 105 calories"><img class="pop" data-src="/brand/app/mocks/photo-pop.webp" width="756" height="1370" alt=""></div>
+        <div class="shot" aria-hidden="true"><img data-src="/brand/app/mocks/meals-phone.webp" width="756" height="1370" alt="Kedge food log: calories and macros for the day, with breakfast and lunch logged"><img class="pop" data-src="/brand/app/mocks/meals-pop.webp" width="756" height="1370" alt=""></div>
         <div class="shot" aria-hidden="true"><img data-src="/brand/app/mocks/progress-phone.webp" width="756" height="1370" alt="Kedge Progress page: a meet 64 days away with suggested attempts, and a body weight goal on pace"><img class="pop" data-src="/brand/app/mocks/progress-pop.webp" width="756" height="1370" alt=""></div>
       </div>
       <div class="ctl"><button class="pp" type="button" aria-label="Pause"><i></i></button><button class="d" type="button" aria-label="Adjusts every set" aria-current="true"><i></i></button><button class="d" type="button" aria-label="Checks your form"><i></i></button><button class="d" type="button" aria-label="Coaches in chat"><i></i></button><button class="d" type="button" aria-label="Logs food from a photo"><i></i></button><button class="d" type="button" aria-label="Tracks your goals"><i></i></button><span class="lab" id="lab">Adjusts every set</span></div>
@@ -206,9 +213,16 @@ footer { padding: 40px 0 60px; }
     <li><video muted loop playsinline preload="none" poster="/brand/clips/deadlift-765.jpg" data-src="/brand/clips/deadlift-765.mp4" aria-label="A 765 pound deadlift with a form score of 100"></video><p>765 lb deadlift<span>Form score 100. Time to retire.</span></p></li>
     <li><video muted loop playsinline preload="none" poster="/brand/clips/bench-385.jpg?v=2" data-src="/brand/clips/bench-385.mp4?v=2" aria-label="A 385 pound bench press for 10 with a form score of 60"></video><p>385 lb bench × 10<span>Form score 60. Fix: press both arms up together.</span></p></li>
     <li><video muted loop playsinline preload="none" poster="/brand/clips/deadlift-550.jpg" data-src="/brand/clips/deadlift-550.mp4" aria-label="A 550 pound deadlift at a powerlifting meet with a form score of 89"></video><p>550 lb meet deadlift<span>Form score 89. Three white lights.</span></p></li>
-    <li><video muted loop playsinline preload="none" poster="/brand/clips/squat-405.jpg" data-src="/brand/clips/squat-405.mp4" aria-label="A 405 pound squat with a form score of 74"></video><p>405 lb squat<span>Form score 74. Leaned forward. Fix: chest up.</span></p></li>
   </ul>
+  <div class="mid if-win"><h3>Want yours scored?</h3><div class="enter"><form novalidate data-spot="clips"><label class="v" for="e3">Email address</label><input id="e3" name="email" type="email" autocomplete="email" placeholder="you@example.com" required><span class="hp" aria-hidden="true"><input name="_gotcha" type="text" tabindex="-1" autocomplete="off" aria-label="Leave this empty"></span><button class="btn" type="submit">Enter to win a free year</button></form><p class="note" role="status" aria-live="polite"></p>
+    <p class="sure">Everyone who enters gets the $99.99 founder price link at launch.</p>
+    <p class="fine">Enter by December 31, 11:59 PM ET. US residents 18+. No purchase necessary. <a href="/new/rules/">Official rules</a></p></div></div>
+  <div class="mid if-live"><h3>Want yours scored?</h3><a class="btn" data-store href="https://apps.apple.com/app/id6843314894">Get Kedge on the App Store</a></div>
 </div></section>
+<!-- BETA QUOTES GO HERE: two or three, in the testers' own words, each with their OK to use it. Don't write any for them. -->
+<!-- On phones the hero phone moves here, so the lifting clips come straight after the form. -->
+<div class="phone-slot" id="slot"></div>
+<script>(function(){var g=document.querySelector(".stage"),h=g.parentNode,t=document.getElementById("slot"),m=matchMedia("(max-width: 860px)");function f(){(m.matches?t:h).appendChild(g);}f();m.addEventListener("change",f);})();</script>
 
 <section class="feat"><div class="wrap">
   <div class="copy"><h2>Film a set. Get one fix.</h2><p>A score tells you where you stand. One cue tells you what to do about it on the next set.</p>
@@ -225,13 +239,7 @@ footer { padding: 40px 0 60px; }
 <section class="feat"><div class="wrap">
   <div class="copy"><h2>Snap it. It’s logged.</h2><p>Take a photo of your food and Kedge estimates the calories and macros. You check it and tap once.</p>
     <ul class="checks"><li>Photo, barcode or just say what you ate</li><li>Tells you what it assumed, so you can fix it</li><li>Targets that follow your weight goal</li></ul></div>
-  <div><div class="shot"><img loading="lazy" src="/brand/app/mocks/photo-phone.webp" width="756" height="1370" alt="Kedge meal review: a photo of bananas logged as one banana, 105 calories"><img loading="lazy" class="pop" src="/brand/app/mocks/photo-pop.webp" width="756" height="1370" alt="The coach's note: I see a bunch of about 4 bananas and logged just 1. Change the amount if you ate more."></div></div>
-</div></section>
-
-<section class="feat"><div class="wrap">
-  <div class="copy"><h2>Know what to open with.</h2><p>Add your meet and Kedge counts down the days, then suggests your attempts from your recent training.</p>
-    <ul class="checks"><li>Opener, second and third for each lift</li><li>A weight goal that tells you if you're on pace</li><li>Trends and form scores for every lift</li></ul></div>
-  <div><div class="shot"><img loading="lazy" src="/brand/app/mocks/progress-phone.webp" width="756" height="1370" alt="Kedge Progress page with estimated maxes, gains and form scores for squat, bench and deadlift"><img loading="lazy" class="pop" src="/brand/app/mocks/progress-pop.webp" width="756" height="1370" alt="Two goals: a powerlifting meet 64 days away with squat, bench and deadlift attempts, and a body weight goal of 198 pounds that is on pace"></div><p class="ex">App screens on this page are examples.</p></div>
+  <div><div class="shot" style="--cut: -14%"><img loading="lazy" src="/brand/app/mocks/meals-phone.webp" width="756" height="1370" alt="Kedge food log: calories and macros for the day, with breakfast and lunch logged"><img loading="lazy" class="pop" src="/brand/app/mocks/meals-pop.webp" width="756" height="1370" alt="Lunch logged: chicken, rice and greens, 720 calories and 65 grams of protein"></div><p class="ex">App screens on this page are examples.</p></div>
 </div></section>
 
 <section class="price" id="price"><div class="wrap">
@@ -241,25 +249,26 @@ footer { padding: 40px 0 60px; }
     <div class="plan y"><div class="top-l"><h3>Yearly</h3><span class="badge if-founder">Save $50</span></div>
       <div class="if-founder"><div class="amt"><s aria-label="$149.99 from January 20">$149.99</s><span>$99.99</span><small>your first year</small></div><p class="was">$149.99 is the yearly price from January 20.</p><p>About $8.33 a month. Renews at $149.99 a year. Cancel anytime.</p></div>
       <div class="if-regular"><div class="amt"><span>$149.99</span><small>a year</small></div><p>About $12.50 a month. Cancel anytime.</p></div>
-      <div class="gap"></div><a class="btn if-win" href="#enter">Enter and get the link</a><a class="btn if-live if-founder" href="/founder-price/">Get the founder price</a><a class="btn if-regular" data-store href="https://apps.apple.com/app/id6843314894">Start your free trial</a></div>
+      <div class="gap"></div><a class="btn if-win" href="#enter">Get the $99.99 link</a><a class="btn if-live if-founder" href="/founder-price/">Get the founder price</a><a class="btn if-regular" data-store href="https://apps.apple.com/app/id6843314894">Start your free trial</a></div>
     <div class="plan"><h3>Monthly</h3><div class="amt"><span>$19.99</span><small>a month</small></div><p>Cancel anytime.</p><div class="gap"></div><a class="btn if-live" data-store href="https://apps.apple.com/app/id6843314894">Start your free trial</a><p class="if-win"><b>Opens January 1</b> on the App Store.</p></div>
   </div>
   <p class="fine">US prices. Start your trial by January 19, 2027 for the founder price. Needs an iPhone. Apple Watch is optional.</p>
 </div></section>
 
 <section class="who"><div class="wrap">
-  <img src="/brand/hunter-torrance-640.jpg" alt="Hunter Torrance, who built Kedge" width="640" height="640" loading="lazy">
+  <img src="/brand/hunter-torrance-squat-crop.jpg" alt="Hunter Torrance, who built Kedge, squatting at a powerlifting meet" width="473" height="560" loading="lazy">
   <div><h2>Built by a lifter who’s also a dad.</h2><p>Hunter Torrance is a Detroit powerlifter who got tired of programs that ignored real life. Kedge's coaching rules are reviewed by a certified personal trainer. <a href="/about/">Read the story</a></p></div>
 </div></section>
 
 <section class="faq" id="faq"><div class="wrap">
   <h2>Questions.</h2>
-  <details class="qa if-win"><summary>How does the giveaway work?</summary><div class="a"><p>Enter your email by December 31, 2026 at 11:59 PM Eastern. We draw one website winner at random on January 1 and email them a free year of Kedge. You don't have to buy anything, and it's open to US residents 18 and older. There are separate drawings on Instagram and TikTok, and you can enter all three. The <a href="/giveaway/">official rules</a> have the details.</p></div></details>
+  <details class="qa if-win"><summary>How does the giveaway work?</summary><div class="a"><p>Enter your email by December 31, 2026 at 11:59 PM Eastern. We draw one website winner at random on January 1 and email them a free year of Kedge. You don't have to buy anything, and it's open to US residents 18 and older. There are separate drawings on Instagram and TikTok, and you can enter all three. The <a href="/new/rules/">official rules</a> have the details.</p></div></details>
   <details class="qa"><summary>How much does Kedge cost?</summary><div class="a"><p>Kedge is $19.99 a month or $149.99 a year, and both start with a 7-day free trial. Start by January 19, 2027 and your first year is $99.99, then $149.99 a year. Cancel anytime.</p></div></details>
   <details class="qa"><summary>When can I get Kedge, and is it on Android?</summary><div class="a"><p>Kedge comes to the App Store on January 1, 2027. It needs an iPhone. There's no Android version yet.</p></div></details>
   <details class="qa"><summary>How does the form check work?</summary><div class="a"><p>Film one set with your iPhone. Your video stays on your phone; only a few still frames and movement data are sent for review. You get a form score, the main thing to fix and a cue for your next set.</p></div></details>
   <details class="qa"><summary>Do I need an Apple Watch?</summary><div class="a"><p>No. You only need an iPhone. If you wear an Apple Watch, you can log sets from it, and Kedge can use your sleep and heart rate to decide how hard to push each day.</p></div></details>
   <details class="qa"><summary>Can I use Kedge in a home gym?</summary><div class="a"><p>Yes. Tell Kedge what you have, and the program only uses that equipment and rounds weights to what you can load.</p></div></details>
+  <details class="qa"><summary>Can Kedge get me ready for a powerlifting meet?</summary><div class="a"><p>Yes. Add your meet and Kedge counts down the days, then suggests an opener, second and third attempt for each lift from your recent training.</p></div></details>
   <details class="qa"><summary>What if something hurts?</summary><div class="a"><p>Tap "Something hurt?" on any set and Kedge works around the area. Kedge isn't medical care. For pain that's sharp, lasting or getting worse, see a doctor or physical therapist.</p></div></details>
   <details class="qa"><summary>Is Kedge an AI personal trainer?</summary><div class="a"><p>Kedge uses AI for the coach chat, meal estimates and form reviews. It works under coaching rules reviewed by a certified personal trainer. Estimates and reviews can be wrong, so you can check and change them.</p></div></details>
   <details class="qa"><summary>What happens to my data?</summary><div class="a"><p>Your data is never sold. Health data is used only to coach you. You can delete your account from the app at any time. The <a href="/privacy/">Privacy Policy</a> has the details.</p></div></details>
@@ -268,8 +277,9 @@ footer { padding: 40px 0 60px; }
 <section class="last"><div class="wrap">
   <div class="if-win"><h2>Win a free year of Kedge.</h2><p class="s">It takes one email address. We draw the winner January 1.</p>
     <div class="enter"><form novalidate data-spot="bottom"><label class="v" for="e2">Email address</label><input id="e2" name="email" type="email" autocomplete="email" placeholder="you@example.com" required><span class="hp" aria-hidden="true"><input name="_gotcha" type="text" tabindex="-1" autocomplete="off" aria-label="Leave this empty"></span><button class="btn" type="submit">Enter to win a free year</button></form><p class="note" role="status" aria-live="polite"></p>
-    <p class="fine">Enter by December 31, 11:59 PM ET. US residents 18+. No purchase necessary. We'll also email you the founder price link and launch news. <a href="/giveaway/">Official rules</a></p></div></div>
-  <div class="if-live"><h2>Your next set starts here.</h2><p class="s">Try everything free for 7 days.</p><p class="live"><a class="btn" data-store href="https://apps.apple.com/app/id6843314894">Get Kedge on the App Store</a></p></div>
+    <p class="fine">Enter by December 31, 11:59 PM ET. US residents 18+. No purchase necessary. Everyone who enters gets the $99.99 founder price link at launch. <a href="/new/rules/">Official rules</a></p></div></div>
+  <div class="if-live"><h2>Your next set starts here.</h2><p class="s">Try everything free for 7 days.</p><p class="live"><a class="btn" data-store href="https://apps.apple.com/app/id6843314894">Get Kedge on the App Store</a></p>
+    <div class="later"><h3>Not ready, or on Android?</h3><p class="s">Leave your email for training tips, offers and Kedge news.</p><div class="enter"><form novalidate data-spot="later"><label class="v" for="e4">Email address</label><input id="e4" name="email" type="email" autocomplete="email" placeholder="you@example.com" required><span class="hp" aria-hidden="true"><input name="_gotcha" type="text" tabindex="-1" autocomplete="off" aria-label="Leave this empty"></span><button class="btn" type="submit">Keep me posted</button></form><p class="note" role="status" aria-live="polite"></p><p class="fine">Unsubscribe any time. <a href="/privacy/">Privacy</a></p></div></div></div>
 </div></section>
 </main>
 <footer>
@@ -305,11 +315,12 @@ footer { padding: 40px 0 60px; }
 <script defer src="/t.js?v=3"></script>
 <script>
 document.documentElement.classList.add("js");
-// ?h=f shows the headline that matches the form check ads.
-if (/[?&]h=f(&|$)/.test(location.search)) document.getElementById("headline").textContent = "Film one set. Get the one fix that matters.";
+// ?h=f matches the form check ads: headline, line under it, and the hero phone opens on the form score.
+var formAd = /[?&]h=f(&|$)/.test(location.search);
+if (formAd) { document.documentElement.classList.add("form-ad"); document.getElementById("headline").textContent = "Film one set. Get the one fix that matters."; document.getElementById("lede").textContent = "Kedge scores your lift and gives you one cue for the next set."; }
 (function () {
   var top = document.getElementById("top"), plate = document.querySelector(".plate"), still = matchMedia("(prefers-reduced-motion: reduce)").matches, tick = false;
-  function paint() { tick = false; var y = window.scrollY; top.classList.toggle("stuck", y > 8); if (!still && y < 1500) { var x = y * (innerWidth < 860 ? .15 : .38), r = plate.offsetWidth / 2; plate.style.setProperty("--x", x + "px"); plate.style.setProperty("--r", (x / r * 57.3 - 18) + "deg"); } }
+  function paint() { tick = false; var y = window.scrollY; top.classList.toggle("stuck", y > 8); if (innerWidth <= 860) y = Math.max(0, innerHeight - plate.parentNode.getBoundingClientRect().top); if (!still && y < 1500) { var x = y * (innerWidth < 860 ? .15 : .38), r = plate.offsetWidth / 2; plate.style.setProperty("--x", x + "px"); plate.style.setProperty("--r", (x / r * 57.3 - 18) + "deg"); } }
   addEventListener("scroll", function () { if (!tick) { tick = true; requestAnimationFrame(paint); } }, { passive: true }); paint();
   var shots = document.querySelectorAll(".feat .shot"), vids = document.querySelectorAll(".reel video");
   if (!("IntersectionObserver" in window)) { shots.forEach(function (s) { s.classList.add("in"); }); vids.forEach(function (v) { v.src = v.dataset.src; v.controls = true; }); return; }
@@ -330,8 +341,11 @@ if (/[?&]h=f(&|$)/.test(location.search)) document.getElementById("headline").te
   pp.addEventListener("click", function () { on = !on; if (on) go(n + 1); run(); });
   var x0 = null, y0 = 0; car.addEventListener("touchstart", function (e) { x0 = e.touches[0].clientX; y0 = e.touches[0].clientY; }, { passive: true });
   car.addEventListener("touchend", function (e) { if (x0 === null) return; var t = e.changedTouches[0], dx = t.clientX - x0; if (Math.abs(dx) > 40 && Math.abs(dx) > Math.abs(t.clientY - y0)) { go(n + (dx < 0 ? 1 : -1)); on = false; run(); } x0 = null; });
+  if (formAd) go(1);
   if ("IntersectionObserver" in window) new IntersectionObserver(function (es) { seen = es[0].isIntersecting; run(); }, { threshold: .1 }).observe(car); else run();
 })();
+// When this goes live: save each entry with its spot (top, clips, bottom, later) and the h version, so signups can be
+// compared by place and headline. The visit counter skips /new and starts counting once the page is the home page.
 // PREVIEW: entries aren't sent anywhere until Hunter approves the switch and the server records giveaway entries.
 document.querySelectorAll(".enter form").forEach(function (f) {
   f.addEventListener("submit", function (e) {
