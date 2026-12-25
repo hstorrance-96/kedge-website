@@ -59,9 +59,15 @@ html:not(.win) .if-win, html.win .if-live, html.regular .if-founder, html:not(.r
 
 .shot { position: relative; width: min(330px, 80vw); aspect-ratio: 756 / 1370; margin: 0 auto; z-index: 1; }
 .shot img { position: absolute; inset: 0; width: 100%; height: 100%; }
-.stage { position: relative; } .hero .shot { width: min(360px, 82vw); margin-top: 26px; margin-bottom: -96px; }
+.stage { position: relative; } /* Hero carousel (Hunter, Dec 24): the phone stays put, its screen and card change. */
+.car { position: relative; z-index: 1; width: min(330px, 80vw); margin: 18px auto 0; padding-bottom: 30px; touch-action: pan-y; }
+.deck { position: relative; aspect-ratio: 756 / 1370; } .car .shot { position: absolute; inset: 0; width: 100%; margin: 0; opacity: 0; transition: opacity .45s; } .car .shot.in { opacity: 1; z-index: 1; }
+.ctl { display: flex; align-items: center; justify-content: center; position: relative; left: 50%; transform: translateX(-50%); width: 324px; margin-top: 12px; padding: 0 12px 0 4px; border-radius: 24px; background: var(--ink); color: #fff; }
+.ctl button { width: 26px; height: 44px; border: 0; background: none; padding: 0; cursor: pointer; display: grid; place-items: center; } .ctl .d i { width: 8px; height: 8px; border-radius: 4px; background: #7d828a; transition: width .25s, background .25s; } .ctl .d[aria-current] i { width: 18px; background: #fff; }
+.ctl .d { width: 23px; } .ctl .pp { width: 36px; } .ctl .pp i { width: 10px; height: 12px; border: solid #fff; border-width: 0 3px; } .ctl .pp.off i { border-width: 6px 0 6px 10px; border-color: transparent transparent transparent #fff; width: 0; height: 0; }
+.lab { font-weight: 600; font-size: 14.5px; margin-left: 8px; flex: 1; white-space: nowrap; } .ctl :focus-visible { outline-color: #fff; outline-offset: -4px; }
 .hero .wrap > div:first-child { position: relative; z-index: 2; padding-bottom: 26px; }
-.plate { position: absolute; left: 50%; top: 43%; width: min(620px, 150vw); aspect-ratio: 1; transform: translate(calc(-62% + var(--x, 0px)), -50%); }
+.plate { position: absolute; left: 50%; top: 45%; width: min(620px, 150vw); aspect-ratio: 1; transform: translate(calc(-62% + var(--x, 0px)), -50%); }
 .plate svg { display: block; width: 100%; height: 100%; transform: rotate(var(--r, -18deg)); }
 
 .sets { background: var(--ink); color: #F1F2EE; padding: 92px 0; position: relative; z-index: 2; }
@@ -118,7 +124,7 @@ footer { padding: 40px 0 60px; }
 @media (max-width: 860px) {
   .hero { padding-top: 78px; } .hero .wrap, .feat .wrap { grid-template-columns: minmax(0, 1fr); gap: 0; }
   .hero h1 { font-size: clamp(46px, 13.6vw, 66px); } .lede { font-size: 18px; margin-top: 12px; } .enter { margin-top: 18px; }
-  .hero .shot { margin-top: 58px; } .plate { top: 64%; width: 124vw; }
+  .car { margin-top: 44px; } .plate { top: 50%; width: 124vw; }
   .sets { padding: 72px 0; } .reel { grid-template-columns: repeat(4, 62%); overflow-x: auto; scroll-snap-type: x mandatory; margin-inline: -24px; padding-inline: 24px; scroll-padding-inline: 24px; scrollbar-width: none; } .reel li { scroll-snap-align: start; }
   .feat { padding: 76px 0; } .feat:nth-of-type(even) .copy { order: 0; } .feat .shot { margin-top: 34px; }
   .price, .faq { padding: 76px 0; } .plans { grid-template-columns: 1fr; } .plan { padding: 24px 22px; } .who { padding-top: 76px; } .who .wrap { grid-template-columns: 1fr; gap: 22px; } .who img { width: 132px; } .last { padding: 76px 0; }
@@ -181,17 +187,26 @@ footer { padding: 40px 0 60px; }
             <g fill="#F6C9CB"><text x="300" y="118" transform="rotate(180 300 300)">45 LB</text></g>
           </g>
         </svg></div>
-    <div class="shot"><img src="/brand/app/mocks/adjusts-phone.webp" width="756" height="1370" alt="Kedge between sets: a rest timer, and set 2 dropped from 160 to 140 pounds"><img class="pop" src="/brand/app/mocks/adjusts-pop.webp" width="756" height="1370" alt="Plan updated: 8 of 12 reps. Dropping 20 pounds so you can hit 12."></div></div>
+    <div class="car" id="car" role="group" aria-roledescription="carousel" aria-label="What Kedge does">
+      <div class="deck">
+        <div class="shot in"><img src="/brand/app/mocks/adjusts-phone.webp" width="756" height="1370" alt="Kedge between sets: set 2 dropped from 160 to 140 pounds after 8 of 12 reps"><img class="pop" src="/brand/app/mocks/adjusts-pop.webp" width="756" height="1370" alt=""></div>
+        <div class="shot" aria-hidden="true"><img data-src="/brand/app/mocks/form-phone.webp" width="756" height="1370" alt="Kedge form review: a score of 60 and one cue, press both arms up together"><img class="pop" data-src="/brand/app/mocks/form-pop.webp" width="756" height="1370" alt=""></div>
+        <div class="shot" aria-hidden="true"><img data-src="/brand/app/mocks/coach-phone.webp" width="756" height="1370" alt="Kedge coach chat: barbell lifts swapped for hotel gym ones from January 10 to 15"><img class="pop" data-src="/brand/app/mocks/coach-pop.webp" width="756" height="1370" alt=""></div>
+        <div class="shot" aria-hidden="true"><img data-src="/brand/app/mocks/photo-phone.webp" width="756" height="1370" alt="Kedge meal review: a photo of bananas logged as one banana, 105 calories"><img class="pop" data-src="/brand/app/mocks/photo-pop.webp" width="756" height="1370" alt=""></div>
+        <div class="shot" aria-hidden="true"><img data-src="/brand/app/mocks/progress-phone.webp" width="756" height="1370" alt="Kedge Progress page: a meet 64 days away with suggested attempts, and a body weight goal on pace"><img class="pop" data-src="/brand/app/mocks/progress-pop.webp" width="756" height="1370" alt=""></div>
+      </div>
+      <div class="ctl"><button class="pp" type="button" aria-label="Pause"><i></i></button><button class="d" type="button" aria-label="Adjusts every set" aria-current="true"><i></i></button><button class="d" type="button" aria-label="Checks your form"><i></i></button><button class="d" type="button" aria-label="Coaches in chat"><i></i></button><button class="d" type="button" aria-label="Logs food from a photo"><i></i></button><button class="d" type="button" aria-label="Tracks your goals"><i></i></button><span class="lab" id="lab">Adjusts every set</span></div>
+    </div></div>
 </div></section>
 
 <section class="sets"><div class="wrap">
   <h2>Real sets. Real scores.</h2>
   <p class="s">Film a set on your phone. Kedge scores it, even when you'd rather it didn't.</p>
   <ul class="reel">
-    <li><video muted loop playsinline preload="none" poster="/brand/clips/deadlift-765.jpg" data-src="/brand/clips/deadlift-765.mp4" aria-label="A 765 pound deadlift with a form score of 100"></video><p>765 lb deadlift<span>Form score 100. Nothing to fix.</span></p></li>
+    <li><video muted loop playsinline preload="none" poster="/brand/clips/deadlift-765.jpg" data-src="/brand/clips/deadlift-765.mp4" aria-label="A 765 pound deadlift with a form score of 100"></video><p>765 lb deadlift<span>Form score 100. Time to retire.</span></p></li>
     <li><video muted loop playsinline preload="none" poster="/brand/clips/bench-385.jpg?v=2" data-src="/brand/clips/bench-385.mp4?v=2" aria-label="A 385 pound bench press for 10 with a form score of 60"></video><p>385 lb bench × 10<span>Form score 60. Fix: press both arms up together.</span></p></li>
-    <li><video muted loop playsinline preload="none" poster="/brand/clips/deadlift-550.jpg" data-src="/brand/clips/deadlift-550.mp4" aria-label="A 550 pound deadlift at a powerlifting meet with a form score of 89"></video><p>550 lb meet deadlift<span>Form score 89.</span></p></li>
-    <li><video muted loop playsinline preload="none" poster="/brand/clips/squat-405.jpg" data-src="/brand/clips/squat-405.mp4" aria-label="A 405 pound squat with a form score of 74"></video><p>405 lb squat<span>Form score 74.</span></p></li>
+    <li><video muted loop playsinline preload="none" poster="/brand/clips/deadlift-550.jpg" data-src="/brand/clips/deadlift-550.mp4" aria-label="A 550 pound deadlift at a powerlifting meet with a form score of 89"></video><p>550 lb meet deadlift<span>Form score 89. Three white lights.</span></p></li>
+    <li><video muted loop playsinline preload="none" poster="/brand/clips/squat-405.jpg" data-src="/brand/clips/squat-405.mp4" aria-label="A 405 pound squat with a form score of 74"></video><p>405 lb squat<span>Form score 74. Leaned forward. Fix: chest up.</span></p></li>
   </ul>
 </div></section>
 
@@ -294,15 +309,28 @@ document.documentElement.classList.add("js");
 if (/[?&]h=f(&|$)/.test(location.search)) document.getElementById("headline").textContent = "Film one set. Get the one fix that matters.";
 (function () {
   var top = document.getElementById("top"), plate = document.querySelector(".plate"), still = matchMedia("(prefers-reduced-motion: reduce)").matches, tick = false;
-  function paint() { tick = false; var y = window.scrollY; top.classList.toggle("stuck", y > 8); if (!still && y < 1500) { var x = y * .38, r = plate.offsetWidth / 2; plate.style.setProperty("--x", x + "px"); plate.style.setProperty("--r", (x / r * 57.3 - 18) + "deg"); } }
+  function paint() { tick = false; var y = window.scrollY; top.classList.toggle("stuck", y > 8); if (!still && y < 1500) { var x = y * (innerWidth < 860 ? .15 : .38), r = plate.offsetWidth / 2; plate.style.setProperty("--x", x + "px"); plate.style.setProperty("--r", (x / r * 57.3 - 18) + "deg"); } }
   addEventListener("scroll", function () { if (!tick) { tick = true; requestAnimationFrame(paint); } }, { passive: true }); paint();
-  var shots = document.querySelectorAll(".shot"), vids = document.querySelectorAll(".reel video");
+  var shots = document.querySelectorAll(".feat .shot"), vids = document.querySelectorAll(".reel video");
   if (!("IntersectionObserver" in window)) { shots.forEach(function (s) { s.classList.add("in"); }); vids.forEach(function (v) { v.src = v.dataset.src; v.controls = true; }); return; }
   var a = new IntersectionObserver(function (es) { es.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add("in"); a.unobserve(e.target); } }); }, { threshold: .3 });
-  shots.forEach(function (s, i) { if (i) a.observe(s); else s.classList.add("in"); });
+  shots.forEach(function (s) { a.observe(s); });
   if (still) { vids.forEach(function (v) { v.src = v.dataset.src; v.controls = true; }); return; }
   var b = new IntersectionObserver(function (es) { es.forEach(function (e) { var v = e.target; if (e.isIntersecting) { if (!v.src) v.src = v.dataset.src; var p = v.play(); if (p) p.catch(function () { v.controls = true; }); } else v.pause(); }); }, { threshold: .35 });
   vids.forEach(function (v) { b.observe(v); });
+})();
+(function () {
+  var car = document.getElementById("car"), S = car.querySelectorAll(".shot"), D = car.querySelectorAll(".d"), pp = car.querySelector(".pp"), lab = document.getElementById("lab"), n = 0, timer = 0, seen = true;
+  var on = !matchMedia("(prefers-reduced-motion: reduce)").matches;
+  function load() { car.querySelectorAll("img[data-src]").forEach(function (i) { i.src = i.dataset.src; i.removeAttribute("data-src"); }); }
+  if (document.readyState === "complete") load(); else addEventListener("load", load);
+  function go(k) { n = (k + S.length) % S.length; load(); S.forEach(function (s, i) { s.classList.toggle("in", i === n); if (i === n) s.removeAttribute("aria-hidden"); else s.setAttribute("aria-hidden", "true"); }); D.forEach(function (d, i) { if (i === n) d.setAttribute("aria-current", "true"); else d.removeAttribute("aria-current"); }); lab.textContent = D[n].getAttribute("aria-label"); }
+  function run() { clearInterval(timer); if (on && seen) timer = setInterval(function () { go(n + 1); }, 4500); pp.classList.toggle("off", !on); pp.setAttribute("aria-label", on ? "Pause" : "Play"); }
+  D.forEach(function (d, i) { d.addEventListener("click", function () { go(i); on = false; run(); }); });
+  pp.addEventListener("click", function () { on = !on; if (on) go(n + 1); run(); });
+  var x0 = null, y0 = 0; car.addEventListener("touchstart", function (e) { x0 = e.touches[0].clientX; y0 = e.touches[0].clientY; }, { passive: true });
+  car.addEventListener("touchend", function (e) { if (x0 === null) return; var t = e.changedTouches[0], dx = t.clientX - x0; if (Math.abs(dx) > 40 && Math.abs(dx) > Math.abs(t.clientY - y0)) { go(n + (dx < 0 ? 1 : -1)); on = false; run(); } x0 = null; });
+  if ("IntersectionObserver" in window) new IntersectionObserver(function (es) { seen = es[0].isIntersecting; run(); }, { threshold: .1 }).observe(car); else run();
 })();
 // PREVIEW: entries aren't sent anywhere until Hunter approves the switch and the server records giveaway entries.
 document.querySelectorAll(".enter form").forEach(function (f) {
