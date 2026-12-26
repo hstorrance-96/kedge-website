@@ -197,10 +197,10 @@ function week(){
 }
 let MEMBERS=0;
 function members(){
-  const goal=MEMBERS<100?100:1000,pay=goal===100?'$1,000':'$10,000';
+  const STEPS=[[1000,'$10,000'],[10000,'$25,000'],[100000,'$50,000']],at=STEPS.findIndex(x=>MEMBERS<x[0]),i=at<0?2:at,goal=STEPS[i][0],pay=STEPS[i][1],nx=STEPS[i+1];
   document.getElementById('memTxt').textContent=MEMBERS.toLocaleString()+' of '+goal.toLocaleString();
   document.getElementById('memBar').style.width=Math.min(100,MEMBERS/goal*100)+'%';
-  document.getElementById('memNext').textContent=MEMBERS>=1000?'Both growth bonuses reached.':'Your '+pay+' bonus at '+goal.toLocaleString()+(goal===100?'; $10,000 more at 1,000.':'.');
+  document.getElementById('memNext').textContent=at<0?'All three growth bonuses reached.':'Your '+pay+' bonus at '+goal.toLocaleString()+(nx?'; '+nx[1]+' more at '+nx[0].toLocaleString()+'.':'.');
 }
 function rail(){
   const L=S.map((c,i)=>{const v=ans[c.n]&&ans[c.n].v;return [i,(c.kind==='deep'?'Deep ':'Quick ')+pos(c)+(v?' ✓':'')]}).concat(X.slice(0,-1).map((x,j)=>{const r=ans[x[0]];return [S.length+j,(x[0]==='fault'?'Lift cues':'Program review')+((x[0]==='fault'?faultDone():programDone())?' ✓':'')]}));
