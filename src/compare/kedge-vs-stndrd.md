@@ -83,4 +83,4 @@ Kedge logs your sets by voice or from your Apple Watch, so you aren't typing bet
 
 If your schedule is steady and you love bodybuilding, try STNDRD. If your last three programs died in week two because life got in the way, try the one that expects it.
 
-Kedge launches on the App Store in January 2027. Leave your email by December 31 and you're entered to win a free year. Everyone who enters gets the $99.99 founder price link.
+Kedge is on the App Store. Coach Pro starts with a 7-day free trial.
