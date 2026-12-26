@@ -31,6 +31,8 @@ Yes, though people who train more days tend to gain a bit more, mostly because t
 
 So a two-day lifter gives up some volume, not some special effect of being in the gym more often. You can get part of that back by making the two sessions a little longer.
 
+Can't manage a full two-day plan right now? Here's [the least you can lift and still get stronger](/guides/least-lifting-to-get-stronger/).
+
 ## How many sets do you need in a two-day week?
 
 At least 4 hard sets per muscle group per week, and that's a floor to stay above, not a target to stop at. That number comes from a [2021 review on time-efficient strength training](https://pmc.ncbi.nlm.nih.gov/articles/PMC8449772/), which recommends a minimum of 4 weekly sets per muscle group with weights you could lift about 6 to 15 times. The same review says weekly volume is more important than training frequency. For the most growth, the 2026 position stand points higher, to [about 10 or more sets per muscle a week](https://pmc.ncbi.nlm.nih.gov/articles/PMC12965823/).
