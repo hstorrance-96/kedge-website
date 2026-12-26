@@ -8,6 +8,7 @@ GIT=(git -c user.name="Hunter Torrance" -c user.email="info@kedge.fit")
 build() {
   python3 src/ambassadors/build.py >/dev/null
   python3 src/build.py
+  python3 src/thisishunter.py || echo "note: /thisishunter/ was not rebuilt, the last version stays up"
   KEDGE_TEMPLATE=template-v1.html KEDGE_OUT=v1/index.html python3 src/build.py >/dev/null
   KEDGE_TEMPLATE=template-v2.html KEDGE_OUT=v2/index.html python3 src/build.py >/dev/null
   python3 src/badges/build.py >/dev/null
