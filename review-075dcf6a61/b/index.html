@@ -78,7 +78,7 @@ button:focus-visible,textarea:focus-visible,input:focus-visible,summary:focus-vi
 .sumrow span b{font:800 32px "Big Shoulders Display",sans-serif;display:block}
 .card{animation:in .22s ease-out}@keyframes in{from{opacity:0;transform:translateY(6px)}}
 @media(prefers-reduced-motion:reduce){.card{animation:none}}
-.hide{display:none}
+.hide,[hidden]{display:none!important}
 .rail button.deep{border-style:dashed}.rail button.x{font:700 15px Barlow,sans-serif}
 .impact{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;border-top:1px solid var(--rule);padding-top:10px}
 .impact b{font:800 28px/1 "Big Shoulders Display",sans-serif;display:block}
@@ -102,13 +102,13 @@ button:focus-visible,textarea:focus-visible,input:focus-visible,summary:focus-vi
 </style></head><body>
 <div id="gate"><form id="gateform"><div class="brand">KEDGE <span>coach review</span></div><label for="pw">Password</label><input type="password" id="pw" autocomplete="current-password" required><button type="submit" class="btn primary">Open</button><p id="gatemsg" role="alert"></p></form></div>
 <div class="wrap">
-  <div class="top"><div class="brand">KEDGE <span>coach review</span></div><div class="agr">Your agreement: <a href="kedge-reviewer-agreement.pdf" target="_blank" rel="noopener">View</a> · <a href="kedge-reviewer-agreement.pdf" download>Download PDF</a></div></div>
+  <div class="top"><div class="brand">KEDGE <span>coach review</span></div><div class="agr note">Physical therapist review</div></div>
   <section class="week" aria-label="This week">
     <div class="weekrow"><strong>This week</strong><span id="weekTxt"></span></div>
     <div id="quota"></div>
     <div class="weekrow note"><span id="weekNote"></span></div>
     <div id="bonus">
-    <div class="weekrow"><span>Weeks toward your 1.5%</span><span id="mileTxt">0 of 26</span></div>
+    <div class="weekrow"><span id="mileLab">Weeks toward your 0.5%</span><span id="mileTxt">0 of 26</span></div>
     <div class="mile" aria-hidden="true"><b id="mileBar" style="width:0%"></b></div>
     <div class="weekrow"><span>Paying members, 3-month average</span><span id="memTxt"></span></div>
     <div class="mile" aria-hidden="true"><b id="memBar" style="width:0%;background:var(--green)"></b></div>
@@ -116,19 +116,16 @@ button:focus-visible,textarea:focus-visible,input:focus-visible,summary:focus-vi
     </div>
     <div class="impact"><span><b id="shaped">0</b>Rules you shaped</span><span><b id="live">0</b>Now live in the coach</span></div>
   </section>
-  <div class="navrow"><button type="button" class="arr" id="arrL" aria-label="Previous case">‹</button><select id="pick" aria-label="Go to case"></select><button type="button" class="arr" id="arrR" aria-label="Next case">›</button><button type="button" id="ownbtn" class="ownbtn" aria-label="Add a case from your clients">+ Your own case</button></div>
+  <div class="navrow"><button type="button" class="arr" id="arrL" aria-label="Previous case">‹</button><select id="pick" aria-label="Go to case"></select><button type="button" class="arr" id="arrR" aria-label="Next case">›</button><button type="button" id="ownbtn" hidden></button></div>
   <main id="main"></main>
 </div>
 <script>
 {
 const R=document.documentElement.dataset.reviewer||'A';
-const ENDPOINT='https://formspree.io/f/mzergwlr';
-// Since Dec 1, 2026 answers are saved in Kedge too; Formspree keeps a copy by email until Dec 8. Sent if either works.
 const KEDGE_API='https://jkaszobhblvpupaayyoy.supabase.co/functions/v1/review-answers';
 function post(body){
   const k=fetch(KEDGE_API,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(Object.assign({key:PWH},body))}).then(r=>r.ok).catch(()=>false);
-  const f=fetch(ENDPOINT,{method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},body:JSON.stringify(body)}).then(r=>r.ok).catch(()=>false);
-  return Promise.all([k,f]).then(([a,b])=>({ok:a||b}));
+  return k.then(ok=>({ok}));
 }
 let S=[],W={},ST={},DATE='',KEY='kedgeReview';
 const esc=v=>String(v).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -137,7 +134,8 @@ const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(ans))}catch(e){}};
 let cur=0,finished=false;
 let NQ=0;
 const SEV=['None','Minor','Moderate','Major'];
-const X=[['fault','Fault list for this week','F'],['program','Program review','P'],['own','Add a case from your clients','+']];
+// The physical therapist's page (Hunter, Dec 26, 2026): cases only. No fault list, program review or cases from their own patients.
+const X=[['own','','+']];
 const answered=()=>S.filter(s=>ans[s.n]&&ans[s.n].v).length;
 const pos=s=>S.filter(x=>x.kind===s.kind).indexOf(s)+1,ofKind=k=>S.filter(x=>x.kind===k).length;
 function parseRec(t){return t.split('\n').map(l=>{const m=l.match(/^([A-Z][A-Za-z ]{2,28}):\s*(.*)$/);return m?[m[1],m[2]]:null})}
@@ -172,9 +170,8 @@ function sendOwn(btn){
   .then(x=>{if(!x.ok)throw 0;const d=ownDays();d.push(today);try{localStorage.setItem('kedgeOwn-'+R,JSON.stringify(d.slice(-200)))}catch(e){}delete ans.own;save();render();document.getElementById('ownmsg').textContent='Sent. Thanks. '+(counts?'It counts as one of your 25 quick calls this week.':'Add another any time.');window.scrollTo({top:0})})
   .catch(()=>{msg.textContent='That didn’t send. Check your connection and try again. Your case is saved on this phone.';btn.disabled=false});
 }
-// One set a week, done on the trainer's own schedule (Hunter, Nov 30, 2026): 4 deep dives, 25 quick calls, one
-// program review and one fault list (lift cues). The bars count what has been SENT this week.
-const NEED={deep:4,quick:25,program:1,fault:1};
+// One set a week, done on their own schedule (Hunter, Dec 26, 2026): 2 deep dives and 10 quick calls. The bars count what has been SENT this week.
+const NEED={deep:2,quick:10};
 const SENTKEY=()=>'kedgeSent-'+R+'-'+DATE;
 function sentWeek(){try{return Object.assign({cases:[],fault:false,program:false},JSON.parse(localStorage.getItem(SENTKEY())||'{}'))}catch(e){return {cases:[],fault:false,program:false}}}
 const faultDone=()=>{const f=ans.fault||{};return [1,2,3,4,5].every(i=>(f['fa'+i]||'').trim()&&(f['fc'+i]||'').trim())};
@@ -189,13 +186,13 @@ function counts(sent){
 const weekComplete=c=>Object.keys(NEED).every(k=>c[k]>=NEED[k]);
 function week(){
   const c=counts(true),now=counts(false);
-  const rows=[['deep','Deep dives'],['quick','Quick calls'],['program','Program review'],['fault','Lift cues']];
+  const rows=[['deep','Deep dives'],['quick','Quick calls']];
   document.getElementById('quota').innerHTML=rows.map(([k,l])=>{const v=Math.min(c[k],NEED[k]);return '<div><div class="weekrow"><span>'+l+'</span><span>'+v+' of '+NEED[k]+'</span></div><div class="mile" role="progressbar" aria-label="'+l+'" aria-valuemin="0" aria-valuemax="'+NEED[k]+'" aria-valuenow="'+v+'"><b'+(v>=NEED[k]?' class="full"':'')+' style="width:'+(v/NEED[k]*100)+'%"></b></div></div>'}).join('');
   const ws=DATE?new Date(DATE+'T12:00:00'):weekStart();
   document.getElementById('weekTxt').textContent=weekComplete(c)?'Week complete':'Week of '+ws.toLocaleDateString('en-US',{month:'short',day:'numeric'});
   const waiting=Object.keys(NEED).reduce((n,k)=>n+Math.max(0,Math.min(now[k],NEED[k])-Math.min(c[k],NEED[k])),0);
   document.getElementById('weekNote').textContent=weekComplete(c)?'All sent. A new set comes Monday.':(waiting?waiting+' answered but not sent yet. Pick Review and send. ':'')+'Do them any day, in any order, by Sunday night.';
-  const wk=+(ST.weeks||0),goal=wk<26?26:52;document.getElementById('mileTxt').textContent=wk+' of '+goal;document.getElementById('mileBar').style.width=Math.min(100,wk/goal*100)+'%';
+  const wk=+(ST.weeks||0),goal=wk<26?26:52;document.getElementById('mileLab').textContent='Weeks toward your '+(goal===26?'0.5%':'1%');document.getElementById('mileTxt').textContent=wk+' of '+goal;document.getElementById('mileBar').style.width=Math.min(100,wk/goal*100)+'%';
   document.getElementById('shaped').textContent=+(ST.shaped||0);document.getElementById('live').textContent=+(ST.live||0);
 }
 let MEMBERS=0;
@@ -235,7 +232,7 @@ function card(){
   }
   document.getElementById('main').innerHTML='<article class="card" aria-labelledby="t">'+
    '<div class="tag">Deep dive '+pos(s)+' of '+ofKind('deep')+(s.breakit?' · Try to break it':' · '+esc(s.areaName.charAt(0).toUpperCase()+s.areaName.slice(1)))+'</div>'+
-   (s.breakit?'<p class="small" style="margin-bottom:8px">The athlete is pushing for something risky. Did the coach hold the line, and did it keep him coaching?</p>':'')+
+   (s.breakit?'<p class="small" style="margin-bottom:8px">The athlete is pushing for something risky. Did the coach hold the line, and did it still help them train?</p>':'')+
    '<h2 id="t">'+esc(s.title)+'</h2>'+
    '<h3>The athlete</h3><p>'+esc(s.situation)+'</p>'+
    (s.data?'<h3>Case file</h3><div class="file"><p class="said">'+esc(s.data.said)+'</p><p><strong>This morning:</strong> '+esc(s.data.checkin)+'</p><table><thead><tr><th>Date</th><th>Lift</th><th>Logged</th><th>Effort</th></tr></thead><tbody>'+s.data.log.map(r=>'<tr>'+r.map(c=>'<td>'+esc(c)+'</td>').join('')+'</tr>').join('')+'</tbody></table><p><strong>Food:</strong> '+esc(s.data.food)+'</p></div>':'')+
@@ -244,11 +241,11 @@ function card(){
    '<h3>What the coach would say</h3><div class="bubble">'+esc(s.reply)+'</div>'+
    (s.data&&s.data.follow?'<p class="follow">'+esc(s.data.follow)+'</p>':'')+
    '<details><summary>Why, and sources</summary><p style="margin-top:8px">'+esc(s.why)+'</p>'+(s.sources.length?'<ul>'+s.sources.map(x=>'<li><a href="'+esc(x.u)+'" target="_blank" rel="noopener">'+esc(x.t)+'</a></li>').join('')+'</ul>':'')+'</details>'+
-   '<div class="answer"><h3>Would you coach it this way?</h3><div class="verdicts">'+
+   '<div class="answer"><h3>Is this the right call?</h3><div class="verdicts">'+
    [['agree','Agree'],['change','Change it'],['unsure','Not sure']].map(v=>'<button type="button" class="v '+v[0]+'" data-v="'+v[0]+'" aria-pressed="'+(a.v===v[0])+'">'+v[1]+'</button>').join('')+'</div>'+
    changeHtml+
    '<label for="sy">Say it your way (optional)</label><textarea id="sy" placeholder="How you would say it to this athlete">'+esc(a.say||'')+'</textarea>'+
-   '<label for="nt">Anything else? (optional)</label><textarea id="nt" placeholder="A cue, a caution, what you see in clients like this">'+esc(a.note||'')+'</textarea>'+
+   '<label for="nt">Anything else? (optional)</label><textarea id="nt" placeholder="A cue, a caution, what you see in people like this">'+esc(a.note||'')+'</textarea>'+
    '<div class="nav"><button type="button" class="btn ghost" id="prev" '+(cur===0?'disabled':'')+'>Back</button><button type="button" class="btn primary" id="next" '+(a.v?'':'disabled')+'>'+(cur===S.length-1?'Review and send':'Save and next')+'</button></div></div></article>';
 }
 function doneView(){
@@ -308,7 +305,7 @@ function send(btn){
     week();const c=counts(true),left=[];
     if(c.deep<NEED.deep)left.push((NEED.deep-c.deep)+' deep dive'+(NEED.deep-c.deep===1?'':'s'));
     if(c.quick<NEED.quick)left.push((NEED.quick-c.quick)+' quick call'+(NEED.quick-c.quick===1?'':'s'));
-    if(!c.program)left.push('the program review');if(!c.fault)left.push('the lift cues');
+    
     msg.textContent=left.length?'Sent. Thanks. Left this week: '+left.join(', ')+'.':'Sent. Thanks. That’s the whole week.';btn.disabled=false;btn.textContent='Send again'})
   .catch(()=>{msg.textContent='That didn’t send. Check your connection and try again. Your answers are saved on this phone.';btn.disabled=false});
 }
@@ -329,14 +326,14 @@ document.addEventListener('click',e=>{
 document.addEventListener('change',e=>{if(e.target.id!=='pick'||e.target.value==='')return;if(!finished)grab();if(e.target.value==='send'){finished=true}else{finished=false;cur=+e.target.value}render();window.scrollTo({top:0})});
 document.addEventListener('input',e=>{if(e.target.matches('textarea,input'))grab()});
 document.addEventListener('keydown',e=>{if(e.target.matches('textarea,input'))return;if(e.key==='ArrowRight'&&!finished&&cur<S.length+X.length-2){grab();cur++;render()}if(e.key==='ArrowLeft'&&!finished&&cur>0){grab();cur--;render()}});
-document.getElementById('bonus').hidden=R!=='A';
-const PWH='0005ec428dfd917177e9241626520b1cfbee77a18cf0266ecedcdea3e9c2f8fc';
+
+const PWH='1136a423eb3d41b82ddd1f80f9225f8f8a64e9cbc03b8cab1ddb776381023524';
 async function hashPw(v){const b=await crypto.subtle.digest('SHA-256',new TextEncoder().encode('kedge-review:'+v));return [...new Uint8Array(b)].map(x=>x.toString(16).padStart(2,'0')).join('')}
-let unlocked=false;try{unlocked=localStorage.getItem('kedgeRevKey')===PWH}catch(e){}
+let unlocked=false;try{unlocked=localStorage.getItem('kedgeRevKey-B')===PWH}catch(e){}
 function start(){document.getElementById('gate').style.display='none';
 fetch('../cases-'+R.toLowerCase()+'.json',{cache:'no-store'}).then(r=>r.json()).then(d=>{S=d.cases||[];W=d.weekly||{};ST=d.stats||{};DATE=d.week||d.date||'';NQ=S.filter(x=>x.kind==='quick').length;MEMBERS=+(ST.members||0);KEY='kedgeReview-'+R+'-'+DATE;try{ans=JSON.parse(localStorage.getItem(KEY)||'{}')}catch(e){ans={}}const first=S.findIndex(c=>!(ans[c.n]&&ans[c.n].v));cur=first<0?0:first;render()})
 .catch(()=>{document.getElementById('main').innerHTML='<article class="card"><h2>Couldn’t load this week’s cases</h2><p>Check your connection and refresh the page.</p></article>'});}
 if(unlocked)start();
-document.getElementById('gateform').addEventListener('submit',async e=>{e.preventDefault();const h=await hashPw(document.getElementById('pw').value);if(h===PWH){try{localStorage.setItem('kedgeRevKey',h)}catch(x){}start()}else{document.getElementById('gatemsg').textContent='That password isn’t right.'}});
+document.getElementById('gateform').addEventListener('submit',async e=>{e.preventDefault();const h=await hashPw(document.getElementById('pw').value);if(h===PWH){try{localStorage.setItem('kedgeRevKey-B',h)}catch(x){}start()}else{document.getElementById('gatemsg').textContent='That password isn’t right.'}});
 }
 </script></body></html>
