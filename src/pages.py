@@ -297,7 +297,7 @@ def _live_compares(root):
     for f in sorted((root / "compare").glob("*.md")) if (root / "compare").exists() else []:
         meta, _ = _front(f.read_text())
         if meta.get("status") == "live" and not meta.get("roundup"):
-            out.append((meta.get("competitor") or f.stem.split("-vs-")[-1].replace("-", " ").title(), f"/compare/{f.stem}/", meta["description"]))
+            out.append((meta.get("competitor") or f.stem.split("-vs-")[-1].replace("-", " ").title().replace("Stndrd", "STNDRD"), f"/compare/{f.stem}/", meta["description"]))
     return out
 
 
@@ -492,7 +492,7 @@ def build(shell, root, fill, support_extra):
             src = '<div class="sources"><h2>Where these facts come from</h2><ul>' + "".join(
                 f'<li><a href="{html.escape(u, quote=True)}" rel="nofollow noopener">{html.escape(l)}</a></li>'
                 for l, u in meta["sources"]) + "</ul></div>"
-        rival = meta.get("competitor") or f.stem.split("-vs-")[-1].replace("-", " ").title()
+        rival = meta.get("competitor") or f.stem.split("-vs-")[-1].replace("-", " ").title().replace("Stndrd", "STNDRD")
         trail, trail_ld = crumbs([("Kedge", "/"), ("Compare apps", "/compare/"), (meta["crumb"] if meta.get("roundup") else f"Kedge vs {rival}", path)])
         body = (f'{trail}<h1>{html.escape(meta["title"])}</h1>\n'
                 f'<p class="meta">{_byline(meta)}</p>\n{body_html}\n'
