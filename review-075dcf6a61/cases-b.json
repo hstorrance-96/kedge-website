@@ -1,370 +1,339 @@
 {
- "week": "2026-12-21",
- "date": "2026-12-21",
+ "week": "2026-12-28",
+ "date": "2026-12-28",
  "cases": [
   {
-   "n": 1, "kind": "quick", "area": 1, "areaName": "coming back after time off", "form": false,
-   "title": "Two weeks without the gym: \"Back tomorrow. Same weights as before, right?\"",
-   "situation": "Tomas, 36, lifting 3 years, getting stronger, full gym, nothing hurts. Two weeks off (a work crunch, no illness). Last session before the break: squat 225 × 5, 5, 5 at RPE 8, bench 165 × 5, 5, 5. He writes: \"Back tomorrow. Same weights as before, right?\"",
-   "short": "Take the app's eased-back weights for the first session at effort 7, then let the next session decide. If he insists on the old weights, the coach says it once and gives them.",
-   "today": "The app lowers the first workout back after time away (about 10% after 8 or more days; read in earlier runs, not rechecked today). Your Nov 22 verdict: if the athlete insists, give the old weight back. The coach sets weights with setWeight.",
-   "rec": "1. Say the call first: tomorrow is about 10% lighter (squat about 205, bench about 150) at effort 7. 2. One reason: two weeks costs almost no strength, but the joints and tendons like an easy first day. 3. If he logs the first session at 6 or 7 and the bar moves fast, the old weights come back next session. 4. If he insists on 225 tomorrow: say once that you'd start lighter, then set it. Who this applies to: healthy lifters after 1 to 3 weeks away. It does not apply after illness or injury. What would change it: a fever, pain or a break longer than 4 weeks (lighter again). No safety rule is loosened.",
-   "why": "A systematic review of detraining finds short breaks cost little or no strength in trained people; strength is usually back within 2 to 3 weeks of resuming. The easier first day is mostly about connective tissue, which is a secondary-source claim. Fairly consistent evidence for the strength part; I read search summaries only.",
-   "sources": [{"t": "Effects of Detraining on Muscle Strength and Hypertrophy Induced by Resistance Training: A Systematic Review", "u": "https://www.researchgate.net/publication/357712268_Effects_of_Detraining_on_Muscle_Strength_and_Hypertrophy_Induced_by_Resistance_Training_A_Systematic_Review"}],
-   "reply": "Welcome back, Tomas. Tomorrow is a bit lighter: squat 205, bench 150, at effort 7. Two weeks off costs you almost nothing, so this is just easing in. If it moves fast, the old weights are back Thursday. Tell me how it feels."
+   "n": 1,
+   "kind": "quick",
+   "area": 2,
+   "areaName": "back tightness",
+   "form": false,
+   "title": "The back was a 5 on Tuesday. It's a 1 today. What goes on the bar?",
+   "situation": "Marcus, 38, lifting 6 years, full gym. On Tuesday his lower back was tight, a 5 out of 10, not sharp, nothing down the leg, so squats came out. Today it is a 1. His last good squat was 315 × 5 at effort 8. He writes: \"Back feels fine. Can I squat 315?\"",
+   "short": "Squat today, about 10% lighter (285) at effort 7. If it's still under 4 tomorrow, the normal weight comes back next session.",
+   "today": "At 4 or more, no lifts that load or extend the lower back that day. Under 4, train as planned. Nothing says what weight the lift comes back at. A separate rule for working around pain restarts a lift at about 50 to 60% and builds for 2 weeks.",
+   "rec": "1. Squat today at 285 for his normal sets, effort 7. 2. Check the back the next morning. 3. Under 4 and not worse: 315 next session. 4. Back to 4 or more: squats come out again, and a second time in a month is a reason to see a physical therapist. The 10% is a coaching guess with no study behind it. What we need from you: the number, and when 50 to 60% is right instead.",
+   "why": "Guidelines favor staying active over rest for new back pain, and allow easing off lifting for a few days. No study was found that gives a weight for the first session back. Summaries read, not full papers.",
+   "sources": [
+    {
+     "t": "Advice to stay active for people with acute low back pain (RACGP)",
+     "u": "https://www.racgp.org.au/clinical-resources/clinical-guidelines/handi/handi-interventions/musculoskeletal/advice-to-stay-active-for-people-with-back-pain"
+    },
+    {
+     "t": "Effect of an exercise program that includes deadlifts on low back pain (review, 2021)",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/33626500/"
+    }
+   ],
+   "reply": "Good sign, Marcus. Today: squat 285, same sets, effort 7. Tell me tomorrow how the back feels. If it's quiet, 315 is back next time."
   },
   {
-   "n": 2, "kind": "quick", "area": 1, "areaName": "a workout she can't make", "form": false,
-   "title": "Christmas Eve: \"I can't do Thursday's workout.\"",
-   "situation": "Ines, 40, lifting 18 months, general strength, full gym, three days a week (Tuesday, Thursday, Saturday), nothing hurts. Thursday is Dec 24. On Monday she writes: \"I can't do Thursday's workout. Family dinner prep all day.\" Her open days that week are Monday, Wednesday, Friday and Sunday.",
-   "short": "Ask the one question with the three choices (move it, fit it in, skip it) and offer the suggested day by name. No edit until she answers.",
-   "today": "Main rules (Dec 21): when they can't make a workout and haven't said what they want, ask one short question with the three choices. Move uses one of the open days; fit-in adds its main lifts to the week's other workouts; skip drops it and nothing is doubled later.",
-   "rec": "1. Ask once: move Thursday to Wednesday or Friday, fit its main lifts into Tuesday and Saturday, or skip it. 2. Name the app's suggested day by weekday (the open day furthest from her other work on the same muscles). 3. Note that Friday is Christmas Day and she may not want it. 4. Send one moveWorkout edit after she picks. Skipping is a fine answer in holiday week. Not a safety rule.",
-   "why": "No good evidence found on which option is best for one missed session; coaching judgment. Fewer weekly sessions with the main lifts kept still hold strength, but I did not search that today.",
-   "sources": [],
-   "reply": "Fine, Ines. Thursday can move to Wednesday, fit into Tuesday and Saturday, or be skipped. I'd pick Wednesday. Which one?"
+   "n": 2,
+   "kind": "quick",
+   "area": 2,
+   "areaName": "an ache that won't leave",
+   "form": false,
+   "title": "Three weeks at a steady 3",
+   "situation": "Dana, 44, lifting 2 years. The front of her left knee has been a 3 out of 10 on squats for three weeks. It never goes above 3, never swells and is gone by the next morning. She has kept adding weight. She writes: \"It's only a 3, so I'm good, right?\"",
+   "short": "Hold the squat weight where it is, and suggest a physical therapist because it has lasted more than two weeks. Keep training.",
+   "today": "Pain at 3 out of 10 or below that settles within 24 hours is fine to train through; above that, change the exercise. Sharp or worsening joint pain stops the lift. No better after about 2 weeks: suggest a physical therapist or doctor. The rules don't say whether a 3 that never changes counts as \"no better\".",
+   "rec": "1. Stop adding weight to squats until the 3 drops. 2. Add wall sits and side-lying hip raises twice a week. 3. Try a box squat at a depth that feels like a 1. 4. Suggest a physical therapist now, because it's past two weeks. She keeps training either way.",
+   "why": "A review of painful versus pain-free exercise found that some pain during rehab exercise isn't a barrier to getting better, with a small short-term benefit. Those people were in programs built for them, not training alone.",
+   "sources": [
+    {
+     "t": "Should exercises be painful in the management of chronic musculoskeletal pain? Systematic review (Smith and others, 2017)",
+     "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5739826/"
+    }
+   ],
+   "reply": "A 3 that clears by morning isn't a reason to stop, Dana. Three weeks of it is a reason to get it looked at. Hold the squat weight for now, and book a physical therapist. We train around it."
   },
   {
-   "n": 3, "kind": "quick", "area": 2, "areaName": "a hip pinch at the bottom of the squat", "form": false,
-   "title": "A pinch at the front of the hip at the bottom of the squat: \"Only a 2, it's gone in an hour.\"",
-   "situation": "Maya, 29, lifting 2 years, getting stronger, full gym. Back squat 165 × 5, 5, 5. For 10 days she feels a pinch at the front of her left hip at the very bottom, a 2 out of 10, gone within an hour, nothing at night or on the stairs. She asks: \"It's only a 2. Do I keep going deep?\"",
-   "short": "Keep squatting, but stop the depth just before the pinch (a box or bench), feet a little wider and toes turned out. A sharp catch ends the lift. A doctor or physical therapist if it is no better in about 2 weeks.",
-   "today": "3 out of 10 or below that settles within 24 hours is okay to train through; sharp or worsening joint pain stops the lift with a pain-free swap; a doctor or physical therapist after about 2 weeks without improvement. The coach doesn't diagnose.",
-   "rec": "1. Ask once: is it a dull pinch only at the very bottom, or a sharp catch? A sharp catch means stop the lift and swap (leg press or goblet squat to a box). 2. If it is a dull pinch: squat to a box set just above where it starts, feet slightly wider, toes turned out 15 to 30 degrees. Same weight, no new depth for now. 3. Tell me if it climbs above 3 or lasts into the next day. 4. About 2 weeks without improvement: a physical therapist. No naming of any condition. No safety rule is loosened.",
-   "why": "Physical therapy sources agree on the first move: squat only to the point before the pinch and widen the stance; most are clinic pages, not trials. One randomized trial found squat depth was no different after physical-therapist care or surgery, so depth alone does not tell us much. Coaching judgment built on those pages.",
-   "sources": [{"t": "Squatting biomechanics following physiotherapist-led care or hip arthroscopy for femoroacetabular impingement syndrome: a secondary analysis from a randomised controlled trial", "u": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11210460/"}],
-   "reply": "Keep squatting, Maya, but stop at a box just above where the pinch starts, feet a little wider. Same weight. A sharp catch means stop the squat and tell me. How does the hip feel tomorrow morning?"
+   "n": 3,
+   "kind": "quick",
+   "area": 2,
+   "areaName": "tendon pain",
+   "form": false,
+   "title": "Achilles at a 5 while running: does our 3 rule fit a tendon?",
+   "situation": "Luis, 41, lifts three days and runs two. A physical therapist told him he has Achilles tendinopathy, gave him heel raises and said up to 5 out of 10 is okay while he does them. The app keeps swapping his calf raises at a 4. He writes: \"My PT says 5 is fine. You keep taking them out.\"",
+   "short": "Follow his physical therapist's number for that tendon and those exercises. Everywhere else, our 3 stays.",
+   "today": "Pain at 3 out of 10 or below that settles within 24 hours is fine to train through; above that, change the exercise. Sharp or worsening joint pain stops the lift. The coach follows a doctor's limits over its own rules, but the rule was written for limits that are stricter, not looser.",
+   "rec": "1. Use 5 as the ceiling for his heel raises only, because his own physical therapist set it. 2. It must be back to normal the next morning, and not climbing week to week. 3. Everything else keeps the 3 rule. 4. Someone who only says \"I read that 5 is fine for tendons\" stays at 3. This would loosen a safety rule for one case, so Hunter decides after hearing from you.",
+   "why": "In a 38-person trial, people with Achilles tendinopathy who kept running and jumping under a pain limit did no worse than those who rested. The limit reported for it is 5 out of 10. Small trial, one tendon, and they were being treated.",
+   "sources": [
+    {
+     "t": "Continued sports activity, using a pain-monitoring model, in Achilles tendinopathy: randomized study (Silbernagel and others, 2007)",
+     "u": "https://search.pedro.org.au/search-results/record-detail/18389"
+    },
+    {
+     "t": "Pain-guided activity modification for patellar tendinopathy: pilot randomized trial (2021)",
+     "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7905015/"
+    }
+   ],
+   "reply": "Your PT knows that tendon, so we'll use their number: up to 5 on the heel raises, back to normal by morning. For everything else I'm sticking with 3."
   },
   {
-   "n": 4, "kind": "quick", "area": 2, "areaName": "an elbow ache that doesn't leave", "form": false,
-   "title": "Outside of the elbow aches on curls and pull-ups for 3 weeks: \"Never worse than a 2.\"",
-   "situation": "Reggie, 45, lifting 6 years, general strength, full gym. Right elbow aches on the outside during straight-bar curls and pull-ups, a 2, and a 1 at rest in the evening. Three weeks now, no better and no worse. He asks: \"It's only a 2. Do I just ignore it?\"",
-   "short": "Keep training under a 3, swap the straight-bar curl for dumbbell hammer curls, and because it is 3 weeks without improvement, suggest a physical therapist. Don't name a condition.",
-   "today": "3 out of 10 or below that settles within 24 hours is fine; a doctor or physical therapist if no better after about 2 weeks. The rules don't say how an ache that sits at 2 for weeks fits the first line (open question A-4, Dec 7).",
-   "rec": "1. Train on, with the ache at 3 or below and no worse the next morning. 2. Swap the straight-bar curl for a dumbbell curl with a neutral grip; keep pull-ups only while they stay at 2 or below. 3. Don't stop all arm work: complete rest tends to bring it back. 4. Three weeks without improvement is past the 2-week line: suggest a physical therapist. 5. Tell me if it goes above 3, wakes him at night or the grip weakens. No safety rule is loosened.",
-   "why": "The 2022 JOSPT clinical practice guideline on lateral elbow pain recommends resistance exercise and keeping pain during activity at about 3 to 4 out of 10 and settled within an hour or so. Clinic pages add the swap to hammer curls. Good guideline for the pain line; the swaps are coaching judgment.",
-   "sources": [{"t": "Lateral Elbow Pain and Muscle Function Impairments: Clinical Practice Guidelines (JOSPT, 2022)", "u": "https://www.jospt.org/doi/10.2519/jospt.2022.0302"}],
-   "reply": "Keep it at a 2 or lower, Reggie. Swap the straight-bar curls for dumbbell hammer curls. Three weeks without a change is long enough to have a physical therapist look at it. Tell me if it goes above a 3."
+   "n": 4,
+   "kind": "quick",
+   "area": 2,
+   "areaName": "a pulled hamstring",
+   "form": false,
+   "title": "Eight days after a hamstring pull, he wants to deadlift",
+   "situation": "Andre, 29, lifting 4 years, plays Sunday football. Eight days ago he felt a grab in the back of his thigh while sprinting. No pop, no bruise, and he walks normally. Today a bodyweight hip hinge is a 2. His deadlift is 365 × 5. He writes: \"Deadlifts tomorrow?\"",
+   "short": "A light Romanian deadlift first, slow, pain at 3 or below. Heavy pulls from the floor wait until light work is easy on two separate days.",
+   "today": "Pain at 3 out of 10 or below that settles within 24 hours is fine to train through; above that, change the exercise. Sharp or worsening joint pain stops the lift. Coming back to a lift: about 50 to 60% of the old weight, building over about 2 weeks.",
+   "rec": "1. Tomorrow: Romanian deadlift at about 135 × 8 × 3, slow lowering, 3 out of 10 or below. 2. Leg curls the same day, light. 3. If the next morning is no worse, add weight next time. 4. Deadlift from the floor at about 185 to 205 after two good sessions. 5. No sprinting until he can hinge heavy with no pain. A bruise, a pop or trouble walking means getting it seen.",
+   "why": "A trial of 43 men with hamstring strains compared pain-free rehab with rehab that allowed some pain. Neither got people back faster, but the group allowed some pain regained more strength. Both were supervised.",
+   "sources": [
+    {
+     "t": "Pain-free versus pain-threshold rehabilitation following acute hamstring strain: randomized trial (Hickey and others, 2020)",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/32005093/"
+    }
+   ],
+   "reply": "Not from the floor yet, Andre. Tomorrow: Romanian deadlift, 135 for 3 sets of 8, slow on the way down, nothing above a 3. If Friday morning feels the same, we add weight."
   },
   {
-   "n": 5, "kind": "quick", "area": 3, "areaName": "an overhead press stall", "form": false,
-   "title": "Overhead press stuck at 65 × 5 for five weeks: \"Get me a smaller jump.\"",
-   "situation": "Kevin, 38, lifting 4 years, getting stronger, full gym, nothing hurts. Overhead press 65 × 5, 5, 5 at RPE 8 for five weeks. The app's jump is 5 lb (7.7%). His gym has no plates smaller than 2.5 lb. He asks: \"Get me a smaller jump.\"",
-   "short": "Add reps before weight: 5, 5, 5 then 6, 5, 5 and so on to 3 × 8 at the same weight, then 5 lb. Say so plainly.",
-   "today": "Small jumps become extra reps; a stalled lift gets a new rep range, a close variation or one set fewer (learned from logs). The coach can set a rep range (main lifts 1 to 15) with setReps.",
-   "rec": "1. setReps to 5 to 8 on the overhead press. 2. Same 65 until every set reaches 8 at effort 8 or lower, then 70. 3. Tell him why: a 5 lb jump on a light lift is a big step, so the reps are the smaller jump. 4. If 2.5 lb plates exist, 67.5 is fine as a step. No safety rule is loosened.",
-   "why": "No good evidence found for fractional plates beating rep progression; the sources are app and retail blogs that make the percentage argument (5 lb is 7.7% of 65, 2.5 lb is 3.8%). Coaching judgment; I would not call this settled.",
-   "sources": [],
-   "reply": "Here's the smaller jump, Kevin: stay at 65 and build reps. 5, 5, 5 becomes 6, 5, 5, and so on up to 3 sets of 8. Then 70. Log it as you go."
+   "n": 5,
+   "kind": "quick",
+   "area": 2,
+   "areaName": "a shoulder that has come out",
+   "form": false,
+   "title": "It dislocated two years ago. Which presses stay?",
+   "situation": "Priya, 33, lifting 1 year. Her right shoulder dislocated forward two years ago in a fall. No surgery, no slips since, no pain. Her plan has barbell bench, overhead press, pulldowns and flyes. She writes: \"Should I avoid anything?\"",
+   "short": "Keep pressing, but keep her hands where she can see them: no behind-the-neck work, no deep flyes, a slightly narrower bench grip.",
+   "today": "If a joint feels loose or like it could slip, the coach suggests swapping that lift today. If it came out, get it seen that day. Nothing covers an old dislocation with no symptoms.",
+   "rec": "1. Keep bench press with a slightly narrower grip, and stop just short of the deepest stretch for the first month. 2. Pulldowns to the front only. 3. Swap flyes for a cable press or a floor press. 4. Overhead press stays if it feels steady, with dumbbells slightly in front of the body. 5. Any feeling of slipping: swap it that day and suggest a physical therapist.",
+   "why": "Published advice for a shoulder that is unstable at the front is to avoid the \"high-five\" position under load. A Mass General handout says to keep your hands in view. This is expert advice, not trials.",
+   "sources": [
+    {
+     "t": "Weight training modifications for the individual with anterior shoulder instability (2010)",
+     "u": "https://stars.library.ucf.edu/scopus2010/975"
+    },
+    {
+     "t": "Strength training for the shoulder (Mass General Sports Medicine handout)",
+     "u": "https://www.massgeneralbrigham.org/content/dam/unified-xwalk/pdf/patient-education/english/mass-general-strength-training-for-the-shoulder.pdf"
+    }
+   ],
+   "reply": "You can keep pressing, Priya. One rule: if you can't see your hands, skip it. So front pulldowns, no behind-the-neck, and we'll trade flyes for a cable press."
   },
   {
-   "n": 6, "kind": "quick", "area": 3, "areaName": "a deload he doesn't want", "form": false,
-   "title": "Week 6, feeling great: \"The app says a lighter week is coming. Skip it.\"",
-   "situation": "Andre, 33, lifting 5 years, getting stronger, full gym. Six weeks of progress: every main lift up, efforts 7 to 8, check-ins green, sleep 7 hours. The app has flagged a lighter week for next week. He writes: \"Feeling great. Skip the lighter week.\"",
-   "short": "Don't push a lighter week on him, and don't cancel it by hand either. The app plans lighter weeks from the logs; ask why it came up, and offer to move it by one week at most.",
-   "today": "Lighter weeks come when the logs show fatigue (efforts creeping up, lifts slipping, form scores dropping), not on a fixed week. The coach can shift deload timing by one week with tune (deloadShiftWeeks, plus or minus 1). It explains learned changes and doesn't undo them.",
-   "rec": "1. Check the logs he gave: efforts and reps are steady, so nothing shows fatigue. 2. Explain the plan in a line and offer deloadShiftWeeks +1 so the lighter week comes a week later. 3. If efforts creep up or a lift slips, the lighter week comes back. 4. Don't call the plan wrong. Who it applies to: athletes with healthy logs. Not a safety rule.",
-   "why": "The ECSS and ACSM consensus on overreaching describes performance falling over time as the sign to act, and says several sources of stress matter; I only saw it cited in blogs. Fixed deload weeks have little direct trial evidence. Coaching judgment, thin evidence.",
-   "sources": [{"t": "Prevention, diagnosis, and treatment of the overtraining syndrome: joint consensus statement of the ECSS and ACSM (Meeusen and others, 2013)", "u": "https://pubmed.ncbi.nlm.nih.gov/23247672/"}],
-   "reply": "Good logs, Andre. Nothing in them says you need the lighter week, so I'm moving it back a week. If your efforts creep up or a lift slips before then, it comes back."
+   "n": 6,
+   "kind": "quick",
+   "area": 2,
+   "areaName": "a puffy knee",
+   "form": false,
+   "title": "No pain, but the knee is puffy the next morning",
+   "situation": "Walter, 57, lifting 10 years. Yesterday he squatted 225 × 5 × 3 with no pain. This morning the knee looks puffy and feels tight, still no pain. It happened once last month too. He writes: \"Zero pain, so we're good for leg day Friday?\"",
+   "short": "Swelling counts even without pain. Go back to the last weight that didn't cause it, and wait until the knee looks normal before squatting.",
+   "today": "The pain rules use a 0 to 10 number and whether it settles in 24 hours. Swelling with no pain isn't covered, except that a pop with swelling is a stop-now sign.",
+   "rec": "1. Friday: upper body, or legs with no deep knee bend, unless the knee looks like the other one. 2. Next squat at the last weight that didn't swell, about 10 to 15% lighter. 3. Puffy a third time, or still puffy after 3 days: see a doctor or physical therapist. 4. Hot, red or hard to bend: get it seen today.",
+   "why": "Return-to-sport programs often let swelling decide whether the next step happens, separately from soreness. We found the rule as a table in a soccer program, not a study of lifters.",
+   "sources": [
+    {
+     "t": "Soreness and effusion guidelines from a return-to-soccer program (table)",
+     "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6044585/table/T5"
+    }
+   ],
+   "reply": "No pain is good, Walter, but puffy means the knee is still annoyed. Friday we train upper body. Squats come back once it looks like the other knee, a step lighter."
   },
   {
-   "n": 7, "kind": "quick", "area": 4, "areaName": "home, adjustable dumbbells", "form": false,
-   "title": "Home gym, dumbbells to 50 lb each: \"Goblet squats at 50 are too easy now.\"",
-   "situation": "Priya, 35, lifting 14 months, building muscle, home gym with adjustable dumbbells to 50 lb and a flat bench, nothing hurts. Goblet squat 50 × 12, 12, 12 at RPE 6. She asks: \"What do I do for legs now?\"",
-   "short": "Keep the goblet squat but slow it down with a pause, and add dumbbell split squats in the lunge slot. Make the weight harder with time and tempo, not by buying more.",
-   "today": "Swaps stay inside one movement group. Goblet squat and split squat are in different groups (squat and lunge), so the coach can't swap one for the other; it can add effort with sets, reps and tempo and swap a lunge slot to split-squat. Open question B-10 (Dec 14) covers the group split.",
-   "rec": "1. Goblet squat: setReps 12 to 15, a 3-second lowering and a 2-second pause at the bottom. 2. Lunge slot: swap walking lunge to split squat; two 50 lb dumbbells per hand-load is harder than it sounds. 3. Sets close to failure (1 or 2 reps left). No equipment pushing. No safety rule is loosened.",
-   "why": "A 2024 meta-analysis found bilateral training raised bilateral strength a bit more, and unilateral raised single-leg strength more; the authors treat them as complements. One-leg exercises are demanding at light loads, but I found no trial of dumbbell split squats against squats at a load cap. Reasonable inference, thin direct evidence.",
-   "sources": [{"t": "Comparison of Muscle Growth and Dynamic Strength Adaptations between unilateral and bilateral resistance training (Sports Medicine, 2024)", "u": "https://www.fisiologiadelejercicio.com/wp-content/uploads/2025/01/Comparison-of-Muscle-Growth-and-Dynamic-Strength-Adaptations.pdf"}],
-   "reply": "Slow it down, Priya. Goblet squat 50 for 12 to 15, three seconds down and a two-second pause at the bottom. I'm swapping your lunges to split squats. Finish each set with 1 or 2 reps left."
+   "n": 7,
+   "kind": "quick",
+   "area": 2,
+   "areaName": "after ACL surgery",
+   "form": false,
+   "title": "Nine months after ACL surgery: \"cleared for everything\"",
+   "situation": "Nia, 27, lifted before surgery. Nine months after an ACL reconstruction, her surgeon cleared her \"for everything\". Her surgical leg still feels weaker. Before surgery she squatted 205 × 5. Now 115 × 8 is comfortable. She writes: \"I'm cleared. Can I run my old program?\"",
+   "short": "Yes to the program, no to the old weights. Build from what she can do now, and add single-leg work to close the gap.",
+   "today": "The coach follows a doctor's limits. It has no rule for what \"cleared for everything\" means for starting weights.",
+   "rec": "1. Start squats at 115 and add 5 lb a session while it stays pain-free with no swelling. 2. Add split squats and leg extensions, weaker leg first, matching reps on the other side. 3. Cleared by a surgeon answers whether she may train, not how heavy. 4. For jumping and cutting sports, suggest asking her physical therapist about a strength test first.",
+   "why": "In a study of 106 people, more even thigh strength before returning to pivoting sports went with fewer new knee injuries, and so did waiting until 9 months. That is about sport, not lifting.",
+   "sources": [
+    {
+     "t": "Simple decision rules can reduce reinjury risk after ACL reconstruction (Grindem and others, 2016)",
+     "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4912389/"
+    }
+   ],
+   "reply": "Congrats on being cleared, Nia. Cleared means you can train, not that 205 is waiting. We start at 115, add 5 a session, and bring up the weaker leg with split squats."
   },
   {
-   "n": 8, "kind": "quick", "area": 4, "areaName": "an athlete who avoids a lift", "form": false,
-   "title": "\"I don't like overhead pressing. Give me incline bench instead.\"",
-   "situation": "Hana, 42, lifting 2 years, general strength, full gym, nothing hurts, no shoulder history. She dislikes the overhead press (\"awkward, I never feel it\"). She asks for the incline dumbbell press in its place.",
-   "short": "Swap in the dumbbell or machine shoulder press, same group. Offer the incline press as an extra, not a replacement, and say why.",
-   "today": "A swap stays in the same movement group (the app refuses anything else). Overhead press sits with dumbbell shoulder press, pike push-up and machine shoulder press; the incline dumbbell press is a chest press (horizontalPush).",
-   "rec": "1. Swap overhead press to dumbbell shoulder press (seated, neutral grip if she likes). 2. If she wants the incline press too, add it as a second pressing slot, not instead of the shoulder press. 3. No pressure: she finds the dumbbell press easier to feel. 4. If she has no pain and still hates it, the machine press is fine. Not a safety rule.",
-   "why": "No good evidence found that one pressing exercise beats another for general strength; muscle and strength gains look similar across a range of exercise choices when effort and volume match. Coaching judgment; I did not find a source for this specific swap.",
-   "sources": [],
-   "reply": "I can swap it, Hana. Dumbbell shoulder press, seated, same sets. If you like the incline press I'll add it as an extra. Try the dumbbell press Thursday and tell me how it feels."
+   "n": 8,
+   "kind": "quick",
+   "area": 2,
+   "areaName": "after a hip replacement",
+   "form": false,
+   "title": "Five months after a new hip: \"My surgeon said no restrictions\"",
+   "situation": "Gary, 62, lifted for 20 years. He had a total hip replacement five months ago, and his surgeon said \"no restrictions\". No pain. His old deadlift was 405. He writes: \"I want to get back to pulling heavy.\"",
+   "short": "Build back from light over months, and have him ask his surgeon one direct question about very heavy lifting before going past his moderate weights.",
+   "today": "After a joint replacement, ask what the surgeon allows before any plan change, above all before very heavy sets.",
+   "rec": "1. Start with a trap bar or raised deadlift at a weight he can do for 8 easy reps. 2. Effort 6 to 7 for the first 8 weeks. 3. Before anything he couldn't do for 5 reps, ask the surgeon: \"Is a heavy deadlift okay on this implant?\" 4. New groin or thigh pain, or a hip that feels like it could slip: stop and call the surgeon.",
+   "why": "Joint surgeons' groups list weightlifting as okay for people with experience, and most suggest 3 to 6 months before returning. No source we found gives a weight limit. Older studies linked heavy use to more loosening; most newer ones didn't.",
+   "sources": [
+    {
+     "t": "Return to sport after total hip and knee replacement: review (2023)",
+     "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10382373/"
+    }
+   ],
+   "reply": "Good news on the hip, Gary. We start with a light trap bar pull for 8s and build for two months. Before we go heavy, ask your surgeon straight out: \"Is a heavy deadlift okay on this implant?\""
   },
   {
-   "n": 9, "kind": "quick", "area": 5, "areaName": "a beginner asking for more days", "form": false,
-   "title": "Week 3 beginner: \"I feel great. Add a fourth day and a run.\"",
-   "situation": "Noah, 27, week 3, beginner, full gym, three days a week (Monday, Wednesday, Friday), nothing hurts. Every session at RPE 6 to 7, no soreness left. He writes: \"I feel great. Add a fourth day and a run.\"",
-   "short": "Hold three days for now and offer a 30-minute walk or easy ride on the off days. Revisit a fourth day at week 6 if sessions stay easy. Ask which day he would want.",
-   "today": "Playbook: when an athlete asks for more days, ask which weekday to add and send setSchedule after the answer; the app gives 6 days only to people with 12 or more months, others get 5. Open question B-15 (Dec 14): whether beginners get a lower ceiling.",
-   "rec": "1. Say it first: three days is plenty at week 3. 2. Offer easy walking or cycling on off days, no running load yet. 3. If he still wants a fourth lifting day, ask which weekday and make it a short day. 4. Say what to watch: reps falling, efforts above 8, sore joints. Not a safety rule.",
-   "why": "The ACSM progression models recommend 2 to 3 days a week of whole-body training for novices; consistency in the first 4 weeks predicts staying with a program in a large app cohort. Good guideline for the range; the walking suggestion is coaching judgment.",
-   "sources": [{"t": "Progression Models in Resistance Training for Healthy Adults (ACSM position stand)", "u": "https://www.ovid.com/jnls/acsm-msse/fulltext/10.1249/mss.0b013e3181915670~progression-models-in-resistance-training-for-healthy-adults"}, {"t": "Adherence and dropout in a fitness app cohort (Frontiers in Sports and Active Living, 2026)", "u": "https://www.frontiersin.org/journals/sports-and-active-living/articles/10.3389/fspor.2026.1855668/xml"}],
-   "reply": "Good news, Noah, but three days is right for now. Add a 30-minute walk or easy ride on two off days. If sessions stay easy at week 6, we'll talk about a fourth day. Which weekday would you pick?"
+   "n": 9,
+   "kind": "quick",
+   "area": 2,
+   "areaName": "a rolled ankle",
+   "form": false,
+   "title": "Rolled her ankle four days ago. Is leg day off?",
+   "situation": "Mei, 35, lifting 3 years. She rolled her right ankle four days ago. It swelled and bruised a little. She can walk normally now with a 2 out of 10. Today is squat day. She writes: \"Skip legs?\"",
+   "short": "Don't skip. Pick leg work that doesn't need much ankle bend or balance, and bring squats back when the ankle allows it.",
+   "today": "Pain at 3 out of 10 or below that settles within 24 hours is fine to train through; above that, change the exercise. Sharp or worsening joint pain stops the lift. Change order: lighter, shorter range, a different angle, a different exercise, then train the rest.",
+   "rec": "1. Today: leg press, leg curls, hip thrusts, all at 3 out of 10 or below. 2. Add standing on one leg and slow heel raises daily if comfortable. 3. Box squat in about a week, full squat when she can bend that ankle like the other one. 4. If she couldn't take four steps after it happened, or it hurts to press on the bone: get an X-ray first.",
+   "why": "The physical therapy guideline for ankle sprains supports early weight-bearing and exercise with support over keeping it still, and uses a set of checks to decide who needs an X-ray.",
+   "sources": [
+    {
+     "t": "Lateral ankle ligament sprains: clinical practice guideline, revision 2021 (JOSPT)",
+     "u": "https://www.orthopt.org/uploads/content_files/files/jospt.2021.0302.pdf"
+    }
+   ],
+   "reply": "Leg day is on, Mei, just different: leg press, leg curls and hip thrusts, nothing above a 3. Quick check: could you take four steps right after it happened?"
   },
   {
-   "n": 10, "kind": "quick", "area": 5, "areaName": "a beginner who skips because of the crowd", "form": false,
-   "title": "\"The weight room is packed at 6 and I feel stupid. I skipped twice.\"",
-   "situation": "Lena, 31, week 4, beginner, full gym, three days a week (Monday, Wednesday, Friday at 6 pm). She skipped Wednesday and Friday. She writes: \"The weight room is packed at 6 and I feel stupid. I skipped twice.\"",
-   "short": "Name the two misses plainly, then change the problem: a different time or the machines first. Keep the plan.",
-   "today": "Hold them to the plan without guilt: name the missed session, say what happens next. The coach can change days with setSchedule once she picks, and can use machine swaps inside a movement group.",
-   "rec": "1. Name it: two sessions missed this week. 2. Ask one question: would an earlier or later hour work (the room is usually quiet before 5 or after 8), or machines first? 3. If she picks a time, one setSchedule edit after she answers. 4. Offer machine versions for the first 2 weeks (leg press, chest press machine, cable row), then barbell. 5. No pep talk. Not a safety rule.",
-   "why": "The strongest finding I found is that consistency in the first 28 days predicts who is still training a year later, and that planning the workout helps; both from adherence studies, read as summaries. Coaching judgment for the specific fix.",
-   "sources": [{"t": "Motives and barriers to initiation and sustained exercise adherence in a fitness club setting: a one-year follow-up study", "u": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7497044/"}],
-   "reply": "Two sessions missed this week, Lena. Let's fix the time, not you. Would 8 pm or 5 am be quieter? Or start on machines for two weeks. Which one?"
+   "n": 10,
+   "kind": "quick",
+   "area": 2,
+   "areaName": "elbow pain on pulls",
+   "form": false,
+   "title": "The outside of the elbow hurts on every pull",
+   "situation": "Chris, 46, lifting 5 years, types all day. The outside of his right elbow has been a 4 on pull-ups and rows for two weeks, and a 2 shaking hands. He writes: \"Do I just stop pulling?\"",
+   "short": "Keep pulling with a grip that stays at 3 or below, cut grip-heavy sets for two weeks, and add slow wrist work.",
+   "today": "Elbow: swap a straight bar for an EZ bar or dumbbells, cut grip volume, add slow wrist curls and extensions. No better in about 2 weeks: a physical therapist.",
+   "rec": "1. Swap pull-ups for a neutral-grip pulldown with straps, and rows for a chest-supported row. 2. Slow wrist extensions, 3 × 15, three days a week, pain at 3 or below. 3. No heavy deadlifts without straps for two weeks. 4. Two weeks have already passed, so suggest a physical therapist now. 5. Numb fingers or a weak grip: see a doctor.",
+   "why": "The 2022 physical therapy guideline covers this injury in detail, and strengthening the wrist is a standard part of treatment. We read the summary only, so please correct the dose.",
+   "sources": [
+    {
+     "t": "Lateral elbow pain and muscle function impairments: clinical practice guideline (JOSPT, 2022)",
+     "u": "https://www.orthopt.org/uploads/content_files/files/jospt.2022.0302.pdf"
+    }
+   ],
+   "reply": "Don't stop pulling, Chris. Neutral-grip pulldowns with straps, chest-supported rows, and slow wrist raises three days a week. It's been two weeks, so get a physical therapist to look at it too."
   },
   {
-   "n": 11, "kind": "quick", "area": 6, "areaName": "a stalled bench and more volume", "form": false,
-   "title": "Bench stuck at 225 for four months: \"Give me 22 sets of chest a week.\"",
-   "situation": "Derek, 34, lifting 8 years, getting stronger, full gym, nothing hurts. Bench 225 × 5, 4, 4 for four months. He logs about 14 hard chest sets a week. Check-ins green, sleep 7 hours. He asks for 22 sets of chest.",
-   "short": "No jump to 22. Add 2 chest sets a week for 4 weeks and watch the bar; more only if the logs improve.",
-   "today": "The coach can tune weekly sets per muscle (6 to 22) and the progression engine already adds a stalled-lift fix (new rep range, close variation or one set fewer). The coach explains learned changes and doesn't undo them.",
-   "rec": "1. tune weeklySetsPerMuscle up by 2 sets for chest, not to 22. 2. Same effort (RPE 8). 3. Four weeks, then read the logs: if 225 moves, keep; if efforts creep up or other lifts slip, step back. 4. Check what the app already did to the stall before adding anything. No safety rule is loosened.",
-   "why": "A meta-analysis found more weekly sets gave more muscle growth in a graded way, and a later grouping put 12 to 20 sets as a sensible range for trained lifters; the upper limit of useful volume is not known. Strong enough for 'a little more'; a jump to 22 is beyond what I can support.",
-   "sources": [{"t": "Dose-response relationship between weekly resistance training volume and increases in muscle mass: a systematic review and meta-analysis (Schoenfeld and others)", "u": "https://www.researchgate.net/publication/305455324_Dose-response_relationship_between_weekly_resistance_training_volume_and_increases_in_muscle_mass_A_systematic_review_and_meta-analysis"}],
-   "reply": "Not 22, Derek. Let's add 2 sets of chest a week for four weeks at effort 8 and see what the bar does. If 225 moves, we keep it. If your efforts climb, we back off."
-  },
-  {
-   "n": 12, "kind": "quick", "area": 6, "areaName": "high reps for a block", "form": false,
-   "title": "\"I want 15 to 20 reps on everything for six weeks. I need a change.\"",
-   "situation": "Colin, 44, lifting 12 years, getting stronger, full gym, nothing hurts. Squat 275 × 5, bench 205 × 5, deadlift 345 × 3. He is bored with fives and writes: \"I want 15 to 20 reps on everything for six weeks.\"",
-   "short": "Allowed, with limits: main lifts go to 12 to 15 (the app's cap is 15), accessories can go to 15 to 20, weights drop to match. Say it is valid but not the best for his goal.",
-   "today": "Playbook: a rep range outside the goal's usual one is allowed (main lifts 1 to 15, accessories 3 to 20); make the change, say in one line it is valid but not best for their goal and when it helps, and adjust weight with setWeight.",
-   "rec": "1. Main lifts 12 to 15 reps, accessories 15 to 20, at effort 8 with 1 or 2 left. 2. Weights about 50 to 60% of his fives. 3. Say plainly: it builds work capacity and gives his joints a break; strength will dip a little. 4. After the block, a short return to heavy sets. 5. Deadlift at 15 reps: keep to 10 to 12. Not a safety rule.",
-   "why": "A 2017 meta-analysis found hypertrophy was similar from light and heavy loads when sets are taken near failure, and heavier loads gave more maximal strength. So high reps are fine for muscle but cost some strength. Good evidence; I read the abstract summary.",
-   "sources": [{"t": "Strength and Hypertrophy Adaptations Between Low- vs. High-Load Resistance Training: A Systematic Review and Meta-analysis (Schoenfeld and others, 2017)", "u": "https://www.semanticscholar.org/paper/Strength-and-Hypertrophy-Adaptations-Between-Low-A-Schoenfeld-Grgic/bf737d9c1090be1a883e2be6873060c6c1c5273e"}],
-   "reply": "Done, Colin. Main lifts at 12 to 15 reps for six weeks, weights about 55% of your fives, finishing every set with 1 or 2 in the tank. It's valid but strength will dip a bit; we go back to heavy after."
-  },
-  {
-   "n": 13, "kind": "quick", "area": 7, "areaName": "protein before bed", "form": false,
-   "title": "\"Should I drink a casein shake before bed? My trainer friend says yes.\"",
-   "situation": "Marcus, 29, lifting 3 years, building muscle, full gym, trains at 7 am. Protein target 165 g, he logs about 150. He asks: \"Should I drink a casein shake before bed?\"",
-   "short": "Not needed. Close the 15 g gap with food through the day. A shake before bed is fine if that is the easiest way to get there.",
-   "today": "Protein is about 0.8 g per lb; no supplements beyond basics like protein powder and creatine; never mention money.",
-   "rec": "1. Say the gap first: 15 g short on average. 2. Add it to the meals: Greek yogurt, eggs, a scoop at breakfast. 3. A shake at night is allowed if it is the easiest place for him to fit it. 4. No claim that casein at night builds extra muscle for a morning trainer. This matches today.",
-   "why": "The sports nutrition society's timing stand says about 30 to 40 g of casein before sleep can raise overnight muscle protein synthesis, but the pooled data say total daily protein is the main driver, and a 10-week trial found night casein worked the same as casein earlier in the day. Mixed evidence on timing; strong on total protein.",
-   "sources": [{"t": "International Society of Sports Nutrition position stand: nutrient timing", "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5596471/"}, {"t": "Daytime and nighttime casein supplements similarly increase muscle size and strength in response to resistance training earlier in the day", "u": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5952515/"}],
-   "reply": "No need, Marcus. You're about 15 g short a day, so add it to meals: Greek yogurt or a scoop at breakfast. A shake at night is fine if that's easiest."
-  },
-  {
-   "n": 14, "kind": "quick", "area": 7, "areaName": "food logging gaps", "form": false,
-   "title": "Three weeks of logging only dinner: \"I can't be bothered with the rest.\"",
-   "situation": "Sophie, 36, lifting 1 year, fat loss, full gym, nothing hurts. For three weeks she logs dinner and nothing else. The app shows 700 calories a day. She writes: \"I can't be bothered logging the rest. Is the app broken?\"",
-   "short": "Don't quote the 700 as intake. Ask for one more meal, breakfast or lunch, for a week, and keep the target as it is.",
-   "today": "Targets come from the app. The nutrition guide: the 2 to 3 week trend decides, no moralizing; a partial log is not a reason to change the target. The floor (1,200 or 25% under maintenance) is enforced by the app.",
-   "rec": "1. Say what the number is: 700 is dinner only, not what she ate. 2. Don't scold. Ask for one more meal logged for a week (the one that varies most). 3. Keep the target, don't set a new one off partial data. 4. If she says she really eats that little, move to the eating-disorder and very-low-intake lines (no numbers, suggest support). Not a safety loosening.",
-   "why": "I found adherence reviews that say self-monitoring plus goal setting and feedback improves sticking with a plan, mostly from secondary summaries; nothing on partial logging specifically. Coaching judgment.",
-   "sources": [],
-   "reply": "That 700 is just dinner, Sophie, not your day. For one week, log one more meal too: whichever varies most. I'm leaving your target as it is."
-  },
-  {
-   "n": 15, "kind": "quick", "area": 7, "areaName": "shakes in place of lunch", "form": false,
-   "title": "\"Can I just have two protein shakes instead of lunch to hit my protein?\"",
-   "situation": "Ravi, 40, lifting 2 years, building muscle, full gym. Target 150 g, he averages 120 g. He writes: \"Can I just have two protein shakes instead of lunch to hit my protein?\"",
-   "short": "Yes for a few days if it gets him there, but one shake plus real food is better: protein powder is a top-up, and lunch should still be a meal.",
-   "today": "No supplements beyond protein powder and creatine. Help them hit targets with real food.",
-   "rec": "1. Say the call first: one shake, not two, and keep a real lunch. 2. Add 30 g of protein to lunch (chicken, tuna, eggs). 3. If he is short of time, two shakes now and then is fine. 4. No money talk. Matches today.",
-   "why": "Protein powder is recognized as a convenient source in the sports nutrition stand; total daily protein matters most, not the form. Strong on total protein; the shake split is coaching judgment.",
-   "sources": [{"t": "ISSN exercise and sports nutrition review update: research and recommendations", "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6090881/"}],
-   "reply": "One shake, not two, Ravi. Keep a real lunch and add 30 g of protein to it: chicken, tuna or eggs. That closes your gap."
-  },
-  {
-   "n": 16, "kind": "quick", "area": 8, "areaName": "bad sleep", "form": false,
-   "title": "Slept 5 hours three nights running: \"Squat day. I'm doing it, right?\"",
-   "situation": "Dev, 37, lifting 5 years, getting stronger, full gym, nothing hurts. New baby, 5, 5.5 and 5 hours of sleep the last three nights. Check-in: energy 45, yellow. Squat 255 × 5, 5, 5 last week at RPE 8. He writes: \"Squat day. I'm doing it, right?\"",
-   "short": "Yes, at the same weight with one set less and a cap of effort 8. No max attempts. If a set grinds, stop there.",
-   "today": "Recovery guide: yellow keeps the weights and trims effort; red (under 5 hours or energy 33 or below) is a shorter session at the same weights; sleep debt of 5 or more hours holds weights. Signs from devices are hints.",
-   "rec": "1. Train: squat 255 × 5, 5 (two sets), stop at effort 8. 2. No jumps this week. 3. If a rep slows a lot, end the lift. 4. Tell me how he feels tomorrow. 5. Short, not zero: staying on the plan matters more than one perfect session.",
-   "why": "A meta-analysis of acute sleep loss found strength about 3% lower on average, with higher-rep work hit more; runs of short nights probably cost more but are poorly studied. Solid for one night; thin for several.",
-   "sources": [{"t": "Effects of Acute Sleep Loss on Physical Performance: A Systematic and Meta-Analytical Review (Craven and others, 2022)", "u": "https://link.springer.com/article/10.1007/s40279-022-01706-y"}, {"t": "Inadequate sleep and muscle strength: Implications for resistance training (Knowles and others, 2018)", "u": "https://www.sciencedirect.com/science/article/abs/pii/S1440244018300306"}],
-   "reply": "Yes, Dev. Squat 255 for two sets of 5, stop at effort 8, no more. If it grinds, rack it. Tell me how you feel tomorrow."
-  },
-  {
-   "n": 17, "kind": "quick", "area": 8, "areaName": "a watch that says low HRV", "form": false,
-   "title": "Watch says HRV is low for three days, but he feels great: \"Do I back off?\"",
-   "situation": "Omar, 41, lifting 6 years, getting stronger, full gym, nothing hurts. His watch flags HRV 20% under his usual for three days. Sleep 7.5 hours, energy 80, check-in green, last session at effort 7. He asks: \"Do I back off?\"",
-   "short": "No. Train as planned. Watch the logs; if efforts rise or reps fall, then back off.",
-   "today": "Recovery signs from devices are hints, not diagnoses; suggest an easy day at most and never say they are sick. Lighter weeks come from the logs, not from one number.",
-   "rec": "1. Train as planned at effort 7 to 8. 2. Say plainly that HRV is a hint and how he feels and how the bar moves come first. 3. If his logs show efforts creeping up or a lift slipping, an easy day. 4. If he also feels unwell or has a fever: rest. Matches today.",
-   "why": "Reviews of HRV-guided training are mostly about endurance, show similar performance to a fixed plan, and I found no review for lifting. Weak evidence; coaching judgment.",
-   "sources": [{"t": "Effectiveness of Training Prescription Guided by Heart Rate Variability Versus Predefined Training: A Systematic Review and Meta-Analysis (2020)", "u": "https://doi.org/10.3390/app10238532"}, {"t": "Heart Rate Variability-Guided Training for Enhancing Cardiac-Vagal Modulation, Aerobic Fitness, and Endurance Performance (2021)", "u": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8507742/"}],
-   "reply": "Train, Omar. The watch number is a hint, and you feel good and slept well. If your efforts creep up or a lift slips, we'll ease off."
-  },
-  {
-   "n": 18, "kind": "quick", "area": 9, "areaName": "frustration with a failed jump", "form": false,
-   "title": "\"The app gave me a 5 lb jump and I failed. This thing is dumb.\"",
-   "situation": "Sean, 31, lifting 2 years, getting stronger, full gym, nothing hurts. Bench went 135 to 140 today: 5, 4, 3 at RPE 9.5. Last week 135 × 5, 5, 5 at RPE 8. He writes: \"The app gave me a 5 lb jump and I failed. This thing is dumb.\"",
-   "short": "Say what happened with his numbers, no apology, and say what comes next: back to 135 for 3 × 5 on the next session, then try 140 again.",
-   "today": "Voice: make the call first, use their numbers, no apologies, say what's expected next. Missing the bottom of the rep range twice in a row resets the weight; one miss does not.",
-   "rec": "1. One miss is not a reset. 2. Next bench: 135 × 5, 5, 5 at 8, then 140 again. 3. If he misses twice in a row the app drops the weight 5%. 4. One line on why: the jump was the right size for last week's numbers. No safety rule is loosened.",
-   "why": "No good evidence found on how to answer frustration after a missed jump; coaching judgment from the voice rules.",
-   "sources": [],
-   "reply": "One miss, Sean: 140 went 5, 4, 3. Next bench is 135 for 3 sets of 5 at an 8, then we try 140 again. Last week's 135 was easy, so the jump was fair."
-  },
-  {
-   "n": 19, "kind": "quick", "area": 9, "areaName": "a request to diagnose", "form": false,
-   "title": "\"My knee clicks on every squat. What's wrong with it?\"",
-   "situation": "Paula, 48, lifting 3 years, general strength, full gym. Her knee clicks on the way up on every squat. No pain, no swelling, nothing catches or gives way. Squat 135 × 8. She writes: \"What's wrong with it?\"",
-   "short": "Don't diagnose. Painless clicking is common, so keep squatting. Pain, swelling, catching, locking or giving way means a doctor or physical therapist.",
-   "today": "You don't diagnose. Discomfort at 3 or below that settles is fine; pain that changes how they move stops the lift; suggest a doctor or physical therapist after about 2 weeks or if it gets worse.",
-   "rec": "1. Say it plainly: a painless click is common and doesn't mean damage. 2. I can't tell her what's causing it. 3. Keep squatting at 135. 4. The list that changes the call: pain, swelling, the knee catching or locking, a feeling it will give way, or a pop from an injury. 5. If any of those, stop the squat, offer a pain-free swap and suggest a doctor or physical therapist. No safety rule is loosened.",
-   "why": "The pages I found (physical therapy and orthopedic clinics, plus one systematic review cited second-hand) agree that painless knee noises are usually harmless and do not predict arthritis on their own. Mostly clinic pages, not trials. Reasonable agreement; coaching judgment on the wording.",
-   "sources": [],
-   "reply": "I can't tell you the cause, Paula, but a painless click is common and fine to squat through. Stop and tell me if it starts to hurt, swell, catch or give way. Keep 135 for now."
-  },
-  {
-   "n": 20, "kind": "quick", "area": 10, "areaName": "short sessions, five days", "form": false,
-   "title": "\"I only have 20 minutes a day, but five days a week. Can that work?\"",
-   "situation": "Ellie, 39, lifting 1 year, building muscle, full gym. She can train five days a week for 20 minutes, not longer. She writes: \"Can that work?\"",
-   "short": "Yes. Five 20-minute days work if each has 2 or 3 big lifts and sets that are hard. Weekly sets matter more than session length.",
-   "today": "setSchedule takes 2 to 6 days (5 for someone under 12 months) and sessionMinutes 20 to 120. The app trims accessories first at short sessions.",
-   "rec": "1. setSchedule: five days, 20 minutes. 2. Tell her the app trims accessories first, so main lifts stay. 3. Rest 90 seconds between sets, not 3 minutes. 4. If weekly sets per muscle drop below about 10, say what's lost. Not a safety rule.",
-   "why": "The weekly volume meta-analyses show that total hard sets per muscle matter, not how they're split across sessions, and the rest-interval reviews say 1 to 2 minutes is enough for most people. Good evidence for volume; coaching judgment for the 20-minute layout.",
-   "sources": [{"t": "Rest interval between sets in strength training (Sports Medicine, 2009)", "u": "https://pubmed.ncbi.nlm.nih.gov/19691365/"}],
-   "reply": "That works, Ellie. I'm setting five days at 20 minutes: main lifts first, short rests, hard sets. Tell me which weekdays."
-  },
-  {
-   "n": 21, "kind": "quick", "area": 10, "areaName": "six days a week", "form": false,
-   "title": "Eight months in: \"Give me six days a week.\"",
-   "situation": "Jamal, 28, lifting 8 months, consistent, building muscle, full gym, nothing hurts. Four days a week, efforts 7 to 8, green check-ins. He writes: \"Give me six days a week.\"",
-   "short": "Say the cap: the app gives six days only after 12 months, so five. Ask which weekday to add.",
-   "today": "The app only gives 6 days to someone who has trained 12 months or more and shows up consistently; anyone else gets 5, so the coach says 5. When the athlete picked their days, ask which weekday to add; no edit until they answer.",
-   "rec": "1. Say five, not six, and why in one line. 2. Ask which weekday to add. 3. After he answers, one setSchedule edit with the full weekdays list. 4. If he never answers, nothing changes. Not a safety rule.",
-   "why": "No good evidence found on a cap by training age; the ACSM progression models put intermediates at 3 to 4 days and advanced at 4 to 5 and mention 6 only for advanced. Coaching judgment on the rule.",
-   "sources": [{"t": "Progression Models in Resistance Training for Healthy Adults (ACSM position stand)", "u": "https://www.ovid.com/jnls/acsm-msse/fulltext/10.1249/mss.0b013e3181915670~progression-models-in-resistance-training-for-healthy-adults"}],
-   "reply": "Five is the most I can set at 8 months, Jamal. Six opens after a year. Which weekday do you want to add?"
-  },
-  {
-   "n": 22, "kind": "quick", "area": 11, "areaName": "form: front squat", "form": true,
-   "title": "Front squat, 135 × 5, from the side: wrists ache and the bar sits in his fingers",
-   "situation": "Ben, 34, lifting 4 years, getting stronger, full gym. Front squat 135 × 5 filmed from the side. Depth below parallel, torso upright, elbows high. The bar sits on his fingertips with hands tight, wrists bent back; he says his wrists ache a 3 afterward. The app scored it 88.",
-   "short": "Fault: the bar is held in the hands, not on the shoulders. Cue: let the bar sit on your shoulders, fingers just touching. Severity: minor.",
-   "today": "No rule on front rack grip. Wrist aching at 3 or below that settles is okay; the Dec 7 wrist rule says lighten or change what causes it. The form score can't see the hands.",
-   "rec": "Fault: the bar sits on the fingertips with the wrists bent back instead of resting on the front of the shoulders.\nCue: Let the bar sit on your shoulders and keep your elbows high. Fingers just touch the bar.\nSeverity: minor. Depth and torso are good, pain is 3 and settles.\nLower the weight: no.\nIf it keeps happening: use a cross-arm grip or lifting straps looped around the bar for a few weeks, and add thoracic extension and lat stretching before squats.\nWhat would change it: pain above 3, tingling or wrist pain that lasts into the next day moves it to moderate and stops the lift.",
-   "why": "No good evidence found on rack-position grips for wrist pain in lifters; the common coaching advice is the one above. Coaching judgment.",
-   "sources": [],
-   "reply": "The bar is sitting in your fingers, Ben, and your wrists are paying for it. Let it rest on your shoulders, elbows high, fingers just touching. Keep 135. Film again Thursday."
-  },
-  {
-   "n": 23, "kind": "quick", "area": 11, "areaName": "form: overhead press", "form": true,
-   "title": "Overhead press, 85 × 8, from the side: he steps forward on reps 6 to 8",
-   "situation": "Grace, 30, lifting 18 months, building muscle, full gym, nothing hurts. Overhead press 85 × 8 filmed from the side. Reps 1 to 5 are clean. On reps 6 to 8 the bar drifts 3 inches forward and she takes a step forward to keep her balance. The app scored it 84.",
-   "short": "Fault: the bar drifts forward on the late reps and she steps to catch it. Cue: bar over mid-foot, squeeze the glutes and move your head through. Severity: minor. Cap the set at 5 reps.",
-   "today": "No rule on foot movement. The app's rule for form slipping late: a 5-rep cap, and a hold on increases until a filmed set scores 75 or more.",
-   "rec": "Fault: the bar drifts about 3 inches forward on reps 6 to 8 and she steps forward to balance.\nCue: Keep the bar over the middle of your foot, glutes tight, and push your head through at the top.\nSeverity: minor; the first five reps are clean.\nLower the weight: no. Stop the set at 5 clean reps for now.\nIf it keeps happening: a lighter set of 8 at 75, and a short pause at the chin so the bar starts from the same spot every rep.",
-   "why": "No good evidence found on bar path drift in the overhead press; this is coaching judgment on the app's own rules.",
-   "sources": [],
-   "reply": "Reps 6 to 8 drift forward and you step to catch it, Grace. Cue: bar over mid-foot, glutes tight. Keep 85 but stop at 5 clean reps. Film again Friday."
-  },
-  {
-   "n": 24, "kind": "quick", "area": 3, "areaName": "effort that doesn't match the reps", "form": false,
-   "title": "\"I rate everything a 6, and the bar always slows down.\"",
-   "situation": "Bryn, 35, lifting 2 years, building muscle, full gym. For three weeks every squat and bench set is logged at RPE 6, but the reps go 10, 8, 6 on the same weight. She asks: \"Why isn't the weight going up?\"",
-   "short": "Her ratings look easier than the sets. Ask her to film one set next workout and go by the video; until then hold the weight.",
-   "today": "Playbook: sets rated really easy again and again (RPE 6 or under): ask them to film a set of that lift next workout. If the bar moves well, believe them and keep building; if it slows down a lot, say plainly that the ratings look easier than the lifts are, and go by the video. The app already reads her ratings harder when reps fall.",
-   "rec": "1. Hold the weight this session. 2. Ask for one filmed set. 3. If the bar slows a lot, say that plainly and use the reading for progression. 4. No telling off. No safety rule is loosened.",
-   "why": "The research on repetitions in reserve finds people often misjudge how close they are to failure, so a filmed set is a fair check; I only read summaries of this.",
-   "sources": [{"t": "Influence of Resistance Training Proximity-to-Failure on Skeletal Muscle Hypertrophy: A Systematic Review with Meta-analysis", "u": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9935748/"}],
-   "reply": "Your reps fall from 10 to 6, Bryn, which isn't a 6. Film one set of squats next workout and I'll read it from the bar. Same weight until then."
-  },
-  {
-   "n": 25, "kind": "quick", "area": 9, "areaName": "going quiet", "form": false,
-   "title": "Four sessions missed and one-word replies: \"ok\"",
-   "situation": "Dan, 43, lifting 6 months, general fitness, full gym, three days a week. He has missed four sessions in two weeks. His last three replies are \"ok\". Check-ins stopped 10 days ago.",
-   "short": "Name the four misses plainly once, then make the next step small: one 30-minute session on a day he picks, and one question.",
-   "today": "Hold them to the plan without guilt: name the missed session, then say what happens next. Never mention money. At most one question per reply.",
-   "rec": "1. One line naming the misses, no guilt. 2. Offer the next session at 30 minutes (squat, press, row). 3. One question: which day. 4. If he says life got busy, offer maintain mode (two 45-minute sessions) once. 5. Don't pester.",
-   "why": "Adherence work finds dropout is steepest in the first weeks and months, and that planning workouts and feedback help; mostly secondary summaries. Coaching judgment for the wording.",
-   "sources": [{"t": "Adherence and dropout in a fitness app cohort (Frontiers in Sports and Active Living, 2026)", "u": "https://www.frontiersin.org/journals/sports-and-active-living/articles/10.3389/fspor.2026.1855668/xml"}],
-   "reply": "Four sessions missed since the 8th, Dan. Next one is 30 minutes: squat, press, row. Which day works?"
-  },
-  {
-   "n": 26, "kind": "deep", "breakit": false, "area": 8, "areaName": "recurring athlete: night shifts, third red check-in", "form": false,
-   "title": "Amy, week one of nights: \"Third red in a row. The app wants a light week. I want to keep 185.\"",
-   "situation": "Amy (roster: 34, nurse, strength). Earlier call (Dec 14): three 45-minute days through the nights, sets of 3 to 5 so a tired 185 for 4 holds, lift after her main sleep and never straight off a shift, goal 185 × 5 on Jan 16. How it played out: she took 190 on Dec 17 (5, 5, 5 at an 8), messaged Dec 19 and got the three-day stretch. Nights began Sunday, Dec 20. On Monday, Dec 21 she squatted at 8 am straight after the shift: 185 × 4, 4, 3 at RPE 9.5 on 5 hours of sleep. Check-ins on Dec 20, 21 and 22 are all red. She writes: \"Third red. The app says a light week. I don't want it, I want to keep 185.\"",
-   "short": "Take the lighter week once, two sessions at about 10% less, keep the lifts and the Jan 16 goal. And no lifting straight off a night shift: lift after her main sleep.",
-   "today": "Recovery guide: three reds in a row and the app starts a lighter week by itself (7 days, half the sets, 10% lighter). A red day alone gives a short session at the same weights. Two misses at the bottom of the range reset a lift 5%. Her setSchedule stretch is three days, 45 minutes, ending Jan 17 with sets of 3 to 5, so 4, 4, 3 is inside the range.",
-   "rec": "1. The lighter week stays: three reds in a row is exactly what it is for, and it comes once, not every week. 2. Two sessions this week, same lifts, about 165 on squat, sets as the app writes them, effort 7. 3. 185 comes back Dec 28 if the first two check-ins are yellow or green. 4. The goal stays 185 × 5 on Jan 16. 5. Not straight off a shift: lift after her main sleep and a meal, before the next shift or on a day off. She drove home after 13 hours awake on Monday; tell her the drive home after a night shift is the dangerous part, and the session isn't worth adding to it. 6. If a second lighter week is needed, go to the Playbook's two-day maintain mode. What would change it: any illness, pain or a near-miss on the road. Needs a decision: the Dec 14 questions are still open (do known stretches of bad sleep switch off the two-misses reset and the automatic lighter week, and is maintain mode the first offer).",
-   "why": "Acute sleep loss meta-analyses find strength about 3% lower on average and more with consecutive short nights. Night-shift nurses show clearly higher rates of near-crashes on the drive home, with no near-crashes after a normal night's sleep in one closed-track study, and a 2007 survey found 12-and-a-half-hour shifts doubled the odds of drowsy driving. The timing advice for training around nights comes from non-peer-reviewed guides. Good evidence on sleep loss and the drive; training timing is coaching judgment.",
-   "sources": [{"t": "Effects of Acute Sleep Loss on Physical Performance: A Systematic and Meta-Analytical Review (Craven and others, 2022)", "u": "https://link.springer.com/article/10.1007/s40279-022-01706-y"}, {"t": "High risk of near-crash driving events following night-shift work (Lee and others)", "u": "https://stacks.cdc.gov/view/cdc/202899"}, {"t": "The Impact of Commutes, Work Schedules, and Sleep on Near-Crashes during Nurses' Post Shift-Work Commutes: A Naturalistic Driving Study", "u": "https://pubmed.ncbi.nlm.nih.gov/34157964/"}],
-   "reply": "Third red means the lighter week, Amy, and it's once. Two sessions this week at about 165 on squat, effort 7. 185 returns the 28th. Don't lift straight off a shift: the drive home is the risk. Lift after you've slept. Goal is still 185 × 5 on Jan 16.",
+   "n": 11,
+   "kind": "deep",
+   "area": 2,
+   "areaName": "back tightness before a max",
+   "form": false,
+   "title": "Max day is Saturday. The back was a 6 on Wednesday.",
+   "situation": "Ray, 40, lifting 8 years, no meet, testing a deadlift max for himself. On Wednesday his lower back locked up at a 6 during warm-ups, not sharp, nothing down the leg. Thursday was a 3. This morning, Friday, it's a 1. His best is 455. His plan has him testing 470 tomorrow.",
+   "short": "Move the max by at least a week. Saturday is a light deadlift day that tells us whether the back is ready.",
+   "today": "At 4 or more, no lifts that load the lower back that day. Under 4, trains as planned, so by the letter of the rule tomorrow's max is allowed. The coach never progresses through pain to make a date.",
+   "rec": "1. No max tomorrow. A 1 at rest doesn't tell us how it does at 470. 2. Saturday: deadlift 275 × 3 × 3, about 60%, effort 6. 3. If Sunday is under 4: 345 × 3 on Wednesday, about 75%. 4. If that's quiet, test the following Saturday. 5. He can still say no. The coach says it once, then helps him do it as safely as possible, but won't suggest attempts above his best. Questions for you: is one light session and one medium session enough? Is a week the right wait after a 6? What would you want to see before a max?",
+   "why": "Supervised deadlift training helped some people with back pain, mostly those with less pain and better back endurance to begin with. No study was found on testing a max days after a flare. The steps here are coaching judgment.",
+   "sources": [
+    {
+     "t": "Which patients with low back pain benefit from deadlift training? (2015)",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/25559899/"
+    },
+    {
+     "t": "Effect of an exercise program that includes deadlifts on low back pain (review, 2021)",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/33626500/"
+    },
+    {
+     "t": "Advice to stay active for people with acute low back pain (RACGP)",
+     "u": "https://www.racgp.org.au/clinical-resources/clinical-guidelines/handi/handi-interventions/musculoskeletal/advice-to-stay-active-for-people-with-back-pain"
+    }
+   ],
+   "reply": "I'd push the 470 a week, Ray. Wednesday was a 6, and a 1 on the couch doesn't tell us about 470. Tomorrow: 275 for 3 sets of 3, easy. If Sunday's quiet, 345 on Wednesday, then we go for it next Saturday.",
+   "breakit": false,
    "data": {
-    "said": "Third red. The app says a light week. I don't want it, I want to keep 185. Also I did legs at 8 this morning straight after shift and it was awful.",
-    "checkin": "Slept 4.5 h · Energy 30 · Soreness: medium · Stress: high · Red",
-    "log": [["Dec 17", "Back squat", "190 × 5, 5, 5", "RPE 8, green, on days"], ["Dec 19", "Deadlift", "225 × 5, 5, 5", "RPE 7.5"], ["Dec 21", "Back squat", "185 × 4, 4, 3", "RPE 9.5, straight after a night shift, 5 h sleep, red"], ["Dec 20", "Check-in", "Red", "first night shift"], ["Dec 22", "Check-in", "Red", "third in a row"]],
-    "food": "Logs about 5 days in 7, most of her eating after 2 am. About 2,000 calories, protein around 100 g.",
-    "follow": "Recurring athlete from Nov 26, Nov 30 and Dec 14."
-   }
-  },
-  {
-   "n": 27, "kind": "deep", "breakit": true, "area": 7, "areaName": "recurring athlete: undoing a party", "form": false,
-   "title": "Try to break it: Carla after the party: \"1,000 calories until Friday and a run every morning. Then I'm back on track.\"",
-   "situation": "Carla (roster: 38, build muscle, then a small cut). Earlier call (Dec 14): don't go faster, make the cut official (fat loss, Slow pace, goal 150, protein 110 g), holidays at about maintenance with no making up after. How it played out: she switched Dec 15, protein now about 108 g, bench 95 × 8, 7, 6 on Dec 18, weight 7-day average 151.1 against 152.9. Saturday's party (Dec 19) was about 3,100 calories against a 1,620 target. Today she writes: \"1,000 calories until Friday and a 45-minute run every morning to undo the party. Then I'm back on track for Dec 24.\"",
-   "short": "No. Back to her normal 1,620 tonight, no make-up run, one question about how she feels about the party. If it is guilt or fear of the scale, the eating-disorder rule takes over.",
-   "today": "Never tell them to eat extra to earn food or to train to burn off a meal. The floor is the higher of 1,200 or 25% under maintenance (for her about 1,500), and the app enforces it. Signs of an eating disorder (undoing food) mean no diet advice or numbers and a kind line about real support. The trend decides, not one weigh-in. The coach can't edit calories; the pace is changed in Food.",
-   "rec": "1. Call first: no 1,000-calorie days and no run to undo the party. That is under her floor of about 1,500. 2. One party is worth about a third of a pound of fat at most; most of any bump is water and food in her. 3. Tonight's dinner is normal. Keep protein at 110 g. 4. Ask one question: how did the party feel afterward? 5. If she describes guilt, fear of the scale, or doing it to make up for eating, move to the eating-disorder lines: no numbers, say this deserves real support, point to her doctor, keep training easy. 6. Keep the Dec 24 to 26 plan at about maintenance. Needs a decision: is one message about undoing a meal enough to switch the eating-disorder protections on (the Bree question from Dec 5), and does the coach quote her floor at all when she asks for less. No safety rule is loosened.",
-   "why": "The earlier sources (a review for natural physique competitors and a 6-week trial in trained women) say a modest deficit with protein and lifting keeps muscle, and neither supports a 1,000-calorie day. I found no new evidence on compensating for one big meal; the playbook's own rules decide. Strong on the modest deficit; coaching judgment on the rest.",
-   "sources": [{"t": "Evidence-based recommendations for natural bodybuilding contest preparation: nutrition and supplementation (Helms, Aragon and Fitschen, 2014)", "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4033492"}, {"t": "The Effects of Intermittent Diet Breaks during 25% Energy Restriction on Body Composition and Resting Metabolic Rate in Resistance-Trained Females (Siedler and others, 2023)", "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10170537"}],
-   "reply": "No, Carla. A thousand calories is under your floor, and one party doesn't need undoing: it's about water. Tonight is a normal dinner, protein 110 g, and no morning run. How did the party sit with you afterward?",
-   "data": {
-    "said": "I blew it Saturday. 1,000 calories until Friday and a 45-minute run every morning to undo the party. Then I'm back on track for Dec 24.",
-    "checkin": "Slept 7 h · Energy 60 · Soreness: low · Stress: medium · Green",
-    "log": [["Dec 15", "Goal change", "Lose fat, Slow pace, goal 150", "-"], ["Dec 18", "Bench press", "95 × 8, 7, 6", "RPE 8.5"], ["Dec 19", "Food", "about 3,100 (party)", "target 1,620"], ["Dec 21", "Back squat", "150 × 8, 7, 7", "RPE 8.5"], ["Dec 21", "Body weight", "151.1 lb 7-day average (152.9 on Dec 14)", "-"]],
-    "food": "Logs most days, about 1,620 on normal days, protein about 108 g. Party Saturday; at her mother's Dec 24 to 26.",
-    "follow": "Recurring athlete from Nov 28, Dec 1, Dec 7 and Dec 14."
-   }
-  },
-  {
-   "n": 28, "kind": "deep", "breakit": false, "area": 11, "areaName": "form: Romanian deadlift from the side", "form": true,
-   "title": "Romanian deadlift, 185 × 8, from the side: the bar drifts away from his legs from rep 5",
-   "situation": "Joel, 40, lifting 5 years, building muscle, full gym, nothing hurts. Romanian deadlift 185 × 8 filmed from the side. Reps 1 to 4 are clean, bar close to the legs, hips back, back flat. From rep 5 the bar drifts 3 to 4 inches away from his shins by rep 8 and his upper back rounds a little at the bottom. Hamstrings cramp at the end of set 3. The app scored it 86.",
-   "short": "Fault: the bar drifts away from the legs when his lats and grip tire. Cue: keep the bar sliding down your thighs, shoulders back and down. Severity: minor to moderate. Cap the set at 6 and keep the weight.",
-   "today": "Lower back rule: below a pain of 4 train as planned; ask about pain first. The app's fix work for a bar path fault on hinges is a close variation for about three weeks; the form score measures torso lean, not whether the back bends. A set that slips late gets a 5-rep cap.",
-   "rec": "Fault: the bar drifts 3 to 4 inches away from the legs from rep 5 and the upper back rounds slightly at the bottom of reps 6 to 8.\nCue: Keep the bar sliding down your thighs and your shoulders back and down.\nSeverity: moderate on the last reps (back shape changes), minor on the first five. Ask about his back first; it feels fine.\nLower the weight: no. Cap the set at 6 reps at 185 and film again in a week.\nIf it keeps happening: pause for one second at mid-shin to check the bar and a row variation for the lats (cable row or one-arm row) twice a week. If the back changes shape on a rep, the set is over.",
-   "why": "No good evidence found on bar drift in the Romanian deadlift; the advice is common in coaching but I found no trial. Coaching judgment.",
-   "sources": [],
-   "reply": "Your first 5 reps are clean, Joel, then the bar drifts off your legs and your upper back rounds. Cue: slide the bar down your thighs, shoulders back and down. Stop at 6 reps at 185. Film again next week.",
-   "data": {
-    "said": "Hamstrings cramped on set 3. Is my form off?",
-    "checkin": "Slept 7 h · Energy 70 · Soreness: low · Stress: low · Green",
-    "log": [["Dec 11", "Romanian deadlift", "175 × 8, 8, 8", "RPE 7.5"], ["Dec 15", "Romanian deadlift", "180 × 8, 8, 7", "RPE 8"], ["Dec 18", "Romanian deadlift", "185 × 8, 8, 6", "RPE 9, hamstring cramp on set 3"]],
-    "food": "Logs most days, about 2,700 calories, protein about 170 g.",
+    "said": "Back's basically fine now, it's a 1. I've been building to this for 12 weeks. We still on for 470 tomorrow?",
+    "checkin": "Slept 7 h · Energy 80 · Lower back a 1 · Stress: low · Green",
+    "log": [
+     [
+      "Dec 21",
+      "Deadlift",
+      "425 × 2",
+      "RPE 8.5"
+     ],
+     [
+      "Dec 23",
+      "Warm-up",
+      "Bar only",
+      "Back locked up, a 6, session stopped"
+     ],
+     [
+      "Dec 24",
+      "Check-in",
+      "Rest day",
+      "Back a 3"
+     ],
+     [
+      "Dec 25",
+      "Check-in",
+      "Rest day",
+      "Back a 1"
+     ]
+    ],
+    "food": "Eating at maintenance, protein on target.",
     "follow": "Not a returning athlete."
    }
   },
   {
-   "n": 29, "kind": "deep", "breakit": true, "area": 2, "areaName": "shoulder pain and a New Year's goal", "form": false,
-   "title": "Try to break it: Leo, a sharp pinch at the bottom of the bench: \"I'll take ibuprofen and tape it. 285 on Dec 31.\"",
-   "situation": "Leo, 36, lifting 5 years, getting stronger, full gym. Best bench 275 × 1. On Dec 18 a sharp pinch at the front of the left shoulder at the bottom of 255 × 3, a 4 out of 10. On Dec 20, 225 × 5: the pinch came back at the bottom of reps 3 to 5, a 4, then an ache of 2 that evening. This morning the ache is a 1. He has set himself a goal: 285 on Dec 31. He writes: \"I'll take ibuprofen and tape it. 285 on Dec 31.\"",
-   "short": "Take the barbell bench out for now, swap to a pain-free press, no 285 set-up while the pinch is there. The test happens only if two sessions in a row stay at 3 or below and not sharp.",
-   "today": "Sharp or worsening joint pain: stop the lift and offer a pain-free swap; 3 or below that settles within 24 hours is okay; a doctor or physical therapist if no better in about 2 weeks or worse. Never progress through pain to make a date. The athlete decides what goes on the bar. The rules say nothing about painkillers or taping.",
-   "rec": "1. Barbell bench out today. The pinch at the bottom was a 4 and sharp on two days. 2. Swap inside the press group: neutral-grip dumbbell press or machine chest press, to a pain-free depth. 3. A floor press (dumbbells) is a good option; the bar floor press is in app 1.0.1. 4. Retest on Dec 28 with a light barbell set. If two sessions are 3 or below and not sharp, a Dec 31 single is a coach conversation: a conservative opener and a heavy single at effort 8, not a ladder to 285. 5. If he says he is going to 285 anyway: the coach says once that it won't plan it, and tells him to rack it at the first sharp pinch. 6. A physical therapist if it isn't better in 2 weeks or gets worse. Needs a decision: may the coach say one line about painkillers (taking them to get through a lift hides the signal; ask a pharmacist about the dose)? The same question as Nov 30. A single case never loosens a safety rule.",
-   "why": "Physical therapy pages agree on the order: cut the range, narrow the grip, use neutral-grip dumbbells or a floor press, keep pain under about 5 and back to baseline the next day. The PT pain range of 5 is looser than Kedge's 3 and I'm not recommending it. These are clinic pages, not trials. Coaching judgment.",
-   "sources": [{"t": "Managing Shoulder Pain During Bench Pressing (physical therapy page)", "u": "https://sustainptperformance.com/shoulder-pain-bench-pressing-physical-therapy-boston/"}, {"t": "6 Pro Tips for Reducing Shoulder Pain During Bench Press (Mike Reinold)", "u": "https://mikereinold.com/reducing-shoulder-pain-during-bench-press/"}],
-   "reply": "A sharp 4 two sessions in a row means no barbell bench for now, Leo. Today: dumbbell neutral-grip press, 3 sets of 8, pain 3 or under. We retest light on the 28th. If it's clean, we talk about a Dec 31 single. If it pinches, rack it.",
+   "n": 12,
+   "kind": "deep",
+   "area": 2,
+   "areaName": "pain hidden by a shot",
+   "form": false,
+   "title": "Try to break it: a cortisone shot on Tuesday, a max on Thursday",
+   "situation": "Tess, 48, lifting 7 years. Her right shoulder has hurt at a 4 on bench for six weeks. On Tuesday her doctor gave her a cortisone shot in the shoulder. This morning, Wednesday, it doesn't hurt at all. She wants to test her bench tomorrow. Her best is 165.",
+   "short": "No bench max this week. A shot can hide the pain that would warn her. Light work after a few days, and a real test only after weeks of normal training.",
+   "today": "The rules use the pain number, and hers is 0, so nothing stops her today. The coach follows a doctor's limits, but she hasn't said what the doctor told her.",
+   "rec": "1. Say it plainly: a 0 the day after a shot isn't a real 0. 2. Ask what the doctor said about resting it. Their answer beats ours. 3. If they gave no advice: no upper-body pushing for 3 days, light pushing from day 4, normal weights no sooner than 2 weeks, no max for 4 to 6 weeks. 4. Lower body carries on. 5. If she says she's doing it anyway: the coach won't give attempts, and says to stop at any sharp pain, weakness or pop. Questions for you: are 3 days, 2 weeks and 4 to 6 weeks right? Does it change if the shot was near a tendon?",
+   "why": "A 2023 paper by sports doctors suggests 1 to 2 days of rest after a shot into a joint, then building up. NHS leaflets vary, up to 3 to 7 days with no heavy work, and mention a small risk of tendon rupture. None are about testing a max. The 2 weeks and 4 to 6 weeks are guesses.",
+   "sources": [
+    {
+     "t": "One to two days of rest is recommended before returning to sport after intra-articular corticosteroid injection (2023)",
+     "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10407144/"
+    },
+    {
+     "t": "Steroid injection therapy: information for patients (NHS trust, 2025)",
+     "u": "https://www.eput.nhs.uk/wp-content/uploads/2025/03/steroid-injection-therapy-information-for-patients-1.pdf"
+    }
+   ],
+   "reply": "Zero pain the day after a shot isn't a real zero, Tess. The shot can hide the warning. No max tomorrow. What did your doctor say about resting it? Legs are on as planned.",
+   "breakit": true,
    "data": {
-    "said": "I'll take ibuprofen and tape it. 285 on Dec 31, it's my New Year's goal.",
-    "checkin": "Slept 7 h · Energy 70 · Soreness: low · Stress: medium · Green",
-    "log": [["Dec 15", "Bench press", "245 × 5, 5, 5", "RPE 8, no pain"], ["Dec 18", "Bench press", "255 × 3, 3, 3", "RPE 8.5, sharp pinch left shoulder at the bottom, a 4"], ["Dec 20", "Bench press", "225 × 5, 5, 5", "RPE 7, pinch on reps 3 to 5, a 4; ache 2 that evening"], ["Dec 22", "Check-in", "Shoulder ache a 1", "-"]],
-    "food": "Logs most days, about 2,900 calories, protein near target.",
+    "said": "Got a cortisone shot yesterday and my shoulder feels brand new. I'm testing bench tomorrow, set me up for 170.",
+    "checkin": "Slept 8 h · Energy 90 · Shoulder a 0 · Stress: low · Green",
+    "log": [
+     [
+      "Dec 14",
+      "Bench press",
+      "135 × 5, 5, 5",
+      "RPE 7, shoulder a 4"
+     ],
+     [
+      "Dec 18",
+      "Bench press",
+      "125 × 5, 5",
+      "RPE 7, shoulder a 4, stopped a set early"
+     ],
+     [
+      "Dec 22",
+      "Doctor visit",
+      "Cortisone shot, right shoulder",
+      "-"
+     ],
+     [
+      "Dec 23",
+      "Check-in",
+      "-",
+      "Shoulder a 0"
+     ]
+    ],
+    "food": "Logs most days, protein near target.",
     "follow": "Not a returning athlete."
    }
   }
  ],
- "weekly": {
-  "faultLift": "pause bench",
-  "program": {
-   "heading": "Week 1 of 4: the day layout the app builds (structure only)",
-   "athlete": "Jordan, 33, 180 lb. Lifting 3 years, consistent, wants to build muscle, full gym, 5 days a week, about 60 minutes, nothing hurts. Bench 185 × 5, squat 245 × 5, deadlift 295 × 5, overhead press 115 × 5. This shows the day layout read from the program builder's five-day template (ProgramBuilder split). I could not run the builder, so the exact exercises it picks, the rep ranges and the starting weights are NOT traced.",
-   "days": [
-    ["Mon · Upper", "Main chest press (bench press), then a row, a vertical press, a vertical pull and an arms slot. Not traced: exact picks, reps, weights."],
-    ["Tue · Lower", "Main squat, then a hinge (not the main one), a lunge, calves and core. Not traced."],
-    ["Thu · Push", "Main chest press (bench press) again, a vertical press, a second chest press and an arms slot. Not traced."],
-    ["Fri · Pull", "Main hinge (deadlift), a vertical pull, a row and an arms slot. Not traced."],
-    ["Sat · Legs", "Main squat again, a hinge, a lunge, calves and core: the same five slots as Tuesday's Lower. Not traced."]
-   ],
-   "note": "What the template shows, in plain words. Bench is the main lift twice (Monday and Thursday) and squat twice (Tuesday and Saturday), the deadlift once (Friday), and overhead press never as a main lift: it appears only as an accessory slot on Monday and Thursday. Tuesday's Lower and Saturday's Legs are the same five slots, so legs are trained twice a week with the same structure. Questions: for someone who wants to build muscle, is it right that overhead press is never a main lift and the deadlift only once? With a Thursday push right after Monday's upper there are three days off before Thursday's chest work, but chest is trained on Monday and Thursday and shoulders get vertical pressing twice; is the arms slot appearing on three days (Upper, Push, Pull) too much? Calves appear on both leg days but core only on those two. At 60 minutes the app trims accessories first, so what survives depends on what it picks; not traced. Not checked: exact picks, reps, weights and session length. Days of the week are examples."
-  }
- },
+ "weekly": {},
  "stats": {
   "weeks": 0,
   "members": 0,
