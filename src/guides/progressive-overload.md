@@ -6,7 +6,7 @@ date: 2026-11-30
 updated: 2026-12-23
 researched: 2026-12-23
 checked: 2026-12-23
-related: moment-arms, home-gym-strength-training, back-to-lifting-after-a-break, deload-week
+related: moment-arms, home-gym-strength-training, back-to-lifting-after-a-break, deload-week, add-50-pounds-to-your-squat
 sources:
   - Plotkin et al. (2022), progressive overload without progressing load, effects of load or repetition progression, PeerJ | https://pmc.ncbi.nlm.nih.gov/articles/PMC9528903/
   - Robinson et al. (2024), proximity to failure, strength gain and muscle growth, a series of meta-regressions, Sports Medicine | https://pubmed.ncbi.nlm.nih.gov/38970765/
@@ -56,7 +56,7 @@ You added 12 reps before you added a pound. It works on almost every lift, and y
 Smaller than your ego wants.
 
 - **Bench, overhead press, rows:** 2.5 to 5 pounds.
-- **Squats and deadlifts:** 5 to 10 pounds.
+- **Squats and deadlifts:** 5 to 10 pounds. Here's [how long 50 pounds on your squat really takes](/guides/add-50-pounds-to-your-squat/).
 
 If your gym's smallest plates are 2.5s, a 5-pound jump on overhead press is a big percentage. Add a rep instead, or buy a pair of 1.25s. They're cheap.
 
