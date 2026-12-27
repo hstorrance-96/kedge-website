@@ -47,7 +47,7 @@ The best strength training app depends on who writes your plan. If you write it 
 | Ladder PRO | Shared by a team | ✗ | ✓ | On pricier tiers |
 | Caliber Premium | ✓ | Your coach can | Syncs from other apps | ✓ |
 
-A ✗ means the app's own pages don't list it. Kedge and Ladder are iPhone only for now. The rest are on Android too.
+A ✗ means the app's own pages don't list it. Kedge is on iPhone, with Android coming. Ladder is iPhone only. The rest are on both.
 
 ## Pick Hevy or Strong if you write your own training
 
