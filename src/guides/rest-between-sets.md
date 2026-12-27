@@ -8,7 +8,7 @@ card: "Three minutes on the big lifts, about 90 seconds on the rest. Here's why.
 date: 2026-12-23
 researched: 2026-12-23
 checked: 2026-12-23
-related: 30-minute-strength-workout, progressive-overload, /workouts/4-day-upper-lower/
+related: 30-minute-strength-workout, progressive-overload, /workouts/4-day-upper-lower/, warm-up-before-lifting
 sources:
   - Schoenfeld et al. (2016), longer rest between sets and strength and size in trained men, J Strength Cond Res | https://pubmed.ncbi.nlm.nih.gov/26605807/
   - Singer et al. (2024), rest between sets and muscle growth, a systematic review with meta-analysis, Frontiers in Sports and Active Living | https://www.frontiersin.org/articles/10.3389/fspor.2024.1429789/full

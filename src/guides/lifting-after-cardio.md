@@ -6,7 +6,7 @@ date: 2026-12-14
 updated: 2026-12-23
 researched: 2026-12-23
 checked: 2026-12-23
-related: progressive-overload, missed-workout, lifting-after-bad-sleep
+related: progressive-overload, missed-workout, lifting-after-bad-sleep, /tools/hyrox-planner/
 sources:
   - Eddens et al. (2018), the role of intra-session exercise sequence in the interference effect, a systematic review with meta-analysis, Sports Medicine | https://pubmed.ncbi.nlm.nih.gov/28917030/
   - Markov et al. (2022), acute effects of aerobic exercise on muscle strength and power in trained male individuals, a systematic review with meta-analysis, Sports Medicine | https://pubmed.ncbi.nlm.nih.gov/34878640/

@@ -8,6 +8,7 @@ checked: 2026-12-24
 updated: 2026-12-24
 researched: 2026-12-24
 status: live
+related: /compare/kedge-vs-calibrex-cronus/, /exercises/barbell-back-squat/, /guides/moment-arms/
 cta_title: Want the fix built into your plan?
 sources:
   - JMIR mHealth and uHealth (2026), smartphone camera position and AI exercise detection, observational study | https://mhealth.jmir.org/2026/1/e82412

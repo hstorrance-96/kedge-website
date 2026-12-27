@@ -9,7 +9,7 @@ date: 2026-12-23
 updated: 2026-12-23
 researched: 2026-12-23
 checked: 2026-12-23
-related: /exercises/barbell-back-squat/, progressive-overload, /tools/one-rep-max/
+related: /exercises/barbell-back-squat/, progressive-overload, /tools/one-rep-max/, /compare/squat-form-check-apps/
 sources:
   - Rippetoe (2024), The Mechanics of Barbell Training, Starting Strength | https://startingstrength.com/article/the-mechanics-of-barbell-training
   - Rippetoe (2023), Pulling Mechanics and Hip Position, Starting Strength | https://startingstrength.com/article/pulling-mechanics-hip-position

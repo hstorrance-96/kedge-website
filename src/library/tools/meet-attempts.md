@@ -8,7 +8,7 @@ date: 2026-12-24
 researched: 2026-12-24
 status: live
 crumb: Meet attempts
-related: /guides/powerlifting-attempt-selection/, /tools/one-rep-max/, /tools/warm-up-calculator/
+related: /guides/powerlifting-attempt-selection/, /tools/one-rep-max/, /tools/warm-up-calculator/, /guides/how-strong-are-powerlifters/
 sources:
   - OpenPowerlifting bulk results, version of Dec 19, 2026 (public domain) | https://openpowerlifting.gitlab.io/opl-csv/bulk-csv.html
   - International Powerlifting Federation, Technical Rules Book, effective March 1, 2026 | https://www.irishpowerliftingfederation.com/wp-content/uploads/2026/03/2026-IPF-Technical-Rulebook-effective-01-March-2026-v3.pdf

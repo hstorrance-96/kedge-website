@@ -10,7 +10,7 @@ Called by build.py after it writes index.html. Guides are markdown in src/guides
     date: 2026-11-30
     updated: 2026-12-15   (optional; shows "Updated" and goes in the sitemap)
     crumb: ...            (optional; a short name for the trail at the top, when the heading is long)
-    related: slug, slug   (optional; up to three for "Keep reading", newest guides fill the rest; a library page is
+    related: slug, slug   (optional; comparison pages take it too, with full paths; up to three for "Keep reading", newest guides fill the rest; a library page is
                           its whole path, such as /workouts/3-day-full-body/)
     author: Hunter Torrance  (optional; only on pages Hunter puts his name to, linked to /about/; otherwise "By Kedge")
     reviewed_by: John     (optional; only once that trainer has actually read and signed off on the guide)
@@ -346,10 +346,12 @@ def _byline(meta, when=None):
     return "<br>".join(lines)
 
 
-def _related(path, meta, all_guides, lib, n=3):
+def _related(path, meta, all_guides, lib, n=3, more=("/guides/", "All guides")):
     """Up to three other pages: the ones named in the header's `related:` line first, then the newest guides."""
     guides = [(m["title"], p) for m, p, _ in all_guides if p != path]
-    pages = dict((p, n) for n, p in guides + [(m["title"], p) for m, p, _, _ in lib] + [("How Kedge compares", "/compare/")])
+    pages = dict((p, n) for n, p in guides + [(m["title"], p) for m, p, _, _ in lib] + [("How Kedge compares", "/compare/")]
+                 + [(m["title"], f"/compare/{f.stem}/") for f in sorted((pathlib.Path(__file__).parent / "compare").glob("*.md"))
+                    for m in [_front(f.read_text())[0]] if m.get("status") == "live"])
     want = [w if w.startswith("/") else f"/guides/{w}/" for w in (w.strip() for w in meta.get("related", "").split(",")) if w]
     drafts = {f"/{f.parent.name}/{f.stem}/" for f in (pathlib.Path(__file__).parent / "library").glob("*/*.md")}
     want = [w for w in want if w in pages or w not in drafts]   # a page still in draft is left out until it's live
@@ -360,7 +362,7 @@ def _related(path, meta, all_guides, lib, n=3):
     picked += [g for g in guides if g not in picked]
     items = "".join(f'<li><a href="{p}">{html.escape(t)}</a></li>' for t, p in picked[:max(n, len(want))])
     return (f'<nav class="related" aria-label="More guides"><h2>Keep reading</h2><ul>{items}</ul>'
-            f'<p><a href="/guides/">All guides</a></p></nav>') if items else ""
+            f'<p><a href="{more[0]}">{more[1]}</a></p></nav>') if items else ""
 
 
 def _write(root, path, text):
@@ -498,6 +500,7 @@ def build(shell, root, fill, support_extra):
                 f'<section class="cta-big"><h2>{html.escape(meta.get("cta_title", "Your first week is free."))}</h2>'
                 f'{markdown.markdown(paras[-1])}{cta_button("compare-end")}'
                 f'<p class="small">{html.escape(CTA["fine_print"])}</p></section>\n'
+                f'{_related(path, meta, all_guides, lib, more=("/compare/", "All comparisons"))}\n'
                 f'{src}\n<p class="meta" style="margin-top:32px">Other apps\' names belong to their owners. Kedge isn\'t '
                 f'affiliated with them. Prices change, so check each app\'s own page before you buy.</p>')
         out = page(shell, f'{meta["title"]} | Kedge', meta["description"], path, body,

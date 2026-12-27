@@ -6,7 +6,7 @@ date: 2026-12-10
 updated: 2026-12-23
 researched: 2026-12-23
 checked: 2026-12-23
-related: missed-workout, lifting-after-bad-sleep, back-to-lifting-after-a-break
+related: missed-workout, lifting-after-bad-sleep, back-to-lifting-after-a-break, least-lifting-to-get-stronger, lifting-through-the-holidays
 sources:
   - Gjestvang et al. (2020), motives and barriers to initiation and sustained exercise adherence in a fitness club setting, a one-year follow-up study, Scandinavian Journal of Medicine & Science in Sports | https://pmc.ncbi.nlm.nih.gov/articles/PMC7497044/
   - Grgic et al. (2018), effect of resistance training frequency on gains in muscular strength, a systematic review and meta-analysis, Sports Medicine | https://link.springer.com/article/10.1007/s40279-018-0872-x

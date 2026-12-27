@@ -8,6 +8,7 @@ checked: 2026-12-24
 updated: 2026-12-24
 researched: 2026-12-24
 status: live
+related: /guides/strength-training-for-new-dads/, /guides/least-lifting-to-get-stronger/, /compare/workout-apps-that-adjust/, /compare/kedge-vs-future/
 cta_title: Got 30 minutes and a kid who's awake?
 sources:
   - Nuzzo et al. (2024), minimal dose strategies for increasing strength, an overview, Sports Medicine | https://pmc.ncbi.nlm.nih.gov/articles/PMC11127831/

@@ -7,7 +7,7 @@ question: Is there an app that checks your lifting form?
 date: 2026-12-24
 status: live
 crumb: Form check
-related: /exercises/barbell-back-squat/, /exercises/deadlift/, /features/adaptive-workouts/
+related: /exercises/barbell-back-squat/, /exercises/deadlift/, /features/adaptive-workouts/, /compare/squat-form-check-apps/, /compare/kedge-vs-calibrex-cronus/
 ---
 Kedge is a strength coach app for iPhone and Apple Watch with a form check built in. Prop up your phone, film one set, and you get a score out of 100, the one thing to fix first, and a cue to use on your next set.
 

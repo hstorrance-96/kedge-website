@@ -5,6 +5,7 @@ date: 2026-12-18
 checked: 2026-12-18
 updated: 2026-12-18
 status: live
+related: /compare/squat-form-check-apps/, /features/form-check/, /guides/moment-arms/
 cta_title: Nothing to wear. Your first week is on us.
 sources:
   - Calibrex Cronus product page (prices, shipping, battery, Android), checked Dec 18, 2026 | https://calibrex.com/products/calibrex

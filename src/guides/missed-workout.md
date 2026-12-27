@@ -9,7 +9,7 @@ date: 2026-11-30
 updated: 2026-12-23
 researched: 2026-12-23
 checked: 2026-12-23
-related: /workouts/3-day-full-body/, back-to-lifting-after-a-break, lifting-after-bad-sleep
+related: /workouts/3-day-full-body/, back-to-lifting-after-a-break, lifting-after-bad-sleep, how-to-stay-consistent-lifting
 sources:
   - Halonen et al. (2024), does taking a break matter, continuous vs periodic resistance training, Scandinavian Journal of Medicine & Science in Sports | https://pubmed.ncbi.nlm.nih.gov/39364857/
   - Grgic et al. (2018), effect of resistance training frequency on gains in muscular strength, a systematic review and meta-analysis, Sports Medicine | https://link.springer.com/article/10.1007/s40279-018-0872-x
