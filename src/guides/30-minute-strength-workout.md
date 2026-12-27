@@ -6,7 +6,7 @@ date: 2026-12-06
 updated: 2026-12-23
 researched: 2026-12-23
 checked: 2026-12-23
-related: progressive-overload, missed-workout, home-gym-strength-training
+related: progressive-overload, missed-workout, home-gym-strength-training, least-lifting-to-get-stronger
 sources:
   - Iversen et al. (2021), No time to lift? Designing time-efficient training programs for strength and hypertrophy, a narrative review, Sports Medicine | https://pmc.ncbi.nlm.nih.gov/articles/PMC8449772/
   - Schoenfeld et al. (2016), longer rest between sets and strength and size in trained men, J Strength Cond Res | https://pubmed.ncbi.nlm.nih.gov/26605807/

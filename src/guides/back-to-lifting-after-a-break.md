@@ -6,7 +6,7 @@ date: 2026-11-30
 updated: 2026-12-23
 researched: 2026-12-23
 checked: 2026-12-23
-related: missed-workout, progressive-overload, lifting-after-bad-sleep
+related: missed-workout, progressive-overload, lifting-after-bad-sleep, lifting-through-the-holidays, how-to-start-lifting
 sources:
   - McMaster et al. (2013), strength and power retention in trained athletes, Sports Medicine | https://pubmed.ncbi.nlm.nih.gov/23529287/
   - Halonen et al. (2024), does taking a break matter, continuous vs periodic resistance training, Scandinavian Journal of Medicine & Science in Sports | https://pubmed.ncbi.nlm.nih.gov/39364857/

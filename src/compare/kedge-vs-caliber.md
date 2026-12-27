@@ -5,6 +5,7 @@ date: 2026-12-01
 checked: 2026-12-18
 updated: 2026-12-18
 status: live
+related: /compare/kedge-vs-future/, /compare/best-strength-training-apps/, /features/adaptive-workouts/
 cta_title: Coaching-level features at app price.
 sources:
   - Caliber on the US App Store (prices, features), checked Dec 18, 2026 | https://apps.apple.com/us/app/caliber/id1482405410

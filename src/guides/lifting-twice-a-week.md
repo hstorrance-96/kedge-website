@@ -6,7 +6,7 @@ date: 2026-12-14
 updated: 2026-12-23
 researched: 2026-12-23
 checked: 2026-12-23
-related: progressive-overload, missed-workout, home-gym-strength-training
+related: progressive-overload, missed-workout, home-gym-strength-training, least-lifting-to-get-stronger, full-body-vs-split
 sources:
   - Schoenfeld et al. (2016), effects of resistance training frequency on measures of muscle hypertrophy, a systematic review and meta-analysis, Sports Medicine | https://pubmed.ncbi.nlm.nih.gov/27102172/
   - Grgic et al. (2018), effect of resistance training frequency on gains in muscular strength, a systematic review and meta-analysis, Sports Medicine | https://link.springer.com/10.1007/s40279-018-0872-x

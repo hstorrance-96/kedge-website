@@ -5,6 +5,7 @@ date: 2026-12-01
 checked: 2026-12-18
 updated: 2026-12-18
 status: live
+related: /compare/workout-apps-that-adjust/, /compare/kedge-vs-stndrd/, /features/adaptive-workouts/
 cta_title: Train the week you actually have.
 sources:
   - Fitbod on the US App Store (prices, features), checked Dec 18, 2026 | https://apps.apple.com/us/app/fitbod-gym-fitness-planner/id1041517543

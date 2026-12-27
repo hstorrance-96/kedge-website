@@ -5,6 +5,7 @@ date: 2026-12-01
 checked: 2026-12-18
 updated: 2026-12-18
 status: live
+related: /compare/kedge-vs-strong/, /compare/kedge-vs-boostcamp/, /guides/progressive-overload/
 cta_title: Stop planning your own workouts.
 sources:
   - Hevy on the US App Store (prices, features), checked Dec 18, 2026 | https://apps.apple.com/us/app/hevy-gym-log-workout-tracker/id1458862350

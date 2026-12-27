@@ -7,7 +7,7 @@ question: Which workout app adjusts to my schedule?
 date: 2026-12-23
 status: live
 crumb: Adaptive workouts
-related: /guides/missed-workout/, /workouts/3-day-full-body/, /compare/
+related: /guides/missed-workout/, /workouts/3-day-full-body/, /compare/, /compare/workout-apps-that-adjust/, /guides/lifting-after-bad-sleep/
 ---
 Kedge is a strength coach app for iPhone and Apple Watch that rewrites your plan when real life gets in the way. Miss a workout, miss reps, sleep badly or run short on time, and it changes what comes next and tells you why.
 
