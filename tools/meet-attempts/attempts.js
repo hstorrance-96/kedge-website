@@ -4,10 +4,10 @@
   "use strict";
   var LB = 0.45359237, STEP = 2.5, MIN = 30, MAX = 600, LIFTS = ["squat", "bench", "deadlift"];
   function down(x) { return Math.floor(x / STEP + 1e-9) * STEP; }
-  // kg in, three attempts in kg out. Each is at least one step above the last, which only matters for light lifts.
+  // kg in, three attempts in kg out: 91%, 96% and 100%. Each is at least one step above the last.
   function pick(max) {
-    var a = down(max * 0.91), b = Math.max(down(max * 0.965), a + STEP), c = Math.max(down(max * 1.015), b + STEP);
-    return [a, b, c];
+    var a = down(max * 0.91), c = down(max), b = Math.max(Math.min(Math.round(max * 0.96 / STEP + 1e-9) * STEP, c - STEP), a + STEP);
+    return [a, b, Math.max(c, b + STEP)];
   }
   function parse(text) {
     var t = String(text).trim().replace(/^(\d+),(\d{1,2})$/, "$1.$2");

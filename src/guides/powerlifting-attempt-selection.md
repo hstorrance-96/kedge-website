@@ -6,7 +6,8 @@ author: Hunter Torrance
 crumb: Meet attempts
 card: "What 486,000 meet entries say about openers, jumps and third attempts."
 date: 2026-12-24
-researched: 2026-12-24
+updated: 2026-12-27
+researched: 2026-12-27
 checked: 2026-12-24
 related: /tools/meet-attempts/, warm-up-before-lifting, /exercises/bench-press/
 sources:
@@ -15,7 +16,7 @@ sources:
   - Renner et al. (2026), attempt success and long-term performance in 6,524 powerlifters, BMC Sports Sci Med Rehabil | https://pmc.ncbi.nlm.nih.gov/articles/PMC13418126/
   - International Powerlifting Federation, Technical Rules Book, effective March 1, 2026 | https://www.irishpowerliftingfederation.com/wp-content/uploads/2026/03/2026-IPF-Technical-Rulebook-effective-01-March-2026-v3.pdf
 ---
-Open around 91% of what you expect to lift that day, take about 96% second, and save about 101% for your third. On bench, make the last jump smaller than you want to. We counted 486,000 meet entries, and the bench third is the attempt lifters get wrong most: it's missed about half the time.
+Open around 91% of what you expect to lift that day, take about 96% second, and plan 100% for your third. If the second moves well, go past it. On bench, make the last jump smaller than you want to. We counted 486,000 meet entries, and the bench third is the attempt lifters get wrong most: it's missed about half the time.
 
 The [meet attempt picker](/tools/meet-attempts/) does the math for you in kilos.
 
@@ -92,11 +93,11 @@ Say you expect a 180 kg squat, a 120 kg bench and a 220 kg deadlift.
 
 | | Opener | Second | Third |
 |---|---|---|---|
-| Squat | 162.5 | 172.5 | 182.5 |
+| Squat | 162.5 | 172.5 | 180 |
 | Bench press | 107.5 | 115 | 120 |
-| Deadlift | 200 | 210 | 222.5 |
+| Deadlift | 200 | 210 | 220 |
 
-Openers alone give you a 470 kg total. Make all nine and it's 525. The percentages match what Kedge's coach works from. They sit close to what lifters did in the data, where a typical opener was about 90% of the third attempt and a typical second about 96%.
+Openers alone give you a 470 kg total. Make all nine and it's 520. The percentages match what Kedge's coach works from. They sit close to what lifters did in the data, where a typical opener was about 90% of the third attempt and a typical second about 96%.
 
 ## Rules that affect your numbers
 
