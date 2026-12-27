@@ -9,7 +9,7 @@ updated: 2026-12-23
 researched: 2026-12-23
 status: live
 crumb: One-rep max calculator
-related: /workouts/3-day-full-body/, /guides/progressive-overload/, /guides/moment-arms/, /tools/strength-rank/, /tools/plate-calculator/
+related: /workouts/3-day-full-body/, /guides/progressive-overload/, /guides/moment-arms/, /tools/strength-rank/, /tools/plate-calculator/, /guides/add-50-pounds-to-your-squat/
 sources:
   - Nuzzo et al. (2024), maximal number of repetitions at percentages of the one repetition maximum, a meta-regression, Sports Medicine | https://pmc.ncbi.nlm.nih.gov/articles/PMC10933212/
   - A 2026 preprint reviewing one-rep max formulas, including LeSuer et al. (1997) on the bench press, squat and deadlift | https://arxiv.org/abs/2603.17495
