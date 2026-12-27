@@ -77,7 +77,6 @@ Kedge logs your sets by voice or from your Apple Watch, so you aren't typing bet
 
 - **You want Bumstead's programs.** They're the whole point of the app.
 - **You want the lowest yearly price** and can catch a sale.
-- **You use Android.** Kedge is iPhone only for now.
 - **You want an app with a track record.** STNDRD has 4.7 stars from about 5,300 ratings on the US App Store, though 3.8 on Google Play. Kedge is brand new.
 
 ## Which one should you pick?

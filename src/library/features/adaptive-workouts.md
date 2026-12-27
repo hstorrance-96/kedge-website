@@ -50,7 +50,7 @@ Say the plan is 225 for 5 on the bench and you get 2. Kedge lowers the next set 
 
 - It can't see how you feel unless you tell it. The check-in and your set ratings matter.
 - It isn't medical care. For pain that's sharp, lasting or getting worse, see a doctor or physical therapist.
-- There's no Android version yet. You need an iPhone, and an Apple Watch is optional.
+- It runs on iPhone, with Android coming. An Apple Watch is optional.
 
 ## What does it cost?
 

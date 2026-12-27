@@ -80,6 +80,6 @@ If bad sleep goes on for weeks, no app is the fix. Talk to a doctor.
 - **You want something cheaper that reads Apple Health:** ego. It changes less, and it shows you exactly what.
 - **You're on Android:** JuggernautAI if you want the sleep check, Fitbod if you don't.
 - **You miss days but sleep fine:** RIRLift, and it's free to start.
-- **Sleep, missed days, missed reps and short days all happen to you, sometimes in the same week:** Kedge. It's new and only on iPhone, so it doesn't have the track record the older apps do. Here's [how it adjusts](/features/adaptive-workouts/).
+- **Sleep, missed days, missed reps and short days all happen to you, sometimes in the same week:** Kedge. It's new, so it doesn't have the track record the older apps do. Here's [how it adjusts](/features/adaptive-workouts/).
 
 Kedge Coach Pro starts with a 7-day free trial, which is long enough to run the one-week test above.

@@ -48,7 +48,6 @@ A ✗ under Boostcamp means its own pages don't list it.
 
 - **You want a specific program.** If you've picked a well-known plan and want to run it exactly, Boostcamp is built for that. Kedge isn't.
 - **You want free.** The library and the full workout tracker cost nothing.
-- **You use Android.** Kedge is iPhone only for now.
 
 ## Which one should you pick?
 
