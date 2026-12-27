@@ -33,9 +33,20 @@ A second reader, who didn't write it, goes line by line with the sources open:
 Then set `researched: YYYY-MM-DD` in the front matter: the day this check was finished, on or after the page's `date` or
 `updated` day unless the later change was wording only (then keep `updated` as it was). Never set it without doing the check.
 
+## Links to other pages (Hunter, Dec 27, 2026)
+
+Every new guide, comparison, calculator, workout or exercise page gets this before it goes out:
+- **Out:** a `related:` line with 3 to 5 pages picked by hand, the ones this reader would want next. Mix the kinds: a guide can
+  name a calculator, a workout or a comparison. Link other Kedge pages in the text too, where a sentence is already about them.
+- **In:** add the new page to the `related:` line of at least 2 pages that fit (3 is better), and link it in the text of one of
+  them if a sentence already covers its topic. Adding a link isn't an update: leave `updated` and `researched` alone.
+- Link only to live pages, and only where the topic really fits. Never add a link just to pass the check.
+- Comparison pages can name other comparisons, but at least one link should go to a guide, a feature or a calculator.
+
 ## What the checker enforces (pages dated or updated after Dec 23, 2026)
 
 - Guides, workouts and exercises: `researched:` set, at least 3 sources, and at least 2 of them linked in the text.
 - Tools: `researched:` set and at least 1 source.
 - Every source has a direct link, and none is a search page, a blog, a forum, Wikipedia or an AI tool.
+- Links, on every page whatever its date: at least 3 on the `related:` line, and at least 2 other pages linking in.
 Older pages show as a note until they get their pass.

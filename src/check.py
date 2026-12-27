@@ -107,6 +107,23 @@ for f in [*ROOT.glob("src/guides/*.md"), *ROOT.glob("src/library/*/*.md")]:
         bad.append(f"{page}: {'; '.join(faults)} (see src/RESEARCH.md)")
     elif faults:
         notes.append(f"{page}: {'; '.join(faults)}")
+# Links between pages (src/RESEARCH.md; Hunter, Dec 27, 2026): every guide, comparison, calculator, workout and exercise names at
+# least 3 pages to read next, and at least 2 other pages of that kind link to it. The menu, footer and list pages don't count.
+ARTICLE = re.compile(r"^/(guides|compare|tools|workouts|exercises|features)/[^/]+/$")
+articles = [p for p in paths if ARTICLE.match(p)]
+ways_in = {p: set() for p in articles}
+for p in articles:
+    for target in re.findall(r'href="(/[^"?#]*)', one(r"<main\b[^>]*>(.*?)</main>", read(p) or "")):
+        if target in ways_in and target != p:
+            ways_in[target].add(p)
+for p in articles:
+    _, kind, slug, _ = p.split("/")
+    f = ROOT / "src" / (kind if kind in ("guides", "compare") else f"library/{kind}") / f"{slug}.md"
+    named = [w for w in one(r"\nrelated:([^\n]*)", "\n" + f.read_text().split("---\n", 2)[1]).split(",") if w.strip()] if f.is_file() else []
+    if len(named) < 3:
+        bad.append(f"{p}: name at least 3 pages on its related: line, it has {len(named)} (see src/RESEARCH.md)")
+    if len(ways_in[p]) < 2:
+        bad.append(f"{p}: only {len(ways_in[p])} other page(s) link to it; add it to the related: line of at least 2 that fit (see src/RESEARCH.md)")
 missing = (ROOT / "404.html").read_text() if (ROOT / "404.html").exists() else ""
 if "noindex" not in missing:
     bad.append("404.html: missing, or not hidden from search")
