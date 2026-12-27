@@ -69,7 +69,7 @@ Next time, swap in deadlifts, then overhead press with pulldowns. The times are 
 - **Garage dumbbells some days, a full gym on others:** Fitbod.
 - **You like a program with a name and an end date:** Boostcamp.
 - **You need someone to answer to:** Caliber, with a paid coach. It's the most expensive way to use anything on this list, and for some dads it's worth it.
-- **Broken sleep, moved meetings, and you still want your squat to go up:** Kedge. It's new, it's only on iPhone, and there's no free version past the trial.
+- **Broken sleep, moved meetings, and you still want your squat to go up:** Kedge. It's new, and there's no free version past the trial. It's on iPhone, with Android coming.
 
 New baby in the house? Read [strength training for new dads](/guides/strength-training-for-new-dads/) before you pick anything, and the [nap-time workouts](/guides/nap-time-workouts/) if you only get 20 minutes. The plan matters more than the app.
 

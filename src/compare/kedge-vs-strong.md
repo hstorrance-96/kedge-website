@@ -48,7 +48,6 @@ Strong costs a lot less, and for a log that's fair. Here's what the difference b
 
 - **Price.** Nearly free if three routines are enough.
 - **Simplicity.** It opens, you log, you leave. If you don't want advice, you won't get any.
-- **Android.** Kedge is iPhone only for now.
 - **Your own program, exactly.** If you follow a spreadsheet or a coach's plan and don't want an app touching it, Strong is the better home for it.
 
 ## Which one should you pick?
