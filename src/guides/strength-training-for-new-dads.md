@@ -9,7 +9,7 @@ date: 2026-12-09
 updated: 2026-12-24
 researched: 2026-12-24
 checked: 2026-12-24
-related: deadlift-on-little-sleep, new-dad-back-pain, nap-time-workouts
+related: deadlift-on-little-sleep, new-dad-back-pain, nap-time-workouts, /compare/workout-apps-for-busy-dads/, least-lifting-to-get-stronger
 sources:
   - Tian et al. (2020), partnering and parenting transitions in Australian men and women and changes in physical activity, Int J Behav Nutr Phys Act | https://pmc.ncbi.nlm.nih.gov/articles/PMC7346521/
   - Iversen et al. (2021), No time to lift? Designing time-efficient training programs for strength and hypertrophy, a narrative review, Sports Medicine | https://pmc.ncbi.nlm.nih.gov/articles/PMC8449772/

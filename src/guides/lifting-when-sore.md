@@ -8,7 +8,7 @@ card: "Usually yes, a bit lighter. A quick way to decide, and when to stop."
 date: 2026-12-24
 researched: 2026-12-24
 checked: 2026-12-24
-related: missed-workout, how-to-start-lifting, warm-up-before-lifting
+related: missed-workout, how-to-start-lifting, warm-up-before-lifting, injury-rates-by-sport
 sources:
   - Cheung et al. (2003), delayed onset muscle soreness, treatment strategies and performance factors, Sports Medicine | https://link.springer.com/article/10.2165/00007256-200333020-00005
   - Nosaka et al. (2002), muscle soreness does not reflect the size of exercise-induced muscle damage, Scand J Med Sci Sports | https://pubmed.ncbi.nlm.nih.gov/12453160/

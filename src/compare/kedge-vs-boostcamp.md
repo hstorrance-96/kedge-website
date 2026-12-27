@@ -5,6 +5,7 @@ date: 2026-12-24
 checked: 2026-12-24
 updated: 2026-12-24
 status: live
+related: /compare/kedge-vs-hevy/, /compare/best-strength-training-apps/, /guides/progressive-overload/
 cta_title: Get a plan that changes when your week does.
 sources:
   - Boostcamp Pro, prices and features, page as of Dec 24, 2026 | https://www.boostcamp.app/pro

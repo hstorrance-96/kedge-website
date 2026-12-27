@@ -6,6 +6,7 @@ date: 2026-12-26
 checked: 2026-12-26
 updated: 2026-12-26
 status: live
+related: /compare/kedge-vs-ladder/, /compare/kedge-vs-fitbod/, /guides/least-lifting-to-get-stronger/
 cta_title: You have a job, kids and 40 minutes.
 sources:
   - STNDRD's website (prices, sale dates, programs), checked Dec 26, 2026 | https://www.stndrd.app/

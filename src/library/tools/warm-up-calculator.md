@@ -8,7 +8,7 @@ date: 2026-12-24
 researched: 2026-12-24
 status: live
 crumb: Warm-up calculator
-related: /guides/warm-up-before-lifting/, /tools/plate-calculator/, /tools/one-rep-max/
+related: /guides/warm-up-before-lifting/, /tools/plate-calculator/, /tools/one-rep-max/, /tools/meet-attempts/
 sources:
   - Ribeiro et al. (2021), the effect of warm-up in resistance training and strength performance, a systematic review, Motricidade | https://revistas.rcaap.pt/motricidade/article/view/21143
   - Ribeiro et al. (2020), the role of specific warm-up during bench press and squat exercises, Int J Environ Res Public Health | https://pubmed.ncbi.nlm.nih.gov/32971729/

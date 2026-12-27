@@ -5,6 +5,7 @@ date: 2026-12-24
 checked: 2026-12-24
 updated: 2026-12-24
 status: live
+related: /compare/kedge-vs-hevy/, /compare/best-strength-training-apps/, /tools/one-rep-max/
 cta_title: Let someone else plan the next workout.
 sources:
   - Strong on the US App Store (prices, features), page as of Dec 21, 2026 | https://apps.apple.com/us/app/strong-workout-tracker-gym-log/id464254577

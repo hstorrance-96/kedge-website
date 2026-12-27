@@ -8,7 +8,7 @@ card: "How much the pros slow down, what fading costs you, and where to save ene
 date: 2026-12-24
 researched: 2026-12-24
 checked: 2026-12-24
-related: /tools/hyrox-planner/, lifting-after-cardio, strength-training-for-new-dads
+related: /tools/hyrox-planner/, lifting-after-cardio, strength-training-for-new-dads, injury-rates-by-sport
 sources:
   - Gutiérrez-Hellín et al. (2026), running pace of 24 pro men in an official race, Int J Sports Physiol Perform | https://doi.org/10.1123/ijspp.2026-0098
   - Rappelt et al. (2026), 39,696 pro and elite results over seven seasons, Front Physiol | https://pmc.ncbi.nlm.nih.gov/articles/PMC13409289/

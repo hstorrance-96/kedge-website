@@ -10,7 +10,7 @@ author: Hunter Torrance
 crumb: 3-day full-body workout
 updated: 2026-12-23
 researched: 2026-12-23
-related: /exercises/barbell-back-squat/, /guides/missed-workout/, /guides/progressive-overload/, /tools/one-rep-max/
+related: /exercises/barbell-back-squat/, /guides/missed-workout/, /guides/progressive-overload/, /tools/one-rep-max/, /guides/full-body-vs-split/, /guides/how-to-start-lifting/
 sources:
   - Schoenfeld et al. (2016), effects of resistance training frequency on muscle hypertrophy, a systematic review and meta-analysis, Sports Medicine | https://pubmed.ncbi.nlm.nih.gov/27102172/
   - Schoenfeld et al. (2016), longer rest between sets and strength and size in trained men, J Strength Cond Res | https://pubmed.ncbi.nlm.nih.gov/26605807/

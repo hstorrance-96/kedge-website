@@ -5,6 +5,7 @@ date: 2026-12-01
 checked: 2026-12-18
 updated: 2026-12-18
 status: live
+related: /compare/kedge-vs-stndrd/, /compare/best-strength-training-apps/, /guides/how-to-stay-consistent-lifting/
 cta_title: Get a plan that's only yours.
 sources:
   - Ladder on the US App Store (prices, features), checked Dec 18, 2026 | https://apps.apple.com/us/app/-/id1502936453

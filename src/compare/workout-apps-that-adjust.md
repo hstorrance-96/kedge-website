@@ -8,6 +8,7 @@ checked: 2026-12-24
 updated: 2026-12-24
 researched: 2026-12-24
 status: live
+related: /compare/kedge-vs-fitbod/, /features/adaptive-workouts/, /guides/missed-workout/
 cta_title: Want a plan that keeps up with your week?
 sources:
   - Craven et al. (2022), effects of acute sleep loss on physical performance, a meta-analysis, Sports Medicine | https://pmc.ncbi.nlm.nih.gov/articles/PMC9584849/

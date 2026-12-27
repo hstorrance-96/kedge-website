@@ -10,7 +10,7 @@ updated: 2026-12-24
 researched: 2026-12-24
 status: live
 crumb: Bench press
-related: /guides/moment-arms/, /exercises/overhead-press/, /tools/one-rep-max/
+related: /guides/moment-arms/, /exercises/overhead-press/, /tools/one-rep-max/, /tools/strength-rank/, /guides/rest-between-sets/
 sources:
   - Elliott et al. (1989), a biomechanical analysis of the sticking region in the bench press, Med Sci Sports Exerc | https://pubmed.ncbi.nlm.nih.gov/2779404/
   - Larsen et al. (2021), effects of grip width in the one-rep max bench press, Front Sports Act Living | https://pmc.ncbi.nlm.nih.gov/articles/PMC7862765/

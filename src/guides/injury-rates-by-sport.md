@@ -8,7 +8,7 @@ card: "Injury rates for ten sports, turned into something you can use."
 date: 2026-12-24
 researched: 2026-12-24
 checked: 2026-12-24
-related: hyrox-pacing, progressive-overload, lifting-when-sore
+related: hyrox-pacing, progressive-overload, lifting-when-sore, warm-up-before-lifting
 sources:
   - Keogh and Winwood (2017), the epidemiology of injuries across the weight-training sports, 20 studies, Sports Med | https://core.ac.uk/download/196601696.pdf
   - Tung et al. (2024), injuries in weightlifting and powerlifting, an updated systematic review | https://pmc.ncbi.nlm.nih.gov/articles/PMC11624822/

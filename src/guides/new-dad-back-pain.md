@@ -8,7 +8,7 @@ card: "The crib, the floor and the car seat, plus four lifts that help."
 date: 2026-12-24
 researched: 2026-12-24
 checked: 2026-12-24
-related: strength-training-for-new-dads, moment-arms, nap-time-workouts
+related: strength-training-for-new-dads, moment-arms, nap-time-workouts, deadlift-on-little-sleep
 sources:
   - Sanders and Morse (2005), the ergonomics of caring for children, a survey of 130 parents, Am J Occup Ther | https://pubmed.ncbi.nlm.nih.gov/15969276/
   - Mechanics of 11 mothers lifting their own infants in three everyday tasks (2025), J Biomech | https://pubmed.ncbi.nlm.nih.gov/40494047/

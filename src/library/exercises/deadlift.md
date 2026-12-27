@@ -10,7 +10,7 @@ updated: 2026-12-24
 researched: 2026-12-24
 status: live
 crumb: Deadlift
-related: /guides/moment-arms/, /exercises/romanian-deadlift/, /workouts/3-day-full-body/
+related: /guides/moment-arms/, /exercises/romanian-deadlift/, /workouts/3-day-full-body/, /guides/deadlift-on-little-sleep/, /tools/strength-rank/
 sources:
   - Escamilla et al. (2000), a three-dimensional biomechanical analysis of sumo and conventional style deadlifts, Med Sci Sports Exerc | https://pubmed.ncbi.nlm.nih.gov/10912892/
   - Rippetoe (2024), The Mechanics of Barbell Training, Starting Strength | https://startingstrength.com/article/the-mechanics-of-barbell-training
