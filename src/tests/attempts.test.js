@@ -10,7 +10,7 @@ test("the guide's example", () => {
 test("always climbs, in 2.5 kg steps, and never opens above the plan", () => {
   for (let m = 30; m <= 600; m += 0.5) {
     const [x, y, z] = a.pick(m);
-    assert.ok(x < y && y < z && [x, y, z].every((k) => k % 2.5 === 0) && x <= m * 0.91 + 1e-9 && z <= m * 1.015 + 5, String(m));
+    assert.ok(x < y && y < z && [x, y, z].every((k) => k % 2.5 === 0) && x <= m * 0.91 + 1e-9 && z <= m + 5, String(m));
   }
 });
 test("typing", () => { assert.equal(a.parse("102,5"), 102.5); assert.ok(isNaN(a.parse("abc"))); });

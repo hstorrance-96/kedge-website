@@ -6,7 +6,7 @@ date: 2026-11-30
 updated: 2026-12-23
 researched: 2026-12-23
 checked: 2026-12-23
-related: moment-arms, home-gym-strength-training, back-to-lifting-after-a-break, deload-week, add-50-pounds-to-your-squat
+related: moment-arms, home-gym-strength-training, back-to-lifting-after-a-break, deload-week, add-50-pounds-to-your-squat, bench-press-stuck
 sources:
   - Plotkin et al. (2022), progressive overload without progressing load, effects of load or repetition progression, PeerJ | https://pmc.ncbi.nlm.nih.gov/articles/PMC9528903/
   - Robinson et al. (2024), proximity to failure, strength gain and muscle growth, a series of meta-regressions, Sports Medicine | https://pubmed.ncbi.nlm.nih.gov/38970765/
