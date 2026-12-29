@@ -1,0 +1,47 @@
+<form class="kc" id="wg" novalidate>
+  <div class="stage">
+  <fieldset><legend>Days you can lift each week</legend><div class="pick wide ">
+    <label><input type="radio" name="wg-days" value="2"><span>2</span></label>
+    <label><input type="radio" name="wg-days" value="3" checked><span>3</span></label>
+    <label><input type="radio" name="wg-days" value="4"><span>4</span></label>
+    <label><input type="radio" name="wg-days" value="5"><span>5</span></label>
+    <label><input type="radio" name="wg-days" value="6"><span>6</span></label>
+  </div></fieldset>
+  <fieldset><legend>What you have</legend><div class="pick wide wg-two">
+    <label><input type="radio" name="wg-gear" value="gym" checked><span>Full gym</span></label>
+    <label><input type="radio" name="wg-gear" value="barbell"><span>Barbell and dumbbells</span></label>
+    <label><input type="radio" name="wg-gear" value="dumbbell"><span>Dumbbells and a bench</span></label>
+    <label><input type="radio" name="wg-gear" value="none"><span>No equipment</span></label>
+  </div></fieldset>
+  <fieldset><legend>Minutes for each workout</legend><div class="pick wide ">
+    <label><input type="radio" name="wg-minutes" value="30"><span>30</span></label>
+    <label><input type="radio" name="wg-minutes" value="45"><span>45</span></label>
+    <label><input type="radio" name="wg-minutes" value="60" checked><span>60</span></label>
+    <label><input type="radio" name="wg-minutes" value="75"><span>75</span></label>
+  </div></fieldset>
+  <fieldset><legend>How long you've been lifting</legend><div class="pick wide ">
+    <label><input type="radio" name="wg-level" value="new"><span>Under a year</span></label>
+    <label><input type="radio" name="wg-level" value="mid" checked><span>1 to 3 years</span></label>
+    <label><input type="radio" name="wg-level" value="adv"><span>Over 3 years</span></label>
+  </div></fieldset>
+  <fieldset><legend>What you want most</legend><div class="pick wide ">
+    <label><input type="radio" name="wg-goal" value="muscle" checked><span>Muscle</span></label>
+    <label><input type="radio" name="wg-goal" value="strength"><span>Strength</span></label>
+  </div></fieldset>
+  </div>
+  <div class="pad" id="wg-out" hidden>
+    <h2 class="say" id="wg-head"></h2>
+    <p class="sub" id="wg-sub"></p>
+    <p id="wg-note"></p>
+    <div class="wg-do"><button type="button" id="wg-copy">Copy plan</button><button type="button" id="wg-print">Print</button></div>
+    <p class="vh" id="wg-live" role="status"></p>
+    <div id="wg-days"></div>
+    <h3>How to run it</h3>
+    <ul class="wg-how"><li>Do a couple of lighter sets before your first big lift. The <a href="/tools/warm-up-calculator/">warm-up calculator</a> does the math.</li><li>Stop most sets with 1 to 3 good reps left.</li><li id="wg-rule"></li><li id="wg-bar">New to a barbell lift? Start with the empty bar or very light weight, and have a coach check your form if you can. Set the safety bars when you squat or bench. If you bench alone without them, use dumbbells.</li><li id="wg-door"><strong>Door towel row:</strong> knot one end of a strong towel or sheet, hang the knot over the far side of a solid door, and shut it. Use a door that opens away from you, so your pull holds it closed. Lock it, tug hard first, and keep your feet under you. Skip it if the door or frame is loose or hollow.</li><li>If something hurts, stop, then swap it or skip it. If the pain is sharp or doesn't go away, see a doctor or physical therapist.</li></ul>
+    <!--RUN_CTA-->
+    <details class="wg-sets"><summary>Sets a week for each muscle</summary><ul class="wa-bars" id="wg-bars"></ul></details>
+  </div>
+  <noscript><p class="pad">The generator needs JavaScript. These plans work without it: <a href="/workouts/3-day-full-body/">3-day full body</a>, <a href="/workouts/4-day-upper-lower/">4-day upper/lower</a> and <a href="/workouts/dumbbell-only/">dumbbells only</a>.</p></noscript>
+</form>
+<script defer src="/tools/workout-analyzer/analyzer.js?v=3"></script>
+<script defer src="/tools/workout-generator/generator.js?v=1"></script>
