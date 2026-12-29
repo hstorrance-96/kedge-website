@@ -336,8 +336,9 @@
     full: "Monday\nSquat 3x5\nBench press 3x5\nBarbell row 3x5\n\nWednesday\nSquat 3x5\nOverhead press 3x5\nDeadlift 1x5\n\nFriday\nSquat 3x5\nBench press 3x5\nBarbell row 3x5\n\nAdd 5 lb every workout",
     upper: "Mon/Thu: Upper\nBench press 4x6-8\nCable row 4x8-10\nIncline dumbbell press 3x8-12\nLat pulldown 3x8-12\nLateral raise 3x12-15\nCurls 3x10-12\nTriceps pushdown 3x10-12\n\nTue/Fri: Lower\nSquat 4x6-8\nRomanian deadlift 3x8-10\nLeg press 3x10-12\nLeg curl 3x10-12\nCalf raise 4x10-15\nCable crunch 3x10-15"
   };
-  var api = { parse: parse, analyze: analyze, kindOf: kindOf, isMain: isMain, readSets: readSets, KINDS: KINDS, EXAMPLES: EXAMPLES, minutes: minutes, range: range };
+  var api = { MUSCLES: MUSCLES, parse: parse, analyze: analyze, kindOf: kindOf, isMain: isMain, readSets: readSets, KINDS: KINDS, EXAMPLES: EXAMPLES, minutes: minutes, range: range, dayCredit: dayCredit, list: list };
   if (typeof module !== "undefined" && module.exports) { module.exports = api; return; }
+  root.kedgeRoutine = api;   // the workout generator checks its plans with this
 
   // MARK: The page
   var form = document.getElementById("wa"); if (!form) return;

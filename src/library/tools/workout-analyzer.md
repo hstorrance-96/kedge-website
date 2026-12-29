@@ -8,7 +8,7 @@ date: 2026-12-29
 status: live
 researched: 2026-12-29
 crumb: Workout analyzer
-related: /guides/full-body-vs-split/, /guides/progressive-overload/, /workouts/4-day-upper-lower/, /tools/warm-up-calculator/, /features/adaptive-workouts/
+related: /tools/workout-generator/, /guides/full-body-vs-split/, /guides/progressive-overload/, /workouts/4-day-upper-lower/, /tools/warm-up-calculator/, /features/adaptive-workouts/
 sources:
   - Pelland et al. (2026), weekly volume and frequency, muscle growth and strength, 67 studies, Sports Medicine | https://pubmed.ncbi.nlm.nih.gov/41343037/
   - Currier et al. (2026), American College of Sports Medicine position stand on resistance training, a review of 137 reviews, Med Sci Sports Exerc | https://pmc.ncbi.nlm.nih.gov/articles/PMC12965823/
