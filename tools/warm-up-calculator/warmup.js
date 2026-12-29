@@ -42,11 +42,14 @@
     });
     if (was === "0") $("wu-gear").value = "0";
   }
-  function row(name, set, plates) {
-    var tr = document.createElement("tr");
-    [name, set].concat(plates === undefined ? [] : [plates]).forEach(function (t) {
-      var td = document.createElement("td"); td.textContent = t; tr.appendChild(td);
+  function row(name, set, plates, w) {
+    var tr = document.createElement("tr"), bar = Number($("wu-gear").value), s = bar && side(w, bar, UNITS[unit].plates);
+    [name, set].concat(plates === undefined ? [] : [plates]).forEach(function (t, i) {
+      var td = document.createElement("td"); td.textContent = t; if (i === 1) td.className = "load";
+      if (i === 2) { var sm = document.createElement("small"); sm.textContent = t; td.textContent = ""; if (s) td.appendChild(root.KedgeKit.bar(s, unit, true)); td.appendChild(sm); }
+      tr.appendChild(td);
     });
+    if (name === "Work") tr.className = "work";
     $("wu-rows").appendChild(tr);
   }
   function update() {
@@ -63,8 +66,8 @@
       if (!bar) return undefined;
       var s = side(w, bar, u.plates); return s ? (s.length ? s.map(show).join(" + ") : "Empty bar") : "Closest you can load";
     }
-    sets.forEach(function (s, i) { row(String(i + 1), show(s.weight) + " " + unit + "\u00a0×\u00a0" + s.reps, plates(s.weight)); });
-    row("Work", show(work) + " " + unit, plates(work));
+    sets.forEach(function (s, i) { row(String(i + 1), show(s.weight) + " " + unit + "\u00a0×\u00a0" + s.reps, plates(s.weight), s.weight); });
+    row("Work", show(work) + " " + unit, plates(work), work);
     $("wu-note").textContent = sets.length ? "Rest a minute or two after the last warm-up, then start." :
       "That's light enough to skip warm-up sets. Make your first set an easy one.";
     return true;

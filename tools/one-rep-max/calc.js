@@ -57,7 +57,7 @@
   var form = document.getElementById("orm");
   if (!form) return;
   var $ = function (id) { return document.getElementById(id); };
-  var lift = null, saved = {}, started = false, completed = false, timer = null;
+  var lift = null, saved = { bench: { weight: "185", reps: "5", left: "0", max: null, unit: "lb" } }, started = false, completed = false, timer = null;
   function count(name) { if (root.kedgeCount) root.kedgeCount(name); }
   function unitNow() { return form.querySelector('input[name="orm-unit"]:checked').value; }
   function el(tag, text) { var e = document.createElement(tag); e.textContent = text; return e; }
@@ -78,14 +78,15 @@
     var empty = !w.trim() || !r.trim();
     var weight = parse(w), reps = parse(r), error = empty ? "" : check(weight, reps, left, unit);
     $("orm-error").textContent = error;
-    $("orm-out").hidden = empty || !!error;
+    $("orm-out").hidden = $("orm-top").hidden = empty || !!error;
     var ok = !empty && !error;
     if (ok) {
       var max = oneRepMax(weight, reps, left);
       saved[lift].max = max;
       $("orm-title").textContent = "Estimated " + LIFTS[lift].name.toLowerCase() + " max";
       $("orm-max").textContent = show(max) + " " + unit;
-      $("orm-other").textContent = "about " + (unit === "kg" ? show(max / KG) + " lb" : show(max * KG) + " kg");
+      $("orm-other").textContent = "About " + (unit === "kg" ? show(max / KG) + " lb" : show(max * KG) + " kg") + ".";
+      var bar = unit === "kg" ? 20 : 45; $("orm-pic").hidden = max < bar + step; root.KedgeKit.draw($("orm-pic"), root.KedgeKit.split(roundDown(max, step), bar, unit), unit);
       $("orm-tip").textContent = LIFTS[lift].tip;
       $("orm-step").textContent = step + " " + unit;
       var body = $("orm-table"); body.textContent = "";

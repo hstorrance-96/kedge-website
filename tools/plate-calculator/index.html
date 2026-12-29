@@ -573,52 +573,111 @@ h1, h2, h3 { line-height: 1.02; }
 .doc .diagram { margin: 28px 0; }
 .doc .diagram svg { display: block; width: 100%; max-width: 440px; height: auto; }
 .doc .diagram figcaption { margin-top: 10px; font-size: 15px; color: var(--graphite); }
-.calc { margin: 28px 0 8px; padding: 24px; background: var(--paper); border: 2px solid var(--ink); border-radius: 14px; }
-.calc [hidden] { display: none; }
-.calc-row { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin-bottom: 16px; }
-.calc label, .calc legend { font-weight: 600; font-size: 16px; padding: 0; }
-.calc fieldset { border: 0; margin: 0; padding: 0; min-width: 0; }
-.calc input[type="text"], .calc select { display: block; width: 100%; height: 52px; margin-top: 6px; padding: 0 14px; border: 1px solid #8A8E94; border-radius: 10px; background: #fff; color: var(--ink); font: 600 20px var(--body); }
-.calc .units { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-top: 6px; }
-.calc .units label { position: relative; display: block; }
-.calc fieldset input { position: absolute; inset: 0; width: 100%; height: 100%; margin: 0; opacity: 0; cursor: pointer; }
-.calc fieldset span { display: flex; align-items: center; justify-content: center; height: 52px; border: 1px solid #8A8E94; border-radius: 10px; background: #fff; }
-.calc fieldset input:checked + span { background: var(--ink); border-color: var(--ink); color: #fff; }
-.calc fieldset input:focus-visible + span { outline: 3px solid var(--blue); outline-offset: 3px; }
-.calc .lift-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; margin-top: 8px; }
-.calc .lift-grid label { position: relative; display: block; }
-.calc .lift-grid span { text-align: center; line-height: 1.15; min-height: 52px; height: 100%; padding: 6px; }
-.calc .wu-sets { margin: 4px 0 10px; }
-.calc .wu-sets td { font-size: 16px; font-variant-numeric: tabular-nums; }
-.calc .wu-sets td:nth-child(2) { font-weight: 700; white-space: nowrap; }
-.calc .wu-sets tbody tr:last-child td { font-weight: 700; }
-.calc .ma-in { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; margin-top: 16px; }
-.calc .ma-in input { width: 100%; box-sizing: border-box; }
-.calc .ma-sets td { font-weight: 700; }
-.calc .ma-sets td small { display: block; font-weight: 400; white-space: nowrap; }
-.calc .plate-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(64px, 1fr)); gap: 8px; margin-top: 8px; }
-.calc .plate-grid label { position: relative; display: block; }
-.calc .bar-pic { display: flex; align-items: center; gap: 3px; min-height: 124px; margin-top: 14px; padding-left: 28px; overflow-x: auto; background: linear-gradient(#8A8E94, #8A8E94) left center / 100% 10px no-repeat; }
-.calc .bar-pic i { flex: none; display: flex; align-items: center; justify-content: center; width: 34px; border-radius: 6px; background: var(--ink); color: #fff; font: 700 14px/1 var(--body); }
 .doc .muscles { margin: 32px 0; }
+.doc p > img { display: block; width: 100%; max-width: 640px; height: auto; border-radius: 10px; }
 .doc .muscles img { display: block; width: 100%; max-width: 440px; height: auto; margin: 0 auto; }
 .doc .muscles figcaption { margin: 18px auto 0; max-width: 440px; font-size: 15px; line-height: 1.7; color: var(--graphite); }
 .doc .muscles .key { display: inline-block; width: 12px; height: 12px; margin-right: 8px; border-radius: 3px; background: #2450DE; }
 .doc .muscles .key.help { background: #9DB4F5; }
 .doc ul.guide-list { padding-left: 0; }
 .doc .hub-more a { margin-right: 14px; }
-.doc .calc-step { margin: 24px 0 12px; font-weight: 600; font-size: 16px; }
-.doc .calc h3 { margin: 24px 0 8px; font: 700 19px/1.3 var(--body); }
-.doc .calc-tip { margin: 12px 0 0; font-size: 16px; }
-.doc .calc-warm { margin: 0; font-size: 17px; }
-.doc .calc-warm .work { font-weight: 700; }
-.doc .calc-list { list-style: none; margin: 0; padding: 0; }
-.doc .calc-list li { display: flex; justify-content: space-between; gap: 16px; margin: 0; padding: 8px 0; border-bottom: 1px solid #C6C8C1; }
-.doc .calc-error { margin: 0; color: var(--red); font-weight: 600; }
-.doc .calc-max { margin: 8px 0 4px; font-size: 16px; }
-.doc .calc-max strong { display: block; font: 900 64px/1.05 var(--display); color: var(--ink); }
-.doc .calc-note { margin: 10px 0 0; font-size: 15px; color: var(--graphite); }
-@media (max-width: 560px) { .calc .lift-grid { grid-template-columns: 1fr 1fr; } .calc { padding: 18px 16px; } .calc-row { gap: 12px; } }
+</style><style>/* The calculators' look, on /tools/ and inside the frames other sites use. "K " becomes ".doc .kc " when built.
+   Idea: the answer is the loaded bar. Plates carry the only strong colors, in the colors lifters know them by. */
+@font-face { font-family: "Kedge Num"; font-weight: 800; font-display: swap; src: url(/tools/kit/display-800.woff2) format("woff2"); }
+@font-face { font-family: "Kedge Body"; font-weight: 400; font-display: swap; src: url(/tools/kit/body-400.woff2) format("woff2"); }
+@font-face { font-family: "Kedge Body"; font-weight: 600; font-display: swap; src: url(/tools/kit/body-600.woff2) format("woff2"); }
+.doc .kc { --steel: #DFE3E6; --card: #FBFCFC; --iron: #1C2126; --rubber: #545C65; --line: #C3CAD0; --accent: #2450E0; --on-accent: #fff; --warn: #B3202A; --shaft: #8D969F; --shaft-dk: #6C757E;
+  --body: "Kedge Body", "Helvetica Neue", Arial, sans-serif; font-family: var(--body); --num: "Kedge Num", "Arial Narrow", Impact, sans-serif; container-type: inline-size; margin: 28px 0 8px; background: var(--card); color: var(--iron); border-radius: 8px; overflow: hidden; }
+.doc .kc * { box-sizing: border-box; }
+.doc .kc [hidden] { display: none !important; }
+.doc .kc p, .doc .kc td, .doc .kc th, .doc .kc li { color: inherit; }
+.doc .kc fieldset { border: 0; margin: 0; padding: 0; min-width: 0; }
+.doc .kc legend { padding: 0; }
+.doc .kc .vh { position: absolute; width: 1px; height: 1px; padding: 0; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+.doc .kc h2 { margin: 0; padding: 18px 20px 0; font: 800 30px/1.1 var(--num); background: var(--steel); }
+.doc .kc h3 { margin: 26px 0 8px; font: 600 18px/1.3 var(--body); }
+/* the stage: what you're lifting, and the bar */
+.doc .kc .stage { position: relative; padding: 18px 20px 20px; background: var(--steel); overflow: hidden; }
+.doc .kc .pad { padding: 20px; }
+.doc .kc .hint { font-size: 16px; font-weight: 600; }
+.doc .kc .set { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px 16px; }
+.doc .kc .big { display: flex; flex: 1; min-width: 0; align-items: center; justify-content: space-between; gap: 12px; }
+.doc .kc input[type="text"] { height: 48px; margin: 0; padding: 0 12px; border: 0; border-bottom: 3px solid var(--iron); border-radius: 0; background: transparent; color: var(--iron); font: 800 30px/1 var(--num); font-variant-numeric: tabular-nums; }
+.doc .kc .big input[type="text"] { flex: 1; width: 2.9em; min-width: 0; max-width: 4.2em; height: 78px; padding: 0 4px; text-align: center; font-size: 72px; }
+.doc .kc .step { flex: none; display: grid; place-items: center; width: 46px; height: 46px; margin: 0; padding: 0; border: 0; border-radius: 50%; background: var(--iron); color: var(--card); cursor: pointer; }
+.doc .kc .step svg { width: 18px; height: 18px; }
+.doc .kc .step:active { transform: scale(.94); }
+.doc .kc select { height: 48px; margin: 0; padding: 0 38px 0 14px; border: 1px solid var(--line); border-radius: 6px; color: var(--iron); font: 600 17px var(--body); appearance: none; -webkit-appearance: none; cursor: pointer;
+  background: var(--card) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 8'%3E%3Cpath d='M1 1.5l5 5 5-5' fill='none' stroke='%23808890' stroke-width='2'/%3E%3C/svg%3E") no-repeat right 14px center / 12px; }
+/* either-or choices: one bar with the picked half filled */
+.doc .kc .pick { display: inline-flex; border-radius: 6px; background: var(--card); box-shadow: inset 0 0 0 1px var(--line); overflow: hidden; }
+.doc .kc .pick label { position: relative; flex: 1; margin: 0; }
+.doc .kc .pick input { position: absolute; inset: 0; width: 100%; height: 100%; margin: 0; opacity: 0; cursor: pointer; }
+.doc .kc .pick span { display: grid; place-items: center; min-width: 54px; height: 46px; padding: 0 14px; font: 600 17px/1.1 var(--body); text-align: center; }
+.doc .kc .pick input:checked + span { background: var(--accent); color: var(--on-accent); }
+.doc .kc .pick.wide { display: flex; width: 100%; }
+.doc .kc .pick input:focus-visible + span { outline: 3px solid var(--iron); outline-offset: -3px; }
+.doc .kc input[type="text"]:focus-visible { outline: 0; border-bottom-color: var(--accent); box-shadow: 0 3px 0 var(--accent); }
+.doc .kc select:focus-visible, .doc .kc .step:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
+/* the bar */
+.doc .kc .bar { display: block; width: 100%; height: 158px; margin: 14px 0 6px; overflow: visible; }
+.doc .kc .bar text { font: 800 15px var(--num); }
+.doc .kc .bar .on { animation: kc-load .24s cubic-bezier(.2,.8,.3,1) backwards; }
+@keyframes kc-load { from { transform: translateX(70px); opacity: 0; } }
+.doc .kc .mini { display: block; width: 100%; max-width: 150px; height: 46px; overflow: visible; }
+.doc .kc .say { margin: 0; font: 800 38px/1.05 var(--num); }
+.doc .kc .say.xl { font-size: 84px; line-height: .95; }
+.doc .kc .sub { margin: 4px 0 0; font-size: 16px; line-height: 1.45; color: var(--rubber); }
+.doc .kc .calc-error { margin: 0; font-weight: 600; color: var(--warn); }
+.doc .kc .calc-error:not(:empty) { padding: 12px 0 2px; }
+/* the plate rack: tap a plate to take it off the list */
+.doc .kc .rack { display: flex; align-items: center; gap: 5px; margin-top: 10px; }
+.doc .kc .rack label { position: relative; display: block; flex: 0 1 var(--d); min-width: 0; margin: 0; }
+.doc .kc .rack input { position: absolute; inset: 0; width: 100%; height: 100%; margin: 0; opacity: 0; cursor: pointer; }
+.doc .kc .rack span { display: grid; place-items: center; width: 100%; aspect-ratio: 1; border-radius: 50%; font: 800 17px/1 var(--num); color: var(--rubber); background: var(--card); box-shadow: inset 0 0 0 2px var(--line); }
+.doc .kc .rack input:checked + span { background: var(--pl); color: var(--pt); box-shadow: inset 0 0 0 2px rgba(0,0,0,.22), inset 0 0 0 5px var(--pl), inset 0 0 0 6px rgba(0,0,0,.14), 0 0 0 1px var(--line); }
+.doc .kc .rack input:focus-visible + span { outline: 3px solid var(--accent); outline-offset: 2px; }
+/* rows of sets */
+.doc .kc table { width: 100%; margin: 0; border-collapse: collapse; font-size: 17px; }
+.doc .kc th { padding: 0 8px 8px 0; border-bottom: 2px solid var(--iron); font: 600 15px/1.3 var(--body); text-align: left; }
+.doc .kc td, .doc .kc tbody td:first-child { width: auto; padding: 11px 8px 11px 0; border-bottom: 1px solid var(--line); vertical-align: middle; font-weight: 400; font-variant-numeric: tabular-nums; }
+.doc .kc tbody tr:last-child td { border-bottom: 0; }
+.doc .kc .load { font: 800 26px/1.1 var(--num); white-space: nowrap; }
+.doc .kc tr.work .load { font-size: 36px; }
+.doc .kc td small { display: block; margin: 0; color: var(--rubber); font-size: 15px; }
+.doc .kc ol { margin: 0; padding-left: 22px; font-size: 17px; line-height: 1.75; } .doc .kc ol .work { font-weight: 600; }
+/* one-rep max */
+.doc .kc .did { display: flex; flex-wrap: wrap; align-items: flex-end; gap: 14px 18px; margin-top: 18px; }
+.doc .kc .did label { font-size: 16px; font-weight: 600; } .doc .kc .did input[type="text"] { display: block; width: 3.2em; font-size: 44px; height: 56px; padding: 0 4px; }
+.doc .kc .did select { display: block; margin-top: 8px; } .doc .kc .did .x { font: 800 32px/56px var(--num); color: var(--rubber); }
+.doc .kc .cols { display: grid; gap: 0 40px; }
+.doc .kc .mine { list-style: none; margin: 0; padding: 0; } .doc .kc .mine li { display: flex; justify-content: space-between; padding: 8px 0; border-bottom: 1px solid var(--line); }
+/* where do I rank */
+.doc .kc .you { display: flex; flex-wrap: wrap; align-items: flex-end; gap: 14px 20px; }
+.doc .kc .field { font-size: 16px; font-weight: 600; } .doc .kc .field input[type="text"], .doc .kc .field select { display: block; margin-top: 4px; } .doc .kc .field input[type="text"] { width: 100%; }
+.doc .kc .three { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; margin-top: 18px; }
+.doc .kc .hill { display: grid; grid-template-columns: 1fr; gap: 0 28px; padding: 16px 0; border-bottom: 1px solid var(--line); } .doc .kc .hill:last-child { border-bottom: 0; }
+.doc .kc .hill svg { display: block; width: 100%; max-width: 440px; height: auto; margin-top: 8px; overflow: visible; } .doc .kc .hill text { font: 600 14px var(--body); fill: var(--iron); }
+.doc .kc .hill .say b { font-weight: 800; }
+/* meet attempts */
+.doc .kc .tries td:first-child { font-weight: 600; } .doc .kc .tries .load { font-size: 30px; } .doc .kc .tries .mini { height: 34px; margin-top: 6px; }
+/* hyrox */
+.doc .kc .splits { display: grid; gap: 0 36px; }
+.doc .kc .splits label { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 5px 0; border-bottom: 1px solid var(--line); font-size: 17px; font-weight: 600; }
+.doc .kc .splits input[type="text"] { width: 4.2em; height: 42px; border-bottom: 0; text-align: right; font-size: 26px; }
+.doc .kc .race { display: flex; gap: 2px; height: 46px; margin: 18px 0 6px; } .doc .kc .race i { display: block; min-width: 2px; background: var(--iron); } .doc .kc .race i.run { background: var(--accent); } .doc .kc .race i:first-child { border-radius: 4px 0 0 4px; } .doc .kc .race i:last-child { border-radius: 0 4px 4px 0; }
+.doc .kc .key { display: flex; gap: 18px; margin: 0; font-size: 15px; color: var(--rubber); } .doc .kc .key i { display: inline-block; width: 12px; height: 12px; margin-right: 6px; border-radius: 2px; background: var(--iron); vertical-align: -1px; } .doc .kc .key i.run { background: var(--accent); }
+@container (max-width: 345px) {
+  .doc .kc h2 { padding-left: 14px; padding-right: 14px; } .doc .kc .credit, .doc .kc .about { padding-left: 14px !important; padding-right: 14px !important; } .doc .kc .tries .load { font-size: 25px; }
+  .doc .kc .stage, .doc .kc .pad { padding-left: 14px; padding-right: 14px; } .doc .kc .set { gap: 8px; } .doc .kc .big { gap: 6px; }
+  .doc .kc .pick span { min-width: 44px; padding: 0 8px; } .doc .kc select { padding: 0 30px 0 10px; background-position: right 10px center; font-size: 16px; } .doc .kc .step { width: 44px; height: 44px; }
+}
+@container (min-width: 560px) {
+  .doc .kc .stage, .doc .kc .pad { padding-left: 28px; padding-right: 28px; } .doc .kc h2 { padding: 22px 28px 0; font-size: 34px; }
+  .doc .kc .big input[type="text"] { font-size: 88px; height: 92px; } .doc .kc .cols, .doc .kc .splits { grid-template-columns: 1fr 1fr; }
+  .doc .kc .bar { height: 180px; } .doc .kc .hill { grid-template-columns: 190px 1fr; align-items: center; }
+}
+@media (prefers-reduced-motion: reduce) { .doc .kc .bar .on { animation: none; } }
 </style><script defer src="https://cloud.umami.is/script.js" data-website-id="c7f8feaa-1248-434c-9dfb-aab343dc529a"></script>
 <script defer src="/count.js?v=2"></script>
 </head>
@@ -637,25 +696,27 @@ h1, h2, h3 { line-height: 1.02; }
     <nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="/">Kedge</a></li><li><a href="/tools/">Tools</a></li><li aria-current="page">Plate calculator</li></ol></nav>
 <h1>Barbell plate calculator</h1>
 <p class="meta">By Kedge<br>Last updated December 24, 2026</p>
-<p class="lede">Enter the total weight you want to lift and see what goes on each side of the bar. Untick any plates your gym doesn't have.</p>
-<form class="calc" id="pc" novalidate>
-  <div class="calc-row">
-    <label for="pc-weight">Total weight<input id="pc-weight" type="text" inputmode="decimal" autocomplete="off" value="185" aria-describedby="pc-error"></label>
-    <fieldset><legend>Unit</legend><div class="units">
-      <label><input type="radio" name="pc-unit" value="lb" checked><span>lb</span></label>
-      <label><input type="radio" name="pc-unit" value="kg"><span>kg</span></label>
-    </div></fieldset>
+<p class="lede">Enter the total weight you want to lift and see what goes on each side of the bar. Tap any plate your gym doesn't have to take it out.</p>
+<form class="kc" id="pc" novalidate>
+  <div class="stage">
+    <div class="set"><div class="big"><button type="button" class="step" data-step="-1" data-for="pc-weight" aria-label="Less weight"><svg viewBox="0 0 18 18" aria-hidden="true"><path d="M3 9h12" stroke="currentColor" stroke-width="3"/></svg></button>
+      <input id="pc-weight" type="text" inputmode="decimal" autocomplete="off" value="185" aria-label="Total weight, bar included" aria-describedby="pc-error">
+      <button type="button" class="step" data-step="1" data-for="pc-weight" aria-label="More weight"><svg viewBox="0 0 18 18" aria-hidden="true"><path d="M3 9h12M9 3v12" stroke="currentColor" stroke-width="3"/></svg></button></div></div>
+    <p class="calc-error" id="pc-error" role="alert"></p>
+    <div id="pc-out">
+      <div id="pc-pic"></div>
+      <p class="say" aria-live="polite"><span class="vh">Each side: </span><span id="pc-side">45 + 25</span></p>
+      <p class="sub"><span id="pc-note">Each side. 185 lb in total with the 45 lb bar.</span></p>
+    </div>
   </div>
-  <label for="pc-bar">Bar<select id="pc-bar"><option value="45">45 lb bar</option><option value="35">35 lb bar</option><option value="15">15 lb bar</option></select></label>
-  <fieldset class="lifts" style="margin-top:16px"><legend>Plates you have</legend><div class="plate-grid" id="pc-plates"></div></fieldset>
-  <p class="calc-error" id="pc-error" role="alert"></p>
-  <div class="calc-out" id="pc-out">
-    <p class="calc-max" aria-live="polite">Each side <strong id="pc-side">45 + 25</strong> <span id="pc-note">185 lb in total with the 45 lb bar</span></p>
-    <div class="bar-pic" id="pc-pic" aria-hidden="true"></div>
+  <div class="pad">
+    <div class="set"><label class="hint" for="pc-bar">Your bar</label><select id="pc-bar"><option value="45">45 lb bar</option><option value="35">35 lb bar</option><option value="15">15 lb bar</option></select><fieldset><legend class="vh">Unit</legend><div class="pick"><label><input type="radio" name="pc-unit" value="lb" checked><span>lb</span></label><label><input type="radio" name="pc-unit" value="kg"><span>kg</span></label></div></fieldset></div>
+    <fieldset style="margin-top:18px"><legend class="hint">Plates you have. Tap one to take it out.</legend><div class="rack" id="pc-plates"></div></fieldset>
   </div>
-  <noscript><p>This calculator needs JavaScript. The chart and the formula below work without it.</p></noscript>
+  <noscript><p class="pad">This calculator needs JavaScript. The chart and the formula below work without it.</p></noscript>
 </form>
-<script defer src="/tools/plate-calculator/plates.js?v=1"></script>
+<script defer src="/tools/kit/kit.js?v=1"></script>
+<script defer src="/tools/plate-calculator/plates.js?v=2"></script>
 
 
 <h2>Quick chart for a 45-pound bar</h2>
@@ -758,6 +819,7 @@ h1, h2, h3 { line-height: 1.02; }
 <li>Small plates matter. A pair of 1.25s lets you go up 2.5 pounds at a time.</li>
 </ul>
 <p>Not sure what weight to load? The <a href="/tools/one-rep-max/">one-rep max calculator</a> turns a recent set into working weights.</p>
+<p>Run a gym or a fitness site? <a href="/embed/#plate-calculator">Put this calculator on your own website</a>, free.</p>
 <div class="try"><p>Kedge, a strength coach app for iPhone and Apple Watch, shows the plates to load and rounds your weights to what you own. <a href="/features/adaptive-workouts/">See how Kedge adjusts your training</a>.</p><a class="btn" href="https://apps.apple.com/app/id6843314894" data-cta="tools-end" data-dest="app-store">Get Kedge on the App Store</a><p class="more">7-day free trial, then $19.99/mo or $149.99/yr. Cancel anytime.</p></div>
 <nav class="related" aria-label="More guides"><h2>Keep reading</h2><ul><li><a href="/tools/one-rep-max/">One-rep max calculator</a></li><li><a href="/workouts/3-day-full-body/">3-day full-body workout: a complete week</a></li><li><a href="/guides/progressive-overload/">Progressive overload: how to keep getting stronger</a></li></ul><p><a href="/guides/">All guides</a></p></nav>
 <div class="sources"><h2>Sources</h2><ul><li><a href="https://iwf.sport/weightlifting_/equipment/" rel="nofollow noopener">International Weightlifting Federation, equipment</a></li></ul></div>

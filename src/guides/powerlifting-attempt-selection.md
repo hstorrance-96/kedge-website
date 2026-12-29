@@ -9,7 +9,7 @@ date: 2026-12-24
 updated: 2026-12-27
 researched: 2026-12-27
 checked: 2026-12-24
-related: /tools/meet-attempts/, warm-up-before-lifting, /exercises/bench-press/
+related: state-of-the-plates-2026, /tools/meet-attempts/, warm-up-before-lifting, /exercises/bench-press/
 sources:
   - OpenPowerlifting bulk results, version of Dec 19, 2026 (public domain) | https://openpowerlifting.gitlab.io/opl-csv/bulk-csv.html
   - Darragh et al. (2025), predicting a successful attempt in raw powerlifting, 93,333 lifters, J Strength Cond Res | https://doras.dcu.ie/31743/1/Darraghetal_2025_PredictingPowerliftingSuccess.pdf
