@@ -8,7 +8,7 @@ card: "They work about the same. Pick by the days you'll actually show up."
 date: 2026-12-23
 researched: 2026-12-23
 checked: 2026-12-23
-related: /workouts/3-day-full-body/, /workouts/4-day-upper-lower/, lifting-twice-a-week
+related: /tools/workout-analyzer/, /workouts/3-day-full-body/, /workouts/4-day-upper-lower/, lifting-twice-a-week
 sources:
   - Ramos-Campo et al. (2024), split versus full-body training for strength and muscle growth, a systematic review with meta-analysis, J Strength Cond Res | https://pubmed.ncbi.nlm.nih.gov/38595233/
   - Schoenfeld et al. (2016), effects of resistance training frequency on muscle hypertrophy, a systematic review and meta-analysis, Sports Medicine | https://pubmed.ncbi.nlm.nih.gov/27102172/
@@ -35,7 +35,7 @@ A [2022 trial](https://pmc.ncbi.nlm.nih.gov/articles/PMC9107721/) put women who 
 
 **What about training each muscle twice a week?** This advice has shifted. A [2016 review](https://pubmed.ncbi.nlm.nih.gov/27102172/) found twice a week built more muscle than once. Newer and bigger reviews mostly credit the total number of sets instead. The American College of Sports Medicine's 2026 review [found no difference in muscle growth between training days when the weekly work was equal](https://pmc.ncbi.nlm.nih.gov/articles/PMC12965823/), and a [review of 67 studies](https://pubmed.ncbi.nlm.nih.gov/41343037/) agreed that any effect on size is small. More frequent practice did help strength.
 
-So a one-day-per-body-part plan can build muscle. It just asks you to fit a whole week of chest into Monday, and your twelfth set is never as good as your third. Twice a week is still the easier way to get the work done.
+So a one-day-per-body-part plan can build muscle. It just asks you to fit a whole week of chest into Monday, and your twelfth set is never as good as your third. Twice a week is still the easier way to get the work done. The [workout analyzer](/tools/workout-analyzer/) counts the weekly sets in your own routine.
 
 ## The question that decides it: what happens when you miss a day?
 

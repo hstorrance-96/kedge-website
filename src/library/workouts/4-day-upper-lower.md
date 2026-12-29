@@ -9,7 +9,7 @@ date: 2026-12-23
 researched: 2026-12-23
 status: live
 crumb: 4-day upper/lower split
-related: /workouts/3-day-full-body/, /guides/full-body-vs-split/, /guides/progressive-overload/, /guides/deload-week/
+related: /tools/workout-analyzer/, /workouts/3-day-full-body/, /guides/full-body-vs-split/, /guides/progressive-overload/, /guides/deload-week/
 sources:
   - Ramos-Campo et al. (2024), split versus full-body training for strength and muscle growth, a systematic review with meta-analysis, J Strength Cond Res | https://pubmed.ncbi.nlm.nih.gov/38595233/
   - Schoenfeld et al. (2016), longer rest between sets and strength and size in trained men, J Strength Cond Res | https://pubmed.ncbi.nlm.nih.gov/26605807/
