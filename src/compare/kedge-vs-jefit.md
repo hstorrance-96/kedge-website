@@ -7,7 +7,7 @@ updated: 2026-12-28
 status: live
 competitor: JEFIT
 related: /guides/switch-from-jefit/, /compare/kedge-vs-hevy/, /compare/best-strength-training-apps/, /guides/switch-workout-apps/
-cta_title: Get a plan that changes when your week does.
+cta_title: Get a plan that changes when your week does. Your first week is on us.
 sources:
   - JEFIT on the US App Store (prices, library, Elite features, Apple Watch), checked Dec 28, 2026 | https://apps.apple.com/us/app/id449810000
   - JEFIT, Apple Health and data export, checked Dec 28, 2026 | https://www.jefit.com/features/apple-health
@@ -50,4 +50,4 @@ JEFIT's export lives on its website: log in at jefit.com, then **Settings › Da
 
 If you're on Android, want the biggest exercise library around, or enjoy building your own routines, JEFIT is a strong choice. If you want the app to do the planning and to bend the plan around real life, Kedge is the better fit.
 
-Kedge launches on the App Store in January 2027. Leave your email by December 31 and you're entered to win a free year. Everyone who enters gets the $99.99 founder price link.
+Kedge is on the App Store. Coach Pro starts with a 7-day free trial.

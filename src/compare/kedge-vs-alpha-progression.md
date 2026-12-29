@@ -6,7 +6,7 @@ checked: 2026-12-28
 updated: 2026-12-28
 status: live
 related: /guides/switch-from-alpha-progression/, /compare/kedge-vs-fitbod/, /guides/progressive-overload/, /guides/switch-workout-apps/
-cta_title: Get a plan that changes when your week does.
+cta_title: Get a plan that changes when your week does. Your first week is on us.
 sources:
   - Alpha Progression on the US App Store (prices, plan generator, recommendations, CSV export), checked Dec 28, 2026 | https://apps.apple.com/us/app/gym-workout-alpha-progression/id1462277793
   - Alpha Progression, features (CSV export in the free version), checked Dec 28, 2026 | https://alphaprogression.com/en
@@ -48,4 +48,4 @@ Alpha Progression exports your history as CSV, even on the free version ([its si
 
 If you want to design your own hypertrophy blocks down to the RIR, Alpha Progression does it well and costs a bit less. If you'd rather hand the planning to a coach that adapts, and want food and form in the same place, Kedge fits better.
 
-Kedge launches on the App Store in January 2027. Leave your email by December 31 and you're entered to win a free year. Everyone who enters gets the $99.99 founder price link.
+Kedge is on the App Store. Coach Pro starts with a 7-day free trial.
