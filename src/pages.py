@@ -20,6 +20,7 @@ Called by build.py after it writes index.html. Guides are markdown in src/guides
     ---
 """
 import datetime, html, json, os, pathlib, re
+import embeds
 
 import markdown
 
@@ -540,6 +541,8 @@ def build(shell, root, fill, support_extra):
         trail, trail_ld = crumbs([("Kedge", "/")] + ([(HUBS[section][0], f"/{section}/")] if section in HUBS else []) + [(meta["crumb"], path)])
         body = (f'{trail}<h1>{html.escape(meta["title"])}</h1>\n'
                 f'<p class="meta">{_byline(meta, None)}</p>\n{body_html}\n'
+                + (f'<p>Run a gym or a fitness site? <a href="/embed/#{path.split("/")[2]}">Put this calculator on your own website</a>, free.</p>\n'
+                   if section == "tools" and path.split("/")[2] in embeds.TOOLS else "") +
                 f'<div class="try">{markdown.markdown(paras[-1])}{cta_button(section + "-end")}'
                 f'<p class="more">{html.escape(CTA["fine_print"])}</p></div>\n'
                 f'{_related(path, meta, all_guides, lib)}\n{src}\n'
@@ -573,6 +576,7 @@ def build(shell, root, fill, support_extra):
         lis = "\n".join(f'<li><a href="{p}">{html.escape(m["title"])}</a><p>{html.escape(m["card"])}</p></li>' for m, p in live)
         more = " ".join(f'<a href="/{o}/">{HUBS[o][0]}</a>' for o in HUBS if o != section)
         body = (f'{trail}<h1>{h1}</h1>\n<p class="lede">{lede}</p>\n<ul class="guide-list">\n{lis}\n</ul>\n'
+                + ('<p><strong>Have a website?</strong> <a href="/embed/">Put these calculators on it</a>, free.</p>\n' if section == "tools" else "") +
                 f'<p class="hub-more">Also on Kedge: {more} <a href="/guides/">Guides</a></p>\n'
                 f'<div class="try"><p>Kedge, a strength coach app for iPhone and Apple Watch, puts all of this into one plan and changes it when your week does. '
                 f'<a href="/features/adaptive-workouts/">See how Kedge adjusts your week</a>.</p>{cta_button(section + "-list")}'
@@ -583,6 +587,11 @@ def build(shell, root, fill, support_extra):
                  {"@type": "ListItem", "position": i, "url": SITE + p, "name": m["title"]} for i, (m, p) in enumerate(live, 1)]}}, ORG, trail_ld]}
         _write(root, f"/{section}/", page(shell, f"{title} | Kedge", desc, f"/{section}/", body, ld, "website", GUIDE_CSS + COMPARE_CSS + LIBRARY_CSS))
         urls.append((f"{SITE}/{section}/", max(m.get("updated", m["date"]) for m, _ in live)))
+
+    # Calculators for other people's websites: src/embeds.py -> /embed/
+    embeds.build(root, page, shell, crumbs, ORG, GUIDE_CSS + COMPARE_CSS + LIBRARY_CSS, LIBRARY_CSS, UMAMI_ID,
+                 {p.split("/")[2]: m["title"] for m, p, _, sec in lib if sec == "tools" and m["status"] == "live"})
+    urls.append((f"{SITE}/embed/", None))
 
     guides.sort(key=lambda g: (g[2], g[0]["title"]), reverse=True)
     items = "\n".join(f'<li><a href="{p}">{html.escape(m["title"])}</a><p>{html.escape(m["description"])}</p></li>'

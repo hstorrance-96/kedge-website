@@ -1,0 +1,175 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hyrox time planner | Kedge</title>
+<meta name="robots" content="noindex">
+<link rel="canonical" href="https://kedge.fit/tools/hyrox-planner/">
+<style>
+.doc .crumbs { margin: 0 0 28px; font-size: 16px; }
+.doc .crumbs ol { list-style: none; display: flex; flex-wrap: wrap; gap: 4px 0; margin: 0; padding: 0; }
+.doc .crumbs li { color: var(--graphite); }
+.doc .crumbs li + li::before { content: "/"; margin: 0 9px; color: #8A8E94; }
+.doc .crumbs a { font-weight: 600; }
+.doc .scroll { overflow-x: auto; margin: 20px 0 24px; }
+.doc .scroll table { margin: 0; }
+.doc .scroll tbody td:first-child { width: auto; }
+.doc thead:has(th:empty) th { padding-top: 0; }
+.doc ol:not(.crumbs ol) { padding-left: 24px; margin: 0 0 16px; }
+.doc ol:not(.crumbs ol) li { margin-bottom: 6px; }
+.doc .diagram { margin: 28px 0; }
+.doc .diagram svg { display: block; width: 100%; max-width: 440px; height: auto; }
+.doc .diagram figcaption { margin-top: 10px; font-size: 15px; color: var(--graphite); }
+.calc { margin: 28px 0 8px; padding: 24px; background: var(--paper); border: 2px solid var(--ink); border-radius: 14px; }
+.calc [hidden] { display: none; }
+.calc-row { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin-bottom: 16px; }
+.calc label, .calc legend { font-weight: 600; font-size: 16px; padding: 0; }
+.calc fieldset { border: 0; margin: 0; padding: 0; min-width: 0; }
+.calc input[type="text"], .calc select { display: block; width: 100%; height: 52px; margin-top: 6px; padding: 0 14px; border: 1px solid #8A8E94; border-radius: 10px; background: #fff; color: var(--ink); font: 600 20px var(--body); }
+.calc .units { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-top: 6px; }
+.calc .units label { position: relative; display: block; }
+.calc fieldset input { position: absolute; inset: 0; width: 100%; height: 100%; margin: 0; opacity: 0; cursor: pointer; }
+.calc fieldset span { display: flex; align-items: center; justify-content: center; height: 52px; border: 1px solid #8A8E94; border-radius: 10px; background: #fff; }
+.calc fieldset input:checked + span { background: var(--ink); border-color: var(--ink); color: #fff; }
+.calc fieldset input:focus-visible + span { outline: 3px solid var(--blue); outline-offset: 3px; }
+.calc .lift-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; margin-top: 8px; }
+.calc .lift-grid label { position: relative; display: block; }
+.calc .lift-grid span { text-align: center; line-height: 1.15; min-height: 52px; height: 100%; padding: 6px; }
+.calc .wu-sets { margin: 4px 0 10px; }
+.calc .wu-sets td { font-size: 16px; font-variant-numeric: tabular-nums; }
+.calc .wu-sets td:nth-child(2) { font-weight: 700; white-space: nowrap; }
+.calc .wu-sets tbody tr:last-child td { font-weight: 700; }
+.calc .ma-in { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; margin-top: 16px; }
+.calc .ma-in input { width: 100%; box-sizing: border-box; }
+.calc .ma-sets td { font-weight: 700; }
+.calc .ma-sets td small { display: block; font-weight: 400; white-space: nowrap; }
+.calc .plate-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(64px, 1fr)); gap: 8px; margin-top: 8px; }
+.calc .plate-grid label { position: relative; display: block; }
+.calc .bar-pic { display: flex; align-items: center; gap: 3px; min-height: 124px; margin-top: 14px; padding-left: 28px; overflow-x: auto; background: linear-gradient(#8A8E94, #8A8E94) left center / 100% 10px no-repeat; }
+.calc .bar-pic i { flex: none; display: flex; align-items: center; justify-content: center; width: 34px; border-radius: 6px; background: var(--ink); color: #fff; font: 700 14px/1 var(--body); }
+.doc .muscles { margin: 32px 0; }
+.doc .muscles img { display: block; width: 100%; max-width: 440px; height: auto; margin: 0 auto; }
+.doc .muscles figcaption { margin: 18px auto 0; max-width: 440px; font-size: 15px; line-height: 1.7; color: var(--graphite); }
+.doc .muscles .key { display: inline-block; width: 12px; height: 12px; margin-right: 8px; border-radius: 3px; background: #2450DE; }
+.doc .muscles .key.help { background: #9DB4F5; }
+.doc ul.guide-list { padding-left: 0; }
+.doc .hub-more a { margin-right: 14px; }
+.doc .calc-step { margin: 24px 0 12px; font-weight: 600; font-size: 16px; }
+.doc .calc h3 { margin: 24px 0 8px; font: 700 19px/1.3 var(--body); }
+.doc .calc-tip { margin: 12px 0 0; font-size: 16px; }
+.doc .calc-warm { margin: 0; font-size: 17px; }
+.doc .calc-warm .work { font-weight: 700; }
+.doc .calc-list { list-style: none; margin: 0; padding: 0; }
+.doc .calc-list li { display: flex; justify-content: space-between; gap: 16px; margin: 0; padding: 8px 0; border-bottom: 1px solid #C6C8C1; }
+.doc .calc-error { margin: 0; color: var(--red); font-weight: 600; }
+.doc .calc-max { margin: 8px 0 4px; font-size: 16px; }
+.doc .calc-max strong { display: block; font: 900 64px/1.05 var(--display); color: var(--ink); }
+.doc .calc-note { margin: 10px 0 0; font-size: 15px; color: var(--graphite); }
+@media (max-width: 560px) { .calc .lift-grid { grid-template-columns: 1fr 1fr; } .calc { padding: 18px 16px; } .calc-row { gap: 12px; } }
+</style>
+<style>
+:root { --paper: #F4F4F0; --ink: #15171A; --graphite: #4A4E55; --rule: #C6C8C1; --blue: #2450E0; --red: #B81F27; --field: #fff; --line: #8A8E94;
+  --accent: #15171A; --on-accent: #fff; --body: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; --display: var(--body); color-scheme: light; }
+:root[data-theme="dark"] { --paper: #15171A; --ink: #F2F4F0; --graphite: #B4B8BF; --rule: #3A3E45; --blue: #9DB4FF; --red: #FF8F8F; --field: #22252A; --line: #777C85;
+  --accent: #F2F4F0; --on-accent: #15171A; color-scheme: dark; }
+* { box-sizing: border-box; }
+html, body { margin: 0; background: transparent; }
+body { color: var(--ink); font: 400 17px/1.5 var(--body); -webkit-text-size-adjust: 100%; }
+[hidden] { display: none !important; }
+.doc { padding: 0; }
+.doc p { margin: 0 0 12px; }
+.doc table { width: 100%; border-collapse: collapse; }
+.doc th, .doc td { text-align: left; vertical-align: top; padding: 9px 8px; border-bottom: 1px solid var(--rule); }
+.doc thead th { border-bottom: 2px solid var(--ink); font-size: 15px; }
+.doc .calc { margin: 0; border-width: 1px; border-color: var(--line); }
+.doc .calc h2 { margin: 0 0 16px; font-size: 21px; line-height: 1.2; }
+.calc input[type="text"], .calc select { background: var(--field); border-color: var(--line); }
+.calc fieldset span { background: var(--field); border-color: var(--line); }
+.calc fieldset input:checked + span { background: var(--accent); border-color: var(--accent); color: var(--on-accent); }
+.calc input[type="text"]:focus-visible, .calc select:focus-visible { outline: 3px solid var(--blue); outline-offset: 2px; }
+.calc .bar-pic i { background: var(--accent); color: var(--on-accent); }
+.doc .calc-max strong { font-size: 46px; font-weight: 800; }
+.doc .calc-list li { border-color: var(--rule); }
+.credit { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 4px 16px; margin: 16px 0 0; padding-top: 12px; border-top: 1px solid var(--rule); font-size: 14px; color: var(--graphite); }
+.credit a { color: var(--blue); font-weight: 600; }
+.about { margin: 8px 0 0 !important; font-size: 13px; color: var(--graphite); }
+</style>
+<script defer src="https://cloud.umami.is/script.js" data-website-id="c7f8feaa-1248-434c-9dfb-aab343dc529a" data-exclude-search="true" data-do-not-track="true"></script>
+</head>
+<body>
+<div class="doc">
+<form class="calc" id="hx" novalidate>
+  <h2>Hyrox time planner</h2>
+  <fieldset><legend>What do you want to know?</legend><div class="units">
+    <label><input type="radio" name="hx-mode" value="pace" checked><span>My finish</span></label>
+    <label><input type="radio" name="hx-mode" value="goal"><span>My pace</span></label>
+  </div></fieldset>
+  <fieldset style="margin-top:16px"><legend>Run pace is per</legend><div class="units">
+    <label><input type="radio" name="hx-unit" value="km" checked><span>km</span></label>
+    <label><input type="radio" name="hx-unit" value="mi"><span>mile</span></label>
+  </div></fieldset>
+  <div class="calc-row" style="margin-top:16px">
+    <div id="hx-pace-box"><label for="hx-pace">First run pace<input id="hx-pace" type="text" inputmode="text" autocomplete="off" value="6:00" aria-describedby="hx-error"></label></div>
+    <div id="hx-goal-box" hidden><label for="hx-goal">Goal finish<input id="hx-goal" type="text" inputmode="text" autocomplete="off" value="1:30:00" aria-describedby="hx-error"></label></div>
+    <label for="hx-fade">Last run slower by<select id="hx-fade"><option value="0">0%</option><option value="0.1">10%</option><option value="0.19" selected>19%</option><option value="0.3">30%</option></select></label>
+  </div>
+  <p class="calc-step">Station times (minutes:seconds)</p>
+  <div class="calc-row">
+    <label for="hx-ski">SkiErg<input id="hx-ski" type="text" inputmode="text" autocomplete="off" value="4:50" aria-describedby="hx-error"></label>
+    <label for="hx-push">Sled push<input id="hx-push" type="text" inputmode="text" autocomplete="off" value="2:10" aria-describedby="hx-error"></label>
+  </div>
+  <div class="calc-row">
+    <label for="hx-pull">Sled pull<input id="hx-pull" type="text" inputmode="text" autocomplete="off" value="2:35" aria-describedby="hx-error"></label>
+    <label for="hx-burpee">Burpee jumps<input id="hx-burpee" type="text" inputmode="text" autocomplete="off" value="5:00" aria-describedby="hx-error"></label>
+  </div>
+  <div class="calc-row">
+    <label for="hx-row">Row<input id="hx-row" type="text" inputmode="text" autocomplete="off" value="5:00" aria-describedby="hx-error"></label>
+    <label for="hx-carry">Farmers carry<input id="hx-carry" type="text" inputmode="text" autocomplete="off" value="2:40" aria-describedby="hx-error"></label>
+  </div>
+  <div class="calc-row">
+    <label for="hx-lunge">Lunges<input id="hx-lunge" type="text" inputmode="text" autocomplete="off" value="4:50" aria-describedby="hx-error"></label>
+    <label for="hx-wall">Wall balls<input id="hx-wall" type="text" inputmode="text" autocomplete="off" value="5:45" aria-describedby="hx-error"></label>
+  </div>
+  <div class="calc-row"><label for="hx-between">All transitions<input id="hx-between" type="text" inputmode="text" autocomplete="off" value="6:00" aria-describedby="hx-error"></label></div>
+  <p class="calc-error" id="hx-error" role="alert"></p>
+  <div class="calc-out" id="hx-out" aria-live="polite">
+    <p class="calc-step" id="hx-big" style="font-size:26px"></p>
+    <table class="wu-sets"><thead><tr><th>Run</th><th>Station</th><th>Clock</th></tr></thead><tbody id="hx-rows"></tbody></table>
+    <p id="hx-note"></p>
+  </div>
+  <noscript><p>This calculator needs JavaScript. <a href="https://kedge.fit/tools/hyrox-planner/" target="_blank" rel="nofollow noopener">Open it on kedge.fit</a>.</p></noscript>
+  <p class="credit" id="credit"><span>Free calculator by Kedge</span><a href="https://kedge.fit/tools/hyrox-planner/?utm_source=embed&amp;utm_medium=widget&amp;utm_campaign=hyrox-planner" target="_blank" rel="nofollow noopener">Open the full version</a></p>
+  <p class="about">Not affiliated with Hyrox.</p>
+</form>
+</div>
+<script>
+(function () {
+  var q = new URLSearchParams(location.search), root = document.documentElement, c = q.get("color") || "", from = "";
+  if (q.get("theme") === "dark") root.setAttribute("data-theme", "dark");
+  if (/^[0-9a-f]{6}$/i.test(c)) {
+    var l = [0, 2, 4].map(function (i) { var v = parseInt(c.substr(i, 2), 16) / 255; return v <= .03928 ? v / 12.92 : Math.pow((v + .055) / 1.055, 2.4); });
+    root.style.setProperty("--accent", "#" + c);
+    root.style.setProperty("--on-accent", .2126 * l[0] + .7152 * l[1] + .0722 * l[2] > .179 ? "#15171A" : "#fff");
+  }
+  if (q.get("credit") === "0") document.getElementById("credit").hidden = true;
+  try { from = new URL(document.referrer).hostname.slice(0, 60); } catch (e) { /* no referrer */ }
+  var link = document.querySelector("#credit a");
+  if (from && from !== "kedge.fit") link.href += "&utm_content=" + encodeURIComponent(from);
+  link.addEventListener("click", function () { try { window.umami.track("embed-link-click"); } catch (e) { /* blocked */ } });
+  var sent = 0;
+  function tell() {
+    var h = Math.ceil(document.querySelector(".doc").getBoundingClientRect().height);
+    if (h && h !== sent && window.parent !== window) { sent = h; window.parent.postMessage({ kedgeEmbedHeight: h }, "*"); }
+  }
+  window.addEventListener("load", function () {
+    var unit = document.querySelector('input[type="radio"][name$="-unit"][value="' + (/^(lb|kg|km|mi)$/.test(q.get("unit")) ? q.get("unit") : "none") + '"]');
+    if (unit && !unit.checked) unit.click();
+    tell();
+    if (window.ResizeObserver) new ResizeObserver(tell).observe(document.querySelector(".doc")); else setInterval(tell, 500);
+  });
+})();
+</script>
+<script defer src="/tools/hyrox-planner/planner.js?v=1"></script>
+</body>
+</html>
