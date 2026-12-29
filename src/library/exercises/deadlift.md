@@ -10,7 +10,7 @@ updated: 2026-12-24
 researched: 2026-12-24
 status: live
 crumb: Deadlift
-related: /guides/moment-arms/, /exercises/romanian-deadlift/, /workouts/3-day-full-body/, /guides/deadlift-on-little-sleep/, /tools/strength-rank/
+related: /guides/moment-arms/, /exercises/romanian-deadlift/, /workouts/3-day-full-body/, /guides/deadlift-on-little-sleep/, /guides/deadlifts-and-your-cns/, /tools/strength-rank/
 sources:
   - Escamilla et al. (2000), a three-dimensional biomechanical analysis of sumo and conventional style deadlifts, Med Sci Sports Exerc | https://pubmed.ncbi.nlm.nih.gov/10912892/
   - Rippetoe (2024), The Mechanics of Barbell Training, Starting Strength | https://startingstrength.com/article/the-mechanics-of-barbell-training
@@ -69,7 +69,7 @@ One exception: if you have osteoporosis, keeping your back flat matters a lot mo
 
 Start with once a week: 3 sets of 5 to 8, stopping with a rep or two left. If strength is the goal, work toward heavier sets over time. The 2026 American College of Sports Medicine review found the best strength gains [with weights around 80% of your max or more, for 2 or 3 sets](https://pmc.ncbi.nlm.nih.gov/articles/PMC12965823/), and it found no strength benefit from grinding to failure. Do deadlifts early in your workout, too. Lifts done first improved most.
 
-Add 5 to 10 pounds when all your sets hit the top of the range.
+Add 5 to 10 pounds when all your sets hit the top of the range. Give yourself about two days before heavy squats. Here's [what heavy pulls do to your nervous system](/guides/deadlifts-and-your-cns/).
 
 ## What if your grip gives out first?
 
