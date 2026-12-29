@@ -1,0 +1,97 @@
+/* The calculators' look, on /tools/ and inside the frames other sites use. "K " becomes ".doc .kc " when built.
+   Idea: the answer is the loaded bar. Plates carry the only strong colors, in the colors lifters know them by. */
+@font-face { font-family: "Kedge Num"; font-weight: 800; font-display: swap; src: url(/tools/kit/display-800.woff2) format("woff2"); }
+@font-face { font-family: "Kedge Body"; font-weight: 400; font-display: swap; src: url(/tools/kit/body-400.woff2) format("woff2"); }
+@font-face { font-family: "Kedge Body"; font-weight: 600; font-display: swap; src: url(/tools/kit/body-600.woff2) format("woff2"); }
+K { --steel: #DFE3E6; --card: #FBFCFC; --iron: #1C2126; --rubber: #545C65; --line: #C3CAD0; --accent: #2450E0; --on-accent: #fff; --warn: #B3202A; --shaft: #8D969F; --shaft-dk: #6C757E;
+  --body: "Kedge Body", "Helvetica Neue", Arial, sans-serif; font-family: var(--body); --num: "Kedge Num", "Arial Narrow", Impact, sans-serif; container-type: inline-size; margin: 28px 0 8px; background: var(--card); color: var(--iron); border-radius: 8px; overflow: hidden; }
+K * { box-sizing: border-box; }
+K [hidden] { display: none !important; }
+K p, K td, K th, K li { color: inherit; }
+K fieldset { border: 0; margin: 0; padding: 0; min-width: 0; }
+K legend { padding: 0; }
+K .vh { position: absolute; width: 1px; height: 1px; padding: 0; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+K h2 { margin: 0; padding: 18px 20px 0; font: 800 30px/1.1 var(--num); background: var(--steel); }
+K h3 { margin: 26px 0 8px; font: 600 18px/1.3 var(--body); }
+/* the stage: what you're lifting, and the bar */
+K .stage { position: relative; padding: 18px 20px 20px; background: var(--steel); overflow: hidden; }
+K .pad { padding: 20px; }
+K .hint { font-size: 16px; font-weight: 600; }
+K .set { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px 16px; }
+K .big { display: flex; flex: 1; min-width: 0; align-items: center; justify-content: space-between; gap: 12px; }
+K input[type="text"] { height: 48px; margin: 0; padding: 0 12px; border: 0; border-bottom: 3px solid var(--iron); border-radius: 0; background: transparent; color: var(--iron); font: 800 30px/1 var(--num); font-variant-numeric: tabular-nums; }
+K .big input[type="text"] { flex: 1; width: 2.9em; min-width: 0; max-width: 4.2em; height: 78px; padding: 0 4px; text-align: center; font-size: 72px; }
+K .step { flex: none; display: grid; place-items: center; width: 46px; height: 46px; margin: 0; padding: 0; border: 0; border-radius: 50%; background: var(--iron); color: var(--card); cursor: pointer; }
+K .step svg { width: 18px; height: 18px; }
+K .step:active { transform: scale(.94); }
+K select { height: 48px; margin: 0; padding: 0 38px 0 14px; border: 1px solid var(--line); border-radius: 6px; color: var(--iron); font: 600 17px var(--body); appearance: none; -webkit-appearance: none; cursor: pointer;
+  background: var(--card) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 8'%3E%3Cpath d='M1 1.5l5 5 5-5' fill='none' stroke='%23808890' stroke-width='2'/%3E%3C/svg%3E") no-repeat right 14px center / 12px; }
+/* either-or choices: one bar with the picked half filled */
+K .pick { display: inline-flex; border-radius: 6px; background: var(--card); box-shadow: inset 0 0 0 1px var(--line); overflow: hidden; }
+K .pick label { position: relative; flex: 1; margin: 0; }
+K .pick input { position: absolute; inset: 0; width: 100%; height: 100%; margin: 0; opacity: 0; cursor: pointer; }
+K .pick span { display: grid; place-items: center; min-width: 54px; height: 46px; padding: 0 14px; font: 600 17px/1.1 var(--body); text-align: center; }
+K .pick input:checked + span { background: var(--accent); color: var(--on-accent); }
+K .pick.wide { display: flex; width: 100%; }
+K .pick input:focus-visible + span { outline: 3px solid var(--iron); outline-offset: -3px; }
+K input[type="text"]:focus-visible { outline: 0; border-bottom-color: var(--accent); box-shadow: 0 3px 0 var(--accent); }
+K select:focus-visible, K .step:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
+/* the bar */
+K .bar { display: block; width: 100%; height: 158px; margin: 14px 0 6px; overflow: visible; }
+K .bar text { font: 800 15px var(--num); }
+K .bar .on { animation: kc-load .24s cubic-bezier(.2,.8,.3,1) backwards; }
+@keyframes kc-load { from { transform: translateX(70px); opacity: 0; } }
+K .mini { display: block; width: 100%; max-width: 150px; height: 46px; overflow: visible; }
+K .say { margin: 0; font: 800 38px/1.05 var(--num); }
+K .say.xl { font-size: 84px; line-height: .95; }
+K .sub { margin: 4px 0 0; font-size: 16px; line-height: 1.45; color: var(--rubber); }
+K .calc-error { margin: 0; font-weight: 600; color: var(--warn); }
+K .calc-error:not(:empty) { padding: 12px 0 2px; }
+/* the plate rack: tap a plate to take it off the list */
+K .rack { display: flex; align-items: center; gap: 5px; margin-top: 10px; }
+K .rack label { position: relative; display: block; flex: 0 1 var(--d); min-width: 0; margin: 0; }
+K .rack input { position: absolute; inset: 0; width: 100%; height: 100%; margin: 0; opacity: 0; cursor: pointer; }
+K .rack span { display: grid; place-items: center; width: 100%; aspect-ratio: 1; border-radius: 50%; font: 800 17px/1 var(--num); color: var(--rubber); background: var(--card); box-shadow: inset 0 0 0 2px var(--line); }
+K .rack input:checked + span { background: var(--pl); color: var(--pt); box-shadow: inset 0 0 0 2px rgba(0,0,0,.22), inset 0 0 0 5px var(--pl), inset 0 0 0 6px rgba(0,0,0,.14), 0 0 0 1px var(--line); }
+K .rack input:focus-visible + span { outline: 3px solid var(--accent); outline-offset: 2px; }
+/* rows of sets */
+K table { width: 100%; margin: 0; border-collapse: collapse; font-size: 17px; }
+K th { padding: 0 8px 8px 0; border-bottom: 2px solid var(--iron); font: 600 15px/1.3 var(--body); text-align: left; }
+K td, K tbody td:first-child { width: auto; padding: 11px 8px 11px 0; border-bottom: 1px solid var(--line); vertical-align: middle; font-weight: 400; font-variant-numeric: tabular-nums; }
+K tbody tr:last-child td { border-bottom: 0; }
+K .load { font: 800 26px/1.1 var(--num); white-space: nowrap; }
+K tr.work .load { font-size: 36px; }
+K td small { display: block; margin: 0; color: var(--rubber); font-size: 15px; }
+K ol { margin: 0; padding-left: 22px; font-size: 17px; line-height: 1.75; } K ol .work { font-weight: 600; }
+/* one-rep max */
+K .did { display: flex; flex-wrap: wrap; align-items: flex-end; gap: 14px 18px; margin-top: 18px; }
+K .did label { font-size: 16px; font-weight: 600; } K .did input[type="text"] { display: block; width: 3.2em; font-size: 44px; height: 56px; padding: 0 4px; }
+K .did select { display: block; margin-top: 8px; } K .did .x { font: 800 32px/56px var(--num); color: var(--rubber); }
+K .cols { display: grid; gap: 0 40px; }
+K .mine { list-style: none; margin: 0; padding: 0; } K .mine li { display: flex; justify-content: space-between; padding: 8px 0; border-bottom: 1px solid var(--line); }
+/* where do I rank */
+K .you { display: flex; flex-wrap: wrap; align-items: flex-end; gap: 14px 20px; }
+K .field { font-size: 16px; font-weight: 600; } K .field input[type="text"], K .field select { display: block; margin-top: 4px; } K .field input[type="text"] { width: 100%; }
+K .three { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; margin-top: 18px; }
+K .hill { display: grid; grid-template-columns: 1fr; gap: 0 28px; padding: 16px 0; border-bottom: 1px solid var(--line); } K .hill:last-child { border-bottom: 0; }
+K .hill svg { display: block; width: 100%; max-width: 440px; height: auto; margin-top: 8px; overflow: visible; } K .hill text { font: 600 14px var(--body); fill: var(--iron); }
+K .hill .say b { font-weight: 800; }
+/* meet attempts */
+K .tries td:first-child { font-weight: 600; } K .tries .load { font-size: 30px; } K .tries .mini { height: 34px; margin-top: 6px; }
+/* hyrox */
+K .splits { display: grid; gap: 0 36px; }
+K .splits label { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 5px 0; border-bottom: 1px solid var(--line); font-size: 17px; font-weight: 600; }
+K .splits input[type="text"] { width: 4.2em; height: 42px; border-bottom: 0; text-align: right; font-size: 26px; }
+K .race { display: flex; gap: 2px; height: 46px; margin: 18px 0 6px; } K .race i { display: block; min-width: 2px; background: var(--iron); } K .race i.run { background: var(--accent); } K .race i:first-child { border-radius: 4px 0 0 4px; } K .race i:last-child { border-radius: 0 4px 4px 0; }
+K .key { display: flex; gap: 18px; margin: 0; font-size: 15px; color: var(--rubber); } K .key i { display: inline-block; width: 12px; height: 12px; margin-right: 6px; border-radius: 2px; background: var(--iron); vertical-align: -1px; } K .key i.run { background: var(--accent); }
+@container (max-width: 345px) {
+  K h2 { padding-left: 14px; padding-right: 14px; } K .credit, K .about { padding-left: 14px !important; padding-right: 14px !important; } K .tries .load { font-size: 25px; }
+  K .stage, K .pad { padding-left: 14px; padding-right: 14px; } K .set { gap: 8px; } K .big { gap: 6px; }
+  K .pick span { min-width: 44px; padding: 0 8px; } K select { padding: 0 30px 0 10px; background-position: right 10px center; font-size: 16px; } K .step { width: 44px; height: 44px; }
+}
+@container (min-width: 560px) {
+  K .stage, K .pad { padding-left: 28px; padding-right: 28px; } K h2 { padding: 22px 28px 0; font-size: 34px; }
+  K .big input[type="text"] { font-size: 88px; height: 92px; } K .cols, K .splits { grid-template-columns: 1fr 1fr; }
+  K .bar { height: 180px; } K .hill { grid-template-columns: 190px 1fr; align-items: center; }
+}
+@media (prefers-reduced-motion: reduce) { K .bar .on { animation: none; } }

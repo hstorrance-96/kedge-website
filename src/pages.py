@@ -89,6 +89,9 @@ COMPARE_CSS = """<style>
 </style>"""
 
 
+# How the calculators look, on /tools/ and in the frames for other sites (src/widgets/calc.css).
+CALC_CSS = re.sub(r"(?m)(^|[,{}] ?|^  )K(?=[ ,{])", r"\1.doc .kc", (pathlib.Path(__file__).parent / "widgets" / "calc.css").read_text())
+
 LIBRARY_CSS = """<style>
 .doc .crumbs { margin: 0 0 28px; font-size: 16px; }
 .doc .crumbs ol { list-style: none; display: flex; flex-wrap: wrap; gap: 4px 0; margin: 0; padding: 0; }
@@ -104,33 +107,6 @@ LIBRARY_CSS = """<style>
 .doc .diagram { margin: 28px 0; }
 .doc .diagram svg { display: block; width: 100%; max-width: 440px; height: auto; }
 .doc .diagram figcaption { margin-top: 10px; font-size: 15px; color: var(--graphite); }
-.calc { margin: 28px 0 8px; padding: 24px; background: var(--paper); border: 2px solid var(--ink); border-radius: 14px; }
-.calc [hidden] { display: none; }
-.calc-row { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin-bottom: 16px; }
-.calc label, .calc legend { font-weight: 600; font-size: 16px; padding: 0; }
-.calc fieldset { border: 0; margin: 0; padding: 0; min-width: 0; }
-.calc input[type="text"], .calc select { display: block; width: 100%; height: 52px; margin-top: 6px; padding: 0 14px; border: 1px solid #8A8E94; border-radius: 10px; background: #fff; color: var(--ink); font: 600 20px var(--body); }
-.calc .units { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-top: 6px; }
-.calc .units label { position: relative; display: block; }
-.calc fieldset input { position: absolute; inset: 0; width: 100%; height: 100%; margin: 0; opacity: 0; cursor: pointer; }
-.calc fieldset span { display: flex; align-items: center; justify-content: center; height: 52px; border: 1px solid #8A8E94; border-radius: 10px; background: #fff; }
-.calc fieldset input:checked + span { background: var(--ink); border-color: var(--ink); color: #fff; }
-.calc fieldset input:focus-visible + span { outline: 3px solid var(--blue); outline-offset: 3px; }
-.calc .lift-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; margin-top: 8px; }
-.calc .lift-grid label { position: relative; display: block; }
-.calc .lift-grid span { text-align: center; line-height: 1.15; min-height: 52px; height: 100%; padding: 6px; }
-.calc .wu-sets { margin: 4px 0 10px; }
-.calc .wu-sets td { font-size: 16px; font-variant-numeric: tabular-nums; }
-.calc .wu-sets td:nth-child(2) { font-weight: 700; white-space: nowrap; }
-.calc .wu-sets tbody tr:last-child td { font-weight: 700; }
-.calc .ma-in { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; margin-top: 16px; }
-.calc .ma-in input { width: 100%; box-sizing: border-box; }
-.calc .ma-sets td { font-weight: 700; }
-.calc .ma-sets td small { display: block; font-weight: 400; white-space: nowrap; }
-.calc .plate-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(64px, 1fr)); gap: 8px; margin-top: 8px; }
-.calc .plate-grid label { position: relative; display: block; }
-.calc .bar-pic { display: flex; align-items: center; gap: 3px; min-height: 124px; margin-top: 14px; padding-left: 28px; overflow-x: auto; background: linear-gradient(#8A8E94, #8A8E94) left center / 100% 10px no-repeat; }
-.calc .bar-pic i { flex: none; display: flex; align-items: center; justify-content: center; width: 34px; border-radius: 6px; background: var(--ink); color: #fff; font: 700 14px/1 var(--body); }
 .doc .muscles { margin: 32px 0; }
 .doc .muscles img { display: block; width: 100%; max-width: 440px; height: auto; margin: 0 auto; }
 .doc .muscles figcaption { margin: 18px auto 0; max-width: 440px; font-size: 15px; line-height: 1.7; color: var(--graphite); }
@@ -138,18 +114,6 @@ LIBRARY_CSS = """<style>
 .doc .muscles .key.help { background: #9DB4F5; }
 .doc ul.guide-list { padding-left: 0; }
 .doc .hub-more a { margin-right: 14px; }
-.doc .calc-step { margin: 24px 0 12px; font-weight: 600; font-size: 16px; }
-.doc .calc h3 { margin: 24px 0 8px; font: 700 19px/1.3 var(--body); }
-.doc .calc-tip { margin: 12px 0 0; font-size: 16px; }
-.doc .calc-warm { margin: 0; font-size: 17px; }
-.doc .calc-warm .work { font-weight: 700; }
-.doc .calc-list { list-style: none; margin: 0; padding: 0; }
-.doc .calc-list li { display: flex; justify-content: space-between; gap: 16px; margin: 0; padding: 8px 0; border-bottom: 1px solid #C6C8C1; }
-.doc .calc-error { margin: 0; color: var(--red); font-weight: 600; }
-.doc .calc-max { margin: 8px 0 4px; font-size: 16px; }
-.doc .calc-max strong { display: block; font: 900 64px/1.05 var(--display); color: var(--ink); }
-.doc .calc-note { margin: 10px 0 0; font-size: 15px; color: var(--graphite); }
-@media (max-width: 560px) { .calc .lift-grid { grid-template-columns: 1fr 1fr; } .calc { padding: 18px 16px; } .calc-row { gap: 12px; } }
 </style>"""
 
 # The one button on every inner page: where it goes, what it says and the price line under it. On launch day change
@@ -561,7 +525,7 @@ def build(shell, root, fill, support_extra):
                     "mainEntityOfPage": SITE + path, "image": f"{SITE}/og.png"}
         out = page(shell, f'{meta.get("seo_title") or meta["title"]} | Kedge', meta["description"], path, body,
                    {"@context": "https://schema.org", "@graph": [main, ORG, trail_ld]},
-                   "website" if section in ("tools", "features") else "article", GUIDE_CSS + COMPARE_CSS + LIBRARY_CSS)
+                   "website" if section in ("tools", "features") else "article", GUIDE_CSS + COMPARE_CSS + LIBRARY_CSS + ("<style>" + CALC_CSS + "</style>" if section == "tools" else ""))
         if meta["status"] != "live":
             out = out.replace("</title>", '</title>\n<meta name="robots" content="noindex, nofollow">', 1)
         else:
@@ -589,7 +553,7 @@ def build(shell, root, fill, support_extra):
         urls.append((f"{SITE}/{section}/", max(m.get("updated", m["date"]) for m, _ in live)))
 
     # Calculators for other people's websites: src/embeds.py -> /embed/
-    embeds.build(root, page, shell, crumbs, ORG, GUIDE_CSS + COMPARE_CSS + LIBRARY_CSS, LIBRARY_CSS, UMAMI_ID,
+    embeds.build(root, page, shell, crumbs, ORG, GUIDE_CSS + COMPARE_CSS + LIBRARY_CSS, CALC_CSS, UMAMI_ID,
                  {p.split("/")[2]: m["title"] for m, p, _, sec in lib if sec == "tools" and m["status"] == "live"})
     urls.append((f"{SITE}/embed/", None))
 

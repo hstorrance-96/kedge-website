@@ -13,40 +13,26 @@ SITE = "https://kedge.fit"
 HERE = pathlib.Path(__file__).parent
 # address: (name on the picker, widget file, height in pixels before the frame measures itself, other unit, extra line)
 TOOLS = {
-    "one-rep-max": ("One-rep max", "one-rep-max.html", 640, "kg", ""),
-    "strength-rank": ("Strength percentile", "strength-rank.html", 760, "kg", "Based on public meet results from OpenPowerlifting."),
-    "plate-calculator": ("Plate calculator", "plate-calculator.html", 720, "kg", ""),
-    "meet-attempts": ("Meet attempt picker", "meet-attempts.html", 660, "kg", ""),
-    "hyrox-planner": ("Hyrox time planner", "hyrox-planner.html", 1520, "mi", "Not affiliated with Hyrox."),
-    "warm-up-calculator": ("Warm-up sets", "warm-up-calculator.html", 580, "kg", ""),
+    "one-rep-max": ("One-rep max", "one-rep-max.html", 1360, "kg", ""),
+    "strength-rank": ("Strength percentile", "strength-rank.html", 1260, "kg", "Based on public meet results from OpenPowerlifting."),
+    "plate-calculator": ("Plate calculator", "plate-calculator.html", 660, "kg", ""),
+    "meet-attempts": ("Meet attempt picker", "meet-attempts.html", 880, "kg", ""),
+    "hyrox-planner": ("Hyrox time planner", "hyrox-planner.html", 1730, "mi", "Not affiliated with Hyrox."),
+    "warm-up-calculator": ("Warm-up sets", "warm-up-calculator.html", 720, "kg", ""),
 }
 
 FRAME_CSS = """
-:root { --paper: #F4F4F0; --ink: #15171A; --graphite: #4A4E55; --rule: #C6C8C1; --blue: #2450E0; --red: #B81F27; --field: #fff; --line: #8A8E94;
-  --accent: #15171A; --on-accent: #fff; --body: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; --display: var(--body); color-scheme: light; }
-:root[data-theme="dark"] { --paper: #15171A; --ink: #F2F4F0; --graphite: #B4B8BF; --rule: #3A3E45; --blue: #9DB4FF; --red: #FF8F8F; --field: #22252A; --line: #777C85;
-  --accent: #F2F4F0; --on-accent: #15171A; color-scheme: dark; }
-* { box-sizing: border-box; }
+:root { --body: "Kedge Body", "Helvetica Neue", Arial, sans-serif; color-scheme: light; }
+:root[data-theme="dark"] { color-scheme: dark; }
 html, body { margin: 0; background: transparent; }
-body { color: var(--ink); font: 400 17px/1.5 var(--body); -webkit-text-size-adjust: 100%; }
-[hidden] { display: none !important; }
-.doc { padding: 0; }
-.doc p { margin: 0 0 12px; }
-.doc table { width: 100%; border-collapse: collapse; }
-.doc th, .doc td { text-align: left; vertical-align: top; padding: 9px 8px; border-bottom: 1px solid var(--rule); }
-.doc thead th { border-bottom: 2px solid var(--ink); font-size: 15px; }
-.doc .calc { margin: 0; border-width: 1px; border-color: var(--line); }
-.doc .calc h2 { margin: 0 0 16px; font-size: 21px; line-height: 1.2; }
-.calc input[type="text"], .calc select { background: var(--field); border-color: var(--line); }
-.calc fieldset span { background: var(--field); border-color: var(--line); }
-.calc fieldset input:checked + span { background: var(--accent); border-color: var(--accent); color: var(--on-accent); }
-.calc input[type="text"]:focus-visible, .calc select:focus-visible { outline: 3px solid var(--blue); outline-offset: 2px; }
-.calc .bar-pic i { background: var(--accent); color: var(--on-accent); }
-.doc .calc-max strong { font-size: 46px; font-weight: 800; }
-.doc .calc-list li { border-color: var(--rule); }
-.credit { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 4px 16px; margin: 16px 0 0; padding-top: 12px; border-top: 1px solid var(--rule); font-size: 14px; color: var(--graphite); }
-.credit a { color: var(--blue); font-weight: 600; }
-.about { margin: 8px 0 0 !important; font-size: 13px; color: var(--graphite); }
+body { font: 400 17px/1.5 var(--body); -webkit-text-size-adjust: 100%; -webkit-font-smoothing: antialiased; }
+.doc .kc { margin: 0; }
+[data-theme="dark"] .doc .kc { --steel: #2A3036; --card: #1D2227; --iron: #F2F4F5; --rubber: #AEB6BE; --line: #434B53; --accent: #7F9CFF; --on-accent: #14181C; --warn: #FF9A9A; --shaft: #9AA3AC; --shaft-dk: #737C85; }
+:root[data-accent] .doc .kc { --accent: var(--own); --on-accent: var(--on-own); }
+.doc .kc .credit { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 2px 16px; margin: 0; padding: 14px 20px; border-top: 1px solid var(--line); font-size: 15px; color: var(--rubber); }
+.doc .kc .credit a { color: var(--iron); font-weight: 600; text-underline-offset: 3px; }
+.doc .kc .about { margin: 0; padding: 0 20px 14px; font-size: 14px; color: var(--rubber); }
+@media (min-width: 560px) { .doc .kc .credit, .doc .kc .about { padding-left: 28px; padding-right: 28px; } }
 """
 
 # Runs before the calculator's own script. Reads the choices in the address, and nothing the visitor types.
@@ -56,8 +42,8 @@ FRAME_JS = """
   if (q.get("theme") === "dark") root.setAttribute("data-theme", "dark");
   if (/^[0-9a-f]{6}$/i.test(c)) {
     var l = [0, 2, 4].map(function (i) { var v = parseInt(c.substr(i, 2), 16) / 255; return v <= .03928 ? v / 12.92 : Math.pow((v + .055) / 1.055, 2.4); });
-    root.style.setProperty("--accent", "#" + c);
-    root.style.setProperty("--on-accent", .2126 * l[0] + .7152 * l[1] + .0722 * l[2] > .179 ? "#15171A" : "#fff");
+    root.setAttribute("data-accent", ""); root.style.setProperty("--own", "#" + c);
+    root.style.setProperty("--on-own", .2126 * l[0] + .7152 * l[1] + .0722 * l[2] > .179 ? "#15171A" : "#fff");
   }
   if (q.get("credit") === "0") document.getElementById("credit").hidden = true;
   try { from = new URL(document.referrer).hostname.slice(0, 60); } catch (e) { /* no referrer */ }
@@ -121,7 +107,7 @@ PAGE_CSS = """<style>
 # No backslashes in here: page() puts the text through re.sub, which would act on them.
 PAGE_JS = """<script data-page="embed">
 (function () {
-  var T = /*TOOLS*/, form = document.getElementById("emb"), $ = function (id) { return document.getElementById(id); }, plain = "#15171a", picked = false;
+  var T = /*TOOLS*/, form = document.getElementById("emb"), $ = function (id) { return document.getElementById(id); }, plain = "#2450e0", picked = false;
   var want = location.hash.slice(1), box = want && form.querySelector('input[name="tool"][value="' + want.replace(/[^a-z-]/g, "") + '"]'); if (box) box.checked = true;
   function tool() { return form.querySelector('input[name="tool"]:checked').value; }
   function units() {
@@ -200,7 +186,7 @@ def build(root, page, shell, crumbs, org, css, calc_css, umami, live):
   <fieldset><legend>2. Match your site</legend><div class="opts">
     <label for="emb-unit">Starts in<select id="emb-unit"><option value="lb">Pounds</option><option value="kg">Kilos</option></select></label>
     <label for="emb-theme">Background<select id="emb-theme"><option value="light">Light</option><option value="dark">Dark</option></select></label>
-    <label for="emb-color">Button color<input id="emb-color" type="color" value="#15171a"></label>
+    <label for="emb-color">Button color<input id="emb-color" type="color" value="#2450e0"></label>
   </div></fieldset>
   <label class="tick" for="emb-credit"><input id="emb-credit" type="checkbox" checked> Show "Free calculator by Kedge" (optional)</label>
   <p class="lab">Preview</p>

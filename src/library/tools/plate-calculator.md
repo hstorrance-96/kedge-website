@@ -13,7 +13,7 @@ related: /tools/one-rep-max/, /workouts/3-day-full-body/, /guides/progressive-ov
 sources:
   - International Weightlifting Federation, equipment | https://iwf.sport/weightlifting_/equipment/
 ---
-Enter the total weight you want to lift and see what goes on each side of the bar. Untick any plates your gym doesn't have.
+Enter the total weight you want to lift and see what goes on each side of the bar. Tap any plate your gym doesn't have to take it out.
 
 <!--PLATES-->
 
