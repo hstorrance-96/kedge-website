@@ -143,13 +143,14 @@ WIDGETS = {"<!--ONE_REP_MAX-->": "one-rep-max.html", "<!--INJURY_RATES-->": "inj
            "<!--ATTEMPTS-->": "meet-attempts.html",
            "<!--RANK-->": "strength-rank.html",
            "<!--HYROX-->": "hyrox-planner.html",
+           "<!--ANALYZER-->": "workout-analyzer.html", "<!--GENERATOR-->": "workout-generator.html",
            "<!--PLATES26-->": "plates-2026.html"}
 
 
 def _widgets(body_html):
     for mark, name in WIDGETS.items():
         if mark in body_html:
-            body_html = body_html.replace(mark, (pathlib.Path(__file__).parent / "widgets" / name).read_text())
+            body_html = body_html.replace(mark, (pathlib.Path(__file__).parent / "widgets" / name).read_text().replace("<!--CTA-->", cta_button("tool-result")).replace("<!--FIX_CTA-->", _fix_cta()).replace("<!--RUN_CTA-->", _fix_cta("tool-run", "Have Kedge run it with me", "Kedge writes your program, picks your weights, and changes the week when you miss a day.")))
     return body_html
 
 
@@ -192,6 +193,13 @@ def page(shell, title, desc, path, body, ld=None, kind="website", css=""):
 def cta_button(placement):
     return (f'<a class="btn" href="{html.escape(CTA["href"], quote=True)}" data-cta="{placement}" '
             f'data-dest="{CTA["destination"]}">{html.escape(CTA["label"])}</a>')
+
+
+def _fix_cta(placement="tool-fix", label="Have Kedge fix it for me", says="Kedge writes you a new program from your days, equipment and goal."):
+    """The analyzer's button under its suggestions. Kedge writes a new program; it can't take in a pasted one, so don't say it can."""
+    soon = "" if CTA["destination"] == "app-store" else " It's coming soon, and you can enter to win a free year."
+    return (f'<div class="wa-do"><a class="btn" href="{html.escape(CTA["href"], quote=True)}" data-cta="{placement}" data-dest="{CTA["destination"]}">'
+            f'{label}</a><p class="sub">{says}{soon}</p></div>')
 
 
 def crumbs(items):

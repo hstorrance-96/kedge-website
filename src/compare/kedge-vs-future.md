@@ -5,7 +5,7 @@ date: 2026-12-01
 checked: 2026-12-18
 updated: 2026-12-18
 status: live
-related: /compare/kedge-vs-caliber/, /compare/workout-apps-for-busy-dads/, /guides/how-to-stay-consistent-lifting/
+related: /guides/switch-workout-apps/, /compare/kedge-vs-caliber/, /compare/workout-apps-for-busy-dads/, /guides/how-to-stay-consistent-lifting/
 cta_title: Strength coaching without the $179 bill. Your first week is on us.
 sources:
   - Future's announcement of Future Health Coach, Nov 30, 2026 (what changed, prices, what's included) | https://www.future.co/blog/future-pro-fitness-app-becomes-future-health-coach
@@ -42,6 +42,10 @@ Future used to be a personal training app. Since the end of November 2026 it's a
 **It's cheap enough to keep.** Programming, food logging, form checks and coach chat for $149.99 a year. Future Core is $1,188 a year, paid up front.
 
 **People who keep you going, not just one coach.** Follow friends, lifters and the trainers who coach on Kedge, share your PRs and wins straight from the end of a workout, and cheer each other on.
+
+## Switching from Future?
+
+Future doesn't list a way to export your workouts. You don't need one: in Kedge's setup, put in your best recent squat, bench and deadlift, and your plan starts from there. The [guide to switching workout apps](/guides/switch-workout-apps/) walks through it.
 
 ## Is Future ever the better pick?
 

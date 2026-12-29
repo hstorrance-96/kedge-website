@@ -9,7 +9,7 @@ date: 2026-12-23
 researched: 2026-12-23
 status: live
 crumb: Dumbbell-only plan
-related: /guides/home-gym-strength-training/, /workouts/3-day-full-body/, /exercises/romanian-deadlift/, /guides/nap-time-workouts/
+related: /tools/workout-generator/, /guides/home-gym-strength-training/, /workouts/3-day-full-body/, /exercises/romanian-deadlift/, /guides/nap-time-workouts/
 sources:
   - Lopez et al. (2021), training load effects on muscle growth and strength, a systematic review and network meta-analysis, Med Sci Sports Exerc | https://pmc.ncbi.nlm.nih.gov/articles/PMC8126497/
   - Robinson et al. (2024), proximity to failure, strength gain and muscle growth, a series of meta-regressions, Sports Medicine | https://pubmed.ncbi.nlm.nih.gov/38970765/

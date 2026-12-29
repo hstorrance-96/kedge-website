@@ -1,0 +1,46 @@
+<form class="kc" id="wa" novalidate>
+  <div class="stage">
+  <h3 class="wa-q"><label for="wa-text">1. Paste your routine</label></h3>
+  <textarea id="wa-text" maxlength="20000" autocomplete="off" spellcheck="false" aria-describedby="wa-error wa-seen" placeholder="Push&#10;Bench press 4x8&#10;Overhead press 3x10&#10;Triceps pushdown 3x12&#10;&#10;Pull&#10;Barbell row 4x8&#10;..."></textarea>
+  <p class="wa-seen" id="wa-seen" role="status"></p>
+  <div class="wa-try" id="wa-try"><span>Just looking? Try one of these:</span><button type="button" data-example="ppl">Push, pull, legs</button><button type="button" data-example="full">3-day full body</button><button type="button" data-example="upper">Upper and lower</button></div>
+  <h3 class="wa-q">2. Tell us about you</h3>
+  <fieldset id="wa-days-row"><legend>Days you lift each week</legend><div class="pick wide wa-days">
+    <label><input type="radio" name="wa-days" value="1"><span>1</span></label>
+    <label><input type="radio" name="wa-days" value="2"><span>2</span></label>
+    <label><input type="radio" name="wa-days" value="3" checked><span>3</span></label>
+    <label><input type="radio" name="wa-days" value="4"><span>4</span></label>
+    <label><input type="radio" name="wa-days" value="5"><span>5</span></label>
+    <label><input type="radio" name="wa-days" value="6"><span>6</span></label>
+    <label><input type="radio" name="wa-days" value="7"><span>7</span></label>
+  </div></fieldset>
+  <fieldset><legend>How long you've been lifting</legend><div class="pick wide wa-three">
+    <label><input type="radio" name="wa-level" value="new"><span>Under a year</span></label>
+    <label><input type="radio" name="wa-level" value="mid" checked><span>1 to 3 years</span></label>
+    <label><input type="radio" name="wa-level" value="adv"><span>Over 3 years</span></label>
+  </div></fieldset>
+  <fieldset><legend>What you want most</legend><div class="pick wide">
+    <label><input type="radio" name="wa-goal" value="muscle" checked><span>Muscle</span></label>
+    <label><input type="radio" name="wa-goal" value="strength"><span>Strength</span></label>
+  </div></fieldset>
+  <button class="wa-go" type="submit">Check my routine</button>
+  <p class="calc-error" id="wa-error" role="alert"></p>
+  <p class="sub">Your routine stays in your browser. We never see it.</p>
+  </div>
+  <div class="pad" id="wa-out" hidden>
+    <h2 class="say" id="wa-head" tabindex="-1"></h2>
+    <p class="sub" id="wa-score"></p>
+    <p class="sub" id="wa-say"></p>
+    <div id="wa-ask"></div>
+    <div id="wa-fix-part"><h3>Do this first</h3><ol id="wa-fixes"></ol><details id="wa-more"><summary></summary><ol id="wa-fixes-more" start="4"></ol></details><!--FIX_CTA--></div>
+    <h3>Your muscles</h3>
+    <div id="wa-bars"></div>
+    <h3>The 7 checks</h3>
+    <p class="sub">Tap one to see why.</p>
+    <div class="wa-checks" id="wa-checks"></div>
+    <details id="wa-details"><summary>Did we read it right?</summary><div id="wa-read"></div></details>
+    <div class="wa-cta"><p><strong>Want a program with this already sorted?</strong><br>Tell Kedge your days, your equipment and your goal. It writes the program, picks your weights and changes it as you log workouts.</p><!--CTA--></div>
+  </div>
+  <noscript><p class="pad">The analyzer needs JavaScript. The table below shows the ranges it checks against.</p></noscript>
+</form>
+<script defer src="/tools/workout-analyzer/analyzer.js?v=3"></script>
