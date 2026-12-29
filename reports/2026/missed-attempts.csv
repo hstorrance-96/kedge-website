@@ -1,0 +1,10 @@
+lift,attempt,attempts_taken,pct_missed
+squat,1,489223,11.3
+squat,2,486516,15.7
+squat,3,478894,32.8
+bench,1,488002,8.1
+bench,2,485457,18.8
+bench,3,476503,51.1
+deadlift,1,486546,4.8
+deadlift,2,482231,11.3
+deadlift,3,473390,38.6

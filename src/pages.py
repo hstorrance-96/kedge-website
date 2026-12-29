@@ -108,6 +108,7 @@ LIBRARY_CSS = """<style>
 .doc .diagram svg { display: block; width: 100%; max-width: 440px; height: auto; }
 .doc .diagram figcaption { margin-top: 10px; font-size: 15px; color: var(--graphite); }
 .doc .muscles { margin: 32px 0; }
+.doc p > img { display: block; width: 100%; max-width: 640px; height: auto; border-radius: 10px; }
 .doc .muscles img { display: block; width: 100%; max-width: 440px; height: auto; margin: 0 auto; }
 .doc .muscles figcaption { margin: 18px auto 0; max-width: 440px; font-size: 15px; line-height: 1.7; color: var(--graphite); }
 .doc .muscles .key { display: inline-block; width: 12px; height: 12px; margin-right: 8px; border-radius: 3px; background: #2450DE; }
@@ -142,7 +143,8 @@ WIDGETS = {"<!--ONE_REP_MAX-->": "one-rep-max.html", "<!--INJURY_RATES-->": "inj
            "<!--WARMUP-->": "warm-up-calculator.html",
            "<!--ATTEMPTS-->": "meet-attempts.html",
            "<!--RANK-->": "strength-rank.html",
-           "<!--HYROX-->": "hyrox-planner.html"}
+           "<!--HYROX-->": "hyrox-planner.html",
+           "<!--PLATES26-->": "plates-2026.html"}
 
 
 def _widgets(body_html):
@@ -442,7 +444,11 @@ def build(shell, root, fill, support_extra):
                                 "jobTitle": meta.get("reviewer_title", "Certified personal trainer")}}
                 if meta.get("reviewed_by") else {})}, ORG,
             trail_ld]}
-        _write(root, path, page(shell, f'{meta.get("seo_title") or meta["title"]} | Kedge', meta["description"], path, body, ld, "article", GUIDE_CSS + COMPARE_CSS + LIBRARY_CSS))
+        out = page(shell, f'{meta.get("seo_title") or meta["title"]} | Kedge', meta["description"], path, body, ld, "article", GUIDE_CSS + COMPARE_CSS + LIBRARY_CSS
+                   + ("<style>" + CALC_CSS + "</style>" if 'class="kc"' in body else ""))   # a guide with a calculator in it
+        if meta.get("image"):   # a guide with its own share picture (1200 x 630)
+            out = re.sub(r"https://kedge\.fit/og\.png(\?v=\d+)?", SITE + meta["image"], out)
+        _write(root, path, out)
         guides.append((meta, path, when))
         urls.append((SITE + path, _latest(meta)))
 
