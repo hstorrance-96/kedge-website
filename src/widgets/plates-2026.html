@@ -1,0 +1,47 @@
+<section class="sotp" id="sotp" aria-label="Kedge's 2026 State of the Plates, a story in 13 cards" tabindex="0">
+<style>
+.sotp{--c:#3D6BF5;position:relative;container-type:inline-size;max-width:440px;height:min(740px,calc(100svh - 90px));min-height:560px;margin:8px auto 14px;border-radius:26px;overflow:hidden;background:#0B0D12;color:#fff;user-select:none;-webkit-user-select:none;touch-action:pan-y;outline-offset:4px}
+.sotp .disc{position:absolute;left:50%;bottom:-33%;width:128%;aspect-ratio:1;transform:translateX(-50%);color:var(--c);transition:color .4s}
+.sotp .disc svg{display:block;width:100%;height:100%;transition:transform .9s cubic-bezier(.2,.8,.2,1)}
+.sotp .card{position:absolute;inset:0;z-index:4;pointer-events:none;padding:44px 28px 0;visibility:hidden;opacity:0;transform:translateY(14px);transition:opacity .3s,transform .35s}
+.sotp .card.on{visibility:visible;opacity:1;transform:none}
+.sotp .card p{margin:0;max-width:none;color:#fff}
+.sotp .k{font:700 14px/1.3 "Barlow",Arial,sans-serif;letter-spacing:.09em;text-transform:uppercase;color:#A3AAB8!important}
+.sotp .n{font:900 clamp(64px,25cqw,108px)/.98 "Big Shoulders Display","Arial Narrow",Impact,sans-serif;margin:8px 0 10px!important;letter-spacing:-.01em;font-variant-numeric:tabular-nums}
+.sotp .n.s{font-size:clamp(44px,17.5cqw,78px)}
+.sotp .l{font:800 clamp(21px,7.4cqw,31px)/1.16 "Big Shoulders Display","Arial Narrow",Impact,sans-serif}
+.sotp .d{font:400 clamp(15px,4.7cqw,18px)/1.42 "Barlow",Arial,sans-serif;color:#C9CEDA!important;margin-top:10px!important}
+.sotp .go{position:absolute;z-index:3;top:60px;bottom:0;border:0;background:none;padding:0;cursor:pointer;color:transparent;font-size:0}
+.sotp .go:focus-visible{outline:3px solid #fff;outline-offset:-6px;border-radius:20px}
+.sotp .prev{left:0;width:32%}.sotp .next{right:0;width:68%}
+.sotp .pick,.sotp .end{pointer-events:auto}
+.sotp .pick{position:relative;z-index:5;display:flex;gap:10px;margin-top:18px}
+.sotp .pick button,.sotp .end a,.sotp .end button{font:700 18px/1 "Barlow",Arial,sans-serif;border:0;border-radius:14px;padding:16px 10px;cursor:pointer;background:#fff;color:#15171A;text-decoration:none;text-align:center}
+.sotp .pick button{flex:1}
+.sotp .ans[hidden]{display:none}
+.sotp .end{position:relative;z-index:5;display:grid;gap:10px;margin-top:20px}
+.sotp .end .alt{background:rgba(11,13,18,.72);color:#fff;box-shadow:inset 0 0 0 2px #fff}
+.sotp .foot{position:absolute;z-index:5;left:0;right:0;bottom:0;display:flex;justify-content:space-between;align-items:center;gap:10px;padding:26px 24px 16px;font:600 14px/1.2 "Barlow",Arial,sans-serif;color:#fff;background:linear-gradient(transparent,rgba(11,13,18,.78));pointer-events:none}
+.sotp .foot a{color:#fff;pointer-events:auto;padding:8px 0}
+.sotp-note{max-width:440px;margin:0 auto 34px!important;font-size:15px!important;color:#4A4E55}
+@container (max-width:310px){.sotp .card{padding:34px 22px 0}.sotp .end{gap:8px;margin-top:12px}.sotp .end a,.sotp .end button{padding:12px 8px;font-size:16px}}
+@media (prefers-reduced-motion:reduce){.sotp *{transition:none!important}}
+</style>
+<div class="disc" aria-hidden="true"><svg viewBox="0 0 400 400" id="sotp-disc"><defs><path id="sotp-ring" d="M200 200m-142 0a142 142 0 1 1 284 0a142 142 0 1 1-284 0"/></defs><circle cx="200" cy="200" r="198" fill="currentColor"/><circle cx="200" cy="200" r="186" fill="none" stroke="#000" stroke-opacity=".18" stroke-width="5"/><circle cx="200" cy="200" r="112" fill="#000" fill-opacity=".2"/><circle cx="200" cy="200" r="50" fill="#C9CEDA"/><circle cx="200" cy="200" r="24" fill="#0B0D12"/><text font-family="Big Shoulders Display,Arial Narrow,Impact,sans-serif" font-weight="900" font-size="38" fill="#fff" fill-opacity=".94" letter-spacing="3"><textPath href="#sotp-ring" textLength="870">KEDGE • STATE OF THE PLATES • 2026 •</textPath></text></svg></div>
+<div class="card on" data-c="#3D6BF5"><p class="k">Kedge's 2026</p><p class="n s">State of<br>the Plates</p><p class="l">Everything the lifting world put on the bar this year.</p><p class="d">Tap to start.</p></div>
+<div class="card" data-c="#D2262F"><p class="k">The crowd</p><p class="n" data-n="135359">135,359</p><p class="l">people stepped on a platform.</p><p class="d">4,496 meets in 84 countries. Just over half of all lifting happened on a Saturday.</p></div>
+<div class="card" data-c="#E8B31C"><p class="k">The haul</p><p class="n" data-n="383" data-a="M lb">383M lb</p><p class="l">went up this year. At least.</p><p class="d">That's about 17 Eiffel Towers.</p></div>
+<div class="card" data-c="#2D8A4B"><p class="k">Crowd favorite</p><p class="n" data-n="441" data-a=" lb">441 lb</p><p class="l">is the world's favorite deadlift.</p><p class="d">That's 200 kilos on the nose, made 8,521 times this year. The favorite bench is 265.</p></div>
+<div class="card" data-c="#3D6BF5"><p class="k">Take a guess</p><p class="n s">Third bench<br>attempt.</p><div class="ask"><p class="l">How often does it get missed?</p><div class="pick"><button type="button">1 in 4</button><button type="button">1 in 3</button><button type="button">1 in 2</button></div></div><div class="ans" hidden><p class="l"></p><p class="d">51% get missed. It's a coin flip, and the most missed attempt in the sport.</p></div></div>
+<div class="card" data-c="#D2262F"><p class="k">The weight that said no</p><p class="n" data-n="309" data-a=" lb">309 lb</p><p class="l">is the most missed weight in the world.</p><p class="d">It's a 140 kilo bench. It beat somebody 2,926 times this year.</p></div>
+<div class="card" data-c="#E8B31C"><p class="k">Good news</p><p class="n" data-n="82" data-a="%">82%</p><p class="l">of returning lifters set a personal record.</p><p class="d">38,987 adults came back to a full meet without lifting suits. Four in five left with a new best on at least one lift.</p></div>
+<div class="card" data-c="#2D8A4B"><p class="k">The three plate club</p><p class="n">1 in 3</p><p class="l">men who compete bench 315.</p><p class="d">Four plates is another story. That's 1 in 18.</p></div>
+<div class="card" data-c="#3D6BF5"><p class="k">Unicorns</p><p class="n">1 in 89</p><p class="l">men benched as much as they squatted.</p><p class="d">If that's you, please go say hi to the squat rack.</p></div>
+<div class="card" data-c="#D2262F"><p class="k">The glow-up</p><p class="n" data-n="38" data-b="+" data-a=" lb">+38 lb</p><p class="l">on the typical man's squat since 2016.</p><p class="d">The typical woman's went up 34. Men's bench? Five pounds. In ten years.</p></div>
+<div class="card" data-c="#E8B31C"><p class="k">Everything's bigger</p><p class="n" data-n="29170">29,170</p><p class="l">people lifted at Texas meets.</p><p class="d">That's 8 times as many as California, in second. Pound for pound, Mississippi, Hawaii, New Jersey and Texas are the strongest states.</p></div>
+<div class="card" data-c="#2D8A4B"><p class="k">First timers</p><p class="n" data-n="39" data-a="%">39%</p><p class="l">had never done a meet before.</p><p class="d">Almost 4 in 10. Everybody's first meet is somewhere. Yours could be in 2027.</p></div>
+<div class="card" data-c="#3D6BF5" data-end><p class="k">Your turn</p><p class="n s">Where do<br>you rank?</p><p class="l">Put in your squat, bench and deadlift.</p><div class="end"><a href="#where-do-you-rank">See where I rank</a><button type="button" class="alt" id="sotp-share">Share this</button></div></div>
+<button type="button" class="go prev" id="sotp-prev" tabindex="-1" aria-label="Previous card">Back</button><button type="button" class="go next" id="sotp-next" aria-label="Next card">Next</button>
+<div class="foot"><span id="sotp-at" aria-live="polite">1 of 13</span><span class="site" hidden>kedge.fit</span><a id="sotp-save" href="/reports/2026/story-01.png" download>Save this card</a></div>
+<script defer src="/reports/2026/story.js?v=4"></script>
+</section>
