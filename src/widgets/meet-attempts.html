@@ -1,18 +1,14 @@
-<form class="calc" id="ma" novalidate>
-  <fieldset><legend>Unit you'll type in</legend><div class="units">
-    <label><input type="radio" name="ma-unit" value="lb" checked><span>lb</span></label>
-    <label><input type="radio" name="ma-unit" value="kg"><span>kg</span></label>
-  </div></fieldset>
-  <div class="ma-in">
-    <label for="ma-squat">Squat<input id="ma-squat" type="text" inputmode="decimal" autocomplete="off" value="405" aria-describedby="ma-error"></label>
-    <label for="ma-bench">Bench<input id="ma-bench" type="text" inputmode="decimal" autocomplete="off" value="275" aria-describedby="ma-error"></label>
-    <label for="ma-deadlift">Deadlift<input id="ma-deadlift" type="text" inputmode="decimal" autocomplete="off" value="495" aria-describedby="ma-error"></label>
+<form class="kc" id="ma" novalidate>
+  <div class="stage">
+    <div class="set"><p class="hint" style="margin:0">Your current maxes</p><fieldset><legend class="vh">Unit</legend><div class="pick"><label><input type="radio" name="ma-unit" value="lb" checked><span>lb</span></label><label><input type="radio" name="ma-unit" value="kg"><span>kg</span></label></div></fieldset></div>
+    <div class="three"><label class="field" for="ma-squat">Squat<input id="ma-squat" type="text" inputmode="decimal" autocomplete="off" value="405" aria-describedby="ma-error"></label><label class="field" for="ma-bench">Bench<input id="ma-bench" type="text" inputmode="decimal" autocomplete="off" value="275" aria-describedby="ma-error"></label><label class="field" for="ma-deadlift">Deadlift<input id="ma-deadlift" type="text" inputmode="decimal" autocomplete="off" value="495" aria-describedby="ma-error"></label></div>
+    <p class="calc-error" id="ma-error" role="alert"></p>
   </div>
-  <p class="calc-error" id="ma-error" role="alert"></p>
-  <div class="calc-out" id="ma-out" aria-live="polite">
-    <table class="wu-sets ma-sets"><thead><tr><th>Lift</th><th>Opener</th><th>Second</th><th>Third</th></tr></thead><tbody id="ma-rows"></tbody></table>
-    <p id="ma-note">Big numbers are kilos, with pounds underneath.</p>
+  <div class="pad" id="ma-out" aria-live="polite">
+    <table class="tries"><thead><tr><th><span class="vh">Lift</span></th><th>Opener</th><th>Second</th><th>Third</th></tr></thead><tbody id="ma-rows"></tbody></table>
+    <p class="sub" id="ma-note">Kilos, with pounds underneath. The plates are one side of a 20 kg bar, inside the 2.5 kg collar.</p>
   </div>
-  <noscript><p>This calculator needs JavaScript. The percentages below work without it.</p></noscript>
+  <noscript><p class="pad">This calculator needs JavaScript. The percentages below work without it.</p></noscript>
 </form>
-<script defer src="/tools/meet-attempts/attempts.js?v=2"></script>
+<script defer src="/tools/kit/kit.js?v=1"></script>
+<script defer src="/tools/meet-attempts/attempts.js?v=3"></script>

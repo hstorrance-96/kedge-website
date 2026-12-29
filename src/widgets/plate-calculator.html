@@ -1,18 +1,20 @@
-<form class="calc" id="pc" novalidate>
-  <div class="calc-row">
-    <label for="pc-weight">Total weight<input id="pc-weight" type="text" inputmode="decimal" autocomplete="off" value="185" aria-describedby="pc-error"></label>
-    <fieldset><legend>Unit</legend><div class="units">
-      <label><input type="radio" name="pc-unit" value="lb" checked><span>lb</span></label>
-      <label><input type="radio" name="pc-unit" value="kg"><span>kg</span></label>
-    </div></fieldset>
+<form class="kc" id="pc" novalidate>
+  <div class="stage">
+    <div class="set"><div class="big"><button type="button" class="step" data-step="-1" data-for="pc-weight" aria-label="Less weight"><svg viewBox="0 0 18 18" aria-hidden="true"><path d="M3 9h12" stroke="currentColor" stroke-width="3"/></svg></button>
+      <input id="pc-weight" type="text" inputmode="decimal" autocomplete="off" value="185" aria-label="Total weight, bar included" aria-describedby="pc-error">
+      <button type="button" class="step" data-step="1" data-for="pc-weight" aria-label="More weight"><svg viewBox="0 0 18 18" aria-hidden="true"><path d="M3 9h12M9 3v12" stroke="currentColor" stroke-width="3"/></svg></button></div></div>
+    <p class="calc-error" id="pc-error" role="alert"></p>
+    <div id="pc-out">
+      <div id="pc-pic"></div>
+      <p class="say" aria-live="polite"><span class="vh">Each side: </span><span id="pc-side">45 + 25</span></p>
+      <p class="sub"><span id="pc-note">Each side. 185 lb in total with the 45 lb bar.</span></p>
+    </div>
   </div>
-  <label for="pc-bar">Bar<select id="pc-bar"><option value="45">45 lb bar</option><option value="35">35 lb bar</option><option value="15">15 lb bar</option></select></label>
-  <fieldset class="lifts" style="margin-top:16px"><legend>Plates you have</legend><div class="plate-grid" id="pc-plates"></div></fieldset>
-  <p class="calc-error" id="pc-error" role="alert"></p>
-  <div class="calc-out" id="pc-out">
-    <p class="calc-max" aria-live="polite">Each side <strong id="pc-side">45 + 25</strong> <span id="pc-note">185 lb in total with the 45 lb bar</span></p>
-    <div class="bar-pic" id="pc-pic" aria-hidden="true"></div>
+  <div class="pad">
+    <div class="set"><label class="hint" for="pc-bar">Your bar</label><select id="pc-bar"><option value="45">45 lb bar</option><option value="35">35 lb bar</option><option value="15">15 lb bar</option></select><fieldset><legend class="vh">Unit</legend><div class="pick"><label><input type="radio" name="pc-unit" value="lb" checked><span>lb</span></label><label><input type="radio" name="pc-unit" value="kg"><span>kg</span></label></div></fieldset></div>
+    <fieldset style="margin-top:18px"><legend class="hint">Plates you have. Tap one to take it out.</legend><div class="rack" id="pc-plates"></div></fieldset>
   </div>
-  <noscript><p>This calculator needs JavaScript. The chart and the formula below work without it.</p></noscript>
+  <noscript><p class="pad">This calculator needs JavaScript. The chart and the formula below work without it.</p></noscript>
 </form>
-<script defer src="/tools/plate-calculator/plates.js?v=1"></script>
+<script defer src="/tools/kit/kit.js?v=1"></script>
+<script defer src="/tools/plate-calculator/plates.js?v=2"></script>

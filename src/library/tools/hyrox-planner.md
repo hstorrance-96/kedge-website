@@ -14,7 +14,7 @@ sources:
   - Brandt et al. (2025), 11 recreational racers in a simulated race, Front Physiol | https://pmc.ncbi.nlm.nih.gov/articles/PMC11994925/
   - Rappelt et al. (2026), seven seasons of pro and elite results, Front Physiol | https://pmc.ncbi.nlm.nih.gov/articles/PMC13409289/
 ---
-Put in your run pace and station times to get a finish time. Or pick "My pace," put in the finish you want, and see how fast you have to run.
+Put in your run pace and station times to get a finish time. Or pick "Find my run pace," put in the finish you want, and see how fast you have to run.
 
 <!--HYROX-->
 
