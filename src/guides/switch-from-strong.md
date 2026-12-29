@@ -8,7 +8,7 @@ crumb: Switch from Strong
 date: 2026-12-28
 researched: 2026-12-28
 status: live
-related: /compare/kedge-vs-strong/, switch-from-hevy, /tools/one-rep-max/, progressive-overload
+related: /compare/kedge-vs-strong/, switch-from-hevy, /tools/one-rep-max/, progressive-overload, switch-workout-apps
 sources:
   - Strong Help Center, export workout data, checked Dec 28, 2026 | https://help.strongapp.io/article/235-export-workout-data
   - Strong on the US App Store, checked Dec 28, 2026 | https://apps.apple.com/us/app/strong-workout-tracker-gym-log/id464254577
@@ -61,6 +61,6 @@ Export first, then decide. If you pay for Strong PRO through the App Store and w
 
 ## Why people switch
 
-Strong is a clean, fast log: you bring the plan and it records what you did. People who move to Kedge usually want the plan written for them and changed when their week goes sideways. See the full [Kedge vs Strong comparison](/compare/kedge-vs-strong/), or, coming from Hevy, [the Hevy guide](/guides/switch-from-hevy/).
+Strong is a clean, fast log: you bring the plan and it records what you did. People who move to Kedge usually want the plan written for them and changed when their week goes sideways. See the full [Kedge vs Strong comparison](/compare/kedge-vs-strong/), or, coming from Hevy, [the Hevy guide](/guides/switch-from-hevy/). Any other app? See [how to switch workout apps](/guides/switch-workout-apps/).
 
 Bring your history and let Kedge plan the next workout. The free trial includes importing, so you can see your own numbers in the plan before you pay.

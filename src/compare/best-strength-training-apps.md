@@ -51,7 +51,7 @@ A ✗ means the app's own pages don't list it. Kedge is on iPhone, with Android 
 
 ## Pick Hevy or Strong if you write your own training
 
-Both are quick logs, and neither costs much. Strong is the plainer one. Hevy adds a feed of friends' workouts, and its paid plan can build a program for you. Here's [Kedge next to Hevy](/compare/kedge-vs-hevy/) and [next to Strong](/compare/kedge-vs-strong/). Already logging in one of them? Your history can come with you: [from Hevy](/guides/switch-from-hevy/) or [from Strong](/guides/switch-from-strong/).
+Both are quick logs, and neither costs much. Strong is the plainer one. Hevy adds a feed of friends' workouts, and its paid plan can build a program for you. Here's [Kedge next to Hevy](/compare/kedge-vs-hevy/) and [next to Strong](/compare/kedge-vs-strong/). Already logging in one of them? Your history can come with you: [from Hevy](/guides/switch-from-hevy/) or [from Strong](/guides/switch-from-strong/). Using something else? Here's [how to switch workout apps](/guides/switch-workout-apps/).
 
 ## Pick Boostcamp if you already know the program you want
 

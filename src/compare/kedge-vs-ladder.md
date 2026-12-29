@@ -5,7 +5,7 @@ date: 2026-12-01
 checked: 2026-12-18
 updated: 2026-12-18
 status: live
-related: /compare/kedge-vs-stndrd/, /compare/best-strength-training-apps/, /guides/how-to-stay-consistent-lifting/
+related: /guides/switch-workout-apps/, /compare/kedge-vs-stndrd/, /compare/best-strength-training-apps/, /guides/how-to-stay-consistent-lifting/
 cta_title: Get a plan that's only yours.
 sources:
   - Ladder on the US App Store (prices, features), checked Dec 18, 2026 | https://apps.apple.com/us/app/-/id1502936453
@@ -40,6 +40,10 @@ On Ladder you join a coach's team and everyone on it follows the same program th
 **Your questions, answered about your plan.** Ask the coach in the app and get an answer about your program, not a thread with the whole team.
 
 **Your people, not one assigned team.** Follow the friends, lifters and trainers you choose, share your PRs and wins straight from the end of a workout, and cheer each other on, while your plan stays built for you.
+
+## Switching from Ladder?
+
+Ladder doesn't list a way to export your workouts. You don't need one: in Kedge's setup, put in your best recent squat, bench and deadlift, and your plan starts from there. The [guide to switching workout apps](/guides/switch-workout-apps/) walks through it.
 
 ## Is Ladder ever the better pick?
 

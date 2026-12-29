@@ -8,7 +8,7 @@ crumb: Switch from Hevy
 date: 2026-12-28
 researched: 2026-12-28
 status: live
-related: /compare/kedge-vs-hevy/, switch-from-strong, /tools/one-rep-max/, progressive-overload
+related: /compare/kedge-vs-hevy/, switch-from-strong, /tools/one-rep-max/, progressive-overload, switch-workout-apps
 sources:
   - Hevy Help Center, how to import Strong CSV files and export your data in Hevy, checked Dec 28, 2026 | https://help.hevyapp.com/hc/en-us/articles/38001424401943-How-to-Import-Strong-App-CSV-Files-and-Export-Your-Data-in-Hevy
   - Hevy Help Center, Hevy Trainer explained, checked Dec 28, 2026 | https://help.hevyapp.com/hc/en-us/articles/38385724273047-Hevy-Trainer-Explained-How-It-Builds-Your-Workout-Program
@@ -67,6 +67,6 @@ Export first, then decide. Your Hevy account and history stay where they are unt
 
 ## Why people switch
 
-Hevy is a great log, and with Pro, [Hevy Trainer](https://help.hevyapp.com/hc/en-us/articles/38385724273047-Hevy-Trainer-Explained-How-It-Builds-Your-Workout-Program) builds a program and tells you when to add weight. People who move to Kedge usually want the plan to bend around the rest of their week: a bad night's sleep, a missed day, a 25-minute window. See the full [Kedge vs Hevy comparison](/compare/kedge-vs-hevy/). Coming from Strong instead? [Here's that guide](/guides/switch-from-strong/).
+Hevy is a great log, and with Pro, [Hevy Trainer](https://help.hevyapp.com/hc/en-us/articles/38385724273047-Hevy-Trainer-Explained-How-It-Builds-Your-Workout-Program) builds a program and tells you when to add weight. People who move to Kedge usually want the plan to bend around the rest of their week: a bad night's sleep, a missed day, a 25-minute window. See the full [Kedge vs Hevy comparison](/compare/kedge-vs-hevy/). Coming from Strong instead? [Here's that guide](/guides/switch-from-strong/). Any other app? See [how to switch workout apps](/guides/switch-workout-apps/).
 
 Bring your history and let Kedge plan the next workout. The free trial includes importing, so you can see your own numbers in the plan before you pay.

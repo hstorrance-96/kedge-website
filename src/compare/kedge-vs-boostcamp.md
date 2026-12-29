@@ -5,7 +5,7 @@ date: 2026-12-24
 checked: 2026-12-24
 updated: 2026-12-24
 status: live
-related: /compare/kedge-vs-hevy/, /compare/best-strength-training-apps/, /guides/progressive-overload/
+related: /guides/switch-from-boostcamp/, /compare/kedge-vs-hevy/, /compare/best-strength-training-apps/, /guides/progressive-overload/
 cta_title: Get a plan that changes when your week does.
 sources:
   - Boostcamp Pro, prices and features, page as of Dec 24, 2026 | https://www.boostcamp.app/pro
@@ -48,6 +48,10 @@ A ✗ under Boostcamp means its own pages don't list it.
 
 - **You want a specific program.** If you've picked a well-known plan and want to run it exactly, Boostcamp is built for that. Kedge isn't.
 - **You want free.** The library and the full workout tracker cost nothing.
+
+## Switching from Boostcamp?
+
+Boostcamp doesn't list an export, but you don't need one: bring your best recent sets and Kedge plans from there. The [Boostcamp switching guide](/guides/switch-from-boostcamp/) shows how, and the [guide to switching from any app](/guides/switch-workout-apps/) covers the rest.
 
 ## Which one should you pick?
 
