@@ -24,7 +24,9 @@
     var tr = document.createElement("tr"), h = document.createElement("td"); h.textContent = name; tr.appendChild(h);
     kgs.forEach(function (k) {
       var td = document.createElement("td"), s = document.createElement("small");
-      td.textContent = show(k); s.textContent = Math.round(k / LB) + " lb"; td.appendChild(s); tr.appendChild(td);
+      var b = document.createElement("span"); b.className = "load"; b.textContent = show(k); td.appendChild(b);
+      s.textContent = Math.round(k / LB) + " lb"; td.appendChild(s); tr.appendChild(td);
+      if (name !== "Total") td.appendChild(root.KedgeKit.bar(root.KedgeKit.split(k, 25, "kg"), "kg", true));
     });
     $("ma-rows").appendChild(tr);
   }

@@ -50,10 +50,13 @@
       if (isNaN(first)) error = "Write your pace like 6:00.";
       else if (first < FAST || first > MAXPACE) error = "Check your pace and whether it's per km or per mile.";
     }
-    $("hx-error").textContent = error; $("hx-out").hidden = !!error;
+    $("hx-error").textContent = error; $("hx-out").hidden = $("hx-top").hidden = !!error;
     if (error) return false;
     var p = plan(first, fade, st, between), pace = function (s) { return show(s * per()) + " per " + (unit === "mi" ? "mile" : "km"); };
-    $("hx-big").textContent = goalMode ? "Start at " + pace(first) : "Finish: " + show(p.total);
+    $("hx-label").textContent = goalMode ? "Start your first run at, per " + (unit === "mi" ? "mile" : "km") : "Finish time";
+    $("hx-big").textContent = goalMode ? show(first * per()) : show(p.total);
+    $("hx-race").textContent = "";
+    p.rows.forEach(function (r) { [r[0], r[1]].forEach(function (s, k) { var i = document.createElement("i"); i.style.flexGrow = Math.round(s); if (!k) i.className = "run"; $("hx-race").appendChild(i); }); });
     $("hx-rows").textContent = "";
     p.rows.forEach(function (r, i) {
       var tr = document.createElement("tr");

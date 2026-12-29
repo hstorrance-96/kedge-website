@@ -46,11 +46,11 @@
     if (error) return false;
     var r = row(data[sex][$("sr-age").value], bw); $("sr-rows").textContent = "";
     got.forEach(function (g) {
-      var tr = document.createElement("tr"), p = percent(r.q[g[1]], g[2]);
-      [g[0].charAt(0).toUpperCase() + g[0].slice(1), words(p), show(r.q[g[1]][10])].forEach(function (t) {
-        var td = document.createElement("td"); td.textContent = t; tr.appendChild(td);
+      var box = document.createElement("div"), left = document.createElement("div"), q = r.q[g[1]], p = percent(q, g[2]), name = g[0].charAt(0).toUpperCase() + g[0].slice(1);
+      [["hint", name + ": stronger than"], ["say", words(p)], ["sub", "The middle lifter does " + show(q[10]) + "."]].forEach(function (t) {
+        var e = document.createElement("p"); e.className = t[0]; e.style.margin = "0"; e.textContent = t[1]; left.appendChild(e);
       });
-      $("sr-rows").appendChild(tr);
+      box.className = "hill"; box.appendChild(left); box.appendChild(root.KedgeKit.hill(q, g[2], "You, " + show(g[2]), "Middle")); $("sr-rows").appendChild(box);
     });
     $("sr-note").textContent = "Compared with " + r.n.toLocaleString("en-US") + " " + (sex === "M" ? "men" : "women") + " your age and " +
       (r.edge ? "in the " + (r.edge === "light" ? "lightest" : "heaviest") + " group we have enough results for, so read it loosely." : "about your weight who entered a meet.") +

@@ -1,35 +1,35 @@
-<form class="calc" id="orm" novalidate>
-  <fieldset class="lifts"><legend>1. Pick your lift</legend><div class="lift-grid">
-    <label><input type="radio" name="orm-lift" value="squat"><span>Squat</span></label>
-    <label><input type="radio" name="orm-lift" value="bench"><span>Bench press</span></label>
-    <label><input type="radio" name="orm-lift" value="deadlift"><span>Deadlift</span></label>
-    <label><input type="radio" name="orm-lift" value="press"><span>Overhead press</span></label>
-  </div></fieldset>
-  <div id="orm-entry" hidden>
-    <p class="calc-step">2. Enter a recent hard set of <span id="orm-name">squats</span></p>
-    <div class="calc-row">
-      <label for="orm-weight">Weight lifted<input id="orm-weight" type="text" inputmode="decimal" autocomplete="off" aria-describedby="orm-error"></label>
-      <fieldset><legend>Unit</legend><div class="units">
-        <label><input type="radio" name="orm-unit" value="lb" checked><span>lb</span></label>
-        <label><input type="radio" name="orm-unit" value="kg"><span>kg</span></label>
-      </div></fieldset>
+<form class="kc" id="orm" novalidate>
+  <div class="stage">
+    <fieldset><legend class="vh">Lift</legend><div class="pick wide">
+      <label><input type="radio" name="orm-lift" value="squat"><span>Squat</span></label><label><input type="radio" name="orm-lift" value="bench" checked><span>Bench</span></label><label><input type="radio" name="orm-lift" value="deadlift"><span>Deadlift</span></label><label><input type="radio" name="orm-lift" value="press"><span>Press</span></label>
+    </div></fieldset>
+    <div id="orm-entry">
+      <p class="hint" style="margin:18px 0 0">Your last hard set of <span id="orm-name">bench presses</span></p>
+      <div class="did" style="margin-top:6px">
+        <label for="orm-weight">Weight<input id="orm-weight" type="text" inputmode="decimal" autocomplete="off" aria-describedby="orm-error"></label>
+        <fieldset><legend class="vh">Unit</legend><div class="pick"><label><input type="radio" name="orm-unit" value="lb" checked><span>lb</span></label><label><input type="radio" name="orm-unit" value="kg"><span>kg</span></label></div></fieldset>
+        <label for="orm-reps">Reps<input id="orm-reps" type="text" inputmode="numeric" autocomplete="off" aria-describedby="orm-error"></label>
+        <label for="orm-left">Reps left in you<select id="orm-left"><option value="0">None</option><option>1</option><option>2</option><option>3</option><option>4</option></select></label>
+      </div>
+      <p class="calc-error" id="orm-error" role="alert"></p>
     </div>
-    <div class="calc-row">
-      <label for="orm-reps">Reps you did<input id="orm-reps" type="text" inputmode="numeric" autocomplete="off" aria-describedby="orm-error"></label>
-      <label for="orm-left">Reps you had left<select id="orm-left"><option value="0">None</option><option>1</option><option>2</option><option>3</option><option>4</option></select></label>
+    <div id="orm-top" style="margin-top:22px" aria-live="polite">
+      <p class="hint" style="margin:0" id="orm-title">Estimated bench press max</p>
+      <p class="say xl" id="orm-max"></p>
+      <div id="orm-pic"></div>
+      <p class="sub"><span id="orm-other"></span> <span id="orm-tip"></span></p>
     </div>
-    <p class="calc-error" id="orm-error" role="alert"></p>
   </div>
-  <div class="calc-out" id="orm-out" hidden>
-    <p class="calc-max" aria-live="polite"><span id="orm-title">Estimated squat max</span> <strong id="orm-max"></strong> <span id="orm-other"></span></p>
-    <p class="calc-tip" id="orm-tip"></p>
-    <h3>Weights for your next workout</h3>
-    <table><thead><tr><th scope="col">For sets of</th><th scope="col">All out</th><th scope="col">With 2 reps left</th></tr></thead><tbody id="orm-table"></tbody></table>
-    <h3>Warm-up for a set of 5</h3>
-    <ol class="calc-warm" id="orm-warm"></ol>
-    <p class="calc-note">Weights are rounded down to the nearest <span id="orm-step">5 lb</span>.</p>
+  <div class="pad" id="orm-out" hidden>
+    <div class="cols">
+      <div><h3 style="margin-top:0">Weights for your next workout</h3>
+      <table><thead><tr><th scope="col">Reps</th><th scope="col">All out</th><th scope="col">2 left in you</th></tr></thead><tbody id="orm-table"></tbody></table></div>
+      <div><h3 class="second">Warm-up for a set of 5</h3><ol id="orm-warm"></ol></div>
+    </div>
+    <p class="sub">Weights are rounded down to the nearest <span id="orm-step">5 lb</span>.</p>
+    <div id="orm-all" hidden><h3>Your lifts so far</h3><ul class="mine" id="orm-list"></ul><p class="sub" id="orm-total"></p></div>
   </div>
-  <div class="calc-out" id="orm-all" hidden><h3>Your lifts so far</h3><ul class="calc-list" id="orm-list"></ul><p class="calc-note" id="orm-total"></p></div>
-  <noscript><p>This calculator needs JavaScript. You can use the formula below instead.</p></noscript>
+  <noscript><p class="pad">This calculator needs JavaScript. You can use the formula below instead.</p></noscript>
 </form>
-<script defer src="/tools/one-rep-max/calc.js?v=3"></script>
+<script defer src="/tools/kit/kit.js?v=1"></script>
+<script defer src="/tools/one-rep-max/calc.js?v=4"></script>

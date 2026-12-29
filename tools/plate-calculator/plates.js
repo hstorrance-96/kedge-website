@@ -31,14 +31,14 @@
   if (typeof module !== "undefined" && module.exports) { module.exports = api; return; }
 
   var form = document.getElementById("pc"); if (!form) return;
-  var $ = function (id) { return document.getElementById(id); }, started = false, completed = false, timer = null, unit = "lb";
+  var kit = root.KedgeKit, $ = function (id) { return document.getElementById(id); }, started = false, completed = false, timer = null, unit = "lb";
   function count(name) { if (root.kedgeCount) root.kedgeCount(name); }
   function show(n) { return String(Math.round(n * 100) / 100); }
   function boxes() {
     $("pc-plates").textContent = "";
     SETS[unit].plates.forEach(function (p) {
       var l = document.createElement("label"), i = document.createElement("input"), s = document.createElement("span");
-      i.type = "checkbox"; i.value = p; i.checked = SETS[unit].off.indexOf(p) < 0; s.textContent = show(p);
+      i.type = "checkbox"; i.value = p; i.checked = SETS[unit].off.indexOf(p) < 0; s.textContent = show(p); l.style.cssText = "--pl:" + kit.look(unit, p)[0] + ";--pt:" + kit.look(unit, p)[1] + ";--d:" + Math.round(30 + 20 * kit.look(unit, p)[2] / 150) + "px";
       l.appendChild(i); l.appendChild(s); $("pc-plates").appendChild(l);
     });
   }
@@ -56,12 +56,8 @@
     if (error) return false;
     var r = load(total, bar, plates), gap = Math.round((total - r.total) * 100) / 100;
     $("pc-side").textContent = r.side.length ? r.side.map(show).join(" + ") : "Empty bar";
-    $("pc-note").textContent = gap > 0 ? "That makes " + show(r.total) + " " + unit + ", the closest you can load without going over " + show(total) + "." : show(r.total) + " " + unit + " in total with the " + bar + " " + unit + " bar";
-    var pic = $("pc-pic"), big = SETS[unit].plates[0]; pic.textContent = "";
-    r.side.forEach(function (p) {
-      var d = document.createElement("i"); d.textContent = show(p);
-      d.style.height = Math.round(44 + 76 * Math.sqrt(p / big)) + "px"; pic.appendChild(d);
-    });
+    $("pc-note").textContent = gap > 0 ? "Each side. That makes " + show(r.total) + " " + unit + ", the closest you can load without going over " + show(total) + "." : "Each side. " + show(r.total) + " " + unit + " in total with the " + bar + " " + unit + " bar.";
+    kit.draw($("pc-pic"), r.side, unit);
     return true;
   }
   function changed(e) {
