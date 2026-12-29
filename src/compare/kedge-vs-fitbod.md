@@ -5,7 +5,7 @@ date: 2026-12-01
 checked: 2026-12-18
 updated: 2026-12-18
 status: live
-related: /compare/workout-apps-that-adjust/, /compare/kedge-vs-stndrd/, /features/adaptive-workouts/
+related: /guides/switch-from-fitbod/, /compare/workout-apps-that-adjust/, /compare/kedge-vs-stndrd/, /features/adaptive-workouts/
 cta_title: Train the week you actually have.
 sources:
   - Fitbod on the US App Store (prices, features), checked Dec 18, 2026 | https://apps.apple.com/us/app/fitbod-gym-fitness-planner/id1041517543
@@ -50,6 +50,10 @@ That's $14.67 a month for two apps to keep in sync, and still no form check on y
 **A coach you can actually ask.** "My knee feels off, what should I swap?" gets an answer in seconds, in the app, about your plan.
 
 **People who keep you going.** Follow friends, lifters and the trainers who coach on Kedge, share your PRs and wins straight from the end of a workout, and cheer each other on. Training alone is easier to quit.
+
+## Switching from Fitbod?
+
+Fitbod exports your workouts as a CSV file, and Kedge can read it and start your plan from your last 8 weeks. The [Fitbod switching guide](/guides/switch-from-fitbod/) has the steps, and the [guide to switching from any app](/guides/switch-workout-apps/) covers the rest.
 
 ## Is Fitbod ever the better pick?
 

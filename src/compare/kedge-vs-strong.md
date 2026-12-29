@@ -5,7 +5,7 @@ date: 2026-12-24
 checked: 2026-12-24
 updated: 2026-12-24
 status: live
-related: /compare/kedge-vs-hevy/, /compare/best-strength-training-apps/, /tools/one-rep-max/
+related: /guides/switch-from-strong/, /compare/kedge-vs-hevy/, /compare/best-strength-training-apps/, /tools/one-rep-max/
 cta_title: Let someone else plan the next workout.
 sources:
   - Strong on the US App Store (prices, features), page as of Dec 21, 2026 | https://apps.apple.com/us/app/strong-workout-tracker-gym-log/id464254577
@@ -53,5 +53,9 @@ Strong costs a lot less, and for a log that's fair. Here's what the difference b
 ## Which one should you pick?
 
 If you've lifted for years, like writing your own training and just need a record, get Strong. If you keep skipping the planning, or your plan falls apart every time your week does, that's what Kedge is for.
+
+## Switching from Strong?
+
+Your history comes with you. Export it from Strong as a CSV file, import it into Kedge, and Kedge can set your starting weights from your last 8 weeks. [Here's how to move your Strong history to Kedge](/guides/switch-from-strong/). Weighing up Hevy too? See [Kedge vs Hevy](/compare/kedge-vs-hevy/).
 
 Kedge Coach Pro starts with a 7-day free trial, so you can put one messy week through it before you pay.

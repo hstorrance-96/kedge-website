@@ -5,7 +5,7 @@ date: 2026-12-01
 checked: 2026-12-18
 updated: 2026-12-18
 status: live
-related: /compare/kedge-vs-future/, /compare/best-strength-training-apps/, /features/adaptive-workouts/
+related: /guides/switch-workout-apps/, /compare/kedge-vs-future/, /compare/best-strength-training-apps/, /features/adaptive-workouts/
 cta_title: Coaching-level features at app price.
 sources:
   - Caliber on the US App Store (prices, features), checked Dec 18, 2026 | https://apps.apple.com/us/app/caliber/id1482405410
@@ -39,6 +39,10 @@ Caliber has a solid free app and some of the best human coaches online. The catc
 **Food logged where you train.** Snap a photo or type what you ate. No second app to keep in sync.
 
 **People who keep you going.** Follow friends, lifters and the trainers who coach on Kedge, share your PRs and wins straight from the end of a workout, and cheer each other on.
+
+## Switching from Caliber?
+
+Caliber doesn't list a way to export your workouts. You don't need one: in Kedge's setup, put in your best recent squat, bench and deadlift, and your plan starts from there. The [guide to switching workout apps](/guides/switch-workout-apps/) walks through it.
 
 ## Is Caliber ever the better pick?
 
