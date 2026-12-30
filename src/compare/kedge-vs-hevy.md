@@ -2,8 +2,8 @@
 title: "Kedge vs Hevy: which one changes the plan when your week does?"
 description: Kedge vs Hevy compared on programs, progression, adapting to a messy week, food logging, form checks and coach chat, plus how to bring your Hevy history over.
 date: 2026-12-01
-checked: 2026-12-28
-updated: 2026-12-28
+checked: 2026-12-30
+updated: 2026-12-30
 status: live
 related: /guides/switch-from-hevy/, /compare/kedge-vs-strong/, /guides/progressive-overload/, /compare/kedge-vs-boostcamp/
 cta_title: Stop planning your own workouts.
@@ -19,7 +19,7 @@ Hevy is one of the best workout logs out there: fast, cheap, and full of friends
 
 | | Kedge | Hevy |
 |---|---|---|
-| Price | $149.99/yr ($12.50/mo)<small>or $19.99 month to month</small> | Free; Pro $2.99/mo or $23.99/yr |
+| Price | $149.99/yr ($12.50/mo)<small>or $19.99 month to month</small> | Free; Pro from $2.99/mo or $23.99/yr |
 | Builds your program | <span class="y" role="img" aria-label="Yes">✓</span> | <span class="y" role="img" aria-label="Yes">✓</span><small>Hevy Trainer, on Pro</small> |
 | Adds weight when your sets go well | <span class="y" role="img" aria-label="Yes">✓</span> | <span class="y" role="img" aria-label="Yes">✓</span><small>Hevy Trainer, on Pro</small> |
 | Adjusts for bad sleep | <span class="y" role="img" aria-label="Yes">✓</span> | <span class="n" role="img" aria-label="No">✗</span> |
