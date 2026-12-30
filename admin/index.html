@@ -8,7 +8,7 @@
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: https:; media-src blob: https://jkaszobhblvpupaayyoy.supabase.co; connect-src 'self' https://jkaszobhblvpupaayyoy.supabase.co https://raw.githubusercontent.com; frame-src 'self'; base-uri 'none'; form-action 'none'">
 <title>Kedge admin</title>
 <link rel="icon" href="/favicon.svg">
-<link rel="stylesheet" href="admin.css?v=20261224a">
+<link rel="stylesheet" href="admin.css?v=20261229a">
 </head>
 <body>
 <header class="top">
@@ -219,6 +219,10 @@
       <figure><figcaption>AI spend this month, $</figcaption><div id="chart-spend"></div></figure>
     </div>
     <h3>AI spend by plan</h3><table id="spend"></table>
+    <p id="spend-note" class="muted small"></p>
+    <h3>AI cost by member <span class="muted small">(last 31 days)</span></h3>
+    <p class="muted small">Tap a name to see each day. Costs only: never what they wrote, ate or filmed. "Limit used" leaves out bought extras.</p>
+    <div id="member-spend"></div>
   </section>
 
   <section id="members">
@@ -308,9 +312,10 @@
 <script src="giveaway.js?v=20261225a"></script>
 <script src="traffic.js?v=20261225a"></script>
 <script src="agents.js?v=20261223a"></script>
+<script src="member-spend.js?v=20261229a"></script>
 <script src="school.js?v=20261205t"></script>
 <script src="ambassadors.js?v=20261205t"></script>
 <script src="moderation.js?v=20261219a"></script>
-<script src="admin.js?v=20261225a"></script>
+<script src="admin.js?v=20261229a"></script>
 </body>
 </html>
