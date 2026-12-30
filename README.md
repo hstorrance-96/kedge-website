@@ -1,5 +1,10 @@
 # kedge.fit
 
+**This repository is public.** Put only what a visitor to kedge.fit is meant to see in it, on any branch: finished pages
+and the code that builds them. Notes, plans, drafts, documents, anyone's contact details and anything not yet announced
+live elsewhere. Commit messages and comments are public too, so they say what changed on the site and nothing more.
+`src/check.py` stops a publish when it finds a document, a draft, a key or an outside email address.
+
 The Kedge website and waitlist, served by GitHub Pages.
 
 Edit `src/template.html` or `src/legal/*.md`, then run `python3 src/build.py` to rebuild `index.html`.
