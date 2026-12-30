@@ -8,7 +8,7 @@ card: "What 205,285 lifters squat, bench and deadlift, by age, sex and body weig
 date: 2026-12-24
 researched: 2026-12-24
 checked: 2026-12-24
-related: state-of-the-plates-2026, /tools/strength-rank/, powerlifting-attempt-selection, /tools/one-rep-max/
+related: state-of-the-plates-2026, /tools/strength-rank/, powerlifting-attempt-selection, /tools/one-rep-max/, how-strong-should-you-be-by-age
 sources:
   - OpenPowerlifting bulk results, version of Dec 19, 2026 (public domain) | https://openpowerlifting.gitlab.io/opl-csv/bulk-csv.html
   - van den Hoek et al. (2024), normative data from 809,986 powerlifting entries, J Sci Med Sport | https://pubmed.ncbi.nlm.nih.gov/39060209/

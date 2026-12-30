@@ -64,4 +64,4 @@ Yes, and you should. Film a set from the side and compare it with the cues on ou
 
 ## What does it cost?
 
-Form checks are part of Coach Pro: $19.99 a month or $149.99 a year, with up to 30 checks a month. Both plans start with a 7-day free trial, which includes one form check. See [how Kedge compares with other apps](/compare/).
+Form checks are part of Coach Pro: $19.99 a month or $149.99 a year, with up to 30 checks a month. Both plans start with a 7-day free trial, which includes five form checks. See [how Kedge compares with other apps](/compare/).

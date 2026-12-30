@@ -34,7 +34,7 @@ They're good at the things a camera can see: how deep you went, whether your kne
 | HyperBody | Depth, knees, bar drift | Browser | Free 6-second check; Pro from $15/mo |
 | Perseveer | Depth, knees, back angle, hips and chest, control | Browser | Free |
 | Gymscore | Posture, balance, range, bracing, with a score | iPhone, Android | Free to download, paid plans vary |
-| Kedge | Depth, bar path, torso, control, matching reps, then one fix | iPhone | In Coach Pro, $149.99/yr. The 7-day free trial includes one check |
+| Kedge | Depth, bar path, torso, control, matching reps, then one fix | iPhone | In Coach Pro, $149.99/yr. The 7-day free trial includes five checks |
 
 **Want a quick look at one video?** Use a free browser tool. **Want the fix to change your training?** That's what Kedge is for: if you keep coming up short, it can add pause squats to your plan.
 
@@ -84,4 +84,4 @@ It's worth doing with ours too.
 
 Not sure what you're looking for? Start with [how to do a barbell back squat](/exercises/barbell-back-squat/), then film a set and look for one thing at a time.
 
-Kedge Coach Pro starts with a 7-day free trial, and it includes one form check. Film your next hard set and see if you agree with it.
+Kedge Coach Pro starts with a 7-day free trial, and it includes five form checks. Film your next hard set and see if you agree with it.
