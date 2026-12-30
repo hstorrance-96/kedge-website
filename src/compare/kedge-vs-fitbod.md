@@ -2,8 +2,8 @@
 title: "Kedge vs Fitbod: which strength app fits a messy week?"
 description: Kedge vs Fitbod compared on workouts, food logging, form checks, coach chat and Apple Watch, and why Kedge does more for a busy week.
 date: 2026-12-01
-checked: 2026-12-18
-updated: 2026-12-18
+checked: 2026-12-30
+updated: 2026-12-30
 status: live
 related: /guides/switch-from-fitbod/, /compare/workout-apps-that-adjust/, /compare/kedge-vs-stndrd/, /features/adaptive-workouts/
 cta_title: Train the week you actually have. Your first week is on us.
@@ -18,7 +18,7 @@ Fitbod is a good workout generator. Kedge is a whole coach: it writes your progr
 
 | | Kedge | Fitbod |
 |---|---|---|
-| Price | $149.99/yr ($12.50/mo)<small>or $19.99 month to month</small> | $15.99/mo or $95.99/yr |
+| Price | $149.99/yr ($12.50/mo)<small>or $19.99 month to month</small> | $15.99/mo or $95.99/yr<small>its App Store page also lists $12.99 and $79.99</small> |
 | Builds your workouts | <span class="y" role="img" aria-label="Yes">✓</span> | <span class="y" role="img" aria-label="Yes">✓</span> |
 | Adjusts for workouts outside the program | <span class="y" role="img" aria-label="Yes">✓</span> | <span class="y" role="img" aria-label="Yes">✓</span> |
 | Adjusts for bad sleep | <span class="y" role="img" aria-label="Yes">✓</span> | <span class="n" role="img" aria-label="No">✗</span> |
@@ -40,6 +40,8 @@ Kedge is $149.99 a year, which works out to $12.50 a month. To get close with se
 | **Total** | | **$175.98** |
 
 That's $14.67 a month for two apps to keep in sync, and still no form check on your own video. MyFitnessPal has an AI coach for food and workout questions, but it doesn't write your lifting program. Kedge puts your program, food log, form checks and coach chat in one app for $149.99 a year, $26 less than the two apps together.
+
+Fitbod's App Store page also lists a $79.99 yearly price. If that's the one you're offered, the two apps come to $159.98, and Kedge is $10 less.
 
 ## What you get for the difference
 
