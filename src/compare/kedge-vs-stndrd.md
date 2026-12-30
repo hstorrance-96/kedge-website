@@ -3,7 +3,7 @@ title: "Kedge vs STNDRD: train like CBum, or train around your life?"
 description: Kedge vs STNDRD, Chris Bumstead's app, compared on price, programs, what happens on a bad week, form checks, coaching and Apple Watch.
 crumb: Kedge vs STNDRD
 date: 2026-12-26
-checked: 2026-12-26
+checked: 2026-12-30
 updated: 2026-12-26
 status: live
 related: /compare/kedge-vs-ladder/, /compare/kedge-vs-fitbod/, /guides/least-lifting-to-get-stronger/

@@ -2,7 +2,7 @@
 title: "Kedge vs Boostcamp: your own plan or a famous one?"
 description: Kedge vs Boostcamp compared on programs, price, adapting to missed workouts and bad sleep, food logging and form checks, and which one fits you.
 date: 2026-12-24
-checked: 2026-12-24
+checked: 2026-12-30
 updated: 2026-12-24
 status: live
 related: /guides/switch-from-boostcamp/, /compare/kedge-vs-hevy/, /compare/best-strength-training-apps/, /guides/progressive-overload/
