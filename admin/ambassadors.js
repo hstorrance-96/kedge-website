@@ -103,8 +103,8 @@
   }
   // The search box filters every list at once; matching cards open so you see their details.
   const query = () => (document.getElementById("amb-q")?.value || "").trim().toLowerCase();
-  // Partial matches: every word typed must appear somewhere in the name or email, in any order ("dan gmail" finds
-  // Dan O'Brien at dobrien@gmail.com; "brien" finds him too).
+  // Partial matches: every word typed must appear somewhere in the name or email, in any order ("sam gmail" finds
+  // Sam Example at sam@example.com; "exam" finds him too).
   const matches = (a) => {
     const words = query().split(/\s+/).filter(Boolean);
     const hay = `${a.name || ""} ${a.email || ""} ${a.accepted_name || ""} ${a.code || ""}`.toLowerCase();

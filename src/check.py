@@ -130,6 +130,33 @@ if "noindex" not in missing:
 if f"Sitemap: {SITE}/sitemap.xml" not in (ROOT / "robots.txt").read_text():
     bad.append("robots.txt: doesn't point to the sitemap")
 
+# This repo is public. Only what a visitor may see belongs in it; the rest lives in the private repo.
+import subprocess
+OURS = {"info@kedge.fit", "support@kedge.fit", "press@kedge.fit", "privacy@kedge.fit", "legal@kedge.fit", "you@example.com", "sam@example.com"}
+PRIVATE_NAME = re.compile(r"(^|/)(notes?|todo|plan|draft|drafts|private|internal|agreement|contract|cases-[a-z])([-_.][^/]*)?$|\.(pdf|docx?|xlsx?|pem|key|env)$", re.I)
+SECRET = re.compile(r"sk-ant-|sk_live_|xkeysib-|ghp_[A-Za-z0-9]{20}|github_pat_|AKIA[0-9A-Z]{16}|BEGIN [A-Z ]*PRIVATE KEY|service_role|eyJ[A-Za-z0-9_-]{30,}\.[A-Za-z0-9_-]{20,}")
+EMAIL = re.compile(r"[A-Za-z0-9._%+-]+@[A-Za-z0-9-]+(?:\.[A-Za-z0-9-]+)*\.[a-z]{2,}")
+PUBLIC_ANYWAY = {"src/ambassadors/agreement.md"}   # the ambassador terms, shown on the site
+tracked = subprocess.run(["git", "ls-files", "-co", "--exclude-standard"], cwd=ROOT, capture_output=True, text=True).stdout.split("\n")
+for name in filter(None, tracked):
+    f = ROOT / name
+    if not f.is_file():
+        continue
+    if name in PUBLIC_ANYWAY:
+        pass
+    elif PRIVATE_NAME.search(name):
+        bad.append(f"{name}: looks private (notes, drafts, agreements and documents belong in the private repo)")
+        continue
+    if f.suffix.lower() not in (".html", ".md", ".js", ".json", ".py", ".txt", ".css", ".sh", ".xml", ".csv", ".svg"):
+        continue
+    text = f.read_text(errors="replace")
+    if name != "src/check.py" and SECRET.search(text):
+        bad.append(f"{name}: holds something that looks like a key or token")
+    others = {e.lower() for e in EMAIL.findall(text)} - OURS
+    others = {e for e in others if not e.endswith((".png", ".jpg", ".webp", ".svg", ".js", ".css"))}
+    if others:
+        bad.append(f"{name}: holds an email address that isn't Kedge's ({len(others)}); personal details stay out of this repo")
+
 for n in notes:
     print("note:", n)
 for b in bad:
