@@ -2,7 +2,7 @@
 title: "Kedge vs Future: do you need a $179 human coach?"
 description: Kedge vs Future compared on price, how fast the plan adapts, food logging, form checks and coach chat, now that Future includes blood tests and DEXA scans.
 date: 2026-12-01
-checked: 2026-12-18
+checked: 2026-12-30
 updated: 2026-12-18
 status: live
 related: /guides/switch-workout-apps/, /compare/kedge-vs-caliber/, /compare/workout-apps-for-busy-dads/, /guides/how-to-stay-consistent-lifting/
