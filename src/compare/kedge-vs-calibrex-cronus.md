@@ -2,14 +2,14 @@
 title: "Kedge vs Calibrex Cronus: do you need a wearable to lift better?"
 description: Kedge vs Calibrex Cronus compared on price, form checks, live cues, bar speed, food logging and what you have to wear, charge and carry to use each one.
 date: 2026-12-18
-checked: 2026-12-18
-updated: 2026-12-18
+checked: 2026-12-30
+updated: 2026-12-30
 status: live
 related: /compare/squat-form-check-apps/, /features/form-check/, /guides/moment-arms/
 cta_title: Nothing to wear.
 sources:
-  - Calibrex Cronus product page (prices, shipping, battery, Android), checked Dec 18, 2026 | https://calibrex.com/products/calibrex
-  - Calibrex membership page (coach, plan, chat), checked Dec 18, 2026 | https://calibrex.com/pages/membership
+  - Calibrex Cronus product page (prices, shipping, battery, Android), checked Dec 30, 2026 | https://calibrex.com/products/calibrex
+  - Calibrex membership page (coach, plan, chat), checked Dec 30, 2026 | https://calibrex.com/pages/membership
   - Calibrex launch press release, Dec 8, 2026 | https://insider.fitt.co/press-release/calibrex-launches-cronus-the-personal-trainer-you-can-wear/
   - Kedge pricing and features | https://kedge.fit/
 ---
@@ -19,9 +19,9 @@ Cronus is a sensor you clip to your wrist, your clothes or the bar. It counts yo
 
 | | Kedge | Calibrex Cronus |
 |---|---|---|
-| Device to buy | None<small>Apple Watch optional</small> | $229 sensor<small>pre-order price, Dec 18</small> |
+| Device to buy | None<small>Apple Watch optional</small> | $249 sensor<small>pre-order price through Dec 31, then $299</small> |
 | Membership | $149.99/yr ($12.50/mo)<small>or $19.99 month to month</small> | $199/yr<small>or $25 month to month</small> |
-| First year, paid yearly | $149.99 | $428 |
+| First year, paid yearly | $149.99 | $448<small>$498 from Jan 1</small> |
 | Builds and adjusts your program | <span class="y" role="img" aria-label="Yes">✓</span> | <span class="y" role="img" aria-label="Yes">✓</span><small>With membership</small> |
 | Coach you can message | <span class="y" role="img" aria-label="Yes">✓</span> | <span class="y" role="img" aria-label="Yes">✓</span><small>With membership</small> |
 | Form check on your video | <span class="y" role="img" aria-label="Yes">✓</span> | Not listed |
@@ -35,9 +35,9 @@ Cronus is a sensor you clip to your wrist, your clothes or the bar. It counts yo
 
 | | Kedge | Calibrex Cronus |
 |---|---|---|
-| Device | $0 | $229 |
+| Device | $0 | $249 |
 | Yearly membership | $149.99 | $199 |
-| **First year** | **$149.99** | **$428** |
+| **First year** | **$149.99** | **$448** |
 | **Second year** | **$149.99** | **$199** |
 
 ## What your phone can see
