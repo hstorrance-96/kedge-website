@@ -176,6 +176,9 @@ function render() {
       el("td", { class: "num" }, usd(s.max_usd)), el("td", { class: "num" }, usd(s.cap_usd)));
     t.append(r);
   }
+  $("spend-note").textContent = n.ai_spend_tests_usd == null ? "" :
+    `Not in this table: Kedge's own test runs (${usd(n.ai_spend_tests_usd)}) and extras members bought (${usd(n.ai_spend_extras_usd)}).`;
+  loadMemberSpend();
 
   // Crashes sit in the status panel, under the Crash reports row; only shown when there are some.
   const cr = $("crashes"); cr.replaceChildren();

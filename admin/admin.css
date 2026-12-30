@@ -352,3 +352,12 @@ details.amb[open] > summary.ambsum { margin-bottom: 8px; }
 .p-bar { position: fixed; left: 0; right: 0; bottom: 0; z-index: 3; background: var(--panel2); border-top: 1px solid var(--line); padding: 10px 16px calc(10px + env(safe-area-inset-bottom)); display: flex; flex-wrap: wrap; gap: 10px; align-items: center; justify-content: center; } .p-bar[hidden] { display: none; }
 .p-bar input { width: 160px; } .p-bar button { min-height: 44px; }
 @media (max-width: 720px) { .pages { overflow-x: auto; scrollbar-width: none; } .pages button { flex: none; } #page-posts { margin: 0 -8px; } }
+
+/* AI cost by member (Dec 29) */
+.ms { border-bottom: 1px solid rgba(255,255,255,.1); }
+.ms > summary { cursor: pointer; list-style: none; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 6px 20px; padding: 12px 0; }
+.ms > summary::-webkit-details-marker { display: none; }
+.ms-who, .ms-nums > span { display: flex; flex-direction: column; }
+.ms-who { flex: 1 1 150px; } .ms-nums { flex: 0 1 380px; display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; }
+.ms-nums .bad b { color: #f25f5c; } .ms-nums .warn b { color: #e8b31c; }
+.ms-days { overflow-x: auto; margin: 0 0 14px; } .ms-days td, .ms-days th { white-space: nowrap; }
