@@ -1,7 +1,7 @@
 ---
 title: How to switch from Strong to Kedge without losing your history
 seo_title: How to export Strong app data and move it to Kedge
-description: Export your Strong workouts as a CSV file and import them into Kedge in a few minutes. What carries over, what to check first, and how Kedge sets your starting weights.
+description: Export your Strong workouts as a CSV and import them into Kedge in minutes. What carries over, what to check, and how your starting weights are set.
 card: "Export from Strong, import into Kedge, and keep every set you've logged."
 question: How do I export my Strong workouts to another app?
 crumb: Switch from Strong
