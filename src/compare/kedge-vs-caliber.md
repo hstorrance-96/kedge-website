@@ -1,6 +1,6 @@
 ---
 title: "Kedge vs Caliber: coaching without the $200 tier"
-description: Kedge vs Caliber compared on price, adapting to your week, food logging, form checks, coach chat and community, and where Kedge includes what Caliber charges $200 a month for.
+description: Kedge vs Caliber on price, adapting to your week, food logging, form checks and coaching, and what Kedge includes that Caliber charges $200 a month for.
 date: 2026-12-01
 checked: 2026-12-18
 updated: 2026-12-18
