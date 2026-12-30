@@ -19,9 +19,9 @@ Cronus is a sensor you clip to your wrist, your clothes or the bar. It counts yo
 
 | | Kedge | Calibrex Cronus |
 |---|---|---|
-| Device to buy | None<small>Apple Watch optional</small> | $249 sensor<small>pre-order price through Dec 31, then $299</small> |
+| Device to buy | None<small>Apple Watch optional</small> | $299 sensor<small>$249 on pre-order through Dec 31, 2026</small> |
 | Membership | $149.99/yr ($12.50/mo)<small>or $19.99 month to month</small> | $199/yr<small>or $25 month to month</small> |
-| First year, paid yearly | $149.99 | $448<small>$498 from Jan 1</small> |
+| First year, paid yearly | $149.99 | $498 |
 | Builds and adjusts your program | <span class="y" role="img" aria-label="Yes">✓</span> | <span class="y" role="img" aria-label="Yes">✓</span><small>With membership</small> |
 | Coach you can message | <span class="y" role="img" aria-label="Yes">✓</span> | <span class="y" role="img" aria-label="Yes">✓</span><small>With membership</small> |
 | Form check on your video | <span class="y" role="img" aria-label="Yes">✓</span> | Not listed |
@@ -35,9 +35,9 @@ Cronus is a sensor you clip to your wrist, your clothes or the bar. It counts yo
 
 | | Kedge | Calibrex Cronus |
 |---|---|---|
-| Device | $0 | $249 |
+| Device | $0 | $299 |
 | Yearly membership | $149.99 | $199 |
-| **First year** | **$149.99** | **$448** |
+| **First year** | **$149.99** | **$498** |
 | **Second year** | **$149.99** | **$199** |
 
 ## What your phone can see
