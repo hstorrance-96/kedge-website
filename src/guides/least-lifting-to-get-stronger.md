@@ -7,7 +7,7 @@ crumb: Least lifting to get stronger
 card: "One hard set can be enough. What you give up, and a 25-minute plan."
 date: 2026-12-26
 researched: 2026-12-26
-checked: 2026-12-26
+checked: 2026-12-30
 related: get-stronger-while-losing-weight, lifting-twice-a-week, 30-minute-strength-workout, missed-workout
 sources:
   - Androulakis-Korakakis et al. (2020), minimum effective training dose for strength in trained men, a systematic review and meta-analysis, Sports Medicine | https://pubmed.ncbi.nlm.nih.gov/31797219/

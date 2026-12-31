@@ -7,7 +7,7 @@ crumb: Stronger while losing weight
 card: "Yes, you can do both. How fast to lose, how to lift, and what to eat."
 date: 2026-12-29
 researched: 2026-12-29
-checked: 2026-12-29
+checked: 2026-12-30
 related: least-lifting-to-get-stronger, lifting-after-cardio, progressive-overload, how-strong-should-you-be-by-age
 sources:
   - Murphy and Koehler (2022), calorie deficits, muscle and strength gains, a meta-analysis and meta-regression, Scand J Med Sci Sports | https://pubmed.ncbi.nlm.nih.gov/34623696/

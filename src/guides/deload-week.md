@@ -5,7 +5,7 @@ card: "Do less for a week, then get back to it fresh. When to deload and how."
 date: 2026-12-06
 updated: 2026-12-23
 researched: 2026-12-23
-checked: 2026-12-23
+checked: 2026-12-30
 related: progressive-overload, lifting-after-bad-sleep, back-to-lifting-after-a-break, lifting-when-sore, lifting-after-cardio, bench-press-stuck, deadlifts-and-your-cns
 sources:
   - Bell et al. (2023), integrating deloading into strength and physique sports training programmes, an international Delphi consensus, Sports Medicine - Open | https://pmc.ncbi.nlm.nih.gov/articles/PMC10511399/

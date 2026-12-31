@@ -5,7 +5,7 @@ card: "Ride first or lift first? How to fit strength around cardio."
 date: 2026-12-14
 updated: 2026-12-23
 researched: 2026-12-23
-checked: 2026-12-23
+checked: 2026-12-30
 related: get-stronger-while-losing-weight, progressive-overload, missed-workout, lifting-after-bad-sleep, /tools/hyrox-planner/
 sources:
   - Eddens et al. (2018), the role of intra-session exercise sequence in the interference effect, a systematic review with meta-analysis, Sports Medicine | https://pubmed.ncbi.nlm.nih.gov/28917030/

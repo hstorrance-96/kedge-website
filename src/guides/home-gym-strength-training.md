@@ -5,7 +5,7 @@ card: "The equipment that matters, and how to progress with limited weights."
 date: 2026-11-30
 updated: 2026-12-24
 researched: 2026-12-24
-checked: 2026-12-24
+checked: 2026-12-30
 related: progressive-overload, moment-arms, back-to-lifting-after-a-break
 sources:
   - Lopez et al. (2021), training load effects on muscle growth and strength, a systematic review and network meta-analysis, Med Sci Sports Exerc | https://pmc.ncbi.nlm.nih.gov/articles/PMC8126497/

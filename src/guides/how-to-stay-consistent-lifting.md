@@ -5,7 +5,7 @@ card: "Fewer days, a rule for misses, and a short version of every workout."
 date: 2026-12-10
 updated: 2026-12-23
 researched: 2026-12-23
-checked: 2026-12-23
+checked: 2026-12-30
 related: get-stronger-while-losing-weight, missed-workout, lifting-after-bad-sleep, back-to-lifting-after-a-break, least-lifting-to-get-stronger, lifting-through-the-holidays
 sources:
   - Gjestvang et al. (2020), motives and barriers to initiation and sustained exercise adherence in a fitness club setting, a one-year follow-up study, Scandinavian Journal of Medicine & Science in Sports | https://pmc.ncbi.nlm.nih.gov/articles/PMC7497044/
