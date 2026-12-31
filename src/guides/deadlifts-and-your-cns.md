@@ -7,7 +7,7 @@ question: Do deadlifts fry your central nervous system?
 author: Hunter Torrance
 date: 2026-12-28
 researched: 2026-12-28
-checked: 2026-12-28
+checked: 2026-12-30
 status: live
 crumb: Deadlifts and your CNS
 related: /exercises/deadlift/, deload-week, deadlift-on-little-sleep, lifting-when-sore, /exercises/barbell-back-squat/

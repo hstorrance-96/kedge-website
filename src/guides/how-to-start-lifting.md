@@ -7,7 +7,7 @@ crumb: How to start lifting
 card: "Two workouts a week, how heavy to go, and what the first month feels like."
 date: 2026-12-24
 researched: 2026-12-24
-checked: 2026-12-24
+checked: 2026-12-30
 related: progressive-overload, lifting-when-sore, /workouts/3-day-full-body/, full-body-vs-split, /compare/best-strength-training-apps/
 sources:
   - American College of Sports Medicine (2026), position stand on resistance training for healthy adults, an overview of 137 systematic reviews, Med Sci Sports Exerc | https://pmc.ncbi.nlm.nih.gov/articles/PMC12965823/

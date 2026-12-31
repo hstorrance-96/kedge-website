@@ -7,7 +7,7 @@ crumb: Add 50 pounds to your squat
 card: "Three months or three years? It depends on where you start. Plus a 12-week plan."
 date: 2026-12-27
 researched: 2026-12-27
-checked: 2026-12-27
+checked: 2026-12-30
 related: progressive-overload, rest-between-sets, /exercises/barbell-back-squat/, /tools/warm-up-calculator/, bench-press-stuck
 sources:
   - Kubo et al. (2019), effects of squat training with different depths on lower limb muscle volumes, Eur J Appl Physiol | https://pubmed.ncbi.nlm.nih.gov/31230110/

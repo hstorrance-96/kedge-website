@@ -5,10 +5,10 @@ card: "How much strength you've really lost, and how much weight to take off."
 date: 2026-11-30
 updated: 2026-12-23
 researched: 2026-12-23
-checked: 2026-12-23
+checked: 2026-12-30
 related: missed-workout, progressive-overload, lifting-after-bad-sleep, lifting-through-the-holidays, how-to-start-lifting, how-strong-should-you-be-by-age
 sources:
-  - McMaster et al. (2013), strength and power retention in trained athletes, Sports Medicine | https://pubmed.ncbi.nlm.nih.gov/23529287/
+  - McMaster et al. (2013), strength and power in elite rugby and American football players, a review of 27 studies, Sports Medicine | https://pubmed.ncbi.nlm.nih.gov/23529287/
   - Halonen et al. (2024), does taking a break matter, continuous vs periodic resistance training, Scandinavian Journal of Medicine & Science in Sports | https://pubmed.ncbi.nlm.nih.gov/39364857/
   - Bosquet et al. (2013), effect of training cessation on muscular performance, a meta-analysis of 103 studies | https://onlinelibrary.wiley.com/doi/10.1111/sms.12047
 ---
@@ -16,7 +16,7 @@ After one to four weeks off, start at 80 to 90% of your old weights and do fewer
 
 ## What you've actually lost
 
-A [review of trained athletes](https://pubmed.ncbi.nlm.nih.gov/23529287/) found strength holds up for about three weeks without training, then drops faster after that. Across its studies, where the average break was about seven weeks, people lost about 14.5% of their strength. A bigger [analysis of 103 studies](https://onlinelibrary.wiley.com/doi/10.1111/sms.12047) also found that the longer you stop, the more you lose. In both, it's the long breaks that cost you.
+A [review of elite rugby and American football players](https://pubmed.ncbi.nlm.nih.gov/23529287/) found strength holds up for about three weeks without training, then drops faster after that. Across its studies, where the average break was about seven weeks, players lost about 14.5% of their strength. A bigger [analysis of 103 studies](https://onlinelibrary.wiley.com/doi/10.1111/sms.12047) also found that the longer you stop, the more you lose. In both, it's the long breaks that cost you.
 
 And it comes back quicker than it took to build. In a [2024 study from Finland](https://pubmed.ncbi.nlm.nih.gov/39364857/), people trained for ten weeks, stopped completely for ten weeks, then started again. It took them about five weeks to get back to where they'd been. Strength also held up better than muscle size during the break. They were new lifters, so your numbers will differ, but the direction is good news.
 
