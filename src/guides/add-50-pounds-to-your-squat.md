@@ -8,7 +8,7 @@ card: "Three months or three years? It depends on where you start. Plus a 12-wee
 date: 2026-12-27
 researched: 2026-12-27
 checked: 2026-12-30
-related: progressive-overload, rest-between-sets, /exercises/barbell-back-squat/, /tools/warm-up-calculator/, bench-press-stuck
+related: progressive-overload, rest-between-sets, /exercises/barbell-back-squat/, /tools/warm-up-calculator/, bench-press-stuck, average-squat, high-bar-vs-low-bar-squat
 sources:
   - Kubo et al. (2019), effects of squat training with different depths on lower limb muscle volumes, Eur J Appl Physiol | https://pubmed.ncbi.nlm.nih.gov/31230110/
   - Colquhoun et al. (2018), training three or six times a week in trained men, J Strength Cond Res | https://pubmed.ncbi.nlm.nih.gov/29324578/
