@@ -7,6 +7,7 @@ question: How do I transfer my Hevy workouts to another app?
 crumb: Switch from Hevy
 date: 2026-12-28
 researched: 2026-12-28
+checked: 2026-12-31
 status: live
 related: /compare/kedge-vs-hevy/, switch-from-strong, /tools/one-rep-max/, progressive-overload, switch-workout-apps
 sources:

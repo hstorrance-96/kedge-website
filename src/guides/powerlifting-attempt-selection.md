@@ -8,7 +8,7 @@ card: "What 486,000 meet entries say about openers, jumps and third attempts."
 date: 2026-12-24
 updated: 2026-12-27
 researched: 2026-12-27
-checked: 2026-12-24
+checked: 2026-12-31
 related: state-of-the-plates-2026, /tools/meet-attempts/, warm-up-before-lifting, /exercises/bench-press/
 sources:
   - OpenPowerlifting bulk results, version of Dec 19, 2026 (public domain) | https://openpowerlifting.gitlab.io/opl-csv/bulk-csv.html
@@ -30,7 +30,7 @@ The [meet attempt picker](/tools/meet-attempts/) does the math for you in kilos.
 
 Among lifters who took all nine attempts, 16% made all nine and 70% made seven or more. So missing one or two is normal. Missing your opener isn't.
 
-A missed third doesn't say much about your future either. A [2026 study of 6,524 lifters](https://pmc.ncbi.nlm.nih.gov/articles/PMC13418126/) with at least ten meets each found that how many attempts they made had almost nothing to do with how strong they ended up. It mostly showed how well that day went.
+A missed third doesn't say much about your future either. A [2026 study of 6,524 lifters](https://pmc.ncbi.nlm.nih.gov/articles/PMC13418126/) with at least ten meets each found that how many attempts they made had only a small link to how much they improved over the years. It mostly showed how well that day went.
 
 These come from the [public OpenPowerlifting results](https://openpowerlifting.gitlab.io/opl-csv/bulk-csv.html). We used full meets from January 2021 to mid-December 2026, adults only, with no knee wraps or supportive suits. That's 197,896 lifters. A [2025 study](https://doras.dcu.ie/31743/1/Darraghetal_2025_PredictingPowerliftingSuccess.pdf) of 93,333 lifters used the same source and saw the same drop from second to third.
 

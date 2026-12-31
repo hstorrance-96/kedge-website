@@ -7,6 +7,7 @@ question: How do I export my JEFIT workout history?
 crumb: Switch from JEFIT
 date: 2026-12-28
 researched: 2026-12-28
+checked: 2026-12-31
 status: live
 related: /compare/kedge-vs-jefit/, switch-workout-apps, switch-from-hevy, /tools/one-rep-max/
 sources:

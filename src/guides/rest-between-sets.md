@@ -7,7 +7,7 @@ crumb: Rest between sets
 card: "Three minutes on the big lifts, about 90 seconds on the rest. Here's why."
 date: 2026-12-23
 researched: 2026-12-23
-checked: 2026-12-23
+checked: 2026-12-31
 related: 30-minute-strength-workout, progressive-overload, /workouts/4-day-upper-lower/, warm-up-before-lifting
 sources:
   - Schoenfeld et al. (2016), longer rest between sets and strength and size in trained men, J Strength Cond Res | https://pubmed.ncbi.nlm.nih.gov/26605807/

@@ -7,7 +7,7 @@ crumb: New dad back pain
 card: "The crib, the floor and the car seat, plus four lifts that help."
 date: 2026-12-24
 researched: 2026-12-24
-checked: 2026-12-24
+checked: 2026-12-31
 related: strength-training-for-new-dads, moment-arms, nap-time-workouts, deadlift-on-little-sleep
 sources:
   - Sanders and Morse (2005), the ergonomics of caring for children, a survey of 130 parents, Am J Occup Ther | https://pubmed.ncbi.nlm.nih.gov/15969276/
@@ -37,7 +37,7 @@ A [2025 study](https://pubmed.ncbi.nlm.nih.gov/40494047/) measured 11 mothers li
 | In the car seat | About 9 pounds heavier, and the muscles worked harder | Use both hands, keep it against your leg |
 | Off the changing table | The easiest, but people twisted and leaned | Turn your feet and face the baby |
 
-Another [lab study](https://pubmed.ncbi.nlm.nih.gov/35124618/) found the lower back works harder than any other joint they measured when you pick up a baby, and the load goes up as the baby gets heavier. So the habits you build now matter more at nine months.
+Another [lab study of six adults](https://pubmed.ncbi.nlm.nih.gov/35124618/) found the lower back works harder than any other joint they measured when you pick up a baby, and the load goes up as the baby gets heavier. So the habits you build now matter more at nine months.
 
 ## How to lift from the crib
 

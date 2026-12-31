@@ -6,7 +6,7 @@ card: "135,359 lifters, 383 million pounds and one very cruel bench. The lifting
 author: Hunter Torrance
 date: 2026-12-28
 researched: 2026-12-28
-checked: 2026-12-28
+checked: 2026-12-31
 image: /reports/2026/share.png
 status: live
 crumb: State of the Plates 2026
@@ -95,7 +95,7 @@ Yes, and most of it is in the squat. The typical man's meet squat went from 419 
 
 It isn't just that lifters got heavier or older. The gains were about the same when we compared people of the same age and body weight, and when we looked only at drug-tested meets. A [study of 850,972 entries](https://ro.ecu.edu.au/ecuworks2022-2026/7526) from 2000 to 2024 also found that men's bench barely moved. We don't know why.
 
-The sport has grown too. We counted 18,665 men and 8,742 women in 2016. In 2026 it was 42,186 men and 21,746 women.
+The sport has grown too. We counted 18,664 men and 8,742 women in 2016. In 2026 it was 42,186 men and 21,746 women.
 
 ## Which states are strongest?
 
