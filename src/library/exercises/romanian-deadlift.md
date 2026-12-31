@@ -10,7 +10,7 @@ updated: 2026-12-24
 researched: 2026-12-24
 status: live
 crumb: Romanian deadlift
-related: /exercises/deadlift/, /guides/moment-arms/, /workouts/dumbbell-only/
+related: /exercises/deadlift/, /guides/moment-arms/, /workouts/dumbbell-only/, /guides/romanian-deadlifts-on-little-sleep/
 sources:
   - Lee et al. (2018), an electromyographic and kinetic comparison of conventional and Romanian deadlifts, J Exerc Sci Fit | https://pmc.ncbi.nlm.nih.gov/articles/PMC6323186/
   - American College of Sports Medicine (2026), position stand on resistance training for healthy adults, an overview of 137 systematic reviews, Med Sci Sports Exerc | https://pmc.ncbi.nlm.nih.gov/articles/PMC12965823/

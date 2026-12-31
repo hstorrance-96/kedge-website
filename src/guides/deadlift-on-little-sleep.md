@@ -8,7 +8,7 @@ card: "How heavy to pull after a rough night, how often, and when to swap."
 date: 2026-12-24
 researched: 2026-12-24
 checked: 2026-12-30
-related: strength-training-for-new-dads, lifting-after-bad-sleep, /exercises/deadlift/, deadlifts-and-your-cns
+related: strength-training-for-new-dads, lifting-after-bad-sleep, /exercises/deadlift/, deadlifts-and-your-cns, romanian-deadlifts-on-little-sleep
 sources:
   - Knowles et al. (2018), inadequate sleep and muscle strength, J Sci Med Sport | https://pubmed.ncbi.nlm.nih.gov/29422383/
   - Craven et al. (2022), effects of acute sleep loss on physical performance, a meta-analysis, Sports Medicine | https://pmc.ncbi.nlm.nih.gov/articles/PMC9584849/

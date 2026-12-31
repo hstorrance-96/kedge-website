@@ -6,7 +6,7 @@ date: 2026-11-30
 updated: 2026-12-24
 researched: 2026-12-24
 checked: 2026-12-30
-related: missed-workout, back-to-lifting-after-a-break, progressive-overload, deadlift-on-little-sleep
+related: missed-workout, back-to-lifting-after-a-break, progressive-overload, deadlift-on-little-sleep, romanian-deadlifts-on-little-sleep
 sources:
   - Knowles et al. (2018), inadequate sleep and muscle strength, J Sci Med Sport | https://pubmed.ncbi.nlm.nih.gov/29422383/
   - Craven et al. (2022), effects of acute sleep loss on physical performance, a meta-analysis, Sports Medicine | https://pmc.ncbi.nlm.nih.gov/articles/PMC9584849/

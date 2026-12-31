@@ -8,7 +8,7 @@ date: 2026-12-24
 researched: 2026-12-24
 status: live
 crumb: Where do I rank?
-related: /guides/how-strong-are-powerlifters/, /tools/one-rep-max/, /tools/meet-attempts/, /guides/how-strong-should-you-be-by-age/
+related: /guides/how-strong-are-powerlifters/, /tools/one-rep-max/, /tools/meet-attempts/, /guides/how-strong-should-you-be-by-age/, /guides/average-bench-press/, /guides/average-deadlift/
 sources:
   - OpenPowerlifting bulk results, version of Dec 19, 2026 (public domain) | https://openpowerlifting.gitlab.io/opl-csv/bulk-csv.html
   - van den Hoek et al. (2024), normative data from 809,986 powerlifting entries, J Sci Med Sport | https://pubmed.ncbi.nlm.nih.gov/39060209/

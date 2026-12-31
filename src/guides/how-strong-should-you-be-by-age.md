@@ -8,7 +8,7 @@ card: "What regular adults and powerlifters test at each age, and a better goal.
 date: 2026-12-30
 researched: 2026-12-30
 checked: 2026-12-30
-related: how-strong-are-powerlifters, /tools/strength-rank/, back-to-lifting-after-a-break, get-stronger-while-losing-weight
+related: how-strong-are-powerlifters, /tools/strength-rank/, back-to-lifting-after-a-break, get-stronger-while-losing-weight, strength-training-after-40
 sources:
   - Dodds et al. (2014), grip strength across the life course, 49,964 people in 12 British studies, PLoS ONE | https://pmc.ncbi.nlm.nih.gov/articles/PMC4256164/
   - OpenPowerlifting bulk results, version of Dec 19, 2026 (public domain) | https://openpowerlifting.gitlab.io/opl-csv/bulk-csv.html
