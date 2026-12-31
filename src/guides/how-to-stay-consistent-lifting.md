@@ -3,7 +3,7 @@ title: How to stay consistent with lifting when life is busy
 description: Can't stay consistent with lifting? Plan fewer days you can keep, set a rule for missed sessions, and have a short version of every workout ready.
 card: "Fewer days, a rule for misses, and a short version of every workout."
 date: 2026-12-10
-updated: 2026-12-23
+updated: 2026-12-30
 researched: 2026-12-23
 checked: 2026-12-30
 related: get-stronger-while-losing-weight, missed-workout, lifting-after-bad-sleep, back-to-lifting-after-a-break, least-lifting-to-get-stronger, lifting-through-the-holidays
@@ -18,7 +18,7 @@ To stay consistent with lifting, plan fewer days than you think you can manage, 
 
 ## Why is it so hard to stay consistent with lifting?
 
-Mostly because the plan was written for a perfect week, and you don't get many of those. A [2020 study](https://pmc.ncbi.nlm.nih.gov/articles/PMC7497044/) followed 250 new fitness club members in Oslo for a year and asked them about their training at 3, 6 and 12 months. Of the 184 who answered every time, 37% said they'd trained at least twice a week the whole way through. At 12 months, about 28% said they had dropped out. The people who dropped out rated "priority", meaning time and energy, as their biggest barrier. The ones who kept training scored a little higher on enjoyment and challenge as reasons to go.
+Mostly because the plan was written for a perfect week, and you don't get many of those. Most people who join a gym don't make it through the year training regularly: in one study, only about a third did. That [2020 study](https://pmc.ncbi.nlm.nih.gov/articles/PMC7497044/) followed 250 new fitness club members in Oslo for a year and asked them about their training at 3, 6 and 12 months. Of the 184 who answered every time, 37% said they'd trained at least twice a week the whole way through. At 12 months, about 28% said they had dropped out. The people who dropped out rated "priority", meaning time and energy, as their biggest barrier. The ones who kept training scored a little higher on enjoyment and challenge as reasons to go.
 
 That's self-reported, from one city, so don't treat the percentages as a law. But the pattern is familiar. The week fills up, and the plan has no answer for that.
 
