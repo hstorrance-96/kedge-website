@@ -1,6 +1,7 @@
 ---
 title: Is a 30-minute strength workout enough?
-description: Only have half an hour to lift? How to build a 30-minute strength workout around one main lift, what to pair, what to cut, and how often to train.
+seo_title: "Is 30 Minutes of Lifting Enough? A 30-Minute Strength Workout"
+description: Is 30 minutes of lifting enough? Yes. How to build a 30-minute strength workout around one main lift, what to pair, what to cut, and how often to train.
 card: "Main lift, one pair, done. How to get stronger in half an hour."
 date: 2026-12-06
 updated: 2026-12-23
