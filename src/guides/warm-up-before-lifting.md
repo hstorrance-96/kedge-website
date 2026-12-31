@@ -7,7 +7,7 @@ crumb: Warm-up
 card: "A five-minute routine, warm-up sets worked out for you, and what to skip."
 date: 2026-12-24
 researched: 2026-12-24
-checked: 2026-12-24
+checked: 2026-12-31
 related: 30-minute-strength-workout, lifting-when-sore, /tools/warm-up-calculator/
 sources:
   - Ribeiro et al. (2021), the effect of warm-up in resistance training and strength performance, a systematic review, Motricidade | https://revistas.rcaap.pt/motricidade/article/view/21143

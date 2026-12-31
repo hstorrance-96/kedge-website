@@ -7,7 +7,7 @@ crumb: Lifting when sore
 card: "Usually yes, a bit lighter. A quick way to decide, and when to stop."
 date: 2026-12-24
 researched: 2026-12-24
-checked: 2026-12-24
+checked: 2026-12-31
 related: missed-workout, how-to-start-lifting, warm-up-before-lifting, injury-rates-by-sport
 sources:
   - Cheung et al. (2003), delayed onset muscle soreness, treatment strategies and performance factors, Sports Medicine | https://link.springer.com/article/10.2165/00007256-200333020-00005
@@ -15,7 +15,7 @@ sources:
   - Damas et al. (2018), muscle damage and muscle protein synthesis in muscle growth, a review, Eur J Appl Physiol | https://pubmed.ncbi.nlm.nih.gov/29282529/
   - Yang et al. (2018), consecutive versus non-consecutive days of resistance training, Frontiers in Physiology | https://pmc.ncbi.nlm.nih.gov/articles/PMC6015912/
   - Chen et al. (2019), damage and the repeated bout effect of arm, leg and trunk muscles, Scand J Med Sci Sports | https://pubmed.ncbi.nlm.nih.gov/30663816/
-  - CDC, signs and symptoms of rhabdomyolysis | https://www.cdc.gov/niosh/topics/rhabdo/symptoms.html
+  - CDC, signs and symptoms of rhabdomyolysis | https://www.cdc.gov/niosh/rhabdo/signs-symptoms/
 ---
 Usually yes. If you're a little stiff, train as planned. If you're properly sore, train something else or go lighter. If it hurts to do the movement at all, give that muscle another day. Soreness is common and mostly harmless, but it does make you weaker for a few days, so plan for that.
 
@@ -31,7 +31,7 @@ The weight cuts are my rule of thumb, not from a study.
 
 ## Will lifting sore muscles hurt your progress?
 
-It doesn't look like it, if you're sensible. In a [12-week study](https://pmc.ncbi.nlm.nih.gov/articles/PMC6015912/), 30 active young men lifted the same full-body workout three times a week. One group did it three days in a row and the other spread the days out. Both groups gained about the same strength and muscle.
+It doesn't look like it, if you're sensible. In a [12-week study](https://pmc.ncbi.nlm.nih.gov/articles/PMC6015912/), 30 active young men did the same five-exercise workout three times a week. One group did it three days in a row and the other spread the days out. Both groups gained about the same strength and muscle.
 
 What sore muscles do cost you is performance today. A [review of the research](https://link.springer.com/article/10.2165/00007256-200333020-00005) lists less range of motion and less peak strength. It also warns that moving differently to protect a sore muscle might raise your risk of getting hurt. That's the reason to go lighter: not because the muscle is ruined, but because you won't lift as well.
 
@@ -59,6 +59,6 @@ Say you squatted hard on Monday after two weeks off, and it's Wednesday.
 
 ## When it's not just soreness
 
-Rarely, very hard exercise damages muscle badly enough to be dangerous. It's called rhabdomyolysis. The [CDC lists the warning signs](https://www.cdc.gov/niosh/topics/rhabdo/symptoms.html): muscle pain that's worse than you'd expect, urine the color of tea or cola, and feeling too weak or tired to finish something you could do before. If you have any of these, get medical care right away. Don't wait to see if it passes.
+Rarely, very hard exercise damages muscle badly enough to be dangerous. It's called rhabdomyolysis. The [CDC lists the warning signs](https://www.cdc.gov/niosh/rhabdo/signs-symptoms/): muscle pain that's worse than you'd expect, urine the color of tea or cola, and feeling too weak or tired to finish something you could do before. If you have any of these, get medical care right away. Don't wait to see if it passes.
 
 In Kedge, a strength coach app for iPhone and Apple Watch, you mark what's sore in a ten-second check-in and it swaps those exercises or lowers the weights for the day.

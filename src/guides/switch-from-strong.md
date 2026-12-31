@@ -7,6 +7,7 @@ question: How do I export my Strong workouts to another app?
 crumb: Switch from Strong
 date: 2026-12-28
 researched: 2026-12-28
+checked: 2026-12-31
 status: live
 related: /compare/kedge-vs-strong/, switch-from-hevy, /tools/one-rep-max/, progressive-overload, switch-workout-apps
 sources:

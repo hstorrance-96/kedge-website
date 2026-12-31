@@ -7,6 +7,7 @@ question: How do I switch workout tracker apps without losing my data?
 crumb: Switch workout apps
 date: 2026-12-28
 researched: 2026-12-28
+checked: 2026-12-31
 status: live
 related: switch-from-hevy, switch-from-strong, switch-from-fitbod, switch-from-stronglifts, switch-from-jefit, /compare/best-strength-training-apps/
 sources:

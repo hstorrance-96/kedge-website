@@ -8,7 +8,7 @@ card: "The one idea that explains most lifting form, without the physics class."
 date: 2026-12-23
 updated: 2026-12-23
 researched: 2026-12-23
-checked: 2026-12-23
+checked: 2026-12-31
 related: /exercises/barbell-back-squat/, progressive-overload, /tools/one-rep-max/, /compare/squat-form-check-apps/, conventional-sumo-or-trap-bar-deadlift, high-bar-vs-low-bar-squat
 sources:
   - Rippetoe (2024), The Mechanics of Barbell Training, Starting Strength | https://startingstrength.com/article/the-mechanics-of-barbell-training

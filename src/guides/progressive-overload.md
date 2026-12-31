@@ -5,7 +5,7 @@ card: "Five ways to make training harder over time, and what to do when you stal
 date: 2026-11-30
 updated: 2026-12-23
 researched: 2026-12-23
-checked: 2026-12-23
+checked: 2026-12-31
 related: /tools/workout-analyzer/, moment-arms, home-gym-strength-training, back-to-lifting-after-a-break, deload-week, add-50-pounds-to-your-squat, bench-press-stuck
 sources:
   - Plotkin et al. (2022), progressive overload without progressing load, effects of load or repetition progression, PeerJ | https://pmc.ncbi.nlm.nih.gov/articles/PMC9528903/
@@ -62,7 +62,7 @@ If your gym's smallest plates are 2.5s, a 5-pound jump on overhead press is a bi
 
 ## Leave reps in the tank
 
-Most sets should end with one to three reps you could still do with good form. A [2024 analysis of 55 studies](https://pubmed.ncbi.nlm.nih.gov/38970765/) found strength gains were about the same whether people stopped well short of failure or pushed close to it. Muscle growth was different: it improved as sets got closer to failure. The authors had to estimate how close people came, so treat it as a guide.
+Most sets should end with one to three reps you could still do with good form. A [2024 analysis that pooled earlier studies](https://pubmed.ncbi.nlm.nih.gov/38970765/) found strength gains were about the same whether people stopped well short of failure or pushed close to it. Muscle growth was different: it improved as sets got closer to failure. The authors had to estimate how close people came, so treat it as a guide.
 
 In practice: leave one to three reps on squats, presses and deadlifts. Push the last set of curls or leg extensions as hard as you like.
 
