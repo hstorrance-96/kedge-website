@@ -4,7 +4,7 @@ description: Can't stay consistent with lifting? Plan fewer days you can keep, s
 card: "Fewer days, a rule for misses, and a short version of every workout."
 date: 2026-12-10
 updated: 2026-12-30
-researched: 2026-12-23
+researched: 2026-12-30
 checked: 2026-12-30
 related: get-stronger-while-losing-weight, missed-workout, lifting-after-bad-sleep, back-to-lifting-after-a-break, least-lifting-to-get-stronger, lifting-through-the-holidays
 sources:
