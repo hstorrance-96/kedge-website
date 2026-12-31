@@ -103,7 +103,7 @@ Count a full year of golf and the rate drops to about 0.8 per 1,000 hours. That'
 | Olympic lifting | Knee, lower back, shoulder, hands |
 | CrossFit | Shoulder, lower back, knee |
 | Hyrox | Knee, back, lower leg |
-| Golf | Lower back, elbow, wrist |
+| Golf | Lower back, wrist and hand |
 
 Hyrox injuries mostly build up slowly. In the weekly study, [73% were overuse](https://pmc.ncbi.nlm.nih.gov/articles/PMC13597903/), not a single bad moment.
 

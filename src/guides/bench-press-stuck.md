@@ -43,7 +43,7 @@ Compare the same thing each time: same pause, same touch point, same rest. And c
 
 **4. Take smaller jumps.** Going from 135 to 145 is a 7% jump. Buy a pair of 1.25-pound plates, or add a rep instead. [Adding reps works about as well as adding weight](https://pmc.ncbi.nlm.nih.gov/articles/PMC9528903/), at least on leg exercises, where it's been tested.
 
-**5. Use the whole range.** In a [10-week study](https://pubmed.ncbi.nlm.nih.gov/31567719/) of 50 trained men, touching the chest beat two-thirds and one-third reps. Not every study agrees: [one in beginners](https://pubmed.ncbi.nlm.nih.gov/15320644/) and [a four-week one in 16 trained men](https://pmc.ncbi.nlm.nih.gov/articles/PMC12921985/) found partial reps did about as well. So board presses are fine as an extra. I wouldn't let them replace the real thing.
+**5. Use the whole range.** In a [10-week study](https://pubmed.ncbi.nlm.nih.gov/31567719/) of 50 trained men, touching the chest beat two-thirds and one-third reps. They trained at 60 to 80% of their max, so that's a finding about normal working sets, not heavy singles. Not every study agrees: [one in beginners](https://pubmed.ncbi.nlm.nih.gov/15320644/) and [a four-week one in 16 trained men](https://pmc.ncbi.nlm.nih.gov/articles/PMC12921985/) found partial reps did about as well. So board presses are fine as an extra. I wouldn't let them replace the real thing.
 
 **6. Add a second press.** Dumbbells carry over. In a [10-week study](https://pmc.ncbi.nlm.nih.gov/articles/PMC7347144/), 35 trained men stopped barbell benching and pressed with dumbbells, a Smith machine or on a ball. The barbell weight they could bench for six reps still went up 11 to 17% on average.
 

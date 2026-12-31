@@ -30,7 +30,7 @@ Those cuts are my rules of thumb. No study has tested them.
 
 ## Does short sleep really hurt your deadlift?
 
-A run of short nights can. In a [1994 study](https://pubmed.ncbi.nlm.nih.gov/8112265/), eight young men slept three hours a night for three nights. Their best deadlift dropped, and so did their bench press and leg press. Their best curl didn't. A [2018 review](https://pubmed.ncbi.nlm.nih.gov/29422383/) found the same split: several short nights hit lifts that use a lot of joints more than small ones.
+A run of short nights can. In a [1994 study](https://pubmed.ncbi.nlm.nih.gov/8112265/), eight young men slept three hours a night for three nights. Their best deadlift dropped, and so did their bench press and leg press. Their best curl didn't. They were tested in the evening, which is when short sleep seems to bite hardest. A [2018 review](https://pubmed.ncbi.nlm.nih.gov/29422383/) found the same split: several short nights hit lifts that use a lot of joints more than small ones.
 
 One bad night matters less. Across the studies in a [2022 analysis](https://pmc.ncbi.nlm.nih.gov/articles/PMC9584849/), sleep loss cost about 3% of strength on average, or about 8 pounds on a 275 deadlift. That drop was clear after a whole night awake. After a night that was only cut short, results varied too much to be sure. Mornings looked better than later in the day: about a 2% drop against 5%. So if you can choose, pull early.
 
