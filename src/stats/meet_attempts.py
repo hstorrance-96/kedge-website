@@ -1,7 +1,8 @@
 """Recounts every number on /guides/powerlifting-attempt-selection/ from the OpenPowerlifting CSV, with plain Python.
 Run: python3 -I src/stats/meet_attempts.py <openpowerlifting-*.csv>
 Rows: raw, full-power (SBD), adults 18+, men and women, meets since 2021, no-shows and doping disqualifications left out,
-each lifter once per meet (first division alphabetically), first attempts recorded on all three lifts."""
+each lifter once per meet (first division alphabetically), first attempts recorded on all three lifts.
+The opener table uses every counted entry, whether or not all three openers were recorded."""
 import csv, sys
 from collections import defaultdict
 LIFTS = ("Squat", "Bench", "Deadlift")
@@ -33,3 +34,20 @@ for i, l in enumerate(LIFTS):
     print(l, [pct(m) for m in made], "| third by jump", {k: pct(v) for k, v in sorted(jump.items())}, "| after a missed second", {k: pct(v) for k, v in after.items()}, "| missed opener, no lift", pct(out))
 full = [sum(x > 0 for a in r for x in a) for r in rows if all(x for a in r for x in a)]
 print("took all nine", len(full), "made nine", full.count(9) / len(full), "seven or more", sum(n >= 7 for n in full) / len(full))
+
+# Openers against the lifter's best made lift at any counted meet in the 365 days before (the "What should you open with?" table).
+from datetime import date
+day = lambda d: date.fromisoformat(d).toordinal()
+hist = defaultdict(dict)
+for (name, sex, d, meet), v in best.items():
+    h = hist[(name, sex)].setdefault(day(d), [0, 0, 0])
+    for i, a in enumerate(v[1]): h[i] = max([h[i]] + [x for x in a if x and x > 0])
+op = [defaultdict(lambda: [0, 0]) for _ in LIFTS]
+for (name, sex, d, meet), v in best.items():
+    t = day(d); past = [h for dd, h in hist[(name, sex)].items() if t - 365 <= dd < t]
+    for i, a in enumerate(v[1]):
+        old = max((h[i] for h in past), default=0)
+        if not old or a[0] is None: continue
+        z = abs(a[0]) / old; b = "1 under 88%" if z < .88 else "2 88-94%" if z < .94 else "3 94-100%" if z < 1 else "4 at or above"
+        op[i][b][0] += a[0] > 0; op[i][b][1] += 1
+for i, l in enumerate(LIFTS): print(l, "opener made, by share of past-year best", {k: pct(v) for k, v in sorted(op[i].items())})
