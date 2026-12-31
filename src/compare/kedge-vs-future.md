@@ -5,7 +5,7 @@ date: 2026-12-01
 checked: 2026-12-30
 updated: 2026-12-18
 status: live
-related: /guides/switch-workout-apps/, /compare/kedge-vs-caliber/, /compare/workout-apps-for-busy-dads/, /guides/how-to-stay-consistent-lifting/
+related: /guides/switch-workout-apps/, /compare/kedge-vs-caliber/, /compare/workout-apps-for-busy-dads/, /guides/how-to-stay-consistent-lifting/, /compare/ai-vs-human-personal-trainer/
 cta_title: Strength coaching without the $179 bill.
 sources:
   - Future's announcement of Future Health Coach, Nov 30, 2026 (what changed, prices, what's included) | https://www.future.co/blog/future-pro-fitness-app-becomes-future-health-coach
