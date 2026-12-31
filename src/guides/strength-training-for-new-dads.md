@@ -6,8 +6,8 @@ author: Hunter Torrance
 crumb: New dads
 card: "Short nights, short sessions. How to keep getting stronger with a baby."
 date: 2026-12-09
-updated: 2026-12-24
-researched: 2026-12-24
+updated: 2026-12-31
+researched: 2026-12-31
 checked: 2026-12-31
 related: deadlift-on-little-sleep, new-dad-back-pain, nap-time-workouts, /compare/workout-apps-for-busy-dads/, least-lifting-to-get-stronger, bench-press-for-new-dads
 sources:
@@ -98,7 +98,7 @@ One bad night costs you little: about 3% of your strength on average in a [revie
 
 Not by itself, as far as anyone has shown. Here's what the studies on dads do say:
 
-- **Sleep drops, but maybe less than it feels like.** In a [German survey](https://pubmed.ncbi.nlm.nih.gov/30649536/) that included 2,118 fathers, men slept about 13 minutes less in the first three months. Mothers lost about an hour, so if you're tired, she's probably worse off.
+- **You lose about 13 minutes of sleep. She loses 62.** That's from a [German survey](https://pubmed.ncbi.nlm.nih.gov/30649536/) that included 2,118 fathers and 2,541 mothers, comparing the first three months with before the pregnancy. So sleep drops, but maybe less than it feels like, and if you're tired, she's probably worse off.
 - **It's broken up.** In a [small study of dads at six months](https://pmc.ncbi.nlm.nih.gov/articles/PMC9403158/), they got six hours in a row on fewer than 6 nights out of 10.
 - **Weight creeps up a little.** In [169 American dads](https://pubmed.ncbi.nlm.nih.gov/33674862/), the average gain by five or six months was tiny, roughly a pound and a half for a man who's 5'10".
 - **Testosterone can dip.** In a [study in the Philippines](https://pubmed.ncbi.nlm.nih.gov/21911391/), young men who became fathers saw their morning level fall by about a quarter, more than men who stayed single. The study didn't measure strength, so don't read it as "dads can't gain". If you feel run down for months, ask your doctor instead of guessing.

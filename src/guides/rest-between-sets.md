@@ -6,7 +6,8 @@ author: Hunter Torrance
 crumb: Rest between sets
 card: "Three minutes on the big lifts, about 90 seconds on the rest. Here's why."
 date: 2026-12-23
-researched: 2026-12-23
+updated: 2026-12-31
+researched: 2026-12-31
 checked: 2026-12-31
 related: 30-minute-strength-workout, progressive-overload, /workouts/4-day-upper-lower/, warm-up-before-lifting
 sources:
@@ -30,7 +31,7 @@ Rest about three minutes between heavy sets of squats, presses and deadlifts, an
 
 **For strength, longer rests probably help if you're trained.** In an [eight-week study](https://pubmed.ncbi.nlm.nih.gov/26605807/), 21 trained men did the same program with either one minute or three minutes between sets. The three-minute group gained more strength. In a [separate 16-week trial](https://pubmed.ncbi.nlm.nih.gov/19811949/) of 36 trained men, the group resting five minutes finished with a stronger bench press than the group resting one.
 
-**If you're new, it matters less.** In a [12-week study](https://pubmed.ncbi.nlm.nih.gov/19966591/) of 34 college-aged men who didn't lift, bench press went up about 14% with short rests and 10.5% with long ones. Beginners get stronger either way.
+**If you're new, short rests can even come out ahead.** In a [12-week study](https://pubmed.ncbi.nlm.nih.gov/19966591/) of 34 college-aged men who didn't lift, both groups did the same work. Bench press went up about 14% in the group that rested less and 10.5% in the group that rested longer. It's one study, so we wouldn't say short rests are better. But a beginner doesn't need long ones to get stronger.
 
 **The big picture is mixed.** The American College of Sports Medicine's 2026 review pooled the evidence and [found no clear strength difference](https://pmc.ncbi.nlm.nih.gov/articles/PMC12965823/) between resting less than a minute and more than a minute. That lumps many kinds of people and workouts together. We still suggest three minutes on heavy lifts, because it costs little and the studies of trained lifters lean that way.
 

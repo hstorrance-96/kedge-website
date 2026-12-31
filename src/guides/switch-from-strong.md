@@ -6,7 +6,8 @@ card: "Export from Strong, import into Kedge, and keep every set you've logged."
 question: How do I export my Strong workouts to another app?
 crumb: Switch from Strong
 date: 2026-12-28
-researched: 2026-12-28
+updated: 2026-12-31
+researched: 2026-12-31
 checked: 2026-12-31
 status: live
 related: /compare/kedge-vs-strong/, switch-from-hevy, /tools/one-rep-max/, progressive-overload, switch-workout-apps
@@ -26,7 +27,7 @@ You can move your whole Strong history to Kedge in about five minutes: export it
 
 You get a spreadsheet-style CSV file. Save it to the Files app or iCloud Drive so you can find it from Kedge. Keep one untouched copy; Strong says its export can't be imported back into Strong.
 
-**Check your units before you import.** When the file doesn't say whether your weights are in pounds or kilograms, Kedge reads them in the unit you've set in Kedge. To be safe, set Kedge to the same unit you used in Strong first. The same file is also the one [Hevy imports](https://help.hevyapp.com/hc/en-us/articles/38001424401943-How-to-Import-Strong-App-CSV-Files-and-Export-Your-Data-in-Hevy), if you're weighing both apps.
+**Check your units before you import.** When the file doesn't say whether your weights are in pounds or kilograms, Kedge reads them in the unit you've set in Kedge. To be safe, set Kedge to the same unit you used in Strong first. The same file is also the one [Hevy imports](https://help.hevyapp.com/hc/en-us/articles/38001424401943-How-to-Import-Strong-App-CSV-Files-and-Export-Your-Data-in-Hevy), if you're weighing both apps. One catch there: Hevy's help page says the Strong file has to be in English and in kilos.
 
 ## Step 2: Import it into Kedge
 

@@ -6,8 +6,8 @@ author: Hunter Torrance
 crumb: Moment arms
 card: "The one idea that explains most lifting form, without the physics class."
 date: 2026-12-23
-updated: 2026-12-23
-researched: 2026-12-23
+updated: 2026-12-31
+researched: 2026-12-31
 checked: 2026-12-31
 related: /exercises/barbell-back-squat/, progressive-overload, /tools/one-rep-max/, /compare/squat-form-check-apps/, conventional-sumo-or-trap-bar-deadlift, high-bar-vs-low-bar-squat
 sources:
@@ -21,6 +21,8 @@ sources:
   - Larsen et al. (2021), effects of grip width in the one-rep max bench press, Front Sports Act Living | https://pmc.ncbi.nlm.nih.gov/articles/PMC7862765/
 ---
 A moment arm is the sideways distance between a weight and the joint that has to move it. The longer that distance, the harder the weight pulls on the joint, even though the weight hasn't changed. Most good lifting form comes down to one thing: keep the distances you don't need as short as you can.
+
+It also settles one of the oldest arguments in the gym. When a small study stopped lifters' knees from going past their toes, the load on their knees fell by about a fifth, and the load on their hips went up roughly tenfold. The work didn't go away. It moved. The study is in the squat section below.
 
 ## Try it with a grocery bag
 
