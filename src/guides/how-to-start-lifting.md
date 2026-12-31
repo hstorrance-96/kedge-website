@@ -8,7 +8,7 @@ card: "Two workouts a week, how heavy to go, and what the first month feels like
 date: 2026-12-24
 researched: 2026-12-24
 checked: 2026-12-30
-related: progressive-overload, lifting-when-sore, /workouts/3-day-full-body/, full-body-vs-split, /compare/best-strength-training-apps/, strength-training-after-40
+related: progressive-overload, lifting-when-sore, /workouts/3-day-full-body/, full-body-vs-split, /compare/best-strength-training-apps/, strength-training-after-40, /compare/ai-vs-human-personal-trainer/
 sources:
   - American College of Sports Medicine (2026), position stand on resistance training for healthy adults, an overview of 137 systematic reviews, Med Sci Sports Exerc | https://pmc.ncbi.nlm.nih.gov/articles/PMC12965823/
   - Behm et al. (2024), minimalist training, is lower dosage or intensity resistance training effective, a narrative review, Sports Medicine | https://pmc.ncbi.nlm.nih.gov/articles/PMC10933173/
