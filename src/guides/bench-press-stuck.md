@@ -8,7 +8,7 @@ card: "Six things to change, in order. Triceps kickbacks aren't first."
 date: 2026-12-28
 researched: 2026-12-28
 checked: 2026-12-30
-related: /exercises/bench-press/, progressive-overload, deload-week, add-50-pounds-to-your-squat, /tools/one-rep-max/
+related: /exercises/bench-press/, progressive-overload, deload-week, add-50-pounds-to-your-squat, /tools/one-rep-max/, average-bench-press, how-often-should-you-bench-press
 sources:
   - Colquhoun et al. (2018), training three or six times a week in trained men, J Strength Cond Res | https://pubmed.ncbi.nlm.nih.gov/29324578/
   - Pelland et al. (2026), weekly volume and frequency, muscle growth and strength, 67 studies, Sports Medicine | https://pubmed.ncbi.nlm.nih.gov/41343037/

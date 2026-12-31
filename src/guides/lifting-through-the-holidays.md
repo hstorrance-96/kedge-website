@@ -2,7 +2,7 @@
 title: How to lift through the holidays without losing strength
 description: Working out during the holidays? How little lifting it takes to keep your strength, what to cut first, and how to train around travel, parties and closed gyms.
 card: "How little it takes to hold your strength through December."
-related: missed-workout, back-to-lifting-after-a-break, home-gym-strength-training
+related: missed-workout, back-to-lifting-after-a-break, home-gym-strength-training, hotel-gym-workout
 date: 2026-12-02
 updated: 2026-12-23
 researched: 2026-12-23

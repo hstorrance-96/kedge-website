@@ -10,7 +10,7 @@ researched: 2026-12-24
 status: live
 author: Hunter Torrance
 crumb: Barbell back squat
-related: /guides/moment-arms/, /workouts/3-day-full-body/, /tools/one-rep-max/, /features/form-check/, /tools/warm-up-calculator/, /guides/add-50-pounds-to-your-squat/
+related: /guides/moment-arms/, /workouts/3-day-full-body/, /tools/one-rep-max/, /features/form-check/, /tools/warm-up-calculator/, /guides/add-50-pounds-to-your-squat/, /guides/average-squat/, /guides/high-bar-vs-low-bar-squat/
 sources:
   - Glassbrook et al. (2017), a review of the biomechanical differences between the high-bar and low-bar back squat, J Strength Cond Res | https://pubmed.ncbi.nlm.nih.gov/28570490/
   - Fry et al. (2003), effect of knee position on hip and knee torques during the barbell squat, J Strength Cond Res | https://pubmed.ncbi.nlm.nih.gov/14636100/

@@ -10,7 +10,7 @@ researched: 2026-12-28
 checked: 2026-12-30
 status: live
 crumb: Deadlifts and your CNS
-related: /exercises/deadlift/, deload-week, deadlift-on-little-sleep, lifting-when-sore, /exercises/barbell-back-squat/
+related: /exercises/deadlift/, deload-week, deadlift-on-little-sleep, lifting-when-sore, /exercises/barbell-back-squat/, should-you-deadlift, conventional-sumo-or-trap-bar-deadlift, how-often-should-you-deadlift
 sources:
   - Barnes et al. (2019), nervous system and hormone responses to heavy squats and deadlifts, J Strength Cond Res | https://pubmed.ncbi.nlm.nih.gov/28704311/
   - Belcher et al. (2019), time course of recovery after the squat, bench press and deadlift in well-trained men, Appl Physiol Nutr Metab | https://pubmed.ncbi.nlm.nih.gov/30779596/
