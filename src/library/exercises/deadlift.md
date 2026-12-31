@@ -1,6 +1,6 @@
 ---
 title: "How to deadlift"
-seo_title: "How to Deadlift: Setup, Cues and Common Mistakes"
+seo_title: "How to Deadlift Correctly: Proper Form, Step by Step"
 description: "How to deadlift with a flat back, step by step: a five-step setup, the mistakes that cost you pounds, conventional or sumo, and swaps if you can't deadlift."
 card: "The five-step setup, the usual mistakes, and conventional or sumo."
 question: How do you deadlift with good form?
