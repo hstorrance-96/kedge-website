@@ -7,6 +7,7 @@ question: How do I move my workouts out of Alpha Progression?
 crumb: Switch from Alpha Progression
 date: 2026-12-28
 researched: 2026-12-28
+checked: 2026-12-31
 status: live
 related: /compare/kedge-vs-alpha-progression/, switch-workout-apps, switch-from-boostcamp, progressive-overload
 sources:

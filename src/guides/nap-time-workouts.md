@@ -7,7 +7,7 @@ crumb: Nap-time workouts
 card: "Quiet dumbbell workouts you can stop the second the baby wakes up."
 date: 2026-12-24
 researched: 2026-12-24
-checked: 2026-12-24
+checked: 2026-12-31
 related: strength-training-for-new-dads, new-dad-back-pain, /workouts/dumbbell-only/, least-lifting-to-get-stronger, bench-press-for-new-dads
 sources:
   - Nuzzo et al. (2024), minimal dose strategies for increasing muscle strength, an overview, Sports Medicine | https://pubmed.ncbi.nlm.nih.gov/38509414/

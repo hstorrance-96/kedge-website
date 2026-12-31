@@ -7,6 +7,7 @@ question: Can I export my Boostcamp workouts?
 crumb: Switch from Boostcamp
 date: 2026-12-28
 researched: 2026-12-28
+checked: 2026-12-31
 status: live
 related: /compare/kedge-vs-boostcamp/, switch-workout-apps, switch-from-alpha-progression, /tools/one-rep-max/
 sources:

@@ -8,7 +8,7 @@ card: "Short nights, short sessions. How to keep getting stronger with a baby."
 date: 2026-12-09
 updated: 2026-12-24
 researched: 2026-12-24
-checked: 2026-12-24
+checked: 2026-12-31
 related: deadlift-on-little-sleep, new-dad-back-pain, nap-time-workouts, /compare/workout-apps-for-busy-dads/, least-lifting-to-get-stronger, bench-press-for-new-dads
 sources:
   - Tian et al. (2020), partnering and parenting transitions in Australian men and women and changes in physical activity, Int J Behav Nutr Phys Act | https://pmc.ncbi.nlm.nih.gov/articles/PMC7346521/
