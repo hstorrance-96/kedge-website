@@ -7,7 +7,7 @@ crumb: Hyrox pacing
 card: "How much the pros slow down, what fading costs you, and where to save energy."
 date: 2026-12-24
 researched: 2026-12-24
-checked: 2026-12-24
+checked: 2026-12-30
 related: /tools/hyrox-planner/, lifting-after-cardio, strength-training-for-new-dads, injury-rates-by-sport
 sources:
   - Gutiérrez-Hellín et al. (2026), running pace of 24 pro men in an official race, Int J Sports Physiol Perform | https://doi.org/10.1123/ijspp.2026-0098
@@ -100,7 +100,7 @@ These are standard deviations from the [same seven-season study](https://pmc.ncb
 
 ## Why does the end hurt so much?
 
-Among the top 100 pro women, [run 8 was the slowest run in every season](https://www.mdpi.com/2076-3417/17/1/16). It comes right after the lunges. Slowing there isn't only a pro thing. In [61,541 race records](https://journals.sagepub.com/doi/10.1177/17479541261500529) from 2021 to 2023, run 8 also showed the clearest slowing. It was hard to predict too. Even after counting how each race had gone up to that point, most last runs were still spread across 33 to 67 seconds.
+Among the top 100 pro women, [run 8 was the slowest run in every season](https://www.mdpi.com/2076-3417/17/1/16). It comes right after the lunges. Slowing there isn't only a pro thing. In [61,541 race records](https://journals.sagepub.com/doi/10.1177/17479541261500529) from 2021 to 2023, run 8 also showed the clearest slowing. It was hard to predict too. Even after counting how each race had gone up to that point, the middle 80% of last runs still spanned about a minute: 67 seconds in the main set of records, 33 in a second set.
 
 Then come wall balls, where the recreational racers hit their [highest heart rate, lactate and effort](https://pmc.ncbi.nlm.nih.gov/articles/PMC11994925/) of the race.
 

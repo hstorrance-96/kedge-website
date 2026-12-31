@@ -6,7 +6,7 @@ related: missed-workout, back-to-lifting-after-a-break, home-gym-strength-traini
 date: 2026-12-02
 updated: 2026-12-23
 researched: 2026-12-23
-checked: 2026-12-23
+checked: 2026-12-30
 sources:
   - Spiering et al. (2021), the minimal dose of exercise needed to maintain strength and endurance, J Strength Cond Res | https://pubmed.ncbi.nlm.nih.gov/33629972/
   - Halonen et al. (2024), does taking a break matter, continuous vs periodic resistance training, Scandinavian Journal of Medicine & Science in Sports | https://pubmed.ncbi.nlm.nih.gov/39364857/

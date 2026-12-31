@@ -5,7 +5,7 @@ card: "What two sessions a week can build, and how to set them up."
 date: 2026-12-14
 updated: 2026-12-23
 researched: 2026-12-23
-checked: 2026-12-23
+checked: 2026-12-30
 related: /tools/workout-generator/, progressive-overload, missed-workout, home-gym-strength-training, least-lifting-to-get-stronger, full-body-vs-split
 sources:
   - Schoenfeld et al. (2016), effects of resistance training frequency on measures of muscle hypertrophy, a systematic review and meta-analysis, Sports Medicine | https://pubmed.ncbi.nlm.nih.gov/27102172/

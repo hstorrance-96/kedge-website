@@ -5,7 +5,7 @@ card: "Main lift, one pair, done. How to get stronger in half an hour."
 date: 2026-12-06
 updated: 2026-12-23
 researched: 2026-12-23
-checked: 2026-12-23
+checked: 2026-12-30
 related: progressive-overload, missed-workout, home-gym-strength-training, least-lifting-to-get-stronger
 sources:
   - Iversen et al. (2021), No time to lift? Designing time-efficient training programs for strength and hypertrophy, a narrative review, Sports Medicine | https://pmc.ncbi.nlm.nih.gov/articles/PMC8449772/

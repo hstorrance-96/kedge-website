@@ -7,7 +7,7 @@ crumb: Full body or split
 card: "They work about the same. Pick by the days you'll actually show up."
 date: 2026-12-23
 researched: 2026-12-23
-checked: 2026-12-23
+checked: 2026-12-30
 related: /tools/workout-generator/, /tools/workout-analyzer/, /workouts/3-day-full-body/, /workouts/4-day-upper-lower/, lifting-twice-a-week
 sources:
   - Ramos-Campo et al. (2024), split versus full-body training for strength and muscle growth, a systematic review with meta-analysis, J Strength Cond Res | https://pubmed.ncbi.nlm.nih.gov/38595233/
