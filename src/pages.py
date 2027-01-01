@@ -362,7 +362,7 @@ def build(shell, root, fill, support_extra):
         desc = {"privacy": "How Kedge collects, uses and protects your data. Your data is never sold.",
                 "terms": "The terms for using Kedge, the strength training coach for iPhone and Apple Watch.",
                 "health-data": "How Kedge handles consumer health data under Washington's My Health My Data Act and similar laws.",
-                "community-rules": "The rules for posting and commenting on Kedge's follow feed.",
+                "community-rules": "The rules for posts, comments, photos and messages on Kedge, and how they're applied.",
                 "support": "Get help with Kedge: email, phone and mail. We answer within 1–2 business days.",
                 "press": "Kedge press kit: key facts, the founder, logos and the press contact for the strength coach for iPhone and Apple Watch.",
                 "giveaway": "Official rules for Kedge's free-year giveaway on Instagram and TikTok: US residents 18+, ends December 31, 2026. No purchase necessary.",

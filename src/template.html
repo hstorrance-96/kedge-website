@@ -804,6 +804,7 @@ h1, h2, h3 { line-height: 1.02; }
       <a href="/privacy/">Privacy Policy</a>
       <a href="/health-data/">Consumer Health Data</a>
       <a href="/terms/">Terms of Service</a>
+      <a href="/community-rules/">Community Rules</a>
       <a href="/about/">Founder</a>
       <a href="/support/">Support</a>
       <a href="/guides/">Guides</a>
@@ -866,7 +867,7 @@ if (UMAMI_ID && !/\/(preview|new)\//.test(location.pathname)) {
 }
 
 // The legal pages used to live at kedge.fit/#privacy and so on. Old links (the app, emails) still work.
-var views = ["privacy", "terms", "health-data", "support"];
+var views = ["privacy", "terms", "health-data", "community-rules", "support"];
 function route() {
   var h = (location.hash || "").replace("#", "");
   if (views.indexOf(h) !== -1) location.replace("/" + h + "/");

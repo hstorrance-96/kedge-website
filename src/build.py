@@ -25,7 +25,8 @@ REPL = [
 
 SUPPORT_BTN = '\n\n**Phone:** (313) 546-0718\n'
 
-DOCS = [("privacy", "privacy.md"), ("terms", "terms.md"), ("health-data", "health-data.md"), ("support", "support.md")]
+DOCS = [("privacy", "privacy.md"), ("terms", "terms.md"), ("health-data", "health-data.md"),
+        ("community-rules", "community-rules.md"), ("support", "support.md")]
 
 
 def fill(text):
