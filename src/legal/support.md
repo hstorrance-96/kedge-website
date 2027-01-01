@@ -22,7 +22,7 @@
 
 **Is this medical advice?** No. The coach gives general fitness and nutrition guidance. Check with your doctor before starting, especially if you have a health condition, an injury, or are pregnant.
 
-**Something hurts during a workout.** Stop the set and tap Painful on the set screen. The coach will change today's plan and suggest rehab work. For sharp pain, chest pain, dizziness or fainting, stop and get medical help.
+**Something hurts during a workout.** Stop the set and tap "Something hurt?" on the set screen. The coach will change today's plan and suggest rehab work. For sharp pain, chest pain, dizziness or fainting, stop and get medical help.
 
 **The coach got something wrong.** Tell it in chat, or long-press the reply and choose Report. Reports go straight to us and help improve the coaching.
 
