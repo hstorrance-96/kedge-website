@@ -8,7 +8,7 @@
 
 **How much does it cost?** $19.99 a month or $149.99 a year (US prices), after a 7-day free trial. One plan, everything included.
 
-**How do I cancel?** Subscriptions are managed by Apple. On your iPhone, go to Settings › [your name] › Subscriptions › Kedge › Cancel Subscription. Cancel at least 24 hours before renewal to avoid the next charge. Deleting the app or your account doesn't cancel the subscription.
+**How do I cancel?** Subscriptions are managed by Apple. On your iPhone, go to Settings › your name at the top › Subscriptions › Kedge › Cancel Subscription. Cancel at least 24 hours before renewal to avoid the next charge. Deleting the app or your account doesn't cancel the subscription.
 
 **Can I get a refund?** Apple handles all refunds. Request one at reportaproblem.apple.com.
 
