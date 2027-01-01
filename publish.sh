@@ -26,8 +26,12 @@ git checkout -q follow-feed
 git pull -q --rebase origin follow-feed
 if ! "${GIT[@]}" merge -q --no-edit main; then
   # sitemap.xml is rebuilt below anyway, so a clash there alone is not a real conflict (Dec 18).
-  if [ "$(git diff --name-only --diff-filter=U)" = "sitemap.xml" ]; then
-    git checkout -q --ours sitemap.xml && git add sitemap.xml && "${GIT[@]}" commit -q --no-edit
+  # sitemap.xml and the pages built from src/legal are rebuilt below anyway, so a clash in those alone is not a real
+  # conflict (Dec 18; legal pages added Jan 1, 2027, when every Privacy Policy change stopped this script here).
+  built='^(sitemap\.xml|((es|fr|pt|ja)/)?(privacy|terms|health-data|support|about|press|giveaway)/index\.html)$'
+  clashes="$(git diff --name-only --diff-filter=U)"
+  if [ -n "$clashes" ] && ! echo "$clashes" | grep -Evq "$built"; then
+    echo "$clashes" | xargs git checkout -q --ours -- && echo "$clashes" | xargs git add -- && "${GIT[@]}" commit -q --no-edit
   else
     echo "merge conflict on follow-feed: fix by hand"; exit 1
   fi
