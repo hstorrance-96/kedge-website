@@ -6,7 +6,7 @@ checked: 2026-12-18
 updated: 2026-12-18
 status: live
 related: /guides/switch-workout-apps/, /compare/kedge-vs-stndrd/, /compare/best-strength-training-apps/, /guides/how-to-stay-consistent-lifting/
-cta_title: Get a plan that's only yours.
+cta_title: Get a plan that's only yours. Your first week is on us.
 sources:
   - Ladder on the US App Store (prices, features), checked Dec 18, 2026 | https://apps.apple.com/us/app/-/id1502936453
   - Ladder help center (Coach Chat is part of Elite) | https://www.joinladder.com/help-center/community-chat
@@ -49,4 +49,4 @@ Ladder doesn't list a way to export your workouts. You don't need one: in Kedge'
 
 If training alongside a group is what keeps you going and your schedule is steady, Ladder's teams are great. If your weeks are unpredictable, Kedge is the one that keeps up.
 
-Kedge launches on the App Store in January 2027. Leave your email by December 31 and you're entered to win a free year. Everyone who enters gets the $99.99 founder price link.
+Kedge is on the App Store. Coach Pro starts with a 7-day free trial.

@@ -1,6 +1,6 @@
 # Consumer Health Data Privacy Policy
 
-Effective date: December 15, 2026
+Effective date: January 1, 2027
 
 This policy is for people in Washington, Nevada, Connecticut and other states with consumer health data laws, including Washington's My Health My Data Act. It applies to everyone who uses Kedge, wherever they live, and supplements our main [Privacy Policy](#privacy). If the two conflict on consumer health data, this policy wins.
 
@@ -11,7 +11,7 @@ This policy is for people in Washington, Nevada, Connecticut and other states wi
 - **Health screening answers:** age, pregnancy or recent birth, and conditions you tell us about (for example heart conditions, high blood pressure, diabetes, asthma, joint or back problems, recent surgery or injury, medication for a chronic condition, or an eating disorder).
 - **Injuries and symptoms:** pain, soreness and injuries you report in check-ins, the pain check or chat.
 - **Body measurements:** height, weight and body-weight trends.
-- **Biometric and wearable data you connect:** heart rate, heart-rate variability, sleep, recovery and readiness scores, and activity from Apple Health, Apple Watch or Oura (WHOOP and other wearables only through Apple Health), plus breathing rate, wrist temperature, body fat and VO2 max from Apple Health. We use these to suggest lighter days and to set calorie and protein targets; they are never sold or used for ads.
+- **Biometric and wearable data you connect:** heart rate, heart-rate variability, sleep, recovery and readiness scores, and activity from Apple Health or Apple Watch (Oura, WHOOP and other wearables only through Apple Health), plus breathing rate, wrist temperature, body fat and VO2 max from Apple Health. We use these to suggest lighter days and to set calorie and protein targets; they are never sold or used for ads.
 - **Exercise and nutrition data:** workouts, effort ratings, energy check-ins, meals, food photos and calorie and macro estimates, to the extent they reveal information about your health.
 - **Health details in posts and messages:** anything about your health you choose to write or show in posts, comments, photos, videos or messages to other members. Other members you share with can see it, and posts, comments, message requests and group-chat messages are checked automatically by Anthropic before they are shown or delivered.
 - **Form-review media:** video frames of you lifting, and body-position (pose) data extracted from them on your phone, plus the scores and fixes from your reviews, which the coach uses to adjust your weights.
@@ -23,7 +23,7 @@ We don't collect precise location, genetic data or biometric identifiers used to
 ## Where it comes from
 
 - Directly from you, in the app.
-- From services you choose to connect: Apple Health, Apple Watch and Oura.
+- From services you choose to connect: Apple Health and Apple Watch.
 - Created by the app from your data, such as readiness scores, form-review findings and the coach's notes about you.
 
 ## Why we collect and use it
@@ -33,7 +33,8 @@ Only to provide the coaching you ask for:
 - building and adjusting your training and nutrition plan;
 - keeping you safe, such as avoiding exercises that conflict with an injury or condition, and suggesting you see a doctor when something sounds serious;
 - reviewing your form when you film a set;
-- running and securing your account, and providing support you request.
+- running and securing your account, and providing support you request;
+- only if you turn on "Help improve the coach" (a separate consent, off unless you turn it on): reviewing your coach chats from while it's on, with your name, username and contact details taken out, to improve the coaching. We keep nothing from that review except changes to the coach's rules and made-up test messages in our own words.
 
 We don't use consumer health data for advertising or marketing, and we don't use it for any purpose you haven't consented to.
 
@@ -41,7 +42,7 @@ We don't use consumer health data for advertising or marketing, and we don't use
 
 We share consumer health data only with your consent, and only with:
 
-- **Anthropic, PBC**, which provides the Claude AI model that powers the coach. It processes your data only to generate the coach's replies and to check what you share with other members, and doesn't train its models on it.
+- **Anthropic, PBC**, which provides the Claude AI model that powers the coach. It processes your data only to generate the coach's replies, to check what you share with other members, and, if you turned on "Help improve the coach", to help us review your chats with your name and contact details taken out. It doesn't train its models on it.
 - **Service providers (processors)** that run the app for us under contracts limiting them to that purpose: cloud hosting and database (Supabase), subscription management (RevenueCat), crash reporting (Sentry), and Cartesia, which turns the coach's words into speech if you choose the Samantha or Albert voice (those words can mention an injury or pain; nothing else about you is sent, and nothing at all if AI sharing is off).
 - **Authorities**, if the law requires it, or to protect someone's life or safety.
 
@@ -52,6 +53,7 @@ We have no affiliates that receive consumer health data. **We do not sell consum
 We ask for your consent in the app before collecting consumer health data and before sharing it with Anthropic. You can withdraw consent at any time:
 
 - turn off AI sharing in **Account › Settings › Privacy and AI** to stop sharing with Anthropic;
+- turn off Help improve the coach on the same page to stop chat reviews;
 - disconnect any wearable in **Account › Settings › Connections and backup**;
 - or delete your account.
 

@@ -9,6 +9,6 @@
   document.addEventListener("click", function (e) {
     var a = e.target.closest && e.target.closest("a[data-cta]");
     if (!a) return;
-    window.kedgeCount(a.getAttribute("data-dest") === "app-store" ? "app-cta-click" : "waitlist-cta-click", { placement: a.getAttribute("data-cta") });
+    window.kedgeCount(a.getAttribute("data-dest") === "app-store" ? "app-store-tap" : "waitlist-cta-click", { placement: a.getAttribute("data-cta") });
   });
 })();

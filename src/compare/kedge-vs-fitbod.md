@@ -6,7 +6,7 @@ checked: 2026-12-30
 updated: 2026-12-30
 status: live
 related: /guides/switch-from-fitbod/, /compare/workout-apps-that-adjust/, /compare/kedge-vs-stndrd/, /features/adaptive-workouts/
-cta_title: Train the week you actually have.
+cta_title: Train the week you actually have. Your first week is on us.
 sources:
   - Fitbod on the US App Store (prices, features), checked Dec 18, 2026 | https://apps.apple.com/us/app/fitbod-gym-fitness-planner/id1041517543
   - MyFitnessPal on the US App Store (Premium prices, AI coach), checked Dec 18, 2026 | https://apps.apple.com/us/app/myfitnesspal-calorie-counter/id341232718
@@ -61,4 +61,4 @@ Fitbod exports your workouts as a CSV file, and Kedge can read it and start your
 
 If you're on Android today, or you only want a workout list and track nothing else, Fitbod does that well. If you're on iPhone and your weeks rarely go to plan, Kedge is built for you.
 
-Kedge launches on the App Store in January 2027. Leave your email by December 31 and you're entered to win a free year. Everyone who enters gets the $99.99 founder price link.
+Kedge is on the App Store. Coach Pro starts with a 7-day free trial.

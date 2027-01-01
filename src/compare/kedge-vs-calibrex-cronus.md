@@ -6,7 +6,7 @@ checked: 2026-12-30
 updated: 2026-12-30
 status: live
 related: /compare/squat-form-check-apps/, /features/form-check/, /guides/moment-arms/
-cta_title: Nothing to wear.
+cta_title: Nothing to wear. Your first week is on us.
 sources:
   - Calibrex Cronus product page (prices, shipping, battery, Android), checked Dec 30, 2026 | https://calibrex.com/products/calibrex
   - Calibrex membership page (coach, plan, chat), checked Dec 30, 2026 | https://calibrex.com/pages/membership
@@ -19,9 +19,9 @@ Cronus is a sensor you clip to your wrist, your clothes or the bar. It counts yo
 
 | | Kedge | Calibrex Cronus |
 |---|---|---|
-| Device to buy | None<small>Apple Watch optional</small> | $249 sensor<small>pre-order price through Dec 31, then $299</small> |
+| Device to buy | None<small>Apple Watch optional</small> | $299 sensor<small>$249 on pre-order through Dec 31, 2026</small> |
 | Membership | $149.99/yr ($12.50/mo)<small>or $19.99 month to month</small> | $199/yr<small>or $25 month to month</small> |
-| First year, paid yearly | $149.99 | $448<small>$498 from Jan 1</small> |
+| First year, paid yearly | $149.99 | $498 |
 | Builds and adjusts your program | <span class="y" role="img" aria-label="Yes">✓</span> | <span class="y" role="img" aria-label="Yes">✓</span><small>With membership</small> |
 | Coach you can message | <span class="y" role="img" aria-label="Yes">✓</span> | <span class="y" role="img" aria-label="Yes">✓</span><small>With membership</small> |
 | Form check on your video | <span class="y" role="img" aria-label="Yes">✓</span> | Not listed |
@@ -35,9 +35,9 @@ Cronus is a sensor you clip to your wrist, your clothes or the bar. It counts yo
 
 | | Kedge | Calibrex Cronus |
 |---|---|---|
-| Device | $0 | $249 |
+| Device | $0 | $299 |
 | Yearly membership | $149.99 | $199 |
-| **First year** | **$149.99** | **$448** |
+| **First year** | **$149.99** | **$498** |
 | **Second year** | **$149.99** | **$199** |
 
 ## What your phone can see
@@ -62,4 +62,4 @@ Cronus is a sensor you clip to your wrist, your clothes or the bar. It counts yo
 
 Yes, if you want every rep counted without filming, and a voice correcting you in the middle of a set. Kedge reviews a set after you finish it, and only the sets you film. Cronus also works with Android today. If you'd rather not buy, charge and carry another device, and you want food and form video in the same app, Kedge is built for you.
 
-Kedge launches on the App Store in January 2027. Leave your email by December 31 and you're entered to win a free year. Everyone who enters gets the $99.99 founder price link.
+Kedge is on the App Store. Coach Pro starts with a 7-day free trial.

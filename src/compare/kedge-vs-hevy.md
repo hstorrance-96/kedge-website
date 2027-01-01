@@ -6,7 +6,7 @@ checked: 2026-12-30
 updated: 2026-12-30
 status: live
 related: /guides/switch-from-hevy/, /compare/kedge-vs-strong/, /guides/progressive-overload/, /compare/kedge-vs-boostcamp/
-cta_title: Stop planning your own workouts.
+cta_title: Stop planning your own workouts. Your first week is on us.
 sources:
   - Hevy on the US App Store (prices, features), checked Dec 18, 2026 | https://apps.apple.com/us/app/hevy-gym-log-workout-tracker/id1458862350
   - Hevy on Google Play | https://play.google.com/store/apps/details?id=com.hevy
@@ -48,4 +48,4 @@ If you already write your own program and just want the best place to record it,
 
 You don't have to start from zero. Export your workouts from Hevy as a CSV file and import them into Kedge, and it can set your starting weights from your last 8 weeks. [Here's how to move your Hevy history to Kedge](/guides/switch-from-hevy/), step by step. Coming from Strong instead? See [Kedge vs Strong](/compare/kedge-vs-strong/).
 
-Kedge launches on the App Store in January 2027. Leave your email by December 31 and you're entered to win a free year. Everyone who enters gets the $99.99 founder price link.
+Kedge is on the App Store. Coach Pro starts with a 7-day free trial.

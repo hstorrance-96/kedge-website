@@ -117,8 +117,7 @@ LIBRARY_CSS = """<style>
 .doc .hub-more a { margin-right: 14px; }
 </style>"""
 
-# The one button on every inner page: where it goes, what it says and the price line under it. On launch day change
-# src/cta.json (destination "app-store", the App Store link, the new label and price line) and rebuild.
+# The one button on every inner page: where it goes, what it says and the price line under it, from src/cta.json.
 CTA = json.loads((pathlib.Path(__file__).parent / "cta.json").read_text())
 
 # Library pages: src/library/<section>/<slug>.md -> /<section>/<slug>/. "status: draft" pages aren't built at all,
@@ -188,7 +187,7 @@ def page(shell, title, desc, path, body, ld=None, kind="website", css=""):
     rest = re.sub(r'<a class="join" [^>]*>[^<]*</a>', lambda m: (
         f'<a class="join" href="{html.escape(CTA["href"], quote=True)}" data-cta="header" data-dest="{CTA["destination"]}">'
         f'{html.escape(CTA["header_label"])}</a>'), rest, count=1)
-    return head + '<script defer src="/count.js?v=1"></script>\n</head>' + rest
+    return head + '<script defer src="/count.js?v=2"></script>\n</head>' + rest
 
 
 def cta_button(placement):
@@ -378,13 +377,13 @@ def build(shell, root, fill, support_extra):
         urls.append((f"{SITE}/{slug}/", None))
 
     # Founder price page (Hunter, Dec 18): src/founder-price.md -> /founder-price/. The offer ends January 19, 2027.
-    # On launch day, change the button to the App Store offer link and reword the steps. Delete the .md after the offer.
+    # The button is the App Store offer link. Delete the .md (and founder-price/) on January 20.
     src = root / "founder-price.md"
     if src.exists():
         body = ('    <a class="back" href="/">← Back to Kedge</a>\n'
                 + markdown.markdown(src.read_text(), extensions=["tables"]).replace("<p>", '<p class="lede">', 1)
-                + '<section class="cta-big"><h2>Be there on day one.</h2><p>Leave your email on our home page and we\'ll send you the $99.99 link '
-                  'when Kedge launches.</p><a class="btn" href="/#enter">Get the $99.99 link</a><p class="small">7-day free trial, '
+                + '<section class="cta-big"><h2>Lock in your first year.</h2><p>Tap the button on your iPhone. The App Store opens with '
+                  'the $99.99 offer filled in.</p><a class="btn" data-cta="founder" data-dest="app-store" href="' + html.escape(CTA["founder_href"], quote=True) + '">Get the founder price</a><p class="small">7-day free trial, '
                   'then $99.99 for your first year of Coach Pro, then $149.99 a year until you cancel. Sign up by January 19, 2027. '
                   'US price.</p></section>')
         out = page(shell, "Founder price: your first year for $99.99 | Kedge",
@@ -477,7 +476,7 @@ def build(shell, root, fill, support_extra):
         trail, trail_ld = crumbs([("Kedge", "/"), ("Compare apps", "/compare/"), (meta["crumb"] if meta.get("roundup") else f"Kedge vs {rival}", path)])
         body = (f'{trail}<h1>{html.escape(meta["title"])}</h1>\n'
                 f'<p class="meta">{_byline(meta)}</p>\n{body_html}\n'
-                f'<section class="cta-big"><h2>{html.escape(meta.get("cta_title", "Win a free year of Kedge."))}</h2>'
+                f'<section class="cta-big"><h2>{html.escape(meta.get("cta_title", "Your first week is free."))}</h2>'
                 f'{markdown.markdown(paras[-1])}{cta_button("compare-end")}'
                 f'<p class="small">{html.escape(CTA["fine_print"])}</p></section>\n'
                 f'{_related(path, meta, all_guides, lib, more=("/compare/", "All comparisons"))}\n'

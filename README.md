@@ -35,8 +35,8 @@ file's name is the address: `src/library/exercises/bench-press.md` becomes `kedg
 
 To take a page down, set it back to `draft` and publish. Calculator tests: `node --test src/tests/*.test.js`.
 
-## The button on every page (change this on launch day)
+## The button on every page
 
-`src/cta.json` holds the button on guides, comparisons and library pages: where it goes, its words and the price line.
-At launch, set `destination` to `app-store`, `href` to the App Store link, and the new `label` and `fine_print`. The home
-page (`src/template.html`), the founder page and the launch wording in the feature page are changed by hand.
+`src/cta.json` holds the button on guides, comparisons and library pages: where it goes, its words, the shorter words in
+the header, the price line and the founder price link. The home page (`src/template.html`) has its own App Store buttons.
+After January 19, delete `src/founder-price.md` and `founder-price/`; the home page's founder lines take themselves down.

@@ -1,5 +1,7 @@
 # Kedge Free-Year Giveaway: Official Rules
 
+**This giveaway is closed.** Entries ended December 31, 2026 at 11:59 PM Eastern Time. The rules stay here for reference.
+
 **NO PURCHASE NECESSARY TO ENTER OR WIN. A PURCHASE DOES NOT IMPROVE YOUR CHANCES OF WINNING. VOID WHERE PROHIBITED.**
 
 This giveaway is in no way sponsored, endorsed or administered by, or associated with, Instagram, Meta or TikTok. By entering, you give Instagram, Meta and TikTok a complete release from any liability connected with this giveaway.

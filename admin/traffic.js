@@ -11,7 +11,7 @@
   const host = (id) => document.getElementById(id);
   const RANGES = [[1, "Today"], [7, "7 days"], [30, "30 days"], [90, "90 days"]];
   const EVENT = { "waitlist-signup": "Home page sign-ups", "beta-signup": "Beta sign-ups", "ambassador-apply": "Ambassador applications",
-    "waitlist-unconfirmed": "Sign-ups our server didn't confirm", "waitlist-cta-click": "Taps on a waitlist button", "app-cta-click": "Taps on an App Store button",
+    "waitlist-unconfirmed": "Sign-ups our server didn't confirm", "waitlist-cta-click": "Taps on a waitlist button", "app-store-tap": "Taps on an App Store button",
     "tool-started": "Calculator started", "tool-completed": "Calculator result shown" };
   const time = (s) => (!s ? "–" : s < 60 ? s + " sec" : Math.floor(s / 60) + " min " + String(s % 60).padStart(2, "0") + " sec");
   const num = (n) => Number(n || 0).toLocaleString("en-US");

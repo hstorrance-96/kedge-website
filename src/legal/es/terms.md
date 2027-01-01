@@ -47,7 +47,7 @@ No hagas mal uso de la app: nada de actividades ilegales, nada de intentar vulne
 
 ## 9. Servicios de terceros
 
-Las conexiones con Apple Health, Apple Watch y Oura (y con dispositivos como WHOOP o Garmin que comparten datos a través de Apple Health) se rigen por los términos propios de esas empresas. No somos responsables de sus servicios ni de sus datos.
+Las conexiones con Apple Health y Apple Watch (y con dispositivos como Oura, WHOOP o Garmin que comparten datos a través de Apple Health) se rigen por los términos propios de esas empresas. No somos responsables de sus servicios ni de sus datos.
 
 ## 10. Cambios y disponibilidad
 

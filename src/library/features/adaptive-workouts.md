@@ -54,6 +54,6 @@ Say the plan is 225 for 5 on the bench and you get 2. Kedge lowers the next set 
 
 ## What does it cost?
 
-Coach Pro is $19.99 a month or $149.99 a year, and both start with a 7-day free trial. Kedge launches on the App Store on January 1, 2027. If you're weighing other apps, see [how Kedge compares](/compare/).
+Coach Pro is $19.99 a month or $149.99 a year, and both start with a 7-day free trial. Kedge is on the App Store. If you're weighing other apps, see [how Kedge compares](/compare/).
 
-Kedge's coaching rules are reviewed by a certified personal trainer (NASM-CPT). Leave your email on our home page and we'll tell you when it launches.
+Kedge's coaching rules are reviewed by a certified personal trainer (NASM-CPT). Try a week of it free.

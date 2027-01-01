@@ -1,6 +1,6 @@
 # Terms of Service
 
-Effective date: December 15, 2026
+Effective date: January 1, 2027
 
 These terms are an agreement between you and Kedge Fit LLC ("we", "us") for using the Kedge app. By creating an account or using the app, you agree to them. **Section 13 has a binding arbitration agreement and class action waiver.** Please read it.
 
@@ -35,7 +35,7 @@ You agree to give accurate answers in the health check and to tell the coach abo
 
 ## 7. Your content
 
-You keep ownership of what you put in the app (videos, photos, messages, logs). You give us a limited license to store, process and transmit it, including to our AI provider, only to run and improve the app for you as described in the Privacy Policy. Only film yourself, or people who have agreed to be filmed, and follow your gym's rules about filming.
+You keep ownership of what you put in the app (videos, photos, messages, logs). You give us a limited license to store, process and transmit it, including to our AI provider, only to run and improve the app for you as described in the Privacy Policy. What you choose to post or send to other members (posts, comments, your profile, messages, group and leaderboard entries) is shown to them as the app's sharing settings and the Privacy Policy describe, and a post or profile you share as a link can be seen by whoever has the link. Only film yourself, or people who have agreed to be filmed, and follow your gym's rules about filming.
 
 When you post, the people who can see your post (your approved followers, or anyone on Kedge if you turn follower approval off) can view it and comment on it. You give us a limited license to show it to them for as long as it stays posted. You can delete a post or comment at any time.
 
@@ -49,7 +49,7 @@ Don't misuse the app: no illegal activity, no attempts to break, reverse-enginee
 
 ## 9. Third-party services
 
-Connections to Apple Health, Apple Watch and Oura (and wearables such as WHOOP or Garmin that share data through Apple Health) are governed by those companies' own terms. We're not responsible for their services or data.
+Connections to Apple Health and Apple Watch (and wearables such as Oura, WHOOP or Garmin that share data through Apple Health) are governed by those companies' own terms. We're not responsible for their services or data.
 
 ## 10. Changes and availability
 

@@ -6,7 +6,7 @@ checked: 2026-12-30
 updated: 2026-12-18
 status: live
 related: /guides/switch-workout-apps/, /compare/kedge-vs-caliber/, /compare/workout-apps-for-busy-dads/, /guides/how-to-stay-consistent-lifting/, /compare/ai-vs-human-personal-trainer/
-cta_title: Strength coaching without the $179 bill.
+cta_title: Strength coaching without the $179 bill. Your first week is on us.
 sources:
   - Future's announcement of Future Health Coach, Nov 30, 2026 (what changed, prices, what's included) | https://www.future.co/blog/future-pro-fitness-app-becomes-future-health-coach
   - Future's plans and prices on future.co, checked Dec 18, 2026 | https://www.future.co/
@@ -51,4 +51,4 @@ Future doesn't list a way to export your workouts. You don't need one: in Kedge'
 
 Yes, if you want a real person holding you accountable, or you want blood work and body scans built into your plan, and the price is easy for you. Kedge doesn't do lab tests and doesn't replace a person. If what you need is a lifting plan that keeps up with your real week, Kedge gives you that for far less.
 
-Kedge launches on the App Store in January 2027. Leave your email by December 31 and you're entered to win a free year. Everyone who enters gets the $99.99 founder price link.
+Kedge is on the App Store. Coach Pro starts with a 7-day free trial.

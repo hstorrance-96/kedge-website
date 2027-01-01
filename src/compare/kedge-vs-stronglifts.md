@@ -7,7 +7,7 @@ updated: 2026-12-28
 status: live
 competitor: StrongLifts
 related: /guides/switch-from-stronglifts/, /compare/kedge-vs-strong/, /guides/progressive-overload/, /guides/switch-workout-apps/
-cta_title: Keep the barbell basics. Lose the rigid schedule.
+cta_title: Keep the barbell basics. Lose the rigid schedule. Your first week is on us.
 sources:
   - StrongLifts on the US App Store (prices, 5x5 program, automatic progression, Apple Watch), checked Dec 28, 2026 | https://apps.apple.com/us/app/id488580022
   - StrongLifts support, how to export your workouts, checked Dec 28, 2026 | https://support.stronglifts.com/article/131-export
@@ -48,4 +48,4 @@ StrongLifts exports your workouts as a CSV file from **Settings › Export Data*
 
 If you're brand new, want one proven program and nothing else, and like paying less, StrongLifts is a great start. If your weeks are messy, or you've outgrown linear 5x5 and keep stalling and resetting, Kedge is built for that next step.
 
-Kedge launches on the App Store in January 2027. Leave your email by December 31 and you're entered to win a free year. Everyone who enters gets the $99.99 founder price link.
+Kedge is on the App Store. Coach Pro starts with a 7-day free trial.
