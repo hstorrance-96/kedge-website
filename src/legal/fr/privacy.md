@@ -2,7 +2,7 @@
 
 Ceci est une traduction de la version anglaise, fournie pour votre commodité. En cas de divergence entre les deux versions, la version anglaise prévaut, sauf si la loi de votre lieu de résidence exige qu'il en soit autrement. [Version anglaise](/privacy/)
 
-Date d'entrée en vigueur : 29 décembre 2026
+Date d'entrée en vigueur : 1er janvier 2027
 
 Kedge Fit LLC (« nous ») crée l'application Kedge, un coach de conditionnement physique et de nutrition fondé sur l'IA, destiné aux adultes. La présente politique explique ce que nous recueillons, pourquoi, avec qui nous le communiquons et les choix qui s'offrent à vous.
 

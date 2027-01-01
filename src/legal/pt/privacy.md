@@ -2,7 +2,7 @@
 
 Esta é uma tradução da versão em inglês, fornecida por conveniência. Se as duas divergirem, prevalece a versão em inglês, exceto quando a lei do seu local de residência exigir o contrário. [Versão em inglês](/privacy/)
 
-Data de vigência: 29 de dezembro de 2026
+Data de vigência: 1º de janeiro de 2027
 
 A Kedge Fit LLC ("nós") desenvolve o app Kedge, um coach de condicionamento físico e nutrição com IA para adultos. Esta política explica o que coletamos, por quê, com quem compartilhamos e as escolhas que você tem.
 

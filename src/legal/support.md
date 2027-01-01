@@ -12,7 +12,7 @@
 
 **Can I get a refund?** Apple handles all refunds. Request one at reportaproblem.apple.com.
 
-**Can I pause instead?** Yes: Account › Pause my plan. Your plan, history and notes are saved for when you come back.
+**Can I pause instead?** Yes: Account › Settings › Plan and subscription › Pause my plan. Your plan, history and notes are saved for when you come back.
 
 **I bought on another device and don't see it.** Open the paywall or Account and tap Restore purchases, signed in with the same Apple ID.
 
@@ -32,14 +32,14 @@
 
 **Who sees my data?** Your coach runs on Claude, made by Anthropic. With your permission, the app sends Anthropic what it needs to coach you, and Anthropic doesn't train its models on it. We never sell your data. Full details are in the [Privacy Policy](#privacy) and [Consumer Health Data Privacy Policy](#health-data).
 
-**How do I turn off AI sharing?** Account › AI coaching. The coach pauses until you turn it back on.
+**How do I turn off AI sharing?** Account › Settings › Privacy and AI. The coach chat, meal photo estimates and form reviews pause until you turn it back on.
 
-**How do I export my data?** Account › Export my data. You get a .zip with spreadsheets that open in Excel, Numbers or Google Sheets, a complete copy in JSON, and your form-review stills. One-tap export comes with a subscription; anyone can email info@kedge.fit for a free copy.
+**How do I export my data?** Account › Settings › Your data › Export my data. You get a .zip with spreadsheets that open in Excel, Numbers or Google Sheets, a complete copy in JSON, and your form-review stills. One-tap export comes with a subscription; anyone can email info@kedge.fit for a free copy.
 
-**How do I delete my account?** Account › Delete account. This deletes your data within 30 days. It's free and doesn't require contacting us. Remember to cancel your subscription in Apple settings too.
+**How do I delete my account?** Account › Settings › Your data › Delete my account and data. This deletes your data within 30 days. It's free and doesn't require contacting us. Remember to cancel your subscription in Apple settings too.
 
 ## Devices
 
-**Which devices work?** iPhone, Apple Watch and Apple Health. Oura and WHOOP are coming. Runs and rides you record in apps like Strava or Garmin Connect come in through Apple Health when that app saves workouts to Health.
+**Which devices work?** iPhone, Apple Watch and Apple Health. WHOOP, Garmin and other wearables come in through Apple Health when their app saves to Health, and so do runs and rides you record in apps like Strava.
 
-**My wearable isn't syncing.** Open Account › Devices, turn the connection off and on again, and make sure the device's own app has synced recently.
+**My wearable isn't syncing.** Open Account › Settings › Connections and backup, turn the connection off and on again, and make sure the device's own app has synced recently.
