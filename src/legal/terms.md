@@ -45,7 +45,7 @@ Don't misuse the app: no illegal activity, no attempts to break, reverse-enginee
 
 ## 9. Third-party services
 
-Connections to Apple Health, Apple Watch and Oura (and wearables such as WHOOP or Garmin that share data through Apple Health) are governed by those companies' own terms. We're not responsible for their services or data.
+Connections to Apple Health and Apple Watch (and wearables such as Oura, WHOOP or Garmin that share data through Apple Health) are governed by those companies' own terms. We're not responsible for their services or data.
 
 ## 10. Changes and availability
 

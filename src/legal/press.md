@@ -13,7 +13,7 @@ Kedge is a strength training coach for iPhone and Apple Watch: workout plans, nu
 - **Languages:** English, Spanish, Portuguese (Brazil), French, Japanese and Korean.
 - **Made by:** Kedge Fit LLC, Detroit, Michigan. Self-funded, with no outside investment.
 - **Coaching review:** coaching reviewed by a certified personal trainer (NASM-CPT).
-- **Works with:** Apple Health and Apple Watch. Oura and WHOOP are coming.
+- **Works with:** Apple Health and Apple Watch. Oura, WHOOP, Garmin and other wearables come in through Apple Health.
 
 ## What it does
 
