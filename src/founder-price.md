@@ -21,7 +21,7 @@ Coaching rules are reviewed by a certified personal trainer.
 
 ## How to get it
 
-1. **Tap the button below on your iPhone.** It opens the App Store with the offer filled in.
+1. **Tap the founder price button on your iPhone.** It opens the App Store with the offer filled in.
 2. **Start your trial by January 19, 2027.** You pay nothing for the first 7 days.
 3. **Open Kedge and set up your plan.** Answer a few questions and your program is ready.
 

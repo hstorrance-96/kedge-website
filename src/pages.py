@@ -346,6 +346,15 @@ def _write(root, path, text):
     out.write_text(text)
 
 
+OFFER_CSS = """<style>
+.doc .offer { margin: 24px 0 32px; }
+.doc .offer .btn { display: inline-block; background: var(--blue); color: #fff; font-size: 18px; font-weight: 800; padding: 16px 28px; border-radius: 999px; text-decoration: none; }
+.doc .offer .btn:hover, .doc .offer .btn:focus-visible { background: var(--blue-dark); }
+.doc .offer .small { font-size: 14px; font-weight: 400; line-height: 1.5; margin: 12px 0 0; }
+@media (max-width: 560px) { .doc .offer .btn { display: block; text-align: center; } }
+</style>"""
+
+
 def build(shell, root, fill, support_extra):
     urls = [(f"{SITE}/", None)]
 
@@ -380,15 +389,22 @@ def build(shell, root, fill, support_extra):
     # The button is the App Store offer link. Delete the .md (and founder-price/) on January 20.
     src = root / "founder-price.md"
     if src.exists():
-        body = ('    <a class="back" href="/">← Back to Kedge</a>\n'
-                + markdown.markdown(src.read_text(), extensions=["tables"]).replace("<p>", '<p class="lede">', 1)
+        # The offer button sits under the headline and again after the price table, as well as at the end.
+        def offer(spot):
+            return (f'<div class="offer"><a class="btn" data-cta="founder-{spot}" data-dest="app-store" '
+                    f'href="{html.escape(CTA["founder_href"], quote=True)}">Get the founder price</a>'
+                    '<p class="small">7-day free trial, then $99.99 for your first year, then $149.99 a year until you cancel. '
+                    'US price.</p></div>')
+        text = markdown.markdown(src.read_text(), extensions=["tables"]).replace("<p>", '<p class="lede">', 1)
+        text = text.replace("</h1>", "</h1>" + offer("top"), 1).replace("</table>", "</table>" + offer("table"), 1)
+        body = ('    <a class="back" href="/">← Back to Kedge</a>\n' + text
                 + '<section class="cta-big"><h2>Lock in your first year.</h2><p>Tap the button on your iPhone. The App Store opens with '
                   'the $99.99 offer filled in.</p><a class="btn" data-cta="founder" data-dest="app-store" href="' + html.escape(CTA["founder_href"], quote=True) + '">Get the founder price</a><p class="small">7-day free trial, '
                   'then $99.99 for your first year of Coach Pro, then $149.99 a year until you cancel. Sign up by January 19, 2027. '
                   'US price.</p></section>')
         out = page(shell, "Founder price: your first year for $99.99 | Kedge",
                    "Sign up by January 19, 2027 and your first year of Kedge Coach Pro is $99.99, then $149.99 a year. Open to everyone, after a 7-day free trial.",
-                   "/founder-price/", body, css=GUIDE_CSS + COMPARE_CSS)
+                   "/founder-price/", body, css=GUIDE_CSS + COMPARE_CSS + OFFER_CSS)
         _write(root, "/founder-price/", out)
         urls.append((f"{SITE}/founder-price/", None))
 
