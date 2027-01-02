@@ -8,7 +8,7 @@
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: https:; media-src blob: https://jkaszobhblvpupaayyoy.supabase.co; connect-src 'self' https://jkaszobhblvpupaayyoy.supabase.co https://raw.githubusercontent.com; frame-src 'self'; base-uri 'none'; form-action 'none'">
 <title>Kedge admin</title>
 <link rel="icon" href="/favicon.svg">
-<link rel="stylesheet" href="admin.css?v=20270102a">
+<link rel="stylesheet" href="admin.css?v=20270102b">
 </head>
 <body>
 <header class="top">
@@ -117,8 +117,12 @@
     <h3>AI spend by plan</h3><table id="spend"></table>
     <p id="spend-note" class="muted small"></p>
     <h3>AI cost by member <span class="muted small">(last 31 days)</span></h3>
-    <p class="muted small">Tap a name to see each day. Costs only: never what they wrote, ate or filmed. "Limit used" leaves out bought extras.</p>
-    <div id="member-spend"></div>
+    <p class="muted small">Tap a heading to sort, or a name to see each day. Costs only: never what they wrote, ate or filmed. "Limit used" leaves out bought extras.</p>
+    <div class="ms-tools"><input id="ms-find" type="search" placeholder="Search name or email" aria-label="Search name or email"><select id="ms-plan" aria-label="Plan"></select></div>
+    <p id="ms-msg" class="msg" role="status"></p>
+    <div class="ms-wrap"><table id="ms-table"></table></div>
+    <p id="ms-empty" class="empty" hidden>Nobody to show.</p>
+    <button id="ms-more" class="more" type="button" hidden></button>
   </section>
   </div>
 
@@ -315,7 +319,7 @@
 <script src="giveaway.js?v=20261225a"></script>
 <script src="traffic.js?v=20270102a"></script>
 <script src="agents.js?v=20270102a"></script>
-<script src="member-spend.js?v=20261229a"></script>
+<script src="member-spend.js?v=20270102b"></script>
 <script src="home.js?v=20270102a"></script>
 <script src="school.js?v=20261205t"></script>
 <script src="ambassadors.js?v=20261205t"></script>

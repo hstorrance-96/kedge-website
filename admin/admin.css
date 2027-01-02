@@ -354,13 +354,6 @@ details.amb[open] > summary.ambsum { margin-bottom: 8px; }
 @media (max-width: 720px) { .pages { overflow-x: auto; scrollbar-width: none; } .pages button { flex: none; } #page-posts { margin: 0 -8px; } }
 
 /* AI cost by member (Dec 29) */
-.ms { border-bottom: 1px solid rgba(255,255,255,.1); }
-.ms > summary { cursor: pointer; list-style: none; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 6px 20px; padding: 12px 0; }
-.ms > summary::-webkit-details-marker { display: none; }
-.ms-who, .ms-nums > span { display: flex; flex-direction: column; }
-.ms-who { flex: 1 1 150px; } .ms-nums { flex: 0 1 380px; display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; }
-.ms-nums .bad b { color: #f25f5c; } .ms-nums .warn b { color: #e8b31c; }
-.ms-days { overflow-x: auto; margin: 0 0 14px; } .ms-days td, .ms-days th { white-space: nowrap; }
 
 /* ── Five tabs and the front page (Jan 2027) ───────────────────── */
 .pages button { display: flex; align-items: center; gap: 8px; } .pages svg { width: 20px; height: 20px; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; flex: none; }
@@ -389,3 +382,15 @@ table.mem:not(.v-beta) .c-beta, table.mem:not(.v-news) .c-news { display: none; 
   main { padding-bottom: calc(96px + env(safe-area-inset-bottom)); } .subs { margin: 12px -14px 0; padding: 0 14px; }
   .p-bar { bottom: calc(59px + env(safe-area-inset-bottom)); padding-bottom: 10px; } #page-agents > section:last-child .row button { flex: 1 1 100%; }
 }
+
+/* AI cost by member: a spreadsheet with the headings and names held in place */
+.ms-tools { display: flex; gap: 10px; margin: 10px 0; } .ms-tools input { flex: 1; min-width: 0; } .ms-tools select { flex: none; max-width: 45%; }
+.ms-wrap { overflow: auto; max-height: 72vh; border: 1px solid var(--line); border-radius: 12px; }
+#ms-table { border-collapse: separate; border-spacing: 0; }
+#ms-table > * > tr > th, #ms-table > * > tr > td { white-space: nowrap; padding: 7px 10px; font-size: 13px; border-right: 1px solid var(--line); background: var(--ink); }
+#ms-table > thead th { position: sticky; top: 0; z-index: 2; background: var(--panel2) !important; }
+#ms-table > * > tr > :first-child { position: sticky; left: 0; z-index: 1; max-width: 150px; overflow: hidden; text-overflow: ellipsis; }
+#ms-table > thead > tr > th:first-child { z-index: 3 !important; }
+#ms-table th button, #ms-table td > button { background: none; border: 0; padding: 0; color: inherit; font: inherit; max-width: 100%; overflow: hidden; text-overflow: ellipsis; text-align: inherit; } #ms-table td > button { color: var(--volt-soft); }
+#ms-table .total td { font-weight: 600; background: var(--panel); } #ms-table .zero { color: var(--muted); } #ms-table .bad { color: var(--bad); font-weight: 600; } #ms-table .warn { color: var(--warn); font-weight: 600; }
+#ms-table .day td { background: #10131b; color: var(--muted); } #ms-table .day td:first-child { padding-left: 22px; }
