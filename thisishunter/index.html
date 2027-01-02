@@ -280,7 +280,7 @@ footer { padding: 40px 0 60px; }
 </div></section>
 
 <section class="who" id="hunter"><div class="wrap">
-  <div class="film" id="film"><button type="button" aria-label="Play the video: This is Hunter, 37 seconds, with sound"><img src="/brand/video/this-is-hunter.jpg" alt="Cartoon of Hunter with his real face. Before kids: screaming under a squat. After kids: buried in bills, laundry, work and a house." width="720" height="1280" loading="lazy"><span class="go" aria-hidden="true"></span></button></div>
+  <div class="film" id="film"><button type="button" aria-label="Play the video: This is Hunter, 37 seconds, with sound"><img src="/brand/video/this-is-hunter.webp" alt="Cartoon of Hunter with his real face. Before kids: screaming under a squat. After kids: buried in bills, laundry, work and a house." width="720" height="1280" loading="lazy"><span class="go" aria-hidden="true"></span></button></div>
   <div><h2>Built by a lifter who’s also a dad.</h2><p>Hunter Torrance is a Detroit powerlifter who got tired of programs that ignored real life. Kedge's coaching rules are reviewed by a certified personal trainer. <a href="/about/">Read the story</a></p><p class="ai">The video’s narrator is an AI voice.</p></div>
 </div></section>
 
@@ -377,7 +377,7 @@ var SOON = document.documentElement.classList.contains("soon");
 // This is Hunter: loads only when pressed. Giveaway ending until the drawing closes, App Store ending after launch; in between it stops before the last card.
 document.querySelector("#film button").addEventListener("click", function () {
   var v = document.createElement("video"), box = document.getElementById("film");
-  v.src = "/brand/video/this-is-hunter-" + (document.documentElement.classList.contains("win") ? "giveaway" : "launch") + ".mp4"; v.poster = "/brand/video/this-is-hunter.jpg"; v.controls = true; v.playsInline = true; v.setAttribute("aria-label", "This is Hunter");
+  v.src = "/brand/video/this-is-hunter-" + (document.documentElement.classList.contains("win") ? "giveaway" : "launch") + ".mp4"; v.poster = "/brand/video/this-is-hunter.webp"; v.controls = true; v.playsInline = true; v.setAttribute("aria-label", "This is Hunter");
   if (SOON) v.addEventListener("timeupdate", function () { if (v.currentTime > 33.1) v.pause(); });
   box.replaceChildren(v); v.focus(); var p = v.play(); if (p) p.catch(function () {}); track("this-is-hunter-play");
 });
