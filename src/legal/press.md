@@ -25,7 +25,7 @@ Kedge is a strength training coach for iPhone and Apple Watch: workout plans, nu
 
 ## The founder
 
-<figure style="margin:0 0 18px"><img src="/brand/hunter-torrance-640.jpg" width="640" height="480" alt="Hunter Torrance, founder of Kedge, at a USA Powerlifting meet" style="width:100%;max-width:420px;height:auto;border-radius:14px;display:block"></figure>
+<figure style="margin:0 0 18px"><img src="/brand/hunter-torrance-640.webp" width="640" height="480" alt="Hunter Torrance, founder of Kedge, at a USA Powerlifting meet" style="width:100%;max-width:420px;height:auto;border-radius:14px;display:block"></figure>
 
 Kedge was started by Hunter Torrance, a Detroit-area longtime powerlifter who works full-time in sales. He has a degree in biology and built Kedge for people like him: people who take training seriously but whose days don't always go to plan.
 

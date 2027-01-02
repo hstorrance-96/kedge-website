@@ -2,7 +2,7 @@
 
 Kedge is a strength training coach for iPhone and Apple Watch. It builds your lifting around your goals, your gear and the week you actually have, then adjusts when you miss reps, sleep badly, get sore or only have 30 minutes.
 
-<figure style="margin:22px 0"><img src="/brand/hunter-torrance-squat.jpg" width="473" height="1024" alt="Hunter Torrance squatting at a powerlifting meet" style="width:100%;max-width:300px;height:auto;border-radius:14px;display:block"><figcaption style="font-size:14px;color:#5A6070;margin-top:8px">Hunter Torrance, founder of Kedge, on the platform.</figcaption></figure>
+<figure style="margin:22px 0"><img src="/brand/hunter-torrance-squat.webp" width="473" height="1024" alt="Hunter Torrance squatting at a powerlifting meet" style="width:100%;max-width:300px;height:auto;border-radius:14px;display:block"><figcaption style="font-size:14px;color:#5A6070;margin-top:8px">Hunter Torrance, founder of Kedge, on the platform.</figcaption></figure>
 
 ## Why we built it
 
@@ -22,7 +22,7 @@ Kedge was started by Hunter Torrance, a Detroit-area longtime powerlifter who wo
 
 Your weights and weekly work follow published strength-training research, adjusted to how your sets go. The coaching rules are reviewed by a certified personal trainer (NASM-CPT). Calorie and protein targets follow published nutrition guidance and never go below a safe floor.
 
-<figure style="margin:22px 0"><img src="/brand/hunter-torrance-640.jpg" width="640" height="480" alt="Hunter Torrance at a USA Powerlifting meet" style="width:100%;max-width:420px;height:auto;border-radius:14px;display:block"></figure>
+<figure style="margin:22px 0"><img src="/brand/hunter-torrance-640.webp" width="640" height="480" alt="Hunter Torrance at a USA Powerlifting meet" style="width:100%;max-width:420px;height:auto;border-radius:14px;display:block"></figure>
 
 ## Who we are
 

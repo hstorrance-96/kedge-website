@@ -49,7 +49,7 @@ The odd-looking weights are round numbers in kilos: 120, 140 and 200. And 383 mi
 
 ## Who benches two, three or four plates?
 
-![Share of competitive lifters who bench each weight. Men: 85% bench 225, 33% bench 315 and 5.5% bench 405. Women: 3.2% bench 225 and fewer than 0.1% bench 315.](/reports/2026/bench-clubs.png)
+![Share of competitive lifters who bench each weight. Men: 85% bench 225, 33% bench 315 and 5.5% bench 405. Women: 3.2% bench 225 and fewer than 0.1% bench 315.](/reports/2026/bench-clubs.webp)
 
 That's 225, 315 and 405 pounds. About 1 man in 18 makes it to four plates. Age matters less than you might guess: 37% of men in their 40s bench 315, against 41% of men from 24 to 39.
 
@@ -71,7 +71,7 @@ People who've stopped improving may also stop entering, so this flatters the ave
 
 ## Which attempt goes wrong most?
 
-![Share of attempts missed. First attempts: squat 11%, bench 8%, deadlift 5%. Second: 16%, 19%, 11%. Third: 33%, 51%, 39%.](/reports/2026/missed-attempts.png)
+![Share of attempts missed. First attempts: squat 11%, bench 8%, deadlift 5%. Second: 16%, 19%, 11%. Third: 33%, 51%, 39%.](/reports/2026/missed-attempts.webp)
 
 The third bench is a coin flip: 51% are missed. Lifters miss 39% of third deadlifts and 33% of third squats. Only 16% of lifters who finish a meet make all nine attempts.
 
@@ -91,7 +91,7 @@ These are each lifter's best full raw meet in 2026.
 
 Yes, and most of it is in the squat. The typical man's meet squat went from 419 to 457 pounds between 2016 and 2026. His bench went from 287 to 292.
 
-![Median meet lifts in 2016 and 2026. Men: squat 419 to 457, bench 287 to 292, deadlift 496 to 513. Women: squat 231 to 265, bench 132 to 143, deadlift 287 to 314.](/reports/2026/decade.png)
+![Median meet lifts in 2016 and 2026. Men: squat 419 to 457, bench 287 to 292, deadlift 496 to 513. Women: squat 231 to 265, bench 132 to 143, deadlift 287 to 314.](/reports/2026/decade.webp)
 
 It isn't just that lifters got heavier or older. The gains were about the same when we compared people of the same age and body weight, and when we looked only at drug-tested meets. A [study of 850,972 entries](https://ro.ecu.edu.au/ecuworks2022-2026/7526) from 2000 to 2024 also found that men's bench barely moved. We don't know why.
 
@@ -101,7 +101,7 @@ The sport has grown too. We counted 18,664 men and 8,742 women in 2016. In 2026 
 
 Mississippi, Hawaii, New Jersey and Texas lead, and they're too close to call a single winner. We ranked each lifter against Americans of the same sex and age group, adjusted for body weight, then took the middle lifter from each state.
 
-![Top 20 states. Mississippi is first at the 59th percentile, then Hawaii and New Jersey at 57, Texas at 56 and North Carolina at 54.](/reports/2026/states.png)
+![Top 20 states. Mississippi is first at the 59th percentile, then Hawaii and New Jersey at 57, Texas at 56 and North Carolina at 54.](/reports/2026/states.webp)
 
 Texas may be the most impressive. It has 8,167 lifters in the count, against 493 for Mississippi, and its typical lifter still beats 56% of the country. Michigan, where Kedge is based, came in 9th.
 
@@ -111,7 +111,7 @@ This ranks people who compete, not whole states. States with fewer than 300 lift
 
 No. If you line up everyone by age, men score highest at about 28 and women at 24, close to what a [2026 study](https://research.usc.edu.au/esploro/outputs/journalArticle/Long-term-performance-trajectories-in-classic-powerlifting/991233181302621) found. But when we followed the same people over the years, men kept adding to their total in their 40s and held it through their 50s. Women were still gaining in their 50s.
 
-![Average yearly change in the same lifter's total. Men: up 1.2% a year in their 30s, up 0.4% in their 40s, flat in their 50s, down 0.5% in their 60s and down 1.5% in their 70s. Women: up 1.9%, 1.2%, 0.8%, 0.3% and 0.3%.](/reports/2026/same-lifter-change.png)
+![Average yearly change in the same lifter's total. Men: up 1.2% a year in their 30s, up 0.4% in their 40s, flat in their 50s, down 0.5% in their 60s and down 1.5% in their 70s. Women: up 1.9%, 1.2%, 0.8%, 0.3% and 0.3%.](/reports/2026/same-lifter-change.webp)
 
 People who get hurt or lose interest stop showing up, so this is what happens to lifters who stay in the sport. We also tried to work out which lift fades first. Three fair methods gave three answers, including a [study of 45 men](https://hrcak.srce.hr/file/492578) that pointed to the deadlift, so we aren't calling it.
 
