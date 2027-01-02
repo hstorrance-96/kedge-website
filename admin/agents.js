@@ -38,7 +38,6 @@
     host.replaceChildren(E("p", {}, `${out.optedIn} in, out of ${out.asked} asked.`), table);
   }
   async function loadAgents() {
-    loadMovements();
     const host = document.getElementById("agents");
     host.replaceChildren(E("p", { class: "muted small" }, "Loading…"));
     let out;
@@ -70,4 +69,5 @@
     host.replaceChildren(top, table);
   }
   window.loadAgents = loadAgents;
+  window.loadMovements = loadMovements;
 })();

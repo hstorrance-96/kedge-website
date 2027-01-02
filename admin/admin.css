@@ -361,3 +361,31 @@ details.amb[open] > summary.ambsum { margin-bottom: 8px; }
 .ms-who { flex: 1 1 150px; } .ms-nums { flex: 0 1 380px; display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; }
 .ms-nums .bad b { color: #f25f5c; } .ms-nums .warn b { color: #e8b31c; }
 .ms-days { overflow-x: auto; margin: 0 0 14px; } .ms-days td, .ms-days th { white-space: nowrap; }
+
+/* ── Five tabs and the front page (Jan 2027) ───────────────────── */
+.pages button { display: flex; align-items: center; gap: 8px; } .pages svg { width: 20px; height: 20px; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; flex: none; }
+.pages .count { font-style: normal; margin-left: 0; } .pages b { font-weight: inherit; } .pages .narrow { display: none; }
+.subs { display: flex; gap: 6px; margin-top: 14px; overflow-x: auto; scrollbar-width: none; } .subs::-webkit-scrollbar { display: none; }
+.subs button { flex: none; background: var(--panel2); color: var(--muted); border: 1px solid var(--line); border-radius: 99px; padding: 7px 14px; font-size: 14px; }
+.subs button[aria-pressed="true"] { color: var(--text); border-color: var(--volt); background: #1d2c57; }
+#page-home { max-width: 640px; margin: 0 auto; }
+.panel { background: var(--panel); border: 1px solid var(--line); border-radius: 14px; padding: 4px 16px; }
+.line { display: flex; justify-content: space-between; align-items: baseline; gap: 14px; width: 100%; padding: 11px 0; text-align: left; background: none; color: var(--text); border: 0; border-radius: 0; font-weight: 400; }
+.panel > * + *:not(.step):not(.note) { border-top: 1px solid var(--line); } .panel > .note { padding: 4px 0 10px; margin: 0; }
+.line > :first-child { min-width: 0; overflow-wrap: anywhere; } .val { flex: none; text-align: right; color: var(--muted); } .val.bad { color: var(--bad); } .val.warn { color: var(--warn); } .val.good { color: var(--good); }
+.fold > summary { list-style: none; cursor: pointer; } .fold > summary::-webkit-details-marker { display: none; }
+.fold > summary .val::after { content: " ▾"; color: var(--muted); } .fold[open] > summary .val::after { content: " ▴"; }
+.inside { display: grid; gap: 8px; padding: 0 0 12px; } .person { display: flex; justify-content: space-between; gap: 12px; align-items: baseline; flex-wrap: wrap; }
+.cards.two { grid-template-columns: 1fr 1fr; } .note { margin: 8px 0 0; }
+.step .line { padding: 8px 0 5px; } .step b { font-variant-numeric: tabular-nums; } .step small { font-size: 12px; }
+.bar { height: 6px; border-radius: 3px; background: var(--panel2); overflow: hidden; } .bar i { display: block; height: 100%; background: var(--volt); border-radius: 3px; } .step:last-of-type { padding-bottom: 8px; }
+table.mem:not(.v-beta) .c-beta, table.mem:not(.v-news) .c-news { display: none; }
+@media (max-width: 640px) {
+  .pages { position: fixed; top: auto; bottom: 0; left: 0; right: 0; z-index: 4; margin: 0; padding: 4px 4px calc(4px + env(safe-area-inset-bottom)); display: grid; grid-template-columns: repeat(5, 1fr);
+    border-top: 1px solid var(--line); border-bottom: 0; background: var(--panel); overflow: visible; -webkit-mask-image: none; mask-image: none; }
+  .pages button { position: relative; flex-direction: column; gap: 2px; padding: 6px 0; font-size: 12px; border-bottom: 0; min-height: 50px; justify-content: center; }
+  .pages button[aria-selected="true"] { color: var(--volt-soft); } .pages .wide { display: none; } .pages .narrow { display: inline; }
+  .pages .count { position: absolute; top: 2px; left: calc(50% + 6px); padding: 0 6px; font-size: 11px; margin: 0; }
+  main { padding-bottom: calc(96px + env(safe-area-inset-bottom)); } .subs { margin: 12px -14px 0; padding: 0 14px; }
+  .p-bar { bottom: calc(59px + env(safe-area-inset-bottom)); padding-bottom: 10px; } #page-agents > section:last-child .row button { flex: 1 1 100%; }
+}

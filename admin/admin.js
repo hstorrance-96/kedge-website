@@ -54,14 +54,16 @@ async function load() {
   try {
     data = await call({ action: "overview" });
   } catch (e) {
-    $("app").hidden = false; $("health-title").textContent = `Couldn't load: ${e.message}`; $("health-dot").className = "dot bad"; return;
-    $("runmsg").textContent = e.message; return;
+    if (e.locked) { clearToken(); showLocked("That password didn't work."); return; }
+    $("locked").hidden = true; $("app").hidden = false; $("refresh").hidden = false; $("signout").hidden = false;
+    $("needs").replaceChildren(el("p", { class: "msg" }, `Couldn't load: ${e.message}. Tap Refresh to try again.`)); return;
   }
   $("locked").hidden = true; $("app").hidden = false; $("refresh").hidden = false; $("signout").hidden = false;
   render();
   window.loadAmbassadors?.();
   loadComp();
   window.loadModeration?.();
+  window.loadHome?.(data, itemCard);
 }
 
 // ── Rendering ─────────────────────────────────────────────────────
@@ -94,75 +96,19 @@ const openHint = (ch) => ch.fill
   ? `Opens ${ch.name} with the ${ch.fill} filled in, and copies the text too. If anything's empty, tap it and paste.`
   : `${ch.name} doesn't let websites fill in a post, so this copies the caption and opens ${ch.name}. Add the photo or video, then paste the caption.`;
 
-// Approved posts wait here until Hunter says he posted them (remembered on this device).
-const postedIds = () => { try { return JSON.parse(localStorage.getItem("kedgePosted") || "[]"); } catch { return []; } };
-function markPosted(id) { try { localStorage.setItem("kedgePosted", JSON.stringify([...postedIds(), id].slice(-300))); } catch { /* ignore */ } }
-function renderReady(items) {
-  const posted = new Set(postedIds());
-  const ready = items.filter((i) => i.action?.type === "post" && ["approved", "done"].includes(i.status) && !posted.has(i.id));
-  $("ready-section").hidden = !ready.length;
-  const host = $("ready"); host.replaceChildren();
-  for (const it of ready) {
-    const c = el("article", { class: "item" });
-    const h = el("header"); h.append(el("span", { class: "agent" }, `Post on ${it.action.channel}`), el("time", {}, `Approved ${it.decided_at ? when(it.decided_at) : ""}`));
-    c.append(h, el("h3", { class: "title" }, it.title), el("pre", { class: "posttext" }, it.action.text));
-    if (it.action.media) c.append(el("p", { class: "muted small" }, `Media: ${it.action.media}`));
-    if (it.body_html) {
-      const d = el("details", { class: "notes" }); d.append(el("summary", { class: "small" }, "Agent's notes (what to film, when to post)"));
-      const b = el("div", { class: "body" }); b.innerHTML = it.body_html; d.append(b); c.append(d); // server-side escaped
-    }
-    if (it.decision_note) c.append(el("p", { class: "muted small" }, `Your note: ${it.decision_note}`));
-    const row = el("div", { class: "row" });
-    const copy = el("button", {}, "Copy text");
-    copy.addEventListener("click", async () => {
-      try { await navigator.clipboard.writeText(it.action.text); copy.textContent = "Copied"; }
-      catch { copy.textContent = "Press and hold the text to copy"; }
-      setTimeout(() => { copy.textContent = "Copy text"; }, 2000);
-    });
-    const done = el("button", { class: "ghost" }, "I posted it");
-    done.addEventListener("click", () => { markPosted(it.id); render(); });
-    const ch = channelOf(it);
-    if (ch) {
-      const open = el("button", {}, `Open in ${ch.name}`);
-      open.addEventListener("click", () => openPost(it));
-      copy.className = "ghost";
-      row.append(open);
-    }
-    row.append(copy, done); c.append(row);
-    if (ch) c.append(el("p", { class: "muted small" }, openHint(ch)));
-    host.append(c);
-  }
-  return ready.length;
-}
-
 const prSettled = (i) => !!i.pr && (i.pr.state === "merged" || i.pr.state === "closed");
+
+// Things the agents need a yes or no on. A code change already merged or closed on GitHub needs nothing from Hunter.
+window.openApprovals = (d) => (d.items || []).filter((i) => i.status === "open" && i.kind === "approval" && !prSettled(i));
 
 function render() {
   const n = data.numbers || {};
   const latest = (data.history || [])[0];
-  $("asof").textContent = latest ? `Live now · nightly snapshot ${latest.day}` : "Live now";
-
   renderHealth(withConnections(data.health, data));
   renderExpiries(data.expiries || []);
 
   const snap = latest?.data || {};
   const crashes = snap.crashes || {};
-  const subs = snap.subscriptions?.metrics || {};
-  const cards = [
-    ["Users", num(n.users_total)], ["New this week", num(n.users_new_7d)], ["Active, 7 days", num(n.active_7d)],
-    ["Active, 28 days", num(n.active_28d)], ["Trials", num(n.plans?.trial ?? subs.active_trials)],
-    ["Paid", num((n.plans?.monthly || 0) + (n.plans?.yearly || 0))], ["AI spend this month", usd(n.ai_spend_month_usd)],
-    ["Near AI limit", num(n.near_limit_users), n.near_limit_users ? "warn" : ""],
-    ["At AI limit", num(n.at_limit_users), n.at_limit_users ? "bad" : ""],
-    ["Crashes, 24h", crashes.connected ? num(crashes.events_24h) : "not connected", crashes.events_24h ? "bad" : ""],
-    ["Waitlist", snap.marketing?.connected ? num(snap.marketing.waitlist) : "not connected"],
-  ];
-  if (subs.mrr != null) cards.push(["Monthly revenue", usd(subs.mrr)]);
-  const box = $("cards"); box.replaceChildren();
-  for (const [label, value, cls] of cards) {
-    const c = el("div", { class: `card ${cls || ""}` }); c.append(el("b", {}, value), el("span", {}, label)); box.append(c);
-  }
-
   const hist = [...(data.history || [])].reverse();
   drawLine($("chart-users"), hist.map((h) => h.data?.business?.users_total ?? 0), hist.map((h) => h.day));
   drawLine($("chart-spend"), hist.map((h) => h.data?.business?.ai_spend_month_usd ?? 0), hist.map((h) => h.day));
@@ -178,7 +124,6 @@ function render() {
   }
   $("spend-note").textContent = n.ai_spend_tests_usd == null ? "" :
     `Not in this table: Kedge's own test runs (${usd(n.ai_spend_tests_usd)}) and extras members bought (${usd(n.ai_spend_extras_usd)}).`;
-  loadMemberSpend();
 
   // Crashes sit in the status panel, under the Crash reports row; only shown when there are some.
   const cr = $("crashes"); cr.replaceChildren();
@@ -205,16 +150,9 @@ function render() {
   }
 
   const items = data.items || [];
-  // A code change already merged or closed on GitHub needs nothing from Hunter, even if its card is still open.
-  const waiting = items.filter((i) => i.status === "open" && i.kind === "approval" && !prSettled(i));
-  // Deadlines within a week (or overdue) need Hunter too, so they count toward "Waiting for you".
   const dueSoon = (data.expiries || []).filter((r) => r.days <= 7);
-  const readyCount = renderReady(items);
-  const needsYou = waiting.length + dueSoon.length + readyCount;
-  $("waitcount").textContent = needsYou ? String(needsYou) : "";
   $("deadlinecount").textContent = dueSoon.length ? String(dueSoon.length) : "";
-  renderDueSoon(dueSoon);
-  fillItems($("waiting"), waiting, "Nothing waiting. The agents will add things here.");
+  window.renderHome?.(data, itemCard);
   // The feed shows only what's new. Anything read, approved or rejected folds into "Earlier" at the bottom.
   const feedAll = items.filter((i) => !window.isSchoolItem?.(i) && (tab === "all" || i.agent === tab));
   const fresh = feedAll.filter((i) => i.status === "open" && !prSettled(i));
@@ -246,7 +184,7 @@ function render() {
 
   // Reported coach replies
   const reports = data.reports || [];
-  $("reportcount").textContent = reports.length ? String(reports.length) : "";
+  $("reportcount2").textContent = reports.length ? String(reports.length) : "";
   const rhost = $("reports");
   rhost.replaceChildren();
   if (!reports.length) rhost.append(el("p", { class: "empty" }, "Nothing reported."));
@@ -422,18 +360,6 @@ function renderHealth(h) {
 const timeLeft = (r) => (r.days < 0 ? `${-r.days} days overdue` : r.days === 0 ? "Today" : r.days === 1 ? "1 day" : `${r.days} days`);
 const niceDate = (d) => new Date(`${d}T12:00:00Z`).toLocaleDateString("en-US", { month: "short", day: "numeric", year: "numeric" });
 
-function renderDueSoon(rows) {
-  $("due-soon-section").hidden = !rows.length;
-  const t = $("due-soon"); t.replaceChildren();
-  if (!rows.length) return;
-  const head = el("tr"); ["What", "Date", "Time left", "What to do"].forEach((h) => head.append(el("th", {}, h))); t.append(head);
-  for (const r of rows) {
-    const tr = el("tr");
-    tr.append(el("td", {}, r.label), el("td", {}, niceDate(r.expires_on)), el("td", { class: "left " + r.state }, timeLeft(r)), el("td", { class: "muted" }, r.note || ""));
-    t.append(tr);
-  }
-}
-
 function renderExpiries(rows) {
   const t = $("expiries"); t.replaceChildren();
   if (!rows.length) { t.append(el("caption", { class: "empty" }, "No deadlines listed yet.")); return; }
@@ -474,29 +400,37 @@ $("unlock").addEventListener("submit", async (e) => {
 });
 $("signout").addEventListener("click", () => { clearToken(); showLocked(); });
 $("refresh").addEventListener("click", load);
-// Top-level pages: the dashboard, and "Waiting for you" on its own page with its count on the tab.
-for (const b of document.querySelectorAll(".pages button")) {
-  b.addEventListener("click", () => {
-    for (const x of document.querySelectorAll(".pages button")) x.setAttribute("aria-selected", String(x === b));
-    $("page-posts").hidden = b.dataset.page !== "posts";
-    if (b.dataset.page === "posts") window.loadPosts?.();
-    $("page-give").hidden = b.dataset.page !== "give";
-    if (b.dataset.page === "give") window.loadGiveaway?.();
-    $("page-cal").hidden = b.dataset.page !== "cal";
-    if (b.dataset.page === "cal") loadCalendar();
-    $("page-deadlines").hidden = b.dataset.page !== "deadlines";
-    $("page-traffic").hidden = b.dataset.page !== "traffic";
-    if (b.dataset.page === "traffic") window.loadTraffic?.();
-    $("page-dash").hidden = b.dataset.page !== "dash";
-    $("page-school").hidden = b.dataset.page !== "school";
-    $("page-amb").hidden = b.dataset.page !== "amb";
-    $("page-mod").hidden = b.dataset.page !== "mod";
-    if (b.dataset.page === "amb") window.loadAmbassadors?.();
-    if (b.dataset.page === "mod") window.loadModeration?.();
-    $("page-agents").hidden = b.dataset.page !== "agents";
-    if (b.dataset.page === "agents") window.loadAgents?.();
-  });
-}
+// Five tabs, each with its own pages (Hunter, Jan 1, 2027). The newest page opened in a tab is the one it comes back to.
+const PAGE_LOAD = { mod: () => window.loadModeration?.(), costs: () => loadMemberSpend(), traffic: () => window.loadTraffic?.(), posts: () => window.loadPosts?.(),
+  cal: () => loadCalendar(), amb: () => window.loadAmbassadors?.(), give: () => window.loadGiveaway?.(), movement: () => window.loadMovements?.(), agents: () => window.loadAgents?.() };
+const subButtons = [...document.querySelectorAll(".subs button")];
+const mainOf = (page) => page === "home" ? "home" : subButtons.find((b) => b.dataset.page === page)?.parentElement.dataset.main;
+const lastIn = {};
+window.showPage = (page) => {
+  const main = mainOf(page); if (!main) return;
+  lastIn[main] = page;
+  for (const b of document.querySelectorAll(".pages button")) b.setAttribute("aria-selected", String(b.dataset.main === main));
+  for (const n of document.querySelectorAll(".subs")) n.hidden = n.dataset.main !== main;
+  for (const b of subButtons) { b.setAttribute("aria-pressed", String(b.dataset.page === page)); if (b.dataset.page === page && main !== "home") b.scrollIntoView({ block: "nearest", inline: "nearest" }); }
+  for (const p of document.querySelectorAll("#app > div[id^=page-]")) p.hidden = p.id !== `page-${page}`;
+  window.scrollTo(0, 0);
+  if (token) PAGE_LOAD[page]?.();
+};
+for (const b of document.querySelectorAll(".pages button")) b.addEventListener("click", () => {
+  const main = b.dataset.main;
+  showPage(lastIn[main] || (main === "home" ? "home" : document.querySelector(`.subs[data-main=${main}] button:not([hidden])`).dataset.page));
+});
+for (const b of subButtons) b.addEventListener("click", () => showPage(b.dataset.page));
+window.hideGiveaway = (done) => { subButtons.find((b) => b.dataset.page === "give").hidden = done; if (done && lastIn.growth === "give") delete lastIn.growth; };
+// A tab's count is what its pages add up to, whichever script set them.
+const addUp = () => {
+  for (const n of document.querySelectorAll(".subs")) {
+    const out = $(`maincount-${n.dataset.main}`); if (!out) continue;
+    const sum = [...n.querySelectorAll("button:not([hidden]) .count")].filter((c) => c.id !== "postcount" && c.id !== "schoolcount").reduce((a, c) => a + (Number(c.textContent) || 0), 0);
+    out.textContent = sum ? String(sum) : "";
+  }
+};
+for (const n of document.querySelectorAll(".subs")) new MutationObserver(addUp).observe(n, { childList: true, subtree: true, characterData: true });
 
 for (const b of document.querySelectorAll(".tabs button")) {
   b.addEventListener("click", () => {
@@ -517,11 +451,19 @@ if (token) load(); else showLocked();
 // Members: everyone in one sheet (app members, waitlist, beta sign-ups, ambassadors), search, filter by type,
 // switch Beta tester, free Coach Pro and posting one at a time or in bulk. Switches only apply to app accounts.
 let members = [];
-let memType = "all";
+let memType = "member";
 const picked = new Set();
 const KEYS = { beta: "betaTester", coach: "freeCoachPro", post: "canPost" };
 const LABELS = { beta: "Beta tester", coach: "Free Coach Pro", post: "Posting and comments" };
-const matchesType = (m) => memType === "all" || (memType === "member" ? m.member : memType === "ambassador" ? !!m.ambassador : m[memType]);
+const matchesType = (m) => ({ all: true, member: m.member, ambassador: !!m.ambassador, testers: m.beta || m.betaTester, newsletter: m.newsletter === true,
+  paying: !!m.subscription && !["trial", "free"].includes(m.subscription) && !m.testPurchase, trial: m.subscription === "trial" && !m.testPurchase })[memType];
+const PLAN = { trial: "Trial", free: "Free month", monthly: "Pays monthly", yearly: "Pays yearly" };
+function planText(m) {
+  if (!m.member) return "–";
+  if (!m.subscription) return m.freeCoachPro ? "Free Coach Pro" : "None";
+  const on = m.planEnds ? new Date(m.planEnds).toLocaleDateString(undefined, { month: "short", day: "numeric" }) : "";
+  return (m.testPurchase ? "Apple test purchase" : PLAN[m.subscription] || m.subscription) + (on ? (m.renews === false ? `, cancelled, ends ${on}` : m.subscription === "trial" || m.subscription === "free" ? `, ends ${on}` : "") : "");
+}
 const shown = () => {
   const q = ($("mem-q")?.value || "").trim().toLowerCase();
   return members.filter((m) => matchesType(m) && (!q || `${m.name || ""} ${m.email || ""}`.toLowerCase().includes(q)));
@@ -567,6 +509,9 @@ function drawMembers() {
   $("mem-empty").hidden = members.length > 0;
   $("mem-total").textContent = members.length ? (list.length === members.length ? `${members.length} people` : `${list.length} of ${members.length}`) : "";
   document.querySelector("#members .mem-wrap").hidden = members.length === 0;
+  const view = document.querySelector("table.mem");
+  view.classList.toggle("v-beta", memType === "testers"); view.classList.toggle("v-news", memType === "newsletter" || memType === "all");
+  $("mem-beta-row").hidden = memType !== "testers";
   for (const b of document.querySelectorAll("#mem-types button")) b.setAttribute("aria-pressed", String(b.dataset.type === memType));
   if (members.length && !list.length) {
     const tr = el("tr"); tr.append(el("td", { colspan: "10", class: "muted" }, "Nobody matches.")); body.append(tr);
@@ -577,13 +522,12 @@ function drawMembers() {
     box.checked = picked.has(m.key);
     box.addEventListener("change", () => { box.checked ? picked.add(m.key) : picked.delete(m.key); tr.classList.toggle("picked", box.checked); bulkBar(); });
     const first = el("td"); first.append(box);
-    const sw = (f) => { const td = el("td"); td.append(memSwitch(m, f)); return td; };
-    tr.append(first, tags(m), sw("beta"), sw("coach"), sw("post"),
-      el("td", { class: "num" + (m.id ? "" : " na") }, m.id ? String(m.strikes) : "–"),
-      el("td", { class: "email", title: m.email || "" }, m.email || "–"),
-      newsCell(m),
-      el("td", {}, m.subscription ? `Pays (${m.subscription})` : (m.freeCoachPro ? "Free Coach Pro" : (m.member ? "None" : "–"))),
-      el("td", {}, m.joined ? new Date(m.joined).toLocaleDateString(undefined, { month: "short", day: "numeric", year: "numeric" }) : "–"));
+    const sw = (f, cls) => { const td = el("td", { class: cls }); td.append(memSwitch(m, f)); return td; };
+    const date = (d) => d ? new Date(d).toLocaleDateString(undefined, { month: "short", day: "numeric", year: "numeric" }) : "–";
+    const news = newsCell(m); news.classList.add("c-news");
+    tr.append(first, tags(m), el("td", m.renews === false ? { class: "left warn" } : {}, planText(m)), el("td", {}, m.member && !m.lastWorkout ? "None yet" : date(m.lastWorkout)), el("td", {}, date(m.joined)),
+      sw("beta", "c-beta"), sw("coach", "c-app"), sw("post", "c-app"), el("td", { class: "num c-app" + (m.id ? "" : " na") }, m.id ? String(m.strikes) : "–"),
+      el("td", { class: "email", title: m.email || "" }, m.email || "–"), news);
     body.append(tr);
   }
   const all = $("mem-all");
